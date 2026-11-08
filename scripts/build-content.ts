@@ -20,6 +20,7 @@ import {
   type ModuleCatalogEntry,
   type ContentManifest,
   type ManifestFile,
+  type LabSource,
 } from '../src/schema/content';
 
 const md = new MarkdownIt({
@@ -464,6 +465,14 @@ export function buildContent() {
 
   writeChunkFile('config.json', JSON.stringify(configObject), 'config');
 
+  // 7b. Labs SKB IT (F-06, Bab 9 & 10)
+  let compiledLabs: LabSource[] = [];
+  const labsSourcePath = path.join(contentDir, 'labs', 'labs.json');
+  if (fs.existsSync(labsSourcePath)) {
+    compiledLabs = JSON.parse(fs.readFileSync(labsSourcePath, 'utf-8'));
+    writeChunkFile('labs.json', JSON.stringify(compiledLabs, null, 2), 'meta');
+  }
+
   // 8. Pembentukan Index MiniSearch (Offline Pre-built)
   const miniSearch = new MiniSearch({
     fields: ['title', 'text'],
@@ -512,6 +521,17 @@ export function buildContent() {
     }
   }
 
+  // Index Labs
+  for (const lab of compiledLabs) {
+    searchDocs.push({
+      id: `lab-${lab.lab_id}`,
+      title: lab.title,
+      text: `${lab.title} ${lab.scenario} ${lab.steps.join(' ')} ${lab.deliverables.join(' ')}`,
+      topic_id: lab.topic_id,
+      kind: 'lab',
+    });
+  }
+
   miniSearch.addAll(searchDocs);
   const serializedSearch = JSON.stringify(miniSearch.toJSON());
   writeChunkFile('search.json', serializedSearch, 'search');
@@ -534,7 +554,7 @@ export function buildContent() {
       topics: compiledTopics.length,
       questions: questionCounts,
       flashcards: 0,
-      labs: 0,
+      labs: compiledLabs.length,
     },
     retired_ids: retiredIds,
   };

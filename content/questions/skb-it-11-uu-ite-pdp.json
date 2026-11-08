@@ -973,5 +973,993 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-001",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pdp-klasifikasi-spesifik",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP) Pasal 4, manakah kelompok data di bawah ini yang seluruhnya dikategorikan sebagai \"Data Pribadi yang Bersifat Spesifik\"?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nama lengkap, jenis kelamin, dan nomor telepon seluler"
+      },
+      {
+        "option_id": "b",
+        "text": "Data kesehatan, data biometrik, data genetika, dan catatan kejahatan"
+      },
+      {
+        "option_id": "c",
+        "text": "Alamat rumah, tanggal lahir, dan pekerjaan"
+      },
+      {
+        "option_id": "d",
+        "text": "Agama, status perkawinan, dan nomor induk kependudukan (NIK)"
+      },
+      {
+        "option_id": "e",
+        "text": "Nama ibu kandung, alamat email, dan nomor pelat kendaraan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 4 UU No. 27/2022: Data Pribadi Spesifik meliputi data kesehatan, data biometrik, data genetika, catatan kejahatan, data anak, data keuangan pribadi, dan data lain sesuai ketentuan hukum. Nama, jenis kelamin, dan NIK adalah Data Pribadi Umum.",
+      "per_option": {
+        "a": "Nama, jenis kelamin, nomor telepon adalah data pribadi umum.",
+        "b": "Benar; data kesehatan, biometrik, genetika, dan rekam jejak kriminal adalah data spesifik.",
+        "c": "Alamat, tanggal lahir, pekerjaan adalah data pribadi umum.",
+        "d": "Agama, perkawinan, NIK adalah data pribadi umum.",
+        "e": "Nama ibu dan email adalah data pribadi umum."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pdp-klasifikasi-spesifik"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU No. 27 Tahun 2022 Pasal 4 tentang Klasifikasi Data Pribadi"
+    },
+    "source_refs": [
+      {
+        "title": "Undang-Undang Nomor 27 Tahun 2022 tentang PDP",
+        "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022",
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-002",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pdp-notifikasi-insiden",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Pasal 46 UU No. 27 Tahun 2022 tentang PDP, dalam hal terjadi kegagalan pelindungan data pribadi (kebocoran data), Pengendali Data Pribadi wajib menyampaikan pemberitahuan tertulis kepada lembaga pengawas dan subjek data pribadi paling lambat...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "1 x 24 jam"
+      },
+      {
+        "option_id": "b",
+        "text": "3 x 24 jam"
+      },
+      {
+        "option_id": "c",
+        "text": "7 hari kalender"
+      },
+      {
+        "option_id": "d",
+        "text": "14 hari kerja"
+      },
+      {
+        "option_id": "e",
+        "text": "30 hari kalender"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 46 ayat (1) UU PDP menegaskan batas waktu notifikasi tertulis kegagalan pelindungan data pribadi adalah paling lambat 3 x 24 jam (72 jam) sejak insiden diketahui.",
+      "per_option": {
+        "a": "1 x 24 jam adalah waktu tanggap awal mitigasi, bukan tenggat notifikasi tertulis resmi.",
+        "b": "Benar; Pasal 46 UU PDP menetapkan batas maksimal 3 x 24 jam.",
+        "c": "7 hari melebihi batas waktu undang-undang.",
+        "d": "14 hari melanggar ketentuan UU PDP.",
+        "e": "30 hari adalah kelalaian berat penanganan insiden."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pdp-notifikasi-insiden"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU No. 27 Tahun 2022 Pasal 46 Notifikasi Kebocoran Data"
+    },
+    "source_refs": [
+      {
+        "title": "UU PDP No. 27/2022",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-003",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "uu-ite-pasal-30-illegal-access",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tindakan mengakses komputer atau sistem elektronik milik orang lain/instansi pemerintah secara tanpa hak atau melawan hukum (hacking/penerobosan) diatur dan dilarang dalam UU ITE pada...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pasal 27"
+      },
+      {
+        "option_id": "b",
+        "text": "Pasal 28"
+      },
+      {
+        "option_id": "c",
+        "text": "Pasal 30"
+      },
+      {
+        "option_id": "d",
+        "text": "Pasal 35"
+      },
+      {
+        "option_id": "e",
+        "text": "Pasal 40"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pasal 30 UU ITE mengatur tindak pidana akses ilegal (Illegal Access): mengakses komputer/sistem elektronik orang lain tanpa hak, melanggar pengamanan, atau menerobos sistem pertahanan.",
+      "per_option": {
+        "a": "Pasal 27 mengatur muatan kesusilaan, perjudian, penghinaan, pemerasan.",
+        "b": "Pasal 28 mengatur berita bohong (hoaks) dan SARA.",
+        "c": "Benar; Pasal 30 UU ITE mengatur larangan akses ilegal ke sistem komputer.",
+        "d": "Pasal 35 mengatur manipulasi dokumen elektronik (pemalsuan).",
+        "e": "Pasal 40 mengatur peran pemerintah dalam pencegahan konten terlarang."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "uu-ite-pasal-30-illegal-access"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU No. 1 Tahun 2024 tentang Perubahan Kedua UU ITE"
+    },
+    "source_refs": [
+      {
+        "title": "UU ITE No. 1/2024",
+        "url": "https://peraturan.bpk.go.id/Details/274494/uu-no-1-tahun-2024",
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-004",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pdp-peran-dpo",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan UU No. 27 Tahun 2022, pejabat atau profesi yang ditunjuk oleh Pengendali Data Pribadi untuk memastikan kepatuhan organisasi terhadap regulasi PDP, memberikan saran, dan menjadi narahubung dengan otoritas pengawas adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Data Protection Officer (DPO) / Pejabat Pelindung Data Pribadi"
+      },
+      {
+        "option_id": "b",
+        "text": "Public Relations Officer"
+      },
+      {
+        "option_id": "c",
+        "text": "Ketua Tim Pengadaan Barang"
+      },
+      {
+        "option_id": "d",
+        "text": "Database Administrator"
+      },
+      {
+        "option_id": "e",
+        "text": "Chief Financial Officer"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 53 UU PDP mewajibkan penunjukan Pejabat atau Petugas Pelindung Data Pribadi (Data Protection Officer - DPO) bagi instansi yang melakukan pemrosesan data untuk pelayanan publik berskala besar.",
+      "per_option": {
+        "a": "Benar; DPO (Pejabat Pelindung Data Pribadi) mengawal kepatuhan UU PDP organisasi.",
+        "b": "PR Officer mengurus hubungan media eksternal umum.",
+        "c": "Ketua pengadaan mengurus lelang barang.",
+        "d": "DBA mengelola aspek teknis database.",
+        "e": "CFO mengelola keuangan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pdp-peran-dpo"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU No. 27 Tahun 2022 Pasal 53-54 tentang Pejabat Pelindung Data Pribadi"
+    },
+    "source_refs": [
+      {
+        "title": "UU PDP No. 27/2022",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-005",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pdp-hak-subjek-data",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hak subjek data pribadi (warga negara) yang dijamin dalam UU PDP untuk meminta penghapusan dan/atau pemusnahan data pribadi miliknya dari sistem instansi pemerintah apabila masa retensi telah berakhir atau persetujuan ditarik disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Hak untuk Mengubah Password"
+      },
+      {
+        "option_id": "b",
+        "text": "Hak Penghapusan dan Pemusnahan Data (Right to Erasure)"
+      },
+      {
+        "option_id": "c",
+        "text": "Hak Penuntutan Ganti Rugi Mutlak"
+      },
+      {
+        "option_id": "d",
+        "text": "Hak Pembelian Server Komputer"
+      },
+      {
+        "option_id": "e",
+        "text": "Hak Penolakan Pemeriksaan Pajak"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 8 UU PDP menjamin hak subjek data untuk mengakhiri pemrosesan, menghapus, dan/atau memusnahkan data pribadi miliknya (Right to Erasure) sesuai peraturan perundang-undangan.",
+      "per_option": {
+        "a": "Bukan sekadar mengganti kata sandi akun.",
+        "b": "Benar; Hak penghapusan dan pemusnahan data dijamin tegas dalam UU PDP Pasal 8.",
+        "c": "Tuntutan ganti rugi diatur terpisah pada Pasal 12 melalui proses hukum.",
+        "d": "Bukan hak kepemilikan aset perangkat keras.",
+        "e": "Pemeriksaan pajak adalah kewajiban hukum yang dikecualikan dari penolakan data."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pdp-hak-subjek-data"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU No. 27 Tahun 2022 Pasal 8 Hak Subjek Data"
+    },
+    "source_refs": [
+      {
+        "title": "UU PDP No. 27/2022",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-006",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "uu-ite-pasal-33-gangguan-sistem",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tindakan sengaja melakukan serangan siber (seperti melancarkan DDoS atau ransomware) yang mengakibatkan sistem elektronik instansi pemerintah tidak dapat bekerja sebagaimana mestinya atau terganggu pengoperasiannya dilarang dalam UU ITE pada...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pasal 29"
+      },
+      {
+        "option_id": "b",
+        "text": "Pasal 31"
+      },
+      {
+        "option_id": "c",
+        "text": "Pasal 33"
+      },
+      {
+        "option_id": "d",
+        "text": "Pasal 38"
+      },
+      {
+        "option_id": "e",
+        "text": "Pasal 42"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pasal 33 UU ITE mengatur larangan tindakan apa pun yang berakibat terganggunya Sistem Elektronik dan/atau mengakibatkan Sistem Elektronik menjadi tidak bekerja sebagaimana mestinya (seperti penyerangan DDoS/Ransomware).",
+      "per_option": {
+        "a": "Pasal 29 mengatur ancaman kekerasan atau menakut-nakuti secara pribadi.",
+        "b": "Pasal 31 mengatur intersepsi/penyadapan transmisi elektronik ilegal.",
+        "c": "Benar; Pasal 33 UU ITE melarang perbuatan yang mengganggu sistem elektronik.",
+        "d": "Pasal 38 mengatur gugatan perdata masyarakat.",
+        "e": "Pasal 42 mengatur penyidikan pidana tindak pidana ITE."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "uu-ite-pasal-33-gangguan-sistem"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU ITE Pasal 33 tentang Gangguan Sistem Elektronik"
+    },
+    "source_refs": [
+      {
+        "title": "UU Nomor 1 Tahun 2024 (Revisi UU ITE)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-007",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "tte-sertifikat-elektronik",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan regulasi UU ITE dan PP No. 71 Tahun 2019, Tanda Tangan Elektronik (TTE) Tersertifikasi yang sah pada dokumen kedinasan pemerintah wajib diterbitkan oleh...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Penyelenggara Sertifikasi Elektronik (PSrE) yang berinduk dan terdaftar resmi di Kementerian Kominfo / BSrE BSSN"
+      },
+      {
+        "option_id": "b",
+        "text": "Perusahaan fotokopi terdekat"
+      },
+      {
+        "option_id": "c",
+        "text": "Aplikasi scanner ponsel tanpa sertifikat root"
+      },
+      {
+        "option_id": "d",
+        "text": "Pencetakan stempel basah lalu difoto"
+      },
+      {
+        "option_id": "e",
+        "text": "Toko komputer swasta"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "TTE tersertifikasi memiliki kekuatan hukum pembuktian tertinggi jika menggunakan sertifikat digital yang diterbitkan oleh PSrE Indonesia terdaftar (contohnya Balai Sertifikasi Elektronik - BSrE BSSN untuk instansi pemerintah).",
+      "per_option": {
+        "a": "Benar; PSrE terdaftar resmi (seperti BSrE BSSN) menjamin keabsahan hukum TTE.",
+        "b": "Fotokopi bukan penerbit tanda tangan elektronik.",
+        "c": "Scan gambar tanda tangan tanpa sertifikat kriptografi digital mudah disangkal dan bukan TTE tersertifikasi.",
+        "d": "Stempel difoto tergolong TTE tidak tersertifikasi dengan kekuatan pembuktian lemah.",
+        "e": "Toko komputer bukan otoritas sertifikasi berizin."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "tte-sertifikat-elektronik"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "PP No. 71 Tahun 2019 Pasal 60 Penyelenggara Sertifikasi Elektronik"
+    },
+    "source_refs": [
+      {
+        "title": "PP Nomor 71 Tahun 2019 tentang PSTE",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-008",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pdp-prinsip-pemrosesan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prinsip pemrosesan data pribadi dalam UU PDP yang menyatakan bahwa pengumpulan data harus dibatasi hanya pada data yang benar-benar relevan dan diperlukan sesuai dengan tujuan yang sah dikenal sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Prinsip Akumulasi Maksimal"
+      },
+      {
+        "option_id": "b",
+        "text": "Prinsip Pembatasan Tujuan dan Minimalisasi Data"
+      },
+      {
+        "option_id": "c",
+        "text": "Prinsip Monetisasi Data"
+      },
+      {
+        "option_id": "d",
+        "text": "Prinsip Sentralisasi Total"
+      },
+      {
+        "option_id": "e",
+        "text": "Prinsip Retensi Permanen"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 16 UU PDP mewajibkan prinsip pembatasan tujuan (tujuan pemrosesan jelas dan spesifik) dan minimalisasi data (hanya mengumpulkan data yang benar-benar esensial, tidak meminta data berlebihan).",
+      "per_option": {
+        "a": "Mengumpulkan data sebanyak-banyaknya dilarang oleh UU PDP.",
+        "b": "Benar; Prinsip pembatasan tujuan dan minimalisasi data mencegah pengumpulan data yang tidak relevan.",
+        "c": "Monetisasi data pemerintah dilarang.",
+        "d": "Sentralisasi bukan prinsip pemrosesan privasi.",
+        "e": "Retensi permanen dilarang; data wajib dihapus setelah masa retensi selesai."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pdp-prinsip-pemrosesan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU No. 27 Tahun 2022 Pasal 16 Prinsip Pemrosesan Data Pribadi"
+    },
+    "source_refs": [
+      {
+        "title": "UU PDP No. 27/2022",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-009",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "uu-ite-pasal-32-data-tampering",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang pegawai IT instansi yang sengaja mengubah, menambah, mengurangi, atau merusak isi dokumen elektronik pendaftaran seleksi orang lain tanpa wewenang melanggar ketentuan UU ITE...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pasal 27"
+      },
+      {
+        "option_id": "b",
+        "text": "Pasal 32"
+      },
+      {
+        "option_id": "c",
+        "text": "Pasal 36"
+      },
+      {
+        "option_id": "d",
+        "text": "Pasal 45"
+      },
+      {
+        "option_id": "e",
+        "text": "Pasal 50"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 32 UU ITE melarang perbuatan dengan sengaja dan tanpa hak mengubah, merusak, menghilangkan, memindahkan, atau menyembunyikan Dokumen Elektronik milik orang lain atau milik publik.",
+      "per_option": {
+        "a": "Pasal 27 mengatur konten terlarang kesusilaan/perjudian.",
+        "b": "Benar; Pasal 32 UU ITE mengatur larangan perusakan dan pengubahan dokumen elektronik (data tampering).",
+        "c": "Pasal 36 mengatur perbuatan yang mengakibatkan kerugian materiil bagi orang lain.",
+        "d": "Pasal 45 mengatur ketentuan sanksi pidana penjara/denda.",
+        "e": "Pasal 50 mengatur ketentuan peralihan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "uu-ite-pasal-32-data-tampering"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU ITE Pasal 32 Pengubahan Dokumen Elektronik"
+    },
+    "source_refs": [
+      {
+        "title": "UU No. 1 Tahun 2024 tentang Perubahan Kedua UU ITE",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-010",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pdp-dasar-pemrosesan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam penyelenggaraan layanan publik oleh instansi pemerintah, dasar hukum pemrosesan data pribadi warga negara yang paling sering digunakan (yang tidak memerlukan persetujuan eksplisit individual setiap saat) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pemenuhan kewajiban peraturan perundang-undangan dan pelaksanaan tugas dalam rangka kepentingan umum / kewenangan resmi instansi pemerintah"
+      },
+      {
+        "option_id": "b",
+        "text": "Persetujuan lisan di telepon"
+      },
+      {
+        "option_id": "c",
+        "text": "Keuntungan komersial bisnis daerah"
+      },
+      {
+        "option_id": "d",
+        "text": "Perjanjian kerja sama dengan influencer media sosial"
+      },
+      {
+        "option_id": "e",
+        "text": "Instruksi tidak resmi atasan kantor"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 20 ayat (2) UU PDP menyatakan pemrosesan data pribadi sah jika didasarkan pada: persetujuan subjek, pemenuhan kewajiban perjanjian, pemenuhan kewajiban hukum, pelaksanaan kewenangan instansi pemerintah, atau kepentingan umum yang sah.",
+      "per_option": {
+        "a": "Benar; Pasal 20 UU PDP melegalkan pemrosesan data untuk pelaksanaan kewenangan resmi undang-undang pelayanan publik.",
+        "b": "Persetujuan harus eksplisit dan terdokumentasi sah, bukan sekadar lisan tanpa bukti.",
+        "c": "Layanan publik bukan untuk mencari laba komersial.",
+        "d": "Bukan dasar hukum pemrosesan data resmi negara.",
+        "e": "Instruksi lisan tanpa dasar hukum tidak sah menurut UU PDP."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pdp-dasar-pemrosesan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU No. 27 Tahun 2022 Pasal 20 Dasar Pemrosesan Data Pribadi"
+    },
+    "source_refs": [
+      {
+        "title": "UU PDP No. 27/2022",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-011",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pdp-sanksi-administratif",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pengendali data pribadi yang melanggar kewajiban pelindungan data pribadi menurut UU No. 27 Tahun 2022 dapat dikenakan sanksi administratif secara bertahap berupa...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Peringatan tertulis, penghentian sementara kegiatan pemrosesan, penghapusan data, dan/atau denda administratif"
+      },
+      {
+        "option_id": "b",
+        "text": "Penyitaan seluruh gedung kantor pemerintah"
+      },
+      {
+        "option_id": "c",
+        "text": "Pemutusan jaringan listrik satu provinsi"
+      },
+      {
+        "option_id": "d",
+        "text": "Pencabutan status kewarganegaraan seluruh staf"
+      },
+      {
+        "option_id": "e",
+        "text": "Penutupan akses internet secara nasional"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 57 UU PDP mengatur sanksi administratif: 1. Peringatan tertulis, 2. Penghentian sementara kegiatan, 3. Penghapusan/pemusnahan data pribadi, dan/atau 4. Denda administratif (maksimal 2% dari pendapatan tahunan bagi korporasi).",
+      "per_option": {
+        "a": "Benar; hierarki sanksi administratif resmi per Pasal 57 UU PDP.",
+        "b": "Bukan sanksi administratif UU PDP.",
+        "c": "Bukan sanksi regulasi data.",
+        "d": "Kewarganegaraan diatur dalam hukum tata negara dan HAM.",
+        "e": "Bukan sanksi proporsional pelanggaran pengendali data."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pdp-sanksi-administratif"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU No. 27 Tahun 2022 Pasal 57 Sanksi Administratif"
+    },
+    "source_refs": [
+      {
+        "title": "UU PDP No. 27/2022",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-012",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "alat-bukti-elektronik",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Pasal 5 UU ITE, Informasi Elektronik dan/atau Dokumen Elektronik serta hasil cetaknya merupakan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Alat bukti hukum yang sah dan merupakan perluasan dari alat bukti yang sah menurut hukum acara yang berlaku di Indonesia"
+      },
+      {
+        "option_id": "b",
+        "text": "Bukan merupakan alat bukti dan ditolak di pengadilan"
+      },
+      {
+        "option_id": "c",
+        "text": "Hanya berlaku jika dicetak di kertas segel bermeterai fisik"
+      },
+      {
+        "option_id": "d",
+        "text": "Hanya sah untuk perkara perdata, bukan pidana"
+      },
+      {
+        "option_id": "e",
+        "text": "Hanya sah apabila disetujui oleh terdakwa"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 5 ayat (1) dan (2) UU ITE secara tegas menyatakan bahwa Informasi Elektronik dan/atau Dokumen Elektronik adalah alat bukti hukum yang sah dan memperluas alat bukti yang diatur dalam KUHAP/KUHPer.",
+      "per_option": {
+        "a": "Benar; Informasi dan Dokumen Elektronik sah diakui sebagai alat bukti hukum perundang-undangan.",
+        "b": "Salah; UU ITE secara eksplisit mengakuinya.",
+        "c": "Dokumen elektronik tidak memerlukan kertas fisik untuk diakui.",
+        "d": "Berlaku baik untuk hukum acara pidana maupun perdata.",
+        "e": "Keabsahan bukti ditentukan oleh undang-undang dan hakim, bukan persetujuan terdakwa."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "alat-bukti-elektronik"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU ITE Pasal 5 tentang Keabsahan Alat Bukti Elektronik"
+    },
+    "source_refs": [
+      {
+        "title": "UU ITE No. 1/2024",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-013",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pdp-dpia-requirement",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kapan Pengendali Data Pribadi instansi pemerintah diwajibkan melakukan Penilaian Dampak Pelindungan Data Pribadi (Data Protection Impact Assessment / DPIA)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Ketika pemrosesan data pribadi memiliki potensi risiko tinggi terhadap hak subjek data, seperti evaluasi profil otomatis berskala besar atau pemrosesan data biometrik/kesehatan"
+      },
+      {
+        "option_id": "b",
+        "text": "Hanya jika instansi mengalami kebangkrutan keuangan"
+      },
+      {
+        "option_id": "c",
+        "text": "Setiap kali pegawai membeli perlengkapan alat tulis kantor"
+      },
+      {
+        "option_id": "d",
+        "text": "Hanya jika diminta oleh lembaga swadaya masyarakat asing"
+      },
+      {
+        "option_id": "e",
+        "text": "DPIA tidak pernah diwajibkan di instansi pemerintah"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 34 UU PDP mewajibkan Pengendali Data Pribadi melakukan penilaian dampak pelindungan data (DPIA) jika pemrosesan data pribadi berpotensi menimbulkan risiko tinggi bagi hak subjek data.",
+      "per_option": {
+        "a": "Benar; DPIA wajib dilakukan pada pemrosesan berisiko tinggi (data biometrik, data skala besar, profilisasi).",
+        "b": "Kebangkrutan bukan pemicu kewajiban DPIA.",
+        "c": "Pengadaan ATK tidak terkait privasi data.",
+        "d": "Kewajiban DPIA diamanatkan oleh undang-undang nasional, bukan LSM luar.",
+        "e": "Instansi pemerintah yang mengelola data publik skala besar wajib melaksanakan DPIA."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pdp-dpia-requirement"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU No. 27 Tahun 2022 Pasal 34 DPIA"
+    },
+    "source_refs": [
+      {
+        "title": "UU PDP No. 27/2022",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

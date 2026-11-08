@@ -13,6 +13,7 @@ import {
   PlanTemplateSchema,
   InfoEntrySchema,
   RetiredIdsSchema,
+  LabSourceSchema,
   type QuestionSource,
   type TopicCatalogEntry,
   type ModuleCatalogEntry,
@@ -556,6 +557,42 @@ export function validateContent(): { errors: ValidationIssue[]; warnings: Valida
           }
         }
       }
+    }
+  }
+
+  // 6. Validasi Lab Praktik SKB IT (V-31, CS-19)
+  const labsPath = path.join(contentDir, 'labs', 'labs.json');
+  if (fs.existsSync(labsPath)) {
+    try {
+      const labsRaw = JSON.parse(fs.readFileSync(labsPath, 'utf-8'));
+      const parsedLabs = v.parse(v.array(LabSourceSchema), labsRaw);
+      for (const lab of parsedLabs) {
+        // CS-19: Rubrik minimal 2 kriteria
+        if (!lab.rubric || lab.rubric.length < 2) {
+          issues.push({
+            ruleId: 'V-31',
+            severity: 'E',
+            message: `Lab ${lab.lab_id}: Rubrik harus memiliki minimal 2 kriteria evaluasi (ditemukan ${lab.rubric?.length ?? 0})`,
+            id: lab.lab_id,
+          });
+        }
+        // CS-19 / V-31: safety_notice untuk lab keamanan
+        const isSecurity = lab.topic_id.includes('keamanan') || lab.scenario.toLowerCase().includes('ancaman') || lab.scenario.toLowerCase().includes('insiden');
+        if (isSecurity && (!lab.safety_notice || lab.safety_notice.trim() === '')) {
+          issues.push({
+            ruleId: 'V-31',
+            severity: 'E',
+            message: `Lab ${lab.lab_id}: Lab bertema keamanan/insiden wajib menyertakan safety_notice (R-12)`,
+            id: lab.lab_id,
+          });
+        }
+      }
+    } catch (e) {
+      issues.push({
+        ruleId: 'V-31',
+        severity: 'E',
+        message: `Berkas labs.json tidak valid menurut LabSourceSchema: ${e}`,
+      });
     }
   }
 

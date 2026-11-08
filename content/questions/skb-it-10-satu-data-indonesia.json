@@ -973,5 +973,993 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-001",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "regulasi-sdi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kebijakan tata kelola data pemerintah untuk menghasilkan data yang akurat, mutakhir, terpadu, dan dapat dipertanggungjawabkan diatur dalam Peraturan Presiden nomor...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Perpres Nomor 39 Tahun 2019"
+      },
+      {
+        "option_id": "b",
+        "text": "Perpres Nomor 95 Tahun 2018"
+      },
+      {
+        "option_id": "c",
+        "text": "Undang-Undang Nomor 27 Tahun 2022"
+      },
+      {
+        "option_id": "d",
+        "text": "Peraturan Pemerintah Nomor 71 Tahun 2019"
+      },
+      {
+        "option_id": "e",
+        "text": "Perpres Nomor 132 Tahun 2022"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Peraturan Presiden Nomor 39 Tahun 2019 adalah payung hukum resmi Satu Data Indonesia (SDI).",
+      "per_option": {
+        "a": "Benar; Perpres No. 39 Tahun 2019 mengatur tentang Satu Data Indonesia.",
+        "b": "Perpres No. 95/2018 adalah regulasi SPBE.",
+        "c": "UU No. 27/2022 adalah Undang-Undang Pelindungan Data Pribadi.",
+        "d": "PP No. 71/2019 mengatur PSTE.",
+        "e": "Perpres No. 132/2022 mengatur Arsitektur SPBE Nasional."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "regulasi-sdi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 39/2019 JDIH BPK"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres Nomor 39 Tahun 2019 tentang Satu Data Indonesia",
+        "url": "https://peraturan.bpk.go.id/Details/108813/perpres-no-39-tahun-2019",
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-002",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "4-prinsip-sdi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Data yang dihasilkan oleh instansi pemerintah wajib memenuhi 4 Prinsip Satu Data Indonesia. Manakah yang BUKAN merupakan salah satu dari 4 prinsip tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memenuhi Standar Data"
+      },
+      {
+        "option_id": "b",
+        "text": "Memiliki Metadata"
+      },
+      {
+        "option_id": "c",
+        "text": "Memenuhi Kaidah Interoperabilitas Data"
+      },
+      {
+        "option_id": "d",
+        "text": "Menggunakan Kode Referensi dan/atau Data Induk"
+      },
+      {
+        "option_id": "e",
+        "text": "Disimpan Secara Rahasia dan Dilarang Dibagipakaikan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Empat Prinsip Satu Data Indonesia (Pasal 5 Perpres 39/2019): 1. Standar Data, 2. Metadata, 3. Interoperabilitas Data, dan 4. Kode Referensi dan/atau Data Induk. Prinsip SDI justru mewajibkan data dapat dibagipakaikan (open by default, kecuali yang dikecualikan hukum).",
+      "per_option": {
+        "a": "Standar Data adalah prinsip resmi SDI.",
+        "b": "Metadata adalah prinsip resmi SDI.",
+        "c": "Interoperabilitas Data adalah prinsip resmi SDI.",
+        "d": "Kode Referensi dan Data Induk adalah prinsip resmi SDI.",
+        "e": "Benar; Merahasiakan dan melarang bagi pakai data bertentangan total dengan semangat Satu Data Indonesia."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "4-prinsip-sdi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 39/2019 Pasal 5 Prinsip Satu Data Indonesia"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres SDI No. 39/2019",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-003",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "peran-walidata-daerah",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam kelembagaan Satu Data Indonesia di tingkat pemerintah daerah (provinsi/kabupaten/kota), unit kerja yang menjalankan peran sebagai Walidata Daerah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Dinas Komunikasi dan Informatika (Diskominfo)"
+      },
+      {
+        "option_id": "b",
+        "text": "Dinas Kependudukan dan Catatan Sipil"
+      },
+      {
+        "option_id": "c",
+        "text": "Inspektorat Daerah"
+      },
+      {
+        "option_id": "d",
+        "text": "Dinas Pendapatan Daerah"
+      },
+      {
+        "option_id": "e",
+        "text": "Satuan Polisi Pamong Praja"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Sesuai tata kelola SDI, Dinas Kominfo bertindak sebagai Walidata Daerah yang bertugas mengumpulkan, memeriksa kesesuaian standar data, mengelola portal satu data daerah, dan menyebarluaskan data.",
+      "per_option": {
+        "a": "Benar; Diskominfo bertindak sebagai Walidata tingkat daerah.",
+        "b": "Disdukcapil bertindak sebagai Produsen Data kependudukan.",
+        "c": "Inspektorat adalah aparat pengawas internal pemerintah (APIP).",
+        "d": "Dispenda/Bapenda adalah produsen data retribusi daerah.",
+        "e": "Satpol PP adalah penegak peraturan daerah."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "peran-walidata-daerah"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 39/2019 Kelembagaan SDI Daerah"
+    },
+    "source_refs": [
+      {
+        "title": "Pedoman Penyelenggaraan SDI di Daerah",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-004",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pembina-data-statistik",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Lembaga pemerintah non-kementerian yang bertindak sebagai Pembina Data Statistik tingkat nasional dalam penyelenggaraan Satu Data Indonesia adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Badan Pusat Statistik (BPS)"
+      },
+      {
+        "option_id": "b",
+        "text": "Badan Informasi Geospasial (BIG)"
+      },
+      {
+        "option_id": "c",
+        "text": "Kementerian Keuangan"
+      },
+      {
+        "option_id": "d",
+        "text": "Badan Siber dan Sandi Negara (BSSN)"
+      },
+      {
+        "option_id": "e",
+        "text": "Kementerian PPN / Bappenas"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembina Data SDI: 1. Data Statistik dibina oleh BPS, 2. Data Geospasial dibina oleh BIG, 3. Data Keuangan Negara dibina oleh Kementerian Keuangan.",
+      "per_option": {
+        "a": "Benar; BPS adalah Pembina Data Statistik nasional.",
+        "b": "BIG adalah Pembina Data Geospasial.",
+        "c": "Kemenkeu adalah Pembina Data Keuangan Negara tingkat pusat.",
+        "d": "BSSN membina keamanan data dan siber.",
+        "e": "Bappenas adalah Koordinator Forum Satu Data Indonesia tingkat pusat."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pembina-data-statistik"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 39/2019 Pasal 11 Pembina Data SDI"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres SDI No. 39/2019",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-005",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pembina-data-geospasial",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Instansi yang bertugas sebagai Pembina Data Geospasial (peta digital, batas wilayah, dan tata ruang) dalam Satu Data Indonesia adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG)"
+      },
+      {
+        "option_id": "b",
+        "text": "Badan Informasi Geospasial (BIG)"
+      },
+      {
+        "option_id": "c",
+        "text": "Kementerian Agraria dan Tata Ruang / BPN"
+      },
+      {
+        "option_id": "d",
+        "text": "Kementerian Lingkungan Hidup dan Kehutanan"
+      },
+      {
+        "option_id": "e",
+        "text": "Badan Riset dan Inovasi Nasional (BRIN)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Badan Informasi Geospasial (BIG) adalah Pembina Data Geospasial nasional yang menetapkan standar data spasial, peta dasar, dan jaring kontrol geodesi nasional.",
+      "per_option": {
+        "a": "BMKG menyediakan data cuaca dan iklim.",
+        "b": "Benar; BIG adalah Pembina Data Geospasial resmi per Perpres 39/2019.",
+        "c": "Kemen ATR/BPN adalah produsen data pertanahan.",
+        "d": "KLHK adalah produsen data kehutanan.",
+        "e": "BRIN membidangi riset dan inovasi sains."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pembina-data-geospasial"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 39/2019 Pasal 12 Pembina Data Geospasial"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres Nomor 39 Tahun 2019",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-006",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "interoperabilitas-data",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kaidah Interoperabilitas Data dalam prinsip SDI mewajibkan bahwa data yang disajikan oleh instansi produsen harus...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Disimpan dalam format berkas berpemilik (proprietary) yang hanya bisa dibuka dengan software berbayar tertentu"
+      },
+      {
+        "option_id": "b",
+        "text": "Memiliki struktur yang konsisten, format terbuka (open format seperti JSON, CSV, XML), dan dapat dibaca serta dipertukarkan antarsistem elektronik secara otomatis (machine-readable)"
+      },
+      {
+        "option_id": "c",
+        "text": "Dicetak di atas kertas dan dikirim melalui pos dinas"
+      },
+      {
+        "option_id": "d",
+        "text": "Dilindungi dengan password enkripsi yang tidak boleh dibagikan ke instansi lain"
+      },
+      {
+        "option_id": "e",
+        "text": "Dibuat dalam bentuk gambar tangkapan layar (screenshot/scan PDF gambar) yang tidak dapat disalin teksnya"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Interoperabilitas data berarti data dapat saling berinteraksi dan dibagipakaikan antar-sistem komputer melalui format terbuka dan terbaca mesin (machine-readable) tanpa terikat pada perangkat lunak berbayar tertentu.",
+      "per_option": {
+        "a": "Format proprietary berbayar melanggar kaidah interoperabilitas data terbuka.",
+        "b": "Benar; struktur konsisten, format terbuka, dan machine-readable adalah inti interoperabilitas SDI.",
+        "c": "Kertas fisik bukan sistem pertukaran data elektronik.",
+        "d": "Password sepihak menghalangi integrasi antarlayanan.",
+        "e": "Scan gambar tidak machine-readable dan menyulitkan pemrosesan analitik."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "interoperabilitas-data"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 39/2019 Pasal 7 Interoperabilitas Data"
+    },
+    "source_refs": [
+      {
+        "title": "Pedoman Interoperabilitas Data SDI",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-007",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "kode-referensi-data-induk",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Mengapa penerapan Kode Referensi dan Data Induk (Master Data) seperti Kode Wilayah Administrasi Pemerintahan Kemendagri mutlak diwajibkan dalam Satu Data Indonesia?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Untuk mencegah duplikasi pengkodean dan menjamin data dari berbagai kementerian/daerah dapat digabungkan (relate/join) secara presisi tanpa ambiguitas penamaan"
+      },
+      {
+        "option_id": "b",
+        "text": "Agar ukuran nama kota menjadi lebih panjang di database"
+      },
+      {
+        "option_id": "c",
+        "text": "Untuk membatasi jumlah daerah yang boleh menyalurkan bantuan"
+      },
+      {
+        "option_id": "d",
+        "text": "Karena diwajibkan oleh perusahaan teknologi luar negeri"
+      },
+      {
+        "option_id": "e",
+        "text": "Agar data hanya bisa diakses oleh pegawai Kemendagri saja"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kode Referensi dan Data Induk berfungsi sebagai identitas acuan tunggal nasional (single source of truth). Misalnya kode wilayah `32.01` pasti merujuk Kabupaten Bogor, sehingga data dari Kemenkes, Kemendikbud, dan Kemensos dapat disatukan secara akurat.",
+      "per_option": {
+        "a": "Benar; menjamin keterpaduan relasi data dan mencegah inkonsistensi penamaan antar-instansi.",
+        "b": "Bukan untuk memperpanjang ukuran.",
+        "c": "Bukan untuk membatasi penyaluran bantuan.",
+        "d": "Ini adalah regulasi kedaulatan data nasional Indonesia.",
+        "e": "Data justru dibuka untuk interoperabilitas seluruh instansi."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "kode-referensi-data-induk"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 39/2019 Pasal 8 Kode Referensi dan Data Induk"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres Nomor 39 Tahun 2019",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-008",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "produsen-data",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pihak di lingkungan instansi pemerintah yang memiliki kewenangan dan tanggung jawab menghasilkan data spesifik sesuai dengan tugas dan fungsinya (contoh: Dinas Kesehatan memproduksi data fasilitas puskesmas) disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Walidata"
+      },
+      {
+        "option_id": "b",
+        "text": "Produsen Data"
+      },
+      {
+        "option_id": "c",
+        "text": "Pembina Data"
+      },
+      {
+        "option_id": "d",
+        "text": "Pengguna Data"
+      },
+      {
+        "option_id": "e",
+        "text": "Sekretariat Forum"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Produsen Data adalah unit pada instansi pemerintah yang menghasilkan data berdasarkan kewenangan yang diatur dalam peraturan perundang-undangan.",
+      "per_option": {
+        "a": "Walidata bertugas memeriksa standar, mengelola, dan menyebarluaskan data.",
+        "b": "Benar; Produsen Data adalah unit kerja pembuat/penghasil data sektoral.",
+        "c": "Pembina Data menetapkan standar teknis jenis data (BPS/BIG/Kemenkeu).",
+        "d": "Pengguna Data memanfaatkan data untuk perencanaan dan kebijakan.",
+        "e": "Sekretariat Forum memfasilitasi administrasi pertemuan forum SDI."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "produsen-data"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 39/2019 Kelembagaan Produsen Data"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres SDI No. 39/2019",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-009",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "metadata-sdi",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan standar Satu Data Indonesia, Metadata yang wajib disertakan pada setiap kumpulan data (dataset) publik adalah informasi terstruktur mengenai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Informasi yang mendeskripsikan data: definisi variabel, satuan ukur, metodologi pengumpulan, produsen, tanggal rilis, dan batasan penggunaan"
+      },
+      {
+        "option_id": "b",
+        "text": "Daftar nama keluarga pembuat aplikasi"
+      },
+      {
+        "option_id": "c",
+        "text": "Password akun administrator server database"
+      },
+      {
+        "option_id": "d",
+        "text": "Harga jual dataset kepada masyarakat"
+      },
+      {
+        "option_id": "e",
+        "text": "Nomor rekening kas daerah instansi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Metadata adalah informasi terstruktur yang mendeskripsikan, menjelaskan, dan memudahkan pencarian, penggunaan, atau pengelolaan data (data tentang data), sehingga pengguna memahami konteks dan keakuratan dataset.",
+      "per_option": {
+        "a": "Benar; definisi variabel, produsen, dan metodologi adalah komponen wajib metadata.",
+        "b": "Bukan informasi pribadi programmer.",
+        "c": "Kredensial rahasia dilarang keras dimasukkan ke metadata publik.",
+        "d": "Data publik SDI tidak diperjualbelikan.",
+        "e": "Bukan nomor rekening perbankan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "metadata-sdi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 39/2019 Pasal 6 Metadata"
+    },
+    "source_refs": [
+      {
+        "title": "Standar Metadata Satu Data Indonesia",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-010",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "forum-satu-data",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Wadah koordinasi dan komunikasi antarpemangku kepentingan SDI (Pembina Data, Walidata, dan Produsen Data) untuk menyepakati Daftar Data prioritas tahunan yang akan dikumpulkan disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Forum Satu Data Indonesia"
+      },
+      {
+        "option_id": "b",
+        "text": "Rapat Paripurna DPR"
+      },
+      {
+        "option_id": "c",
+        "text": "Sidang Kabinet Terbuka"
+      },
+      {
+        "option_id": "d",
+        "text": "Musyawarah Perencanaan Pembangunan (Musrenbang)"
+      },
+      {
+        "option_id": "e",
+        "text": "Dewan Pengupahan Nasional"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Forum Satu Data Indonesia adalah wadah komunikasi dan koordinasi antar-instansi untuk menyepakati rencana daftar data yang dikumpulkan, rencana aksi, dan penyelesaian sengketa data.",
+      "per_option": {
+        "a": "Benar; Forum Satu Data Indonesia adalah badan koordinasi resmi per Perpres 39/2019.",
+        "b": "Rapat paripurna DPR adalah ranah legislatif politik hukum.",
+        "c": "Sidang kabinet adalah rapat menteri kabinet presiden.",
+        "d": "Musrenbang menyusun rencana program pembangunan daerah/nasional umum.",
+        "e": "Dewan Pengupahan membahas upah minimum ketenagakerjaan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "forum-satu-data"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 39/2019 Pasal 21 Forum SDI"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres Nomor 39 Tahun 2019",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-011",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "portal-satu-data",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Alamat portal resmi Satu Data Indonesia tingkat nasional yang berfungsi sebagai kanal tunggal bagi pakai data terbuka instansi pemerintah bagi publik adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "data.go.id"
+      },
+      {
+        "option_id": "b",
+        "text": "sscasn.bkn.go.id"
+      },
+      {
+        "option_id": "c",
+        "text": "pajak.go.id"
+      },
+      {
+        "option_id": "d",
+        "text": "kemkes.go.id"
+      },
+      {
+        "option_id": "e",
+        "text": "polri.go.id"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Portal Satu Data Indonesia beralamat resmi di `data.go.id`, menyajikan ribuan dataset terbuka dari kementerian, lembaga, dan pemerintah daerah se-Indonesia.",
+      "per_option": {
+        "a": "Benar; data.go.id adalah Portal Satu Data Indonesia resmi.",
+        "b": "sscasn.bkn.go.id adalah portal pendaftaran seleksi ASN.",
+        "c": "pajak.go.id adalah portal perpajakan Ditjen Pajak.",
+        "d": "kemkes.go.id adalah portal Kementerian Kesehatan.",
+        "e": "polri.go.id adalah portal Kepolisian Negara Republik Indonesia."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "portal-satu-data"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Portal Nasional SDI"
+    },
+    "source_refs": [
+      {
+        "title": "Portal Resmi Satu Data Indonesia",
+        "url": "https://data.go.id",
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-012",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "bagi-pakai-data",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prinsip berbagi pakai data (Data Sharing) antar-instansi pemerintah dalam SDI menegaskan bahwa instansi pengguna...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Wajib membayar biaya lisensi per baris data kepada instansi produsen"
+      },
+      {
+        "option_id": "b",
+        "text": "Dapat mengakses dan memanfaatkan data dari instansi produsen tanpa dipungut biaya melalui Sistem Penghubung Layanan Pemerintah untuk kepentingan kedinasan"
+      },
+      {
+        "option_id": "c",
+        "text": "Dilarang menggunakan data jika instansi produsen berasal dari kementerian berbeda"
+      },
+      {
+        "option_id": "d",
+        "text": "Harus menjual kembali data tersebut ke pihak swasta"
+      },
+      {
+        "option_id": "e",
+        "text": "Harus menghapus data tersebut dalam waktu 1 jam"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 42 Perpres 39/2019 menegaskan bahwa bagi pakai data antar-instansi pemerintah dilakukan tanpa dipungut biaya melalui Jaringan Intra Pemerintah / SPLP guna efisiensi penyelenggaraan negara.",
+      "per_option": {
+        "a": "Bagi pakai data antarpemerintah dilarang memungut biaya lisensi.",
+        "b": "Benar; bagi pakai data difasilitasi gratis via SPLP untuk tugas pelayanan publik.",
+        "c": "SDI justru meruntuhkan ego sektoral kementerian.",
+        "d": "Pemerintah dilarang memperjualbelikan data publik.",
+        "e": "Data dapat disimpan dan dianalisis sesuai kebutuhan dinas."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "bagi-pakai-data"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 39/2019 Pasal 42 Bagi Pakai Data"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres Nomor 39 Tahun 2019",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-013",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "standar-data-konsep",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Komponen Standar Data dalam SDI yang mendefinisikan konsep, cakupan, dan batasan operasional suatu variabel data agar tidak terjadi multitafsir antar-daerah disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Definisi Konsep dan Variabel Data"
+      },
+      {
+        "option_id": "b",
+        "text": "Kapasitas Harddisk"
+      },
+      {
+        "option_id": "c",
+        "text": "Kecepatan Prosesor"
+      },
+      {
+        "option_id": "d",
+        "text": "Merek Kabel Jaringan"
+      },
+      {
+        "option_id": "e",
+        "text": "Nomor Seri Komputer"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Standar Data memuat konsep, definisi, cakupan, klasifikasi, ukuran, satuan, dan atribut variabel data. Definisi konsep memastikan misalnya istilah \"kemiskinan\" atau \"desa tertinggal\" memiliki kriteria pengukuran yang seragam.",
+      "per_option": {
+        "a": "Benar; Definisi Konsep dan Variabel Data menyamakan persepsi pengukuran nasional.",
+        "b": "Kapasitas harddisk adalah spesifikasi hardware.",
+        "c": "Kecepatan prosesor adalah spesifikasi hardware komputasi.",
+        "d": "Merek kabel adalah infrastruktur fisik.",
+        "e": "Nomor seri adalah inventaris aset barang."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "standar-data-konsep"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 39/2019 Pasal 6 Standar Data"
+    },
+    "source_refs": [
+      {
+        "title": "Petunjuk Teknis Standar Data BPS",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

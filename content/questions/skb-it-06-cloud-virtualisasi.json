@@ -973,5 +973,1002 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-001",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "raid-capacity",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah server penyimpanan data cadangan instansi dipasangi 4 buah harddisk berkapasitas 2 TB masing-masing dan dikonfigurasi menggunakan array RAID 5. Berapakah kapasitas penyimpanan efektif (usable capacity) yang dapat digunakan?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "2 TB",
+        "value": 2
+      },
+      {
+        "option_id": "b",
+        "text": "4 TB",
+        "value": 4
+      },
+      {
+        "option_id": "c",
+        "text": "6 TB",
+        "value": 6
+      },
+      {
+        "option_id": "d",
+        "text": "8 TB",
+        "value": 8
+      },
+      {
+        "option_id": "e",
+        "text": "16 TB",
+        "value": 16
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kapasitas efektif RAID 5 dihitung dengan rumus: (N - 1) x Kapasitas Disk, di mana satu disk dialokasikan ekuivalen untuk distributed parity. Untuk 4 disk x 2 TB, usable capacity = (4 - 1) x 2 TB = 6 TB.",
+      "per_option": {
+        "a": "2 TB adalah kapasitas satu disk tunggal.",
+        "b": "4 TB adalah kapasitas RAID 1 atau RAID 10 (50% dari total).",
+        "c": "Benar; (4 - 1) x 2 TB = 6 TB kapasitas efektif dengan toleransi 1 disk failure.",
+        "d": "8 TB adalah kapasitas RAID 0 (tanpa fault tolerance).",
+        "e": "16 TB melebihi total gabungan seluruh disk fisik."
+      },
+      "pitfall": "Ingat bahwa RAID 5 mengorbankan setara 1 kapasitas disk untuk paritas data."
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "raid-capacity"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "raid-calc",
+      "params": {
+        "level": "5",
+        "disk_count": 4,
+        "disk_size": 2
+      },
+      "verified_at": "2026-11-08",
+      "notes": null
+    },
+    "source_refs": [
+      {
+        "title": "Storage Area Network Fundamentals",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-002",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "hypervisor-type",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hypervisor yang berjalan langsung di atas perangkat keras fisik server (bare-metal) tanpa memerlukan perantara sistem operasi host (contoh: VMware ESXi atau Proxmox VE KVM) tergolong sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Hypervisor Tipe 1 (Bare-Metal)"
+      },
+      {
+        "option_id": "b",
+        "text": "Hypervisor Tipe 2 (Hosted)"
+      },
+      {
+        "option_id": "c",
+        "text": "Container Runtime"
+      },
+      {
+        "option_id": "d",
+        "text": "Software Emulator"
+      },
+      {
+        "option_id": "e",
+        "text": "Paravirtualized App"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Hypervisor Tipe 1 (Bare-Metal) diinstal langsung pada hardware fisik server untuk kinerja dan stabilitas enterprise maksimal. Hypervisor Tipe 2 (Hosted, seperti VirtualBox) berjalan sebagai aplikasi di atas OS host.",
+      "per_option": {
+        "a": "Benar; Hypervisor Tipe 1 beroperasi langsung di atas hardware tanpa sistem operasi perantara.",
+        "b": "Hypervisor Tipe 2 memerlukan OS host pendahulu (seperti Windows atau Linux desktop).",
+        "c": "Container runtime berbagi kernel host yang sama tanpa hypervisor perangkat keras penuh.",
+        "d": "Emulator menerjemahkan instruksi arsitektur CPU berbeda secara lambat.",
+        "e": "Paravirtualized app adalah aplikasi terisolasi bukan hypervisor bare-metal."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "hypervisor-type"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Konsep Virtualisasi Sistem Komputer"
+    },
+    "source_refs": [
+      {
+        "title": "Virtualization Essentials (Matthew Portnoy)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-003",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "container-vs-vm",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perbedaan arsitektur mendasar antara Kontainer Docker dan Virtual Machine (VM) konvensional adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kontainer menjalankan kernel sistem operasinya sendiri secara terpisah"
+      },
+      {
+        "option_id": "b",
+        "text": "Kontainer berbagi (sharing) kernel sistem operasi host dan mengisolasi proses via namespace/cgroups, sehingga jauh lebih ringan dan cepat booting"
+      },
+      {
+        "option_id": "c",
+        "text": "Virtual Machine tidak membutuhkan alokasi memori RAM"
+      },
+      {
+        "option_id": "d",
+        "text": "Kontainer hanya dapat dijalankan pada komputer mainframe"
+      },
+      {
+        "option_id": "e",
+        "text": "Virtual Machine tidak dapat dihubungkan ke jaringan internet"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kontainer mengemas kode dan dependensinya serta berbagi kernel Linux host melalui namespace dan cgroups, sehingga ukurannya megabyte dan booting dalam hitungan detik. VM memuat guest OS lengkap berukuran gigabyte.",
+      "per_option": {
+        "a": "Salah; VM yang memiliki guest OS kernel sendiri, kontainer berbagi kernel host.",
+        "b": "Benar; kontainer berbagi kernel host dan sangat efisien dalam penggunaan sumber daya.",
+        "c": "Salah; VM memerlukan alokasi RAM statis/dinamis yang cukup besar.",
+        "d": "Salah; kontainer berjalan di berbagai platform dari PC hingga cloud.",
+        "e": "Salah; VM dapat terhubung ke jaringan melalui virtual bridge/NAT."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "container-vs-vm"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Docker Architecture Overview"
+    },
+    "source_refs": [
+      {
+        "title": "Docker Deep Dive (Nigel Poulton)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-004",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "kubernetes-pod",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam platform orkestrasi kontainer Kubernetes (K8s), unit eksekusi komputasi terkecil yang dapat dibuat, dideploy, dan dikelola (yang membungkus satu atau lebih kontainer dengan ruang jaringan dan penyimpanan bersama) disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Cluster"
+      },
+      {
+        "option_id": "b",
+        "text": "Node"
+      },
+      {
+        "option_id": "c",
+        "text": "Pod"
+      },
+      {
+        "option_id": "d",
+        "text": "Ingress"
+      },
+      {
+        "option_id": "e",
+        "text": "ConfigMap"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pod adalah unit terkecil dan paling mendasar dalam Kubernetes. Satu Pod dapat berisi satu kontainer utama (atau kontainer sidecar pendukung) yang berbagi alamat IP dan volume penyimpanan yang sama.",
+      "per_option": {
+        "a": "Cluster adalah kumpulan seluruh node mesin master dan worker.",
+        "b": "Node adalah mesin pekerja fisik atau virtual tempat pod berjalan.",
+        "c": "Benar; Pod adalah unit komputasi terkecil di Kubernetes.",
+        "d": "Ingress mengelola akses lalu lintas eksternal HTTP/S ke layanan di dalam cluster.",
+        "e": "ConfigMap menyimpan konfigurasi key-value yang dipisahkan dari image kontainer."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "kubernetes-pod"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Kubernetes Core Concepts Documentation"
+    },
+    "source_refs": [
+      {
+        "title": "Kubernetes in Action (Marko Luksa)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-005",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "iaas-paas-saas",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Layanan email kedinasan berbasis peramban (webmail) di mana instansi pemerintah langsung menggunakan aplikasi siap pakai tanpa perlu mengurus server fisik, patching OS, maupun kompilasi aplikasi merupakan contoh model layanan cloud...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Infrastructure as a Service (IaaS)"
+      },
+      {
+        "option_id": "b",
+        "text": "Software as a Service (SaaS)"
+      },
+      {
+        "option_id": "c",
+        "text": "Platform as a Service (PaaS)"
+      },
+      {
+        "option_id": "d",
+        "text": "Database as a Service (DBaaS)"
+      },
+      {
+        "option_id": "e",
+        "text": "Network as a Service (NaaS)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "SaaS (Software as a Service) menyediakan aplikasi lengkap siap pakai yang di-host oleh penyedia layanan cloud (contoh: Google Workspace, Microsoft 365, aplikasi webmail SPBE siap pakai).",
+      "per_option": {
+        "a": "IaaS menyediakan virtual machine, storage, dan jaringan mentah (instansi mengelola OS dan aplikasi).",
+        "b": "Benar; aplikasi webmail siap pakai adalah model SaaS.",
+        "c": "PaaS menyediakan runtime dan framework deployment untuk pengembang (seperti Heroku, OpenShift).",
+        "d": "DBaaS adalah managed database engine.",
+        "e": "NaaS menyediakan konektivitas jaringan terkelola."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "iaas-paas-saas"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "NIST SP 800-145 Cloud Computing Definition"
+    },
+    "source_refs": [
+      {
+        "title": "NIST Cloud Definition",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-006",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "cloud-autoscaling",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Fitur cloud computing yang secara otomatis menambah atau mengurangi jumlah instance server aplikasi secara horizontal (scale-out / scale-in) berdasarkan parameter lonjakan beban trafik pendaftaran CPNS disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Auto-Scaling"
+      },
+      {
+        "option_id": "b",
+        "text": "Static Provisioning"
+      },
+      {
+        "option_id": "c",
+        "text": "Vertical Scaling"
+      },
+      {
+        "option_id": "d",
+        "text": "Database Sharding"
+      },
+      {
+        "option_id": "e",
+        "text": "Overclocking"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Auto-scaling memantau metrik performa (seperti utilisasi CPU atau antrean request) dan secara otomatis menyesuaikan jumlah instance server aktif secara elastis untuk menjaga stabilitas layanan dan efisiensi biaya.",
+      "per_option": {
+        "a": "Benar; Auto-Scaling menambah dan mengurangi jumlah node instance server secara otomatis.",
+        "b": "Static provisioning memesan kapasitas tetap tanpa penyesuaian dinamis.",
+        "c": "Vertical scaling menambah spesifikasi CPU/RAM pada server yang sama (scale-up).",
+        "d": "Sharding adalah partisi data pada basis data.",
+        "e": "Overclocking adalah meningkatkan clock speed processor hardware fisik."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "cloud-autoscaling"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Cloud Architecture Patterns"
+    },
+    "source_refs": [
+      {
+        "title": "Architecting for the Cloud: AWS Best Practices",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-007",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "infrastructure-as-code",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Praktik manajemen dan provisi infrastruktur server, jaringan, dan firewall menggunakan berkas kode konfigurasi yang terotomatisasi dan dapat dilacak versinya di Git (contoh menggunakan Terraform atau Ansible) dikenal dengan istilah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Software as a Service (SaaS)"
+      },
+      {
+        "option_id": "b",
+        "text": "Infrastructure as Code (IaC)"
+      },
+      {
+        "option_id": "c",
+        "text": "Bare-Metal Scripting"
+      },
+      {
+        "option_id": "d",
+        "text": "Continuous Monitoring"
+      },
+      {
+        "option_id": "e",
+        "text": "Network Virtualization"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Infrastructure as Code (IaC) mendefinisikan infrastruktur cloud melalui berkas deklaratif teks (seperti file .tf Terraform), memungkinkan reproduktibilitas infrastruktur yang konsisten dan bebas kesalahan manual.",
+      "per_option": {
+        "a": "SaaS adalah model distribusi software siap pakai.",
+        "b": "Benar; Infrastructure as Code (IaC) mengelola infrastruktur via berkas kode terversi.",
+        "c": "Scripting bare-metal manual tidak memiliki deklarasi state otomatis seperti IaC modern.",
+        "d": "Continuous monitoring memantau metrik operasional aplikasi.",
+        "e": "Network virtualization adalah teknologi isolasi jaringan virtual (VLAN/SDN)."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "infrastructure-as-code"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "DevOps Handbook: Infrastructure as Code"
+    },
+    "source_refs": [
+      {
+        "title": "Terraform: Up and Running (Yevgeniy Brikman)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-008",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "dockerfile-instructions",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Instruksi dalam berkas Dockerfile yang digunakan untuk menentukan perintah default yang akan dieksekusi ketika kontainer mulai dijalankan adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "FROM"
+      },
+      {
+        "option_id": "b",
+        "text": "COPY"
+      },
+      {
+        "option_id": "c",
+        "text": "CMD"
+      },
+      {
+        "option_id": "d",
+        "text": "EXPOSE"
+      },
+      {
+        "option_id": "e",
+        "text": "ENV"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Instruksi `CMD` (atau ENTRYPOINT) menentukan perintah bawaan yang dieksekusi saat container instance dijalankan dari image (contoh: `CMD [\"node\", \"server.js\"]`).",
+      "per_option": {
+        "a": "FROM menentukan base image awal yang digunakan.",
+        "b": "COPY menyalin berkas lokal ke dalam filesystem image kontainer.",
+        "c": "Benar; CMD menetapkan perintah default saat kontainer dijalankan.",
+        "d": "EXPOSE menginformasikan port jaringan yang dibuka kontainer.",
+        "e": "ENV mengatur variabel lingkungan (environment variables)."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "dockerfile-instructions"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Dockerfile Best Practices Reference"
+    },
+    "source_refs": [
+      {
+        "title": "Docker Documentation",
+        "url": "https://docs.docker.com",
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-009",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "raid-levels",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tingkatan RAID manakah yang menerapkan metode mirroring murni (pencerminan data identik pada dua harddisk) untuk toleransi kerusakan satu disk tanpa fungsi paritas?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "RAID 0"
+      },
+      {
+        "option_id": "b",
+        "text": "RAID 1"
+      },
+      {
+        "option_id": "c",
+        "text": "RAID 5"
+      },
+      {
+        "option_id": "d",
+        "text": "RAID 6"
+      },
+      {
+        "option_id": "e",
+        "text": "JBOD"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "RAID 1 bekerja dengan cara mirroring (pencerminan 1:1) di mana setiap blok data ditulis secara identik ke dua disk fisik, menghasilkan redundansi 100% dengan kapasitas 50% dari total gabungan disk.",
+      "per_option": {
+        "a": "RAID 0 adalah striping murni tanpa toleransi kesalahan (zero redundancy).",
+        "b": "Benar; RAID 1 adalah teknik disk mirroring.",
+        "c": "RAID 5 menggunakan striping dengan single distributed parity.",
+        "d": "RAID 6 menggunakan dual distributed parity (tahan 2 disk rusak).",
+        "e": "JBOD (Just a Bunch Of Disks) hanya menggabungkan kapasitas tanpa RAID logic."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "raid-levels"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Standard RAID Levels Overview"
+    },
+    "source_refs": [
+      {
+        "title": "Computer Architecture: A Quantitative Approach",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-010",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "shared-responsibility-paas",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam model komputasi awan Platform as a Service (PaaS), komponen arsitektur manakah yang menjadi tanggung jawab instansi pemerintah sebagai pengguna layanan?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Perawatan fisik server, pendingin ruangan, dan kelistrikan data center"
+      },
+      {
+        "option_id": "b",
+        "text": "Pembaruan (patching) firmware hypervisor dan sistem operasi host cloud"
+      },
+      {
+        "option_id": "c",
+        "text": "Kode aplikasi, konfigurasi akses data, dan manajemen kredensial akun pengguna"
+      },
+      {
+        "option_id": "d",
+        "text": "Pemasangan kabel fiber optic antar rak server di data center"
+      },
+      {
+        "option_id": "e",
+        "text": "Penggantian modul RAM fisik server yang rusak"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pada model PaaS, penyedia cloud mengurus infrastruktur fisik, hardware, dan OS runtime platform, sedangkan instansi pengguna bertanggung jawab penuh atas data yang disimpan dan kode aplikasi yang di-deploy.",
+      "per_option": {
+        "a": "Fasilitas fisik data center adalah tanggung jawab penyedia cloud.",
+        "b": "Patching hypervisor/host OS adalah tanggung jawab penyedia cloud pada PaaS.",
+        "c": "Benar; kode aplikasi, kontrol akses, dan data adalah tanggung jawab konsumen PaaS.",
+        "d": "Kabel fisik datacenter adalah ranah provider.",
+        "e": "Hardware replacement adalah ranah provider."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "shared-responsibility-paas"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Cloud Shared Responsibility Model"
+    },
+    "source_refs": [
+      {
+        "title": "Cloud Security Alliance (CSA) Guidance",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-011",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "kubernetes-service",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Objek Kubernetes yang berfungsi sebagai abstraksi titik akses jaringan stabil (IP virtual tetap) dan penyeimbang beban (load balancer) ke sekumpulan Pod yang memiliki label yang sama disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Service"
+      },
+      {
+        "option_id": "b",
+        "text": "Deployment"
+      },
+      {
+        "option_id": "c",
+        "text": "ReplicaSet"
+      },
+      {
+        "option_id": "d",
+        "text": "StatefulSet"
+      },
+      {
+        "option_id": "e",
+        "text": "DaemonSet"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Karena Pod bersifat ephemeral (dapat mati dan berganti IP sewaktu-waktu), Kubernetes menggunakan objek `Service` untuk menyediakan alamat IP virtual dan DNS stabil yang mendistribusikan lalu lintas ke pod-pod yang aktif.",
+      "per_option": {
+        "a": "Benar; Service menyediakan titik akhir jaringan dan load balancing stabil untuk Pod.",
+        "b": "Deployment mengelola deklarasi pembaruan dan rollback Pod.",
+        "c": "ReplicaSet memastikan jumlah pod yang berjalan sesuai kuota replika.",
+        "d": "StatefulSet mengelola aplikasi yang membutuhkan identitas persisten (seperti database cluster).",
+        "e": "DaemonSet memastikan salinan pod berjalan di setiap worker node."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "kubernetes-service"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Kubernetes Networking Concepts"
+    },
+    "source_refs": [
+      {
+        "title": "Kubernetes Documentation",
+        "url": "https://kubernetes.io",
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-012",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "snapshot-vs-backup",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perbedaan operasional utama antara Snapshot VM dan Backup Mandiri (Full Backup) pada lingkungan virtualisasi data center pemerintah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Snapshot menyimpan salinan independen di data center berbeda, sedangkan backup tidak"
+      },
+      {
+        "option_id": "b",
+        "text": "Snapshot adalah status point-in-time pada storage lokal yang bergantung pada disk induk (bukan salinan mandiri), sedangkan Backup adalah salinan berkas independen penuh yang dapat disimpan di media terpisah"
+      },
+      {
+        "option_id": "c",
+        "text": "Snapshot hanya dapat dibuat saat server dimatikan secara total"
+      },
+      {
+        "option_id": "d",
+        "text": "Backup tidak dapat dipulihkan jika sistem mengalami kerusakan"
+      },
+      {
+        "option_id": "e",
+        "text": "Snapshot membutuhkan waktu pembuatan berjam-jam sedangkan backup instan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Snapshot bukanlah backup independen; snapshot melacak perubahan delta dari disk dasar pada storage yang sama. Jika disk induk rusak, snapshot ikut hilang. Backup membuat salinan utuh terisolasi yang aman dipindahkan ke lokasi lain.",
+      "per_option": {
+        "a": "Salah; snapshot bergantung pada storage disk lokal server asalnya.",
+        "b": "Benar; snapshot adalah penanda delta perubahan lokal, backup adalah salinan independen.",
+        "c": "Salah; snapshot modern (live snapshot) dapat dibuat saat VM menyala aktif.",
+        "d": "Salah; fungsi utama backup justru untuk pemulihan bencana.",
+        "e": "Salah; snapshot dibuat dalam hitungan detik via copy-on-write."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "snapshot-vs-backup"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "VMware & KVM Backup Best Practices"
+    },
+    "source_refs": [
+      {
+        "title": "Disaster Recovery and Virtualization",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-013",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "devops-blue-green-deployment",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Strategi rilis aplikasi (Deployment Strategy) di mana terdapat dua lingkungan produksi identik (versi lama aktif berjalan dan versi baru diuji penuh), lalu trafik dialihkan seketika pada level router/load balancer untuk meminimalkan waktu henti (zero-downtime) disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Blue-Green Deployment"
+      },
+      {
+        "option_id": "b",
+        "text": "Canary Deployment"
+      },
+      {
+        "option_id": "c",
+        "text": "Rolling Update"
+      },
+      {
+        "option_id": "d",
+        "text": "Recreate Strategy"
+      },
+      {
+        "option_id": "e",
+        "text": "A/B Testing"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Blue-Green Deployment menyiapkan dua lingkungan produksi identik (misal Blue=aktif, Green=rilis baru). Setelah rilis baru di Green lolos uji, load balancer memindahkan lalu lintas ke Green seketika dengan rollback yang sangat cepat jika ada kendala.",
+      "per_option": {
+        "a": "Benar; Blue-Green Deployment mengalihkan trafik penuh seketika antar dua environment paralel.",
+        "b": "Canary deployment mengalirkan sebagian kecil persentase trafik (misal 5%) ke versi baru terlebih dahulu.",
+        "c": "Rolling update memperbarui instance pod satu demi satu secara bertahap.",
+        "d": "Recreate strategy mematikan semua instance lama sebelum menyalakan instance baru (ada downtime).",
+        "e": "A/B testing adalah pengujian eksperimen perilaku pengguna dengan dua varian fitur."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "devops-blue-green-deployment"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Continuous Delivery Deployment Patterns"
+    },
+    "source_refs": [
+      {
+        "title": "Continuous Delivery (Jez Humble)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

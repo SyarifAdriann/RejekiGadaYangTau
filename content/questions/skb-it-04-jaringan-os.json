@@ -973,5 +973,1000 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-001",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "subnetting-cidr",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah kantor dinas dialokasikan blok alamat IPv4 dengan subnet mask /26 (contoh: 192.168.1.0/26). Berapakah jumlah alamat IP host valid yang dapat digunakan oleh komputer pegawai pada subnet tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "30 host",
+        "value": 30
+      },
+      {
+        "option_id": "b",
+        "text": "62 host",
+        "value": 62
+      },
+      {
+        "option_id": "c",
+        "text": "64 host",
+        "value": 64
+      },
+      {
+        "option_id": "d",
+        "text": "126 host",
+        "value": 126
+      },
+      {
+        "option_id": "e",
+        "text": "254 host",
+        "value": 254
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Dengan prefix /26, jumlah bit host yang tersisa adalah 32 - 26 = 6 bit. Total alamat adalah 2^6 = 64 alamat. Dua alamat dicadangkan untuk Network Address dan Broadcast Address, sehingga host yang dapat digunakan adalah 64 - 2 = 62 host.",
+      "per_option": {
+        "a": "30 host adalah kapasitas subnet /27 (2^5 - 2).",
+        "b": "Benar; 2^(32 - 26) - 2 = 64 - 2 = 62 host valid.",
+        "c": "64 adalah total alamat IP termasuk network dan broadcast.",
+        "d": "126 host adalah kapasitas subnet /25 (2^7 - 2).",
+        "e": "254 host adalah kapasitas subnet /24 (2^8 - 2)."
+      },
+      "pitfall": "Jangan lupa mengurangi 2 alamat: network address (IP paling awal) dan broadcast address (IP paling akhir)."
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "subnetting-cidr"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "subnet-calc",
+      "params": {
+        "cidr": 26
+      },
+      "verified_at": "2026-11-08",
+      "notes": null
+    },
+    "source_refs": [
+      {
+        "title": "Computer Networks (Tanenbaum)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-002",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "osi-layer",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Protokol DNS, HTTP, dan SSH beroperasi pada lapisan (layer) manakah dalam model 7 Layer OSI?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Transport Layer"
+      },
+      {
+        "option_id": "b",
+        "text": "Network Layer"
+      },
+      {
+        "option_id": "c",
+        "text": "Data Link Layer"
+      },
+      {
+        "option_id": "d",
+        "text": "Application Layer"
+      },
+      {
+        "option_id": "e",
+        "text": "Session Layer"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Layer 7 (Application Layer) adalah lapisan teratas yang berinteraksi langsung dengan aplikasi pengguna; protokol seperti DNS, HTTP/HTTPS, FTP, SMTP, dan SSH berada pada layer ini.",
+      "per_option": {
+        "a": "Transport Layer mencakup protokol TCP dan UDP.",
+        "b": "Network Layer mencakup protokol IP, ICMP, dan routing.",
+        "c": "Data Link mencakup Ethernet, MAC addressing, dan PPP.",
+        "d": "Benar; DNS, HTTP, dan SSH adalah Application Layer protocols.",
+        "e": "Session Layer mengelola dialog dan sesi komunikasi."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "osi-layer"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Standar OSI 7 Layer Model"
+    },
+    "source_refs": [
+      {
+        "title": "Computer Networking: A Top-Down Approach (Kurose & Ross)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-003",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "linux-permissions",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perintah Linux `chmod 750 script_backup.sh` akan memberikan hak akses (permission) pada berkas tersebut berupa...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Owner: Read, Write, Execute (rwx); Group: Read, Execute (r-x); Others: Tidak ada hak akses (---)"
+      },
+      {
+        "option_id": "b",
+        "text": "Owner: Read, Write (rw-); Group: Read, Write (rw-); Others: Execute (--x)"
+      },
+      {
+        "option_id": "c",
+        "text": "Owner: Read only (r--); Group: Read, Write, Execute (rwx); Others: Read only (r--)"
+      },
+      {
+        "option_id": "d",
+        "text": "Owner: Read, Execute (r-x); Group: Read only (r--); Others: Read, Write (rw-)"
+      },
+      {
+        "option_id": "e",
+        "text": "Seluruh pengguna mendapatkan hak penuh Read, Write, Execute"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Nilai oktal izin Linux: r=4, w=2, x=1. Digit 1 (7 = 4+2+1: rwx untuk Owner). Digit 2 (5 = 4+0+1: r-x untuk Group). Digit 3 (0: --- tanpa hak akses untuk Others).",
+      "per_option": {
+        "a": "Benar; 7 (rwx) untuk owner, 5 (r-x) untuk grup, 0 (---) untuk others.",
+        "b": "Salah; 661 bukan 750.",
+        "c": "Salah; 474 bukan 750.",
+        "d": "Salah; 546 bukan 750.",
+        "e": "Hak penuh ke semua pengguna adalah chmod 777."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "linux-permissions"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Linux File Permissions (POSIX)"
+    },
+    "source_refs": [
+      {
+        "title": "UNIX and Linux System Administration Handbook",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-004",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "tcp-vs-udp",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Karakteristik utama protokol Transport Layer TCP dibandingkan UDP yang menjadikannya pilihan utama untuk transmisi dokumen resmi kedinasan adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "TCP bersifat connectionless dan tidak memerlukan handshake awal"
+      },
+      {
+        "option_id": "b",
+        "text": "TCP menjamin pengiriman paket data andal (reliable), terurut (in-order), dan bebas kesalahan melalui mekanisme acknowledgment dan retransmisi"
+      },
+      {
+        "option_id": "c",
+        "text": "TCP memiliki header yang jauh lebih ringan dan latensi lebih rendah daripada UDP"
+      },
+      {
+        "option_id": "d",
+        "text": "TCP menggunakan protokol broadcast untuk mengirimkan data ke semua host sekaligus"
+      },
+      {
+        "option_id": "e",
+        "text": "TCP tidak memerlukan IP address untuk pengalamatan paket"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "TCP (Transmission Control Protocol) bersifat connection-oriented dengan 3-way handshake, memberikan jaminan data delivery terurut, acknowledgment (ACK), dan retransmission jika paket rusak/hilang.",
+      "per_option": {
+        "a": "Connectionless adalah sifat protokol UDP.",
+        "b": "Benar; TCP menjamin keutuhan dan keterurutan transmisi berkas dokumen dinas.",
+        "c": "UDP memiliki header lebih ringan (8 byte vs 20 byte) dan latensi lebih rendah.",
+        "d": "TCP bersifat unicast point-to-point, bukan broadcast.",
+        "e": "Semua protokol Transport Layer membutuhkan IP address pada Network Layer."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "tcp-vs-udp"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "RFC 793 Transmission Control Protocol"
+    },
+    "source_refs": [
+      {
+        "title": "TCP/IP Illustrated (W. Richard Stevens)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-005",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "deadlock-conditions",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam sistem operasi, kebuntuan proses (Deadlock) hanya dapat terjadi jika empat kondisi Coffman terpenuhi secara simultan. Manakah yang BUKAN merupakan salah satu dari empat kondisi Coffman tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mutual Exclusion"
+      },
+      {
+        "option_id": "b",
+        "text": "Hold and Wait"
+      },
+      {
+        "option_id": "c",
+        "text": "No Preemption"
+      },
+      {
+        "option_id": "d",
+        "text": "Circular Wait"
+      },
+      {
+        "option_id": "e",
+        "text": "Dynamic Relocation"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Empat kondisi Coffman penyebab Deadlock adalah: 1. Mutual Exclusion, 2. Hold and Wait, 3. No Preemption, dan 4. Circular Wait. Dynamic Relocation adalah teknik manajemen memori fisik ke logika, bukan kondisi deadlock.",
+      "per_option": {
+        "a": "Mutual exclusion adalah kondisi Coffman (resource non-shareable).",
+        "b": "Hold and wait adalah kondisi Coffman (proses memegang resource sambil meminta yang lain).",
+        "c": "No preemption adalah kondisi Coffman (resource tidak bisa dicabut paksa).",
+        "d": "Circular wait adalah kondisi Coffman (rantai siklis ketergantungan resource).",
+        "e": "Benar; Dynamic Relocation bukan kondisi penyebab deadlock."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "deadlock-conditions"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Coffman Conditions for Deadlock (1971)"
+    },
+    "source_refs": [
+      {
+        "title": "Operating System Concepts (Silberschatz, Galvin, Gagne)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-006",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "dhcp-dora",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Urutan tahapan komunikasi protokol DHCP yang benar saat sebuah komputer pegawai meminta konfigurasi IP address otomatis ke server adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Discover -> Offer -> Request -> Acknowledge (DORA)"
+      },
+      {
+        "option_id": "b",
+        "text": "Offer -> Discover -> Acknowledge -> Request"
+      },
+      {
+        "option_id": "c",
+        "text": "Request -> Acknowledge -> Discover -> Offer"
+      },
+      {
+        "option_id": "d",
+        "text": "Broadcast -> Unicast -> Multicast -> Anycast"
+      },
+      {
+        "option_id": "e",
+        "text": "Handshake -> Syn -> Ack -> Fin"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "DHCP menggunakan 4 langkah DORA: 1. DHCP Discover (klien mencari server), 2. DHCP Offer (server menawarkan IP), 3. DHCP Request (klien meminta IP tersebut), 4. DHCP ACK (server mengonfirmasi alokasi).",
+      "per_option": {
+        "a": "Benar; urutan baku DORA (Discover -> Offer -> Request -> Acknowledge).",
+        "b": "Salah; server tidak dapat menawarkan sebelum klien melakukan Discover.",
+        "c": "Salah; request diajukan setelah klien menerima offer.",
+        "d": "Salah; itu adalah jenis pengiriman paket jaringan.",
+        "e": "Salah; itu adalah terminasi koneksi TCP."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "dhcp-dora"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "RFC 2131 Dynamic Host Configuration Protocol"
+    },
+    "source_refs": [
+      {
+        "title": "DHCP Protocol Specification",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-007",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "virtual-memory-paging",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Fenomena di mana sistem operasi menghabiskan sebagian besar waktunya hanya untuk memindahkan halaman memori bolak-balik antara RAM fisik dan Swap Disk (sehingga utilisasi CPU anjlok dan sistem menjadi sangat tidak responsif) disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Fragmentation"
+      },
+      {
+        "option_id": "b",
+        "text": "Thrashing"
+      },
+      {
+        "option_id": "c",
+        "text": "Segmentation Fault"
+      },
+      {
+        "option_id": "d",
+        "text": "Context Switching"
+      },
+      {
+        "option_id": "e",
+        "text": "Starvation"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Thrashing terjadi saat memori virtual kekurangan RAM fisik yang cukup untuk memuat working set proses aktif, menyebabkan page fault tinggi berkelanjutan dan I/O swap konstan yang melumpuhkan sistem.",
+      "per_option": {
+        "a": "Fragmentation adalah ruang memori terpecah yang tidak dapat dialokasikan.",
+        "b": "Benar; Thrashing adalah kondisi degradasi parah akibat swapping memori berlebih.",
+        "c": "Segmentation Fault terjadi ketika program mencoba mengakses memori ilegal.",
+        "d": "Context switching adalah pergantian eksekusi proses oleh penjadwal CPU.",
+        "e": "Starvation adalah kondisi proses tidak pernah mendapatkan giliran CPU."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "virtual-memory-paging"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Virtual Memory Paging Concepts"
+    },
+    "source_refs": [
+      {
+        "title": "Modern Operating Systems (Tanenbaum)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-008",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "dns-records",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tipe DNS Record manakah yang digunakan untuk memetakan nama domain ke alamat IPv4 server (contoh: `portal.instansi.go.id` diarahkan ke `103.12.34.56`)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "AAAA Record"
+      },
+      {
+        "option_id": "b",
+        "text": "CNAME Record"
+      },
+      {
+        "option_id": "c",
+        "text": "A Record"
+      },
+      {
+        "option_id": "d",
+        "text": "MX Record"
+      },
+      {
+        "option_id": "e",
+        "text": "PTR Record"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "A Record (Address Record) memetakan nama domain ke alamat IPv4 (32-bit). AAAA Record memetakan ke IPv6 (128-bit). CNAME memetakan alias domain ke domain kanonikal.",
+      "per_option": {
+        "a": "AAAA Record memetakan domain ke alamat IPv6.",
+        "b": "CNAME memetakan nama alias domain ke nama domain lain.",
+        "c": "Benar; A Record memetakan domain langsung ke alamat IPv4.",
+        "d": "MX Record menentukan server mail penerima email.",
+        "e": "PTR Record memetakan IP address kembali ke nama domain (reverse DNS)."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "dns-records"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "RFC 1035 Domain Names Concepts and Facilities"
+    },
+    "source_refs": [
+      {
+        "title": "DNS and BIND (O'Reilly)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-009",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "vlan-trunking",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Standar protokol industri IEEE yang digunakan untuk menambahkan tag penanda VLAN ID (VLAN tagging) pada frame Ethernet yang melewati sambungan Trunk antar-switch adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "IEEE 802.11ax"
+      },
+      {
+        "option_id": "b",
+        "text": "IEEE 802.1Q"
+      },
+      {
+        "option_id": "c",
+        "text": "IEEE 802.3af"
+      },
+      {
+        "option_id": "d",
+        "text": "IEEE 802.1X"
+      },
+      {
+        "option_id": "e",
+        "text": "IEEE 802.1D"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "IEEE 802.1Q (dot1q) adalah standar universal VLAN tagging yang menyisipkan tag 4-byte (memuat VLAN ID 1-4094) ke dalam frame Ethernet agar switch penerima mengetahui segmen VLAN asalnya.",
+      "per_option": {
+        "a": "IEEE 802.11ax adalah standar Wi-Fi 6 nirkabel.",
+        "b": "Benar; IEEE 802.1Q adalah standar universal enkapsulasi trunking VLAN.",
+        "c": "IEEE 802.3af adalah standar Power over Ethernet (PoE).",
+        "d": "IEEE 802.1X adalah standar autentikasi port jaringan (Network Access Control).",
+        "e": "IEEE 802.1D adalah standar Spanning Tree Protocol (STP)."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "vlan-trunking"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "IEEE 802.1Q Virtual Bridged Local Area Networks"
+    },
+    "source_refs": [
+      {
+        "title": "CCNA 200-301 Official Cert Guide",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-010",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "subnet-broadcast",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pada subnet IPv4 `192.168.10.0/24`, alamat manakah yang merupakan alamat broadcast jaringan yang tidak boleh diberikan sebagai IP komputer pegawai?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "192.168.10.0"
+      },
+      {
+        "option_id": "b",
+        "text": "192.168.10.1"
+      },
+      {
+        "option_id": "c",
+        "text": "192.168.10.100"
+      },
+      {
+        "option_id": "d",
+        "text": "192.168.10.254"
+      },
+      {
+        "option_id": "e",
+        "text": "192.168.10.255"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pada subnet /24 (netmask 255.255.255.0), alamat terakhir (seluruh bit host bernilai 1) adalah 192.168.10.255 yang dicadangkan sebagai Broadcast Address. Alamat pertama .0 adalah Network Address.",
+      "per_option": {
+        "a": "192.168.10.0 adalah Network Address subnet.",
+        "b": "192.168.10.1 adalah IP host valid pertama (umumnya untuk default gateway).",
+        "c": "192.168.10.100 adalah IP host valid.",
+        "d": "192.168.10.254 adalah IP host valid terakhir.",
+        "e": "Benar; 192.168.10.255 adalah broadcast address jaringan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "subnet-broadcast"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Alamat khusus IPv4 RFC 791"
+    },
+    "source_refs": [
+      {
+        "title": "TCP/IP Network Administration",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-011",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "linux-systemd",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perintah sistem operasi Linux Ubuntu/Debian yang digunakan untuk memastikan sebuah layanan daemon (misal nginx) otomatis berjalan ketika server dinyalakan (booting) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "systemctl start nginx"
+      },
+      {
+        "option_id": "b",
+        "text": "systemctl status nginx"
+      },
+      {
+        "option_id": "c",
+        "text": "systemctl enable nginx"
+      },
+      {
+        "option_id": "d",
+        "text": "systemctl restart nginx"
+      },
+      {
+        "option_id": "e",
+        "text": "systemctl reload nginx"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "`systemctl enable` membuat symlink layanan ke target runlevel/booting systemd sehingga layanan otomatis aktif setiap kali server menyala. `start` hanya menjalankan layanan pada sesi berjalan saat ini.",
+      "per_option": {
+        "a": "start hanya menjalankan layanan sekarang tanpa menjamin auto-start saat reboot.",
+        "b": "status memeriksa kondisi layanan apakah active/running atau dead.",
+        "c": "Benar; enable mengaktifkan auto-start layanan pada saat booting.",
+        "d": "restart mematikan lalu menyalakan ulang layanan.",
+        "e": "reload membaca ulang berkas konfigurasi tanpa memutus koneksi aktif."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "linux-systemd"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Systemd Administration Manual"
+    },
+    "source_refs": [
+      {
+        "title": "Linux Administration Handbook",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-012",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "routing-distance-vector-vs-link-state",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Protokol routing dinamis interior manakah yang mengadopsi algoritma Link-State (Dijkstra SPF) dan paling umum digunakan pada arsitektur Jaringan Intra Pemerintah skala besar?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "RIPv2 (Routing Information Protocol)"
+      },
+      {
+        "option_id": "b",
+        "text": "BGP (Border Gateway Protocol)"
+      },
+      {
+        "option_id": "c",
+        "text": "OSPF (Open Shortest Path First)"
+      },
+      {
+        "option_id": "d",
+        "text": "EGP (Exterior Gateway Protocol)"
+      },
+      {
+        "option_id": "e",
+        "text": "IGRP (Interior Gateway Routing Protocol)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "OSPF adalah protokol routing interior berbasis Link-State yang menghitung rute terbaik menggunakan algoritma Shortest Path First (SPF) Dijkstra. RIP berbasis Distance Vector (Bellman-Ford), dan BGP berbasis Path Vector.",
+      "per_option": {
+        "a": "RIPv2 adalah Distance Vector berbasis hop count (maksimal 15 hop).",
+        "b": "BGP adalah Exterior Gateway Protocol (Path Vector) untuk antardomain ISP.",
+        "c": "Benar; OSPF adalah standar Link-State IGP untuk jaringan enterprise/pemerintah.",
+        "d": "EGP adalah pendahulu BGP yang sudah usang.",
+        "e": "IGRP adalah protokol lawas proprietary Cisco."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "routing-distance-vector-vs-link-state"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "RFC 2328 OSPF Version 2"
+    },
+    "source_refs": [
+      {
+        "title": "Routing TCP/IP Volume 1 (Jeff Doyle)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-013",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "linux-kill-signal",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sinyal Linux (Signal) manakah yang dikirimkan oleh administrator untuk memaksa penghentian langsung suatu proses yang hang (unresponsive) tanpa memberi kesempatan proses menangkap atau mengabaikan sinyal tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "SIGTERM (sinyal 15)"
+      },
+      {
+        "option_id": "b",
+        "text": "SIGINT (sinyal 2)"
+      },
+      {
+        "option_id": "c",
+        "text": "SIGKILL (sinyal 9)"
+      },
+      {
+        "option_id": "d",
+        "text": "SIGHUP (sinyal 1)"
+      },
+      {
+        "option_id": "e",
+        "text": "SIGSTOP (sinyal 19)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "SIGKILL (sinyal 9) langsung ditangani oleh kernel OS untuk mematikan proses seketika dan tidak dapat ditangkap (catch), diblokir, atau diabaikan oleh program.",
+      "per_option": {
+        "a": "SIGTERM (15) meminta proses berhenti secara anggun (graceful), namun bisa diabaikan jika proses macet.",
+        "b": "SIGINT (2) dikirimkan melalui Ctrl+C dari terminal.",
+        "c": "Benar; SIGKILL (9) menghentikan proses paksa tanpa kompromi.",
+        "d": "SIGHUP (1) memberitahukan disconnect terminal atau memicu reload konfigurasi.",
+        "e": "SIGSTOP (19) menjeda eksekusi proses tanpa mematikannya."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "linux-kill-signal"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "POSIX Signals Manual"
+    },
+    "source_refs": [
+      {
+        "title": "The Linux Programming Interface (Michael Kerrisk)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

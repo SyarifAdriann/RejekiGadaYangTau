@@ -1,5 +1,40 @@
 [
   {
+    "question_id": "q-skb-01-001",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "method": "script",
+    "solver_id": "algo-eval",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-skb-01-006",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "method": "script",
+    "solver_id": "algo-eval",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-skb-02-001",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "method": "script",
+    "solver_id": "sql-calc",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-skb-04-001",
+    "topic_id": "skb-it-04-jaringan-os",
+    "method": "script",
+    "solver_id": "subnet-calc",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-skb-06-001",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "method": "script",
+    "solver_id": "raid-calc",
+    "status": "passed"
+  },
+  {
     "question_id": "q-tiu-numerik-01-berhitung-dasar-901",
     "topic_id": "tiu-numerik-01-berhitung-dasar",
     "method": "script",

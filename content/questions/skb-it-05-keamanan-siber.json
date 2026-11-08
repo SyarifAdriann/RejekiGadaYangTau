@@ -973,5 +973,993 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-001",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "kriptografi-asimetris",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam sistem kriptografi kunci publik (Asymmetric Cryptography) seperti RSA yang digunakan untuk tanda tangan elektronik sertifikat digital instansi, kunci yang digunakan oleh pejabat untuk menandatangani dokumen dan kunci yang digunakan oleh masyarakat untuk memverifikasi keaslian dokumen secara berurutan adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kunci Publik pejabat untuk menandatangani, Kunci Privat untuk memverifikasi"
+      },
+      {
+        "option_id": "b",
+        "text": "Kunci Privat pejabat untuk menandatangani, Kunci Publik pejabat untuk memverifikasi"
+      },
+      {
+        "option_id": "c",
+        "text": "Kunci Simetris bersama untuk menandatangani dan memverifikasi"
+      },
+      {
+        "option_id": "d",
+        "text": "Kunci Sesi acak sekali pakai"
+      },
+      {
+        "option_id": "e",
+        "text": "Kunci Hash SHA-256 tanpa pasangan kunci"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pada digital signature, penandatangan mengenkripsi hash dokumen menggunakan Private Key miliknya (hanya dia yang memegang). Siapa pun dapat memverifikasi tanda tangan menggunakan Public Key pejabat yang dipublikasikan secara terbuka.",
+      "per_option": {
+        "a": "Terbalik; jika ditandatangani dengan kunci publik, siapa pun bisa memalsukan tanda tangan.",
+        "b": "Benar; Private Key untuk menandatangani (bukti otentisitas), Public Key untuk verifikasi validitas.",
+        "c": "Kunci simetris tidak memberikan sifat non-repudiation (penyangkalan) karena kuncinya dibagi bersama.",
+        "d": "Kunci sesi digunakan untuk enkripsi transmisi data TLS, bukan tanda tangan digital dokumen resmi.",
+        "e": "Hash SHA-256 hanya menghasilkan intisari dokumen (digest), butuh enkripsi asimetris agar sah menjadi tanda tangan digital."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "kriptografi-asimetris"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Standar Tanda Tangan Elektronik UU ITE & BSSN"
+    },
+    "source_refs": [
+      {
+        "title": "Cryptography and Network Security (William Stallings)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-002",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "owasp-sql-injection",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Celah keamanan aplikasi web di mana penyerang memasukkan input berbahaya berupa kutipan string dan sintaks manipulasi query pada form login (contoh: `' OR '1'='1`) sehingga berhasil membypass autentikasi disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Cross-Site Scripting (XSS)"
+      },
+      {
+        "option_id": "b",
+        "text": "SQL Injection (SQLi)"
+      },
+      {
+        "option_id": "c",
+        "text": "Cross-Site Request Forgery (CSRF)"
+      },
+      {
+        "option_id": "d",
+        "text": "Server-Side Request Forgery (SSRF)"
+      },
+      {
+        "option_id": "e",
+        "text": "Distributed Denial of Service (DDoS)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "SQL Injection terjadi ketika input pengguna yang tidak disanitasi digabungkan langsung ke string query SQL dinamis, memungkinkan penyerang mengubah logika eksekusi basis data.",
+      "per_option": {
+        "a": "XSS menyisipkan skrip JavaScript berbahaya ke peramban pengguna lain.",
+        "b": "Benar; manipulasi input form menjadi klausa SQL adalah serangan SQL Injection.",
+        "c": "CSRF memaksa peramban korban mengirimkan aksi tidak diinginkan ke aplikasi yang telah terautentikasi.",
+        "d": "SSRF memaksa server mengeksekusi request ke jaringan internal privat.",
+        "e": "DDoS membanjiri trafik sistem agar lumpuh."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "owasp-sql-injection"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "OWASP Top 10 Web Application Security Risks"
+    },
+    "source_refs": [
+      {
+        "title": "OWASP Top 10",
+        "url": "https://owasp.org",
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-003",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "mitigasi-sqli",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Praktik pengkodean defensif yang paling efektif dan baku untuk mencegah terjadinya kerentanan SQL Injection pada kode backend aplikasi pemerintah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menggunakan kueri berparameter (Parameterized Queries / Prepared Statements)"
+      },
+      {
+        "option_id": "b",
+        "text": "Menghapus tanda titik dua pada kode aplikasi"
+      },
+      {
+        "option_id": "c",
+        "text": "Menyimpan password pengguna dalam format plain-text"
+      },
+      {
+        "option_id": "d",
+        "text": "Hanya menggunakan protokol HTTP tanpa SSL"
+      },
+      {
+        "option_id": "e",
+        "text": "Membatasi panjang form maksimal 50 karakter pada HTML klien"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Parameterized Queries / Prepared Statements memisahkan kode SQL dari data parameter input. Engine database memperlakukan parameter murni sebagai data literal, bukan perintah SQL yang dapat dieksekusi.",
+      "per_option": {
+        "a": "Benar; Prepared Statements adalah pertahanan utama dan mutlak terhadap SQL Injection.",
+        "b": "Menghapus karakter tertentu (blacklisting) mudah dibypass oleh penyerang.",
+        "c": "Menyimpan password plaintext adalah pelanggaran keamanan fatal.",
+        "d": "HTTP tanpa SSL membuka celah penyadapan man-in-the-middle.",
+        "e": "Validasi sisi klien di HTML dapat dilewati dengan mudah menggunakan tools seperti Postman atau cURL."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "mitigasi-sqli"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "OWASP SQL Injection Prevention Cheat Sheet"
+    },
+    "source_refs": [
+      {
+        "title": "OWASP Defensive Coding Guide",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-004",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "cia-triad",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Ketika portal pendaftaran CPNS tidak dapat diakses oleh masyarakat akibat pemadaman listrik di data center yang melumpuhkan server, pilar utama Keamanan Informasi (CIA Triad) yang terganggu adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Confidentiality (Kerahasiaan)"
+      },
+      {
+        "option_id": "b",
+        "text": "Integrity (Keutuhan)"
+      },
+      {
+        "option_id": "c",
+        "text": "Availability (Ketersediaan)"
+      },
+      {
+        "option_id": "d",
+        "text": "Authenticity (Keaslian)"
+      },
+      {
+        "option_id": "e",
+        "text": "Non-Repudiation (Anti-Penyangkalan)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Availability (Ketersediaan) menjamin bahwa sistem dan data dapat diakses oleh pihak yang berwenang kapan pun dibutuhkan. Server mati listrik mengorbankan pilar ketersediaan.",
+      "per_option": {
+        "a": "Confidentiality mencegah kebocoran informasi rahasia ke pihak yang tidak berhak.",
+        "b": "Integrity menjamin data tidak diubah atau dimanipulasi tanpa hak.",
+        "c": "Benar; Availability adalah jaminan layanan dapat diakses saat dibutuhkan.",
+        "d": "Authenticity adalah kepastian identitas sumber pesan.",
+        "e": "Non-repudiation adalah ketidakmampuan pelaku menyangkal tindakannya."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "cia-triad"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Prinsip CIA Triad NIST CSF"
+    },
+    "source_refs": [
+      {
+        "title": "NIST Computer Security Handbook",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-005",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "hashing-password",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam penyimpanan kredensial kata sandi pegawai pada basis data, teknik menambahkan string acak unik sebelum proses hashing dilakukan untuk menggagalkan serangan Rainbow Table disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Salting"
+      },
+      {
+        "option_id": "b",
+        "text": "Padding"
+      },
+      {
+        "option_id": "c",
+        "text": "Encoding"
+      },
+      {
+        "option_id": "d",
+        "text": "Obfuscation"
+      },
+      {
+        "option_id": "e",
+        "text": "Sharding"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Salt adalah string acak yang digabungkan ke password sebelum di-hash menggunakan algoritma seperti bcrypt/Argon2, sehingga dua password yang identik akan menghasilkan nilai hash yang berbeda dan menggagalkan serangan tabel pra-komputasi (Rainbow Table).",
+      "per_option": {
+        "a": "Benar; Salting mengacak hasil hash untuk mencegah serangan rainbow table.",
+        "b": "Padding adalah penambahan bit agar panjang blok enkripsi sesuai standar cipher.",
+        "c": "Encoding (misal Base64) hanya mengubah format representasi data tanpa keamanan.",
+        "d": "Obfuscation adalah menyamarkan kode agar sulit dibaca manusia.",
+        "e": "Sharding adalah partisi horisontal basis data lintas server."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "hashing-password"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "NIST SP 800-63B Password Storage Guidelines"
+    },
+    "source_refs": [
+      {
+        "title": "Password Storage Cheat Sheet OWASP",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-006",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "owasp-xss",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jenis serangan Cross-Site Scripting (XSS) di mana skrip JavaScript berbahaya berhasil disimpan secara permanen pada basis data server (misal di kolom komentar publik) dan dieksekusi di peramban setiap pengguna yang membuka halaman tersebut adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Reflected XSS"
+      },
+      {
+        "option_id": "b",
+        "text": "Stored XSS (Persistent XSS)"
+      },
+      {
+        "option_id": "c",
+        "text": "DOM-based XSS"
+      },
+      {
+        "option_id": "d",
+        "text": "Blind SQLi"
+      },
+      {
+        "option_id": "e",
+        "text": "Clickjacking"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Stored XSS (Persistent XSS) terjadi ketika muatan berbahaya (payload script) disimpan secara permanen di database instansi, kemudian dirender ke peramban para pengunjung tanpa sanitasi/escaping.",
+      "per_option": {
+        "a": "Reflected XSS terjadi saat skrip dipantulkan langsung dari parameter URL tanpa disimpan di DB.",
+        "b": "Benar; Stored XSS bersifat persisten di basis data dan berdampak pada seluruh pengguna yang melihat konten.",
+        "c": "DOM-based XSS terjadi sepenuhnya pada lingkungan manipulasi DOM di sisi browser klien.",
+        "d": "Blind SQLi adalah teknik ekstraksi data basis data tanpa pesan error terlihat.",
+        "e": "Clickjacking adalah penipuan klik menggunakan iframe transparan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "owasp-xss"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Klasifikasi XSS OWASP"
+    },
+    "source_refs": [
+      {
+        "title": "The Web Application Hacker's Handbook",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-007",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "firewall-vs-waf",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perangkat pengamanan yang secara khusus memeriksa lalu lintas aplikasi web pada Layer 7 (Application Layer) untuk melindungi portal pemerintah dari serangan SQLi, XSS, dan exploit zero-day web disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Packet Filtering Firewall Tradisional"
+      },
+      {
+        "option_id": "b",
+        "text": "Web Application Firewall (WAF)"
+      },
+      {
+        "option_id": "c",
+        "text": "Network Switch Layer 2"
+      },
+      {
+        "option_id": "d",
+        "text": "Repeater Wi-Fi"
+      },
+      {
+        "option_id": "e",
+        "text": "DHCP Relay Agent"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Web Application Firewall (WAF) menganalisis payload protokol HTTP/HTTPS pada Layer 7 secara mendalam untuk memblokir pola serangan berbasis web seperti SQLi, XSS, dan manipulasi header.",
+      "per_option": {
+        "a": "Packet filtering hanya memeriksa IP dan port pada Layer 3 dan 4.",
+        "b": "Benar; WAF dirancang spesifik untuk inspeksi Layer 7 aplikasi web.",
+        "c": "Switch Layer 2 hanya meneruskan frame Ethernet berdasarkan alamat MAC.",
+        "d": "Repeater hanya menguatkan sinyal fisik pada Layer 1.",
+        "e": "DHCP relay meneruskan broadcast DHCP antar subnet."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "firewall-vs-waf"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "NIST Special Publication 800-44 Securing Public Web Servers"
+    },
+    "source_refs": [
+      {
+        "title": "Firewalls and Internet Security",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-008",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "kriptografi-simetris",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Standar algoritma enkripsi simetris modern yang disetujui secara global oleh NIST dan banyak digunakan untuk mengamankan data at-rest pada server pemerintah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "DES (Data Encryption Standard)"
+      },
+      {
+        "option_id": "b",
+        "text": "MD5"
+      },
+      {
+        "option_id": "c",
+        "text": "AES (Advanced Encryption Standard)"
+      },
+      {
+        "option_id": "d",
+        "text": "RC4"
+      },
+      {
+        "option_id": "e",
+        "text": "SHA-1"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "AES (Advanced Encryption Standard, FIPS 197) dengan ukuran kunci 128, 192, atau 256 bit adalah standar emas enkripsi simetris saat ini. DES, RC4, MD5, dan SHA-1 sudah usang dan rentan kriptoanalisis.",
+      "per_option": {
+        "a": "DES memiliki ukuran kunci 56-bit yang sudah sangat rentan brute-force.",
+        "b": "MD5 adalah fungsi hash satu arah yang sudah rusak (collision-vulnerable), bukan enkripsi.",
+        "c": "Benar; AES adalah standar baku enkripsi simetris modern pemerintah.",
+        "d": "RC4 adalah stream cipher lama dengan berbagai kerentanan statistik.",
+        "e": "SHA-1 adalah fungsi hash yang sudah ditinggalkan karena kelemahan kolisi."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "kriptografi-simetris"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "FIPS PUB 197 Advanced Encryption Standard (AES)"
+    },
+    "source_refs": [
+      {
+        "title": "NIST Cryptographic Standards",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-009",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "serangan-ddos",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Serangan siber di mana ribuan komputer zombie (Botnet) yang tersebar secara simultan mengirimkan lalu lintas banjir paket semu untuk melumpuhkan bandwidth dan resource server instansi disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Phishing"
+      },
+      {
+        "option_id": "b",
+        "text": "Distributed Denial of Service (DDoS)"
+      },
+      {
+        "option_id": "c",
+        "text": "Man-in-the-Middle (MITM)"
+      },
+      {
+        "option_id": "d",
+        "text": "Ransomware"
+      },
+      {
+        "option_id": "e",
+        "text": "Zero-Day Exploit"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "DDoS (Distributed Denial of Service) melancarkan banjir trafik terkoordinasi dari jaringan komputer terinfeksi (botnet) untuk menghabiskan kapasitas jaringan atau komputasi target sehingga pengguna yang sah tidak dapat mengakses layanan.",
+      "per_option": {
+        "a": "Phishing adalah rekayasa sosial untuk memancing korban memberikan kredensial.",
+        "b": "Benar; DDoS memanfaatkan jaringan terdistribusi untuk melumpuhkan ketersediaan sistem.",
+        "c": "MITM adalah penyadapan/pengubahan komunikasi di antara dua pihak.",
+        "d": "Ransomware mengenkripsi data korban untuk memeras uang tebusan.",
+        "e": "Zero-day exploit mengeksploitasi kerentanan yang belum memiliki patch resmi."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "serangan-ddos"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "NIST Cyber Incident Response"
+    },
+    "source_refs": [
+      {
+        "title": "Understanding DDoS Attacks and Defenses",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-010",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "mfa-factors",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Penerapan autentikasi multifaktor (Multi-Factor Authentication / MFA) pada akun portal ASN mensyaratkan penggunaan minimal dua dari tiga kategori faktor yang berbeda. Manakah pasangan faktor autentikasi yang SAH memenuhi kriteria MFA?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kata sandi akun dan PIN 6-digit (keduanya merupakan faktor pengetahuan / something you know)"
+      },
+      {
+        "option_id": "b",
+        "text": "Kata sandi akun (something you know) dan token OTP ponsel / kunci keamanan hardware (something you have)"
+      },
+      {
+        "option_id": "c",
+        "text": "Nama ibu kandung dan tanggal lahir"
+      },
+      {
+        "option_id": "d",
+        "text": "Dua buah pertanyaan keamanan yang berbeda"
+      },
+      {
+        "option_id": "e",
+        "text": "Kunci USB flashdisk dan kartu smartcard (keduanya faktor kepemilikan)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "MFA sejati mewajibkan kombinasi dari minimal 2 kategori faktor yang BERBEDA: 1. Pengetahuan (something you know: password/PIN), 2. Kepemilikan (something you have: OTP token/smartphone), 3. Karakteristik biometrik (something you are: sidik jari/wajah). Menggabungkan dua hal dari kategori yang sama bukan MFA sejati.",
+      "per_option": {
+        "a": "Password dan PIN sama-sama berada dalam kategori \"something you know\".",
+        "b": "Benar; kombinasi \"something you know\" (password) dan \"something you have\" (OTP hardware/smartphone) adalah MFA sah.",
+        "c": "Nama ibu dan tgl lahir sama-sama pengetahuan statis.",
+        "d": "Dua pertanyaan keamanan tetap satu kategori pengetahuan.",
+        "e": "Dua perangkat keras sama-sama kategori kepemilikan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "mfa-factors"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "NIST SP 800-63B Multi-Factor Authentication Requirements"
+    },
+    "source_refs": [
+      {
+        "title": "NIST Digital Identity Guidelines",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-011",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "ids-vs-ips",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perbedaan operasional mendasar antara Intrusion Detection System (IDS) dan Intrusion Prevention System (IPS) pada pengamanan jaringan pusat data instansi adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "IDS dipasang secara inline dan aktif memblokir paket berbahaya, sedangkan IPS hanya memonitor dan mengirimkan alert notifikasi"
+      },
+      {
+        "option_id": "b",
+        "text": "IDS bersifat pasif memonitor dan mengirimkan peringatan (alert), sedangkan IPS dipasang secara inline dan secara aktif memblokir/menghentikan paket serangan yang terdeteksi"
+      },
+      {
+        "option_id": "c",
+        "text": "IDS hanya berjalan pada sistem operasi Windows, sedangkan IPS hanya untuk Linux"
+      },
+      {
+        "option_id": "d",
+        "text": "IDS tidak memerlukan aturan signature sama sekali"
+      },
+      {
+        "option_id": "e",
+        "text": "IPS hanya dapat mendeteksi virus file, bukan lalu lintas jaringan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "IDS (Detection) bersifat pasif mendengarkan lalu lintas (via span/mirror port) dan menghasilkan notifikasi alert. IPS (Prevention) ditempatkan inline di jalur lalu lintas utama sehingga dapat langsung menjatuhkan (drop/block) paket serangan sebelum mencapai server target.",
+      "per_option": {
+        "a": "Terbalik; IPS yang inline dan aktif memblokir, bukan IDS.",
+        "b": "Benar; IDS pasif mencatat/memberi peringatan, IPS inline aktif memutus/memblokir serangan.",
+        "c": "Keduanya bersifat agnostik terhadap OS endpoint.",
+        "d": "Keduanya umumnya menggunakan signature dan analisis anomali.",
+        "e": "IPS memeriksa paket jaringan, bukan hanya file virus."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "ids-vs-ips"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "NIST SP 800-94 Guide to IDPS"
+    },
+    "source_refs": [
+      {
+        "title": "Network Intrusion Detection and Prevention",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-012",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "prinsip-least-privilege",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prinsip keamanan informasi yang menyatakan bahwa setiap pegawai, modul aplikasi, atau proses sistem hanya boleh diberikan hak akses seminimal mungkin yang diperlukan untuk menjalankan tugas pekerjaannya disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Defense in Depth"
+      },
+      {
+        "option_id": "b",
+        "text": "Security through Obscurity"
+      },
+      {
+        "option_id": "c",
+        "text": "Principle of Least Privilege (PoLP)"
+      },
+      {
+        "option_id": "d",
+        "text": "Fail-Safe Defaults"
+      },
+      {
+        "option_id": "e",
+        "text": "Zero Trust Network"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Principle of Least Privilege (PoLP) memastikan bahwa hak akses pengguna atau sistem dibatasi hanya pada hal yang benar-benar esensial, meminimalkan potensi dampak kerusakan jika akun tersebut disusupi.",
+      "per_option": {
+        "a": "Defense in Depth adalah strategi pengamanan berlapis multi-layer.",
+        "b": "Security through obscurity adalah pengamanan semu dengan menyembunyikan desain.",
+        "c": "Benar; Principle of Least Privilege adalah prinsip pemberian hak akses paling minimal.",
+        "d": "Fail-Safe Defaults adalah penolakan akses secara default jika tidak ada izin eksplisit.",
+        "e": "Zero Trust adalah paradigma tidak mempercayai entitas mana pun tanpa verifikasi kontinu."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "prinsip-least-privilege"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Saltzer and Schroeder Basic Principles of Information Security"
+    },
+    "source_refs": [
+      {
+        "title": "The Protection of Information in Computer Systems",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-013",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "honeypot",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sistem umpan (decoy system) yang sengaja dikonfigurasi rentan dan dipasang pada jaringan instansi untuk menarik perhatian peretas, mempelajari taktik serangan, serta mendeteksi ancaman dini tanpa mengekspos data riil disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "DMZ (Demilitarized Zone)"
+      },
+      {
+        "option_id": "b",
+        "text": "Honeypot"
+      },
+      {
+        "option_id": "c",
+        "text": "Reverse Proxy"
+      },
+      {
+        "option_id": "d",
+        "text": "Load Balancer"
+      },
+      {
+        "option_id": "e",
+        "text": "Sandbox Klien"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Honeypot adalah sistem jebakan yang dirancang menyerupai server produksi bernilai tinggi tetapi tidak memiliki data sensitif asli. Setiap interaksi ke honeypot dicatat sebagai aktivitas mencurigakan untuk peringatan dini keamanan.",
+      "per_option": {
+        "a": "DMZ adalah subnet terisolasi untuk menempatkan server publik yang sah.",
+        "b": "Benar; Honeypot adalah sistem umpan bagi penyerang siber.",
+        "c": "Reverse proxy meneruskan request klien ke server internal aplikasi.",
+        "d": "Load balancer membagi beban kerja ke sekumpulan server.",
+        "e": "Sandbox klien adalah lingkungan terisolasi untuk eksekusi kode di peramban."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "honeypot"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "NIST HoneyNet & Deception Technologies"
+    },
+    "source_refs": [
+      {
+        "title": "Virtual Honeypots (Provos & Holz)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

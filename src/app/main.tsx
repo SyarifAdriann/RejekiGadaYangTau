@@ -27,6 +27,12 @@ import { ReportsScreen } from '../features/reports/ReportsScreen';
 import { BackupScreen } from '../features/backup/BackupScreen';
 import { SettingsScreen } from '../features/settings/SettingsScreen';
 import { AboutScreen } from '../features/info/AboutScreen';
+import { SkbLobbyScreen } from '../features/skb/SkbLobbyScreen';
+import { LabsScreen } from '../features/labs/LabsScreen';
+import { LabDetailScreen } from '../features/labs/LabDetailScreen';
+import { FormationScreen } from '../features/formation/FormationScreen';
+import { SearchScreen } from '../features/search/SearchScreen';
+import { GlossaryScreen } from '../features/glossary/GlossaryScreen';
 import { ErrorBoundary } from '../ui/ErrorBoundary';
 
 import '../styles/tokens.css';
@@ -112,6 +118,16 @@ export function App() {
             <Route path="/cadangan" component={BackupScreen} />
             <Route path="/pengaturan" component={SettingsScreen} />
             <Route path="/tentang" component={AboutScreen} />
+
+            {/* F7: SKB IT, Lab Praktik, Formasi, Pencarian, & Glosarium */}
+            <Route path="/skb" component={SkbLobbyScreen} />
+            <Route path="/labs" component={LabsScreen} />
+            <Route path="/labs/:labId">
+              {(params) => <LabDetailScreen labId={params.labId} />}
+            </Route>
+            <Route path="/formasi" component={FormationScreen} />
+            <Route path="/pencarian" component={SearchScreen} />
+            <Route path="/glosarium" component={GlossaryScreen} />
 
             {/* Rute 404 */}
             <Route>

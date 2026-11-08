@@ -973,5 +973,993 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-001",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "dwh-fact-vs-dimension",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam pemodelan Data Warehouse untuk analitik pelayanan publik, tabel yang memuat data pengukuran numerik transaksional (seperti jumlah berkas izin, durasi pemrosesan hari, dan biaya retribusi) diklasifikasikan sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tabel Dimensi (Dimension Table)"
+      },
+      {
+        "option_id": "b",
+        "text": "Tabel Fakta (Fact Table)"
+      },
+      {
+        "option_id": "c",
+        "text": "Tabel Log Transaksi"
+      },
+      {
+        "option_id": "d",
+        "text": "Tabel Konfigurasi Sistem"
+      },
+      {
+        "option_id": "e",
+        "text": "Tabel Temp Staging"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Fact Table menyimpan metrik numerik kuantitatif (measures) dari suatu peristiwa proses bisnis serta foreign keys yang menghubungkannya ke dimensi pendukung (seperti Waktu, Instansi, Pemohon).",
+      "per_option": {
+        "a": "Tabel Dimensi menyimpan konteks deskriptif (siapa, di mana, kapan, apa jenisnya).",
+        "b": "Benar; Fact Table menyimpan ukuran numerik transaksi bisnis.",
+        "c": "Tabel log mencatat aktivitas sistem audit mentah.",
+        "d": "Tabel konfigurasi menyimpan parameter pengaturan aplikasi.",
+        "e": "Tabel staging adalah area transit sementara proses ETL."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "dwh-fact-vs-dimension"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "The Data Warehouse Toolkit (Ralph Kimball)"
+    },
+    "source_refs": [
+      {
+        "title": "Kimball Dimensional Modeling Techniques",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-002",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "ml-supervised-vs-unsupervised",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Algoritma Machine Learning yang dilatih menggunakan sekumpulan data latih yang telah memiliki label target output yang jelas (contoh: memprediksi apakah permohonan bansos \"Layak\" atau \"Tidak Layak\" berdasarkan data historis) tergolong sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Supervised Learning (Pembelajaran Terarah)"
+      },
+      {
+        "option_id": "b",
+        "text": "Unsupervised Learning (Pembelajaran Tak Terarah)"
+      },
+      {
+        "option_id": "c",
+        "text": "Reinforcement Learning"
+      },
+      {
+        "option_id": "d",
+        "text": "Clustering K-Means"
+      },
+      {
+        "option_id": "e",
+        "text": "Association Rule Mining"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Supervised Learning menggunakan pasangan fitur input dan target label kebenaran (ground truth) untuk melatih model klasifikasi atau regresi. Unsupervised learning bekerja tanpa label target (seperti clustering).",
+      "per_option": {
+        "a": "Benar; adanya label target historis mendefinisikan Supervised Learning.",
+        "b": "Unsupervised learning mencari pola tersembunyi tanpa label target.",
+        "c": "Reinforcement learning belajar melalui aksi, lingkungan, dan reward/penalty.",
+        "d": "K-Means adalah contoh algoritma Unsupervised Learning untuk pengelompokan.",
+        "e": "Association rule mining mencari korelasi asosiasi keranjang belanja tanpa label."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "ml-supervised-vs-unsupervised"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Prinsip Machine Learning Dasar"
+    },
+    "source_refs": [
+      {
+        "title": "Pattern Recognition and Machine Learning (Bishop)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-003",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "etl-process",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tahapan proses integrasi data pergudangan data (Data Warehouse) yang membersihkan, memvalidasi format, mengubah struktur data dari berbagai basis data sektoral agar seragam sesuai standar data pemerintah adalah tahap...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Extract"
+      },
+      {
+        "option_id": "b",
+        "text": "Transform"
+      },
+      {
+        "option_id": "c",
+        "text": "Load"
+      },
+      {
+        "option_id": "d",
+        "text": "Export"
+      },
+      {
+        "option_id": "e",
+        "text": "Index"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Proses ETL: Extract (mengekstrak data dari berbagai sumber), Transform (membersihkan, menstandarisasi, dan mengubah data), Load (memuat data siap saji ke gudang data tujuan).",
+      "per_option": {
+        "a": "Extract adalah proses penarikan data mentah dari sistem sumber.",
+        "b": "Benar; Transform adalah tahap pembersihan, validasi format, dan harmonisasi data.",
+        "c": "Load adalah pemuatan data yang telah bersih ke target data warehouse.",
+        "d": "Export adalah penyimpanan data ke berkas eksternal.",
+        "e": "Index adalah pembuatan struktur pencarian data cepat."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "etl-process"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "ETL Pipeline Architecture"
+    },
+    "source_refs": [
+      {
+        "title": "Building the Data Warehouse (W.H. Inmon)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-004",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "ml-overfitting",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kondisi di mana sebuah model Machine Learning memiliki performa akurasi yang sangat sempurna pada data latih (training set) namun mengalami penurunan performa yang drastis ketika diuji pada data baru yang belum pernah dilihat (test set) disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Underfitting"
+      },
+      {
+        "option_id": "b",
+        "text": "Overfitting"
+      },
+      {
+        "option_id": "c",
+        "text": "High Bias"
+      },
+      {
+        "option_id": "d",
+        "text": "Convergence"
+      },
+      {
+        "option_id": "e",
+        "text": "Normalization"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Overfitting terjadi saat model terlalu kompleks dan menghafal noise data training secara berlebihan (high variance, low bias), sehingga kehilangan kemampuan generalisasi pada data nyata di masa depan.",
+      "per_option": {
+        "a": "Underfitting terjadi saat model terlalu sederhana dan tidak mampu menangkap pola dasar (high bias).",
+        "b": "Benar; Overfitting adalah ketidakmampuan model melakukan generalisasi pada data baru.",
+        "c": "High bias identik dengan underfitting.",
+        "d": "Convergence adalah kondisi algoritma optimasi mencapai titik optimum.",
+        "e": "Normalization adalah penskalaan fitur input numerik."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "ml-overfitting"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Bias-Variance Tradeoff in Machine Learning"
+    },
+    "source_refs": [
+      {
+        "title": "Hands-On Machine Learning (Aurelien Geron)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-005",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "evaluasi-klasifikasi",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam model klasifikasi deteksi kecurangan berkas administrasi CPNS (di mana berkas palsu adalah kelas Positif), metrik evaluasi yang mengukur kemampuan model untuk menemukan SEMUA berkas palsu yang sebenarnya (meminimalkan false negative) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Precision"
+      },
+      {
+        "option_id": "b",
+        "text": "Recall (Sensitivity)"
+      },
+      {
+        "option_id": "c",
+        "text": "Specificity"
+      },
+      {
+        "option_id": "d",
+        "text": "Accuracy"
+      },
+      {
+        "option_id": "e",
+        "text": "Silhouette Score"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Recall = TP / (TP + FN). Recall mengukur proporsi kasus positif riil yang berhasil ditangkap oleh model. Jika meminimalkan false negative (kasus lolosnya berkas palsu) adalah prioritas tertinggi, maka Recall adalah metrik utama.",
+      "per_option": {
+        "a": "Precision mengukur proporsi prediksi positif yang benar-benar akurat (TP / (TP + FP)).",
+        "b": "Benar; Recall mengukur seberapa lengkap model menjaring seluruh kasus positif sesungguhnya.",
+        "c": "Specificity mengukur kemampuan mengidentifikasi kasus negatif riil.",
+        "d": "Accuracy mengukur ketepatan total, namun bisa menyesatkan pada data yang tidak seimbang (imbalanced data).",
+        "e": "Silhouette score digunakan untuk evaluasi kualitas klastering tanpa label."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "evaluasi-klasifikasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Confusion Matrix Metrics Evaluation"
+    },
+    "source_refs": [
+      {
+        "title": "Machine Learning Yearning (Andrew Ng)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-006",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "star-schema-vs-snowflake",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perbedaan karakteristik pemodelan dimensional antara Skema Bintang (Star Schema) dan Skema Kepingan Salju (Snowflake Schema) pada Data Warehouse adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Star schema menormalisasi tabel dimensi, sedangkan snowflake mendenormalisasi tabel fakta"
+      },
+      {
+        "option_id": "b",
+        "text": "Star schema mendenormalisasi tabel dimensi untuk kesederhanaan dan performa kueri kencang, sedangkan Snowflake menormalisasi tabel dimensi menjadi hierarki relasi 3NF"
+      },
+      {
+        "option_id": "c",
+        "text": "Star schema tidak memiliki foreign key"
+      },
+      {
+        "option_id": "d",
+        "text": "Snowflake schema hanya dapat memuat tepat satu tabel fakta saja"
+      },
+      {
+        "option_id": "e",
+        "text": "Star schema hanya digunakan untuk format file spreadsheet sederhana"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Star schema mendenormalisasi dimensi (sedikit join, kueri cepat untuk BI). Snowflake schema menormalisasi dimensi (mengurangi redundansi data dengan memecah dimensi menjadi hierarki tabel terpisah, namun membutuhkan lebih banyak join kueri).",
+      "per_option": {
+        "a": "Terbalik; Snowflake yang menormalisasi dimensi.",
+        "b": "Benar; Star Schema mendenormalisasi dimensi, Snowflake Schema menormalisasi hierarki dimensi.",
+        "c": "Keduanya mengandalkan relasi foreign key dari fakta ke dimensi.",
+        "d": "Keduanya dapat memiliki banyak tabel fakta (konstelasi fakta).",
+        "e": "Keduanya adalah model relational database pergudangan data modern."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "star-schema-vs-snowflake"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Data Warehouse Design Principles"
+    },
+    "source_refs": [
+      {
+        "title": "The Data Warehouse Lifecycle Toolkit",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-007",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "clustering-k-means",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam algoritma pengelompokan K-Means untuk memetakan kelompok demografi penerima bantuan daerah, langkah komputasi yang dilakukan berulang pada setiap iterasi hingga konvergen adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengalokasikan data ke centroid terdekat dan memperbarui posisi titik tengah (centroid) berdasarkan rata-rata anggota klaster"
+      },
+      {
+        "option_id": "b",
+        "text": "Membangun pohon keputusan acak (Random Forest)"
+      },
+      {
+        "option_id": "c",
+        "text": "Menghitung bobot gradien mundur (backpropagation) pada layer jaringan saraf"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengubah seluruh data numerik menjadi teks string"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengeliminasi separuh data yang memiliki nilai paling rendah"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Algoritma K-Means mengulang dua fase utama: 1. Assignment step (setiap titik data dipetakan ke centroid terdekat berdasarkan jarak Euclidean), dan 2. Update step (posisi centroid dihitung ulang sebagai mean/rata-rata seluruh titik anggota klaster).",
+      "per_option": {
+        "a": "Benar; dua langkah berulang K-Means adalah penugasan klaster dan pembaruan posisi centroid.",
+        "b": "Pohon keputusan adalah algoritma decision tree terarah.",
+        "c": "Backpropagation adalah metode pelatihan neural network.",
+        "d": "K-Means membutuhkan data numerik untuk kalkulasi jarak Euclidean.",
+        "e": "K-Means tidak mengeliminasi data input."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "clustering-k-means"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "K-Means Clustering Algorithm"
+    },
+    "source_refs": [
+      {
+        "title": "Data Mining: Concepts and Techniques (Han & Kamber)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-008",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "data-lake-vs-dwh",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Karakteristik arsitektur penyimpanan data yang membedakan Data Lake dari Data Warehouse relasional konvensional adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Data Lake mewajibkan pemodelan skema kaku sebelum data disimpan (Schema-on-Write)"
+      },
+      {
+        "option_id": "b",
+        "text": "Data Lake dapat menampung data mentah terstruktur, semi-terstruktur, dan tidak terstruktur (seperti audio, video, teks log) dengan prinsip Schema-on-Read"
+      },
+      {
+        "option_id": "c",
+        "text": "Data Lake hanya mendukung format basis data Microsoft Access"
+      },
+      {
+        "option_id": "d",
+        "text": "Data Lake tidak dapat diintegrasikan dengan alat analitik BI"
+      },
+      {
+        "option_id": "e",
+        "text": "Data Lake mengharuskan seluruh data dihapus setiap 24 jam"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Data Warehouse menggunakan Schema-on-Write (data harus dibersihkan dan disesuaikan skemanya sebelum disimpan). Data Lake menggunakan Schema-on-Read pada object storage raksasa, menyimpan data mentah apa adanya dalam berbagai format (JSON, Parquet, citra, dokumen).",
+      "per_option": {
+        "a": "Schema-on-Write adalah prinsip Data Warehouse konvensional.",
+        "b": "Benar; Data Lake menyimpan raw data multi-format dengan paradigma Schema-on-Read.",
+        "c": "Data Lake berbasis distributed storage seperti Hadoop HDFS atau Cloud Object Storage (S3/GCS).",
+        "d": "Data Lake justru menjadi sumber utama analitik big data dan machine learning.",
+        "e": "Data Lake dirancang untuk penyimpanan data historis jangka panjang."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "data-lake-vs-dwh"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Data Lake vs Data Warehouse Architecture"
+    },
+    "source_refs": [
+      {
+        "title": "Enterprise Data Lake (Inmon, O'Neil, Fry)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-009",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "olap-operations",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam operasi analitik OLAP (Online Analytical Processing) dashboard pimpinan, tindakan melihat data dari tingkat ringkasan yang lebih tinggi ke rincian yang lebih detail (contoh: dari total per tahun menjadi rincian per bulan dan per hari) disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Roll-up"
+      },
+      {
+        "option_id": "b",
+        "text": "Drill-down"
+      },
+      {
+        "option_id": "c",
+        "text": "Slice"
+      },
+      {
+        "option_id": "d",
+        "text": "Dice"
+      },
+      {
+        "option_id": "e",
+        "text": "Pivot"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Drill-down menavigasi data dari level agregasi tinggi ke level yang lebih detail (misal: Tahun -> Kuartal -> Bulan). Kebalikannya adalah Roll-up (agregasi ke tingkat yang lebih tinggi).",
+      "per_option": {
+        "a": "Roll-up merangkum data ke tingkat agregasi yang lebih tinggi.",
+        "b": "Benar; Drill-down membongkar data agregat menjadi rincian hirarki yang lebih mendalam.",
+        "c": "Slice mengambil satu irisan dimensi tertentu (misal hanya data tahun 2024).",
+        "d": "Dice memilih sub-kubus dengan menetapkan filter pada dua atau lebih dimensi.",
+        "e": "Pivot memutar sumbu data untuk mengubah sudut pandang penyajian tabel."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "olap-operations"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Operasi Dasar OLAP Cube"
+    },
+    "source_refs": [
+      {
+        "title": "Data Warehousing Fundamentals (Paulraj Ponniah)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-010",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "data-imputation",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam tahap pra-pemrosesan data (data preprocessing) sebelum pelatihan model kecerdasan buatan, teknik menangani nilai yang hilang (missing values) pada fitur numerik kontinu dengan menggantinya menggunakan nilai tengah data disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mean / Median Imputation"
+      },
+      {
+        "option_id": "b",
+        "text": "One-Hot Encoding"
+      },
+      {
+        "option_id": "c",
+        "text": "Principal Component Analysis (PCA)"
+      },
+      {
+        "option_id": "d",
+        "text": "Feature Scaling"
+      },
+      {
+        "option_id": "e",
+        "text": "Binarization"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Imputasi data (Imputation) adalah metode mengisi nilai yang kosong/hilang dengan estimasi statistik seperti nilai mean (rata-rata) atau median (nilai tengah untuk data skewed/pencilan).",
+      "per_option": {
+        "a": "Benar; Imputasi Mean/Median adalah teknik standar mengatasi missing values numerik.",
+        "b": "One-Hot Encoding digunakan untuk mengubah variabel kategori teks menjadi vektor biner.",
+        "c": "PCA digunakan untuk reduksi dimensi fitur.",
+        "d": "Feature scaling menstandarisasi rentang skala fitur (misal MinMax/Z-Score).",
+        "e": "Binarization mengubah nilai numerik menjadi boolean 0 atau 1 berdasarkan ambang batas."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "data-imputation"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Data Preprocessing Techniques for Machine Learning"
+    },
+    "source_refs": [
+      {
+        "title": "Feature Engineering for Machine Learning",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-011",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "ensemble-learning-rf",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prinsip kerja algoritma Random Forest dalam machine learning yang menggabungkan prediksi dari ratusan pohon keputusan (Decision Trees) secara kolektif untuk meningkatkan akurasi dan stabilitas tergolong sebagai teknik...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bagging (Bootstrap Aggregating)"
+      },
+      {
+        "option_id": "b",
+        "text": "Boosting Sequantial"
+      },
+      {
+        "option_id": "c",
+        "text": "Linear Regression"
+      },
+      {
+        "option_id": "d",
+        "text": "Naive Bayes"
+      },
+      {
+        "option_id": "e",
+        "text": "Singular Value Decomposition"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Random Forest adalah model ensemble berbasis Bagging (Bootstrap Aggregating) yang melatih banyak pohon keputusan secara independen pada subset sampel acak, lalu mengambil voting terbanyak (klasifikasi) atau rata-rata (regresi).",
+      "per_option": {
+        "a": "Benar; Random Forest adalah implementasi bagging paralel terpopuler.",
+        "b": "Boosting (seperti XGBoost) melatih pohon secara sekuensial untuk memperbaiki kesalahan pohon sebelumnya.",
+        "c": "Linear regression adalah model statistik garis lurus tunggal.",
+        "d": "Naive Bayes adalah algoritma probabilistik berbasis Teorema Bayes.",
+        "e": "SVD adalah teknik faktorisasi matriks linear algebra."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "ensemble-learning-rf"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Ensemble Methods in Machine Learning"
+    },
+    "source_refs": [
+      {
+        "title": "The Elements of Statistical Learning (Hastie, Tibshirani, Friedman)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-012",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "surrogate-key",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam desain dimensional data warehouse, mengapa tabel dimensi sangat dianjurkan menggunakan Kunci Pengganti buatan sistem (Surrogate Key) berupa integer sekuensial dibandingkan memakai Kunci Alami bisnis (Natural Key)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Karena natural key dilarang oleh standar ANSI SQL"
+      },
+      {
+        "option_id": "b",
+        "text": "Untuk mengisolasi gudang data dari perubahan sistem sumber operasional, meningkatkan performa join integer, dan mendukung pelacakan perubahan historis (Slowly Changing Dimensions - SCD)"
+      },
+      {
+        "option_id": "c",
+        "text": "Agar ukuran file tabel fakta bertambah besar secara maksimal"
+      },
+      {
+        "option_id": "d",
+        "text": "Karena surrogate key dapat ditebak dengan mudah oleh peretas"
+      },
+      {
+        "option_id": "e",
+        "text": "Untuk mencegah penggunaan kueri SELECT pada tabel fakta"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Surrogate key (integer buatan sistem) melindungi data warehouse jika natural key di sistem operasional berubah format, mempercepat operasi join tabel (integer integer vs string), dan mutlak dibutuhkan untuk implementasi SCD Tipe 2 guna melacak riwayat perubahan atribut.",
+      "per_option": {
+        "a": "Natural key sepenuhnya sah dalam SQL.",
+        "b": "Benar; surrogate key memberikan independensi terhadap sistem sumber dan mendukung pelacakan riwayat SCD.",
+        "c": "Surrogate key integer justru menghemat ruang penyimpanan tabel fakta dibandingkan string panjang.",
+        "d": "Keamanan tebakan bukan tujuan penggunaan surrogate key.",
+        "e": "Kueri SELECT tetap berjalan normal."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "surrogate-key"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Surrogate Keys in Dimensional Modeling (Kimball)"
+    },
+    "source_refs": [
+      {
+        "title": "The Data Warehouse Toolkit",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-013",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "visualisasi-data-chart",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jenis grafik visualisasi data yang paling efektif digunakan pada dashboard pimpinan untuk menyajikan tren kenaikan atau penurunan jumlah pelamar CPNS dari bulan ke bulan sepanjang tahun anggaran adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pie Chart (Diagram Lingkaran)"
+      },
+      {
+        "option_id": "b",
+        "text": "Line Chart (Diagram Garis)"
+      },
+      {
+        "option_id": "c",
+        "text": "Scatter Plot"
+      },
+      {
+        "option_id": "d",
+        "text": "Treemap"
+      },
+      {
+        "option_id": "e",
+        "text": "Gauge Meter"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Line Chart (Diagram Garis) adalah pilihan visualisasi standar terbaik untuk menunjukkan pergerakan data deret waktu (time-series), kontinuitas, dan fluktuasi tren sepanjang periode waktu.",
+      "per_option": {
+        "a": "Pie chart hanya cocok untuk proporsi persentase bagian dari keseluruhan (maksimal 5 kategori).",
+        "b": "Benar; Line Chart sangat jelas memperlihatkan dinamika tren deret waktu.",
+        "c": "Scatter plot digunakan untuk melihat korelasi hubungan antar dua variabel numerik.",
+        "d": "Treemap menyajikan perbandingan data hierarkis bersarang.",
+        "e": "Gauge meter menunjukkan pencapaian target tunggal statis (seperti speedometer)."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "visualisasi-data-chart"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Prinsip Efektivitas Visualisasi Data"
+    },
+    "source_refs": [
+      {
+        "title": "Storytelling with Data (Cole Nussbaumer Knaflic)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

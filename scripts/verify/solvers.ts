@@ -219,11 +219,65 @@ export const NUMERIC_SOLVERS: Record<string, SolverFn> = {
     return (v1 * c1 + v2 * c2) / (v1 + v2);
   },
 
-  // SKB IT Solvers
+  // SKB IT Solvers (F-06, V-10)
   'subnet-calc': (p) => {
     const cidr = Number(p.cidr ?? 24);
     // Jumlah host yang dapat digunakan: 2^(32 - cidr) - 2
+    if (cidr >= 31) return 0;
     return Math.pow(2, 32 - cidr) - 2;
+  },
+
+  'raid-calc': (p) => {
+    const level = String(p.level ?? '5');
+    const diskCount = Number(p.disk_count ?? 4);
+    const diskSize = Number(p.disk_size ?? 2); // dalam TB
+
+    if (level === '0') return diskCount * diskSize;
+    if (level === '1') return (diskCount / 2) * diskSize;
+    if (level === '5') return (diskCount - 1) * diskSize;
+    if (level === '6') return (diskCount - 2) * diskSize;
+    if (level === '10') return (diskCount / 2) * diskSize;
+    return (diskCount - 1) * diskSize;
+  },
+
+  'algo-eval': (p) => {
+    const kind = String(p.kind ?? 'loop');
+    if (kind === 'binary_search_steps') {
+      // Maksimum perbandingan binary search untuk N elemen: ceil(log2(N))
+      const n = Number(p.n ?? 100);
+      return Math.ceil(Math.log2(n));
+    }
+    if (kind === 'array_traverse') {
+      const arr = (p.arr as number[]) ?? [1, 2, 3, 4, 5];
+      const op = String(p.op ?? 'sum');
+      if (op === 'sum') return arr.reduce((a, b) => a + b, 0);
+      if (op === 'max') return Math.max(...arr);
+      return arr.length;
+    }
+    if (kind === 'complexity_steps') {
+      const n = Number(p.n ?? 10);
+      const complexity = String(p.complexity ?? 'n2');
+      if (complexity === 'n2') return n * n;
+      if (complexity === 'n_log_n') return Math.round(n * Math.log2(n));
+      return n;
+    }
+    return 0;
+  },
+
+  'sql-calc': (p) => {
+    const operation = String(p.operation ?? 'count');
+    const rows = (p.rows as Record<string, unknown>[]) ?? [];
+    const filterKey = String(p.filter_key ?? '');
+    const filterVal = p.filter_val;
+
+    const filtered = filterKey ? rows.filter((r) => r[filterKey] === filterVal) : rows;
+
+    if (operation === 'count') return filtered.length;
+    if (operation === 'sum') {
+      const numKey = String(p.num_key ?? 'val');
+      return filtered.reduce((acc, r) => acc + Number(r[numKey] ?? 0), 0);
+    }
+    return filtered.length;
   },
 
   'js-eval': (p) => {

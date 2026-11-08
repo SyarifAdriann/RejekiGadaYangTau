@@ -973,5 +973,993 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-001",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "sdlc-waterfall-vs-agile",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kapan model pengembangan perangkat lunak Waterfall (klasik sekuensial) paling tepat diterapkan dibandingkan model Agile pada proyek pengadaan sistem informasi pemerintah?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Ketika kebutuhan sistem sangat dinamis dan belum jelas di awal"
+      },
+      {
+        "option_id": "b",
+        "text": "Ketika instansi menginginkan perilisan prototype setiap 2 pekan"
+      },
+      {
+        "option_id": "c",
+        "text": "Ketika persyaratan dan regulasi sistem sudah sangat jelas, terkunci baku, dan jarang berubah"
+      },
+      {
+        "option_id": "d",
+        "text": "Ketika pengguna akhir ingin terlibat aktif menguji kode setiap hari"
+      },
+      {
+        "option_id": "e",
+        "text": "Ketika arsitektur sistem belum pernah dibuat sebelumnya (risiko teknologi tinggi)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Model Waterfall berjalan linier bertahap (analisis -> desain -> koding -> testing -> deployment), sangat cocok untuk proyek dengan kebutuhan dan regulasi yang sudah stabil, terdokumentasi lengkap, dan tidak banyak berubah.",
+      "per_option": {
+        "a": "Kebutuhan dinamis membutuhkan pendekatan adaptif Agile.",
+        "b": "Rilis inkremental berkala adalah karakteristik Agile/Scrum.",
+        "c": "Benar; Waterfall unggul saat requirement terdefinisi matang dan regulasi telah terkunci.",
+        "d": "Keterlibatan harian pengguna adalah ciri Agile.",
+        "e": "Risiko teknologi tinggi membutuhkan prototyping atau spiral model."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "sdlc-waterfall-vs-agile"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "SDLC Methodologies Comparison"
+    },
+    "source_refs": [
+      {
+        "title": "Software Engineering: A Practitioner's Approach (Pressman)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-002",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "uml-use-case",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam diagram UML Use Case, relasi `<<include>>` antar dua use case menunjukkan bahwa...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Use case target hanya dijalankan pada kondisi tertentu (opsional)"
+      },
+      {
+        "option_id": "b",
+        "text": "Use case sumber selalu dan wajib mengeksekusi perilaku use case target sebagai bagian dari alurnya"
+      },
+      {
+        "option_id": "c",
+        "text": "Use case target merupakan kelas turunan (inheritance) dari use case sumber"
+      },
+      {
+        "option_id": "d",
+        "text": "Aktor luar memiliki hubungan komunikasi langsung dengan use case target"
+      },
+      {
+        "option_id": "e",
+        "text": "Use case target memicu pembatalan otomatis use case sumber"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Relasi <<include>> menandakan dependensi wajib (mandatory), di mana use case dasar selalu memanggil fungsi use case yang di-include (contoh: \"Cetak Dokumen\" selalu include \"Validasi Login\"). Berbeda dengan <<extend>> yang bersifat opsional.",
+      "per_option": {
+        "a": "Perilaku opsional kondisional adalah relasi <<extend>>.",
+        "b": "Benar; <<include>> adalah ketergantungan wajib di mana use case yang di-include pasti dieksekusi.",
+        "c": "Pewarisan antar use case menggunakan generalisasi, bukan include.",
+        "d": "Include menunjukkan relasi internal antar use case, bukan interaksi aktor.",
+        "e": "Tidak ada makna pembatalan dalam relasi include."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "uml-use-case"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UML 2.5 Specification Object Management Group"
+    },
+    "source_refs": [
+      {
+        "title": "UML Distilled (Martin Fowler)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-003",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pengujian-perangkat-lunak",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tahapan pengujian perangkat lunak yang dilakukan bersama pengguna akhir (stakeholder instansi) untuk memastikan sistem telah memenuhi proses bisnis kedinasan sebelum diserahterimakan disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Unit Testing"
+      },
+      {
+        "option_id": "b",
+        "text": "Integration Testing"
+      },
+      {
+        "option_id": "c",
+        "text": "User Acceptance Testing (UAT)"
+      },
+      {
+        "option_id": "d",
+        "text": "Stress Testing"
+      },
+      {
+        "option_id": "e",
+        "text": "Static Code Analysis"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "UAT (User Acceptance Testing) adalah fase uji penerimaan akhir di mana pengguna memvalidasi kesesuaian alur kerja aplikasi dengan kebutuhan nyata sebelum status Go-Live.",
+      "per_option": {
+        "a": "Unit Testing dilakukan oleh developer untuk menguji fungsi/modul individual terkecil.",
+        "b": "Integration Testing menguji interaksi antarmuka antarkomponen perangkat lunak.",
+        "c": "Benar; UAT adalah pengujian resmi oleh pengguna bisnis untuk persetujuan serah terima.",
+        "d": "Stress Testing menguji ketahanan sistem di bawah beban trafik ekstrem.",
+        "e": "Static Analysis memeriksa kode tanpa mengeksekusinya."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pengujian-perangkat-lunak"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Standar Pengujian Perangkat Lunak ISO/IEC/IEEE 29119"
+    },
+    "source_refs": [
+      {
+        "title": "Software Testing Techniques",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-004",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "design-pattern-singleton",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pola desain (Design Pattern) manakah yang paling tepat digunakan untuk mengelola koneksi pool basis data sehingga hanya ada satu instansiasi pengelola koneksi di seluruh siklus hidup aplikasi?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Factory Method"
+      },
+      {
+        "option_id": "b",
+        "text": "Singleton Pattern"
+      },
+      {
+        "option_id": "c",
+        "text": "Observer Pattern"
+      },
+      {
+        "option_id": "d",
+        "text": "Adapter Pattern"
+      },
+      {
+        "option_id": "e",
+        "text": "Strategy Pattern"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Singleton Pattern memastikan bahwa sebuah class hanya memiliki satu instansiasi objek dan menyediakan titik akses global ke instansiasi tersebut, sangat cocok untuk resource coordinator seperti connection pool atau logger.",
+      "per_option": {
+        "a": "Factory Method membuat objek tanpa mengekspos logika instansiasi langsung.",
+        "b": "Benar; Singleton menjamin hanya satu instance objek yang ada dalam runtime memori.",
+        "c": "Observer Pattern mendefinisikan mekanisme langganan (pub-sub) untuk notifikasi event.",
+        "d": "Adapter Pattern menjembatani dua antarmuka (interface) yang tidak kompatibel.",
+        "e": "Strategy Pattern memungkinkan pemilihan algoritma secara dinamis pada saat runtime."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "design-pattern-singleton"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Design Patterns Gang of Four (GoF)"
+    },
+    "source_refs": [
+      {
+        "title": "Design Patterns: Elements of Reusable Object-Oriented Software",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-005",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "rest-api-verbs",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam perancangan RESTful API arsitektur layanan pemerintah, metode HTTP yang paling tepat digunakan untuk memperbarui sebagian (partial update) data profil pegawai tanpa menimpa seluruh atribut adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "GET"
+      },
+      {
+        "option_id": "b",
+        "text": "POST"
+      },
+      {
+        "option_id": "c",
+        "text": "PUT"
+      },
+      {
+        "option_id": "d",
+        "text": "PATCH"
+      },
+      {
+        "option_id": "e",
+        "text": "DELETE"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "PATCH digunakan untuk modifikasi parsial pada resource yang ada. PUT digunakan untuk penggantian total (complete replacement) resource. POST digunakan untuk pembuatan resource baru.",
+      "per_option": {
+        "a": "GET hanya digunakan untuk membaca data (safe & idempotent).",
+        "b": "POST digunakan untuk pembuatan data baru (create).",
+        "c": "PUT digunakan untuk menimpa seluruh representasi resource secara utuh.",
+        "d": "Benar; PATCH adalah standar HTTP RFC 5789 untuk pembaruan sebagian data.",
+        "e": "DELETE digunakan untuk menghapus resource."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "rest-api-verbs"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "RFC 5789 PATCH Method for HTTP"
+    },
+    "source_refs": [
+      {
+        "title": "RESTful Web Services",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-006",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "ci-cd-pipeline",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tujuan utama penerapan Continuous Integration (CI) dalam siklus pengembangan perangkat lunak tim IT instansi adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menghilangkan peran penguji manual dan jaminan mutu (QA)"
+      },
+      {
+        "option_id": "b",
+        "text": "Mengintegrasikan perubahan kode ke repositori bersama secara rutin serta menjalankan build dan automated test dini untuk mendeteksi konflik"
+      },
+      {
+        "option_id": "c",
+        "text": "Mencegah pengembang lain melihat kode sumber rekan kerjanya"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengunggah kode otomatis langsung ke server produksi tanpa pengujian"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengubah bahasa pemrograman aplikasi secara otomatis setiap malam"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "CI mewajibkan developer menggabungkan kode ke cabang utama secara berkala, di mana setiap merge otomatis memicu proses build dan uji otomatis untuk mendeteksi kesalahan integrasi sedini mungkin.",
+      "per_option": {
+        "a": "CI melengkapi QA, bukan menghilangkan peran QA.",
+        "b": "Benar; CI memverifikasi integrasi kode secara otomatis dan kontinu.",
+        "c": "CI justru meningkatkan transparansi repositori bersama.",
+        "d": "Deployment otomatis ke server produksi adalah ranah Continuous Deployment (CD) setelah lolos uji.",
+        "e": "CI tidak mengubah bahasa pemrograman."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "ci-cd-pipeline"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Prinsip DevOps & CI/CD"
+    },
+    "source_refs": [
+      {
+        "title": "Continuous Delivery (Humble & Farley)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-007",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "cohesion-coupling",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prinsip arsitektur perangkat lunak yang baik selalu menganjurkan perancangan modul dengan karakteristik...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "High Coupling dan Low Cohesion"
+      },
+      {
+        "option_id": "b",
+        "text": "High Cohesion dan Low Coupling"
+      },
+      {
+        "option_id": "c",
+        "text": "Low Cohesion dan Low Coupling"
+      },
+      {
+        "option_id": "d",
+        "text": "High Cohesion dan High Coupling"
+      },
+      {
+        "option_id": "e",
+        "text": "Zero Coupling dan Zero Cohesion"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "High Cohesion berarti fungsi-fungsi dalam satu modul memiliki fokus tanggung jawab yang erat dan terpadu. Low Coupling berarti dependensi keterikatan antar-modul minimal sehingga perubahan pada satu modul tidak merusak modul lain.",
+      "per_option": {
+        "a": "High coupling dan low cohesion adalah anti-pattern yang menghasilkan spaghetti code.",
+        "b": "Benar; High Cohesion dan Low Coupling adalah standar emas modularitas rekayasa perangkat lunak.",
+        "c": "Low cohesion membuat modul menjadi tidak fokus.",
+        "d": "High coupling membuat sistem sangat rentan terhadap perubahan modul lain.",
+        "e": "Zero coupling tidak realistis karena modul harus tetap dapat berkolaborasi."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "cohesion-coupling"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Modularitas Perangkat Lunak"
+    },
+    "source_refs": [
+      {
+        "title": "Software Engineering (Ian Sommerville)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-008",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "microservices-vs-monolith",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tantangan arsitektural utama yang dihadapi saat mengadopsi arsitektur Microservices dibandingkan Monolithic pada sistem pemerintahan adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Aplikasi microservices tidak dapat dihubungkan ke internet"
+      },
+      {
+        "option_id": "b",
+        "text": "Meningkatnya kompleksitas jaringan, konsistensi data terdistribusi (transaksi lintas service), dan pemantauan (observability)"
+      },
+      {
+        "option_id": "c",
+        "text": "Microservices melarang penggunaan basis data terpisah antar-layanan"
+      },
+      {
+        "option_id": "d",
+        "text": "Microservices mengharuskan seluruh service ditulis dalam bahasa pemrograman yang sama"
+      },
+      {
+        "option_id": "e",
+        "text": "Microservices tidak mendukung penggunaan kontainer Docker"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Microservices memecah aplikasi menjadi layanan independen, yang membawa kompleksitas overhead jaringan, latensi komunikasi RPC/REST, distributed tracing, serta pengelolaan konsistensi data (Saga pattern/eventual consistency).",
+      "per_option": {
+        "a": "Microservices dapat diakses melalui internet melalui API Gateway.",
+        "b": "Benar; manajemen sistem terdistribusi, komunikasi jaringan, dan konsistensi data jauh lebih kompleks.",
+        "c": "Salah; prinsip database-per-service justru sangat dianjurkan dalam microservices.",
+        "d": "Salah; microservices bersifat polyglot (dapat menggunakan bahasa berbeda per service).",
+        "e": "Salah; kontainer adalah teknologi pendukung utama microservices."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "microservices-vs-monolith"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Microservices Patterns (Chris Richardson)"
+    },
+    "source_refs": [
+      {
+        "title": "Building Microservices (Sam Newman)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-009",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "kebutuhan-fungsional",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Manakah pernyataan di bawah ini yang paling tepat diklasifikasikan sebagai Kebutuhan Non-Fungsional (Non-Functional Requirement)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Sistem harus memungkinkan warga mengunduh surat izin dalam format PDF"
+      },
+      {
+        "option_id": "b",
+        "text": "Sistem harus mengirimkan notifikasi SMS saat permohonan disetujui"
+      },
+      {
+        "option_id": "c",
+        "text": "Sistem harus mampu melayani 1.000 permintaan konkuren dengan waktu respons maksimal 2 detik (kriteria kinerja)"
+      },
+      {
+        "option_id": "d",
+        "text": "Sistem harus memiliki tombol untuk mencetak laporan berkala pegawai"
+      },
+      {
+        "option_id": "e",
+        "text": "Sistem harus menyediakan formulir input data NIK dan nomor KK"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kebutuhan fungsional mendefinisikan apa yang dilakukan sistem (fitur/layanan). Kebutuhan non-fungsional mendefinisikan atribut kualitas sistem (seperti performa, ketersediaan, keamanan, dan skalabilitas).",
+      "per_option": {
+        "a": "Fitur download PDF adalah kebutuhan fungsional.",
+        "b": "Pengiriman SMS notifikasi adalah kebutuhan fungsional.",
+        "c": "Benar; kriteria throughput dan latensi respon adalah kebutuhan non-fungsional aspek performa.",
+        "d": "Fitur cetak laporan adalah kebutuhan fungsional.",
+        "e": "Formulir input adalah kebutuhan fungsional."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "kebutuhan-fungsional"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Klasifikasi Rekayasa Kebutuhan ISO/IEC/IEEE 29148"
+    },
+    "source_refs": [
+      {
+        "title": "Requirements Engineering",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-010",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "regression-testing",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pengujian yang dilakukan setelah adanya perbaikan bug atau penambahan fitur baru untuk memastikan bahwa kode yang telah ada sebelumnya tidak mengalami kerusakan/regresi disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Smoke Testing"
+      },
+      {
+        "option_id": "b",
+        "text": "Regression Testing"
+      },
+      {
+        "option_id": "c",
+        "text": "Load Testing"
+      },
+      {
+        "option_id": "d",
+        "text": "Penetration Testing"
+      },
+      {
+        "option_id": "e",
+        "text": "Alpha Testing"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Regression Testing menguji kembali fungsionalitas yang ada untuk memastikan perubahan kode terbaru tidak menimbulkan cacat atau merusak fitur yang sebelumnya telah bekerja dengan baik.",
+      "per_option": {
+        "a": "Smoke testing adalah verifikasi build awal sederhana sebelum uji mendalam.",
+        "b": "Benar; Regression testing mencegah regresi cacat pada fitur lama.",
+        "c": "Load testing menguji kapasitas beban trafik.",
+        "d": "Penetration testing menguji keamanan eksploitasi celah kerentanan.",
+        "e": "Alpha testing adalah pengujian awal internal oleh pengembang/karyawan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "regression-testing"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Prinsip Regression Testing"
+    },
+    "source_refs": [
+      {
+        "title": "The Art of Software Testing (Myers)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-011",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "dfd-level",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam diagram alir data (Data Flow Diagram / DFD), diagram tingkat tertinggi yang menggambarkan keseluruhan batas sistem dengan dunia luar hanya dalam satu proses tunggal dan entitas luar disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Diagram Konteks (DFD Level 0)"
+      },
+      {
+        "option_id": "b",
+        "text": "DFD Level 1"
+      },
+      {
+        "option_id": "c",
+        "text": "DFD Level 2 Dekomposisi"
+      },
+      {
+        "option_id": "d",
+        "text": "Entity Relationship Diagram"
+      },
+      {
+        "option_id": "e",
+        "text": "State Transition Diagram"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Diagram Konteks (sering disebut DFD Level 0) memandang sistem sebagai satu proses utama tunggal yang berinteraksi langsung dengan terminator/entitas eksternal tanpa menampilkan data store internal.",
+      "per_option": {
+        "a": "Benar; Diagram Konteks adalah abstraksi level tertinggi batas sistem dengan entitas eksternal.",
+        "b": "DFD Level 1 memecah proses utama menjadi subproses fungsional penting.",
+        "c": "DFD Level 2 mendekomposisi subproses spesifik menjadi rincian lebih detail.",
+        "d": "ERD adalah diagram pemodelan data relasional, bukan aliran proses.",
+        "e": "State Transition menggambarkan perubahan status siklus hidup objek."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "dfd-level"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Analisis Terstruktur Yourdon/DeMarco DFD"
+    },
+    "source_refs": [
+      {
+        "title": "Systems Analysis and Design (Kendall & Kendall)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-012",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "openapi-swagger",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Standar spesifikasi antarmuka yang paling umum digunakan untuk mendokumentasikan REST API mesin-terbaca (machine-readable) secara terstandar di lingkungan SPBE adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "WSDL (Web Services Description Language)"
+      },
+      {
+        "option_id": "b",
+        "text": "OpenAPI Specification (OAS / Swagger)"
+      },
+      {
+        "option_id": "c",
+        "text": "SOAP XML Envelope"
+      },
+      {
+        "option_id": "d",
+        "text": "DTD (Document Type Definition)"
+      },
+      {
+        "option_id": "e",
+        "text": "YAML Docker Compose"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "OpenAPI Specification (dahulu Swagger) adalah standar industri berbasis JSON/YAML untuk mendeskripsikan endpoint, request parameter, skema request/response body, dan autentikasi RESTful API modern.",
+      "per_option": {
+        "a": "WSDL adalah standar lawas berbasis XML untuk web service SOAP.",
+        "b": "Benar; OpenAPI Specification adalah standar de facto dokumentasi REST API.",
+        "c": "SOAP Envelope adalah format protokol pesan XML legacy.",
+        "d": "DTD digunakan untuk validasi dokumen XML lama.",
+        "e": "Docker Compose adalah konfigurasi orkestrasi multi-kontainer, bukan dokumentasi API."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "openapi-swagger"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "OpenAPI Initiative Specification"
+    },
+    "source_refs": [
+      {
+        "title": "OpenAPI Specification v3.1",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-013",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "design-pattern-mvc",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam pola arsitektur Model-View-Controller (MVC) aplikasi web dinas, komponen yang bertanggung jawab memproses input pengguna, mengeksekusi aturan bisnis, dan memperbarui model data adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Model"
+      },
+      {
+        "option_id": "b",
+        "text": "View"
+      },
+      {
+        "option_id": "c",
+        "text": "Controller"
+      },
+      {
+        "option_id": "d",
+        "text": "Router"
+      },
+      {
+        "option_id": "e",
+        "text": "Template Engine"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Controller bertindak sebagai perantara yang menerima request/input dari View/Router, menginstruksikan Model untuk pemrosesan logika data, dan memilih View mana yang akan dirender kembali ke pengguna.",
+      "per_option": {
+        "a": "Model mengelola representasi data dan persistensi basis data.",
+        "b": "View mengelola antarmuka pengguna visual dan penyajian output.",
+        "c": "Benar; Controller bertugas mengorkestrasi logika alur kerja antara request dan model.",
+        "d": "Router bertugas memetakan URL ke controller terkait.",
+        "e": "Template engine adalah alat bantu View untuk merender HTML dinamis."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "design-pattern-mvc"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Arsitektur Perangkat Lunak MVC"
+    },
+    "source_refs": [
+      {
+        "title": "Patterns of Enterprise Application Architecture",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

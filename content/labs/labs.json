@@ -1,0 +1,649 @@
+[
+  {
+    "lab_id": "lab-01-arsitektur-jaringan",
+    "kind": "mini_lab",
+    "topic_id": "skb-it-04-jaringan-os",
+    "title": "Arsitektur Jaringan Kantor Pemerintahan Skala Kecil",
+    "scenario": "Kantor Unit Pelaksana Teknis (UPT) pemerintahan skala kecil membutuhkan rancangan arsitektur jaringan lokal (LAN) yang aman dan terstruktur. Kantor memiliki 30 pegawai tetap, ruang pelayanan tamu publik, dan satu ruang server mini. Jaringan harus memisahkan lalu lintas pegawai, tamu, dan server internal menggunakan VLAN terpisah pada switch managed, dilengkapi firewall gerbang dan alokasi IP DHCP otomatis.",
+    "steps": [
+      "Langkah 1: Tentukan skema pengalamatan IPv4 privat (misalnya subnet 192.168.10.0/24 untuk Pegawai, 192.168.20.0/24 untuk Tamu, dan 192.168.30.0/24 untuk Server).",
+      "Langkah 2: Rancang topologi fisik dan logis yang menghubungkan Router Gateway/Firewall ke Switch Managed Core/Distribution, lalu ke Access Point dan workstation.",
+      "Langkah 3: Konfigurasikan pemisahan VLAN ID 10 (Pegawai), VLAN ID 20 (Tamu), dan VLAN ID 30 (Server) beserta trunk port antar router dan switch.",
+      "Langkah 4: Tetapkan aturan firewall: VLAN Tamu hanya boleh mengakses internet (tidak boleh menjangkau VLAN Pegawai maupun VLAN Server).",
+      "Langkah 5: Tentukan parameter layanan DHCP pool dan DNS server lokal/forwarder pemerintah."
+    ],
+    "deliverables": [
+      "Diagram topologi jaringan logis (router, switch, AP, workstation, server) beserta label port dan VLAN.",
+      "Tabel alokasi subnet IP (Network address, Netmask/CIDR, Gateway, Rentang DHCP, Broadcast) untuk ketiga segmen.",
+      "Matriks ringkas aturan firewall / access control list (ACL) antar-VLAN."
+    ],
+    "est_minutes": 45,
+    "rubric": [
+      {
+        "criterion_id": "ip_subnetting",
+        "label": "Ketepatan Alokasi IP dan Subnetting",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Subnetting salah, terjadi tumpang tindih alamat IP antar segmen atau format CIDR keliru." },
+          { "points": 3, "text": "Subnetting benar namun alokasi host kurang efisien atau gateway tidak terdefinisi konsisten." },
+          { "points": 5, "text": "Subnetting tepat, efisien, terstandarisasi RFC 1918 dengan gateway, broadcast, dan pool DHCP yang presisi." }
+        ]
+      },
+      {
+        "criterion_id": "vlan_segmentation",
+        "label": "Segmentasi VLAN dan Keamanan Batas",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tidak ada pemisahan segmen jaringan; tamu dan server berada dalam satu broadcast domain." },
+          { "points": 3, "text": "Terdapat VLAN terpisah namun aturan isolasi tamu ke server belum tegas diatur." },
+          { "points": 5, "text": "VLAN terdefinisi lengkap dengan trunking benar dan aturan firewall tegas mengisolasi segmen tamu dari server." }
+        ]
+      },
+      {
+        "criterion_id": "topology_completeness",
+        "label": "Kejelasan Diagram dan Kelengkapan Layanan",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Diagram tidak jelas atau komponen kunci (firewall/switch/AP) tidak digambarkan." },
+          { "points": 3, "text": "Diagram terbaca namun parameter konfigurasi pendukung (DNS, DHCP) kurang detail." },
+          { "points": 5, "text": "Diagram topologi rapi, simbol standar, mencantumkan port trunk/access, DNS, dan DHCP secara lengkap." }
+        ]
+      }
+    ],
+    "model_answer": "Model Jawaban Ringkas:\n1. Skema IP:\n- VLAN 10 (Pegawai): 192.168.10.0/24, Gateway 192.168.10.1, DHCP Pool .50-.200\n- VLAN 20 (Tamu): 192.168.20.0/24, Gateway 192.168.20.1, DHCP Pool .10-.250\n- VLAN 30 (Server): 192.168.30.0/24, Gateway 192.168.30.1, IP Statis (.10-.30)\n2. Aturan Firewall:\n- Rule 1: Allow VLAN 10 to Internet & VLAN 30 (port tertentu: 80, 443, 22 terbatas).\n- Rule 2: Allow VLAN 20 to Internet only. Deny VLAN 20 to VLAN 10 & 30.\n- Rule 3: Deny any from Internet to VLAN 10/20/30 (kecuali established/related state).\n3. Topologi: ISP -> Router Firewall (NAT & DHCP) -> Trunk 802.1Q -> Switch Managed -> Port Access ke PC dan AP multi-SSID.",
+    "safety_notice": null,
+    "authored_for_app": true,
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "sources": [
+      {
+        "title": "Bab 9 §9.8 Mini-lab SKB IT — Arsitektur Jaringan",
+        "url": null,
+        "citation_type": "official_guide",
+        "accessed_at": "2026-11-08"
+      }
+    ]
+  },
+  {
+    "lab_id": "lab-02-threat-model-portal",
+    "kind": "mini_lab",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "title": "Pemodelan Ancaman (Threat Modeling) Portal Layanan Publik",
+    "scenario": "Dinas Kependudukan dan Catatan Sipil sedang mengembangkan Portal Permohonan Akta Kelahiran dan Kematian daring. Sistem menerima unggahan identitas warga (KTP, KK, Surat Lahir) dan terhubung ke basis data kependudukan. Anda diminta menyusun dokumen Threat Modeling menggunakan metodologi STRIDE untuk mengidentifikasi potensi celah keamanan sebelum peluncuran ke publik.",
+    "steps": [
+      "Langkah 1: Identifikasi aset bernilai tinggi (data pribadi NIK, dokumen identitas, kredensial admin, ketersediaan portal).",
+      "Langkah 2: Tentukan aktor ancaman (penyerang eksternal oportunistik, orang dalam/insider, pengguna jahat yang memalsukan identitas).",
+      "Langkah 3: Analisis ancaman berdasarkan kategori STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege).",
+      "Langkah 4: Tentukan kontrol pengamanan (mitigasi teknis) yang proporsional untuk setiap ancaman yang ditemukan.",
+      "Langkah 5: Susun matriks ringkas risiko (Tingkat Kemungkinan x Tingkat Dampak) dan rencana remediasi."
+    ],
+    "deliverables": [
+      "Daftar aset kritis dan batas kepercayaan (Trust Boundaries) portal.",
+      "Matriks analisis ancaman STRIDE dengan minimal 1 skenario ancaman per kategori.",
+      "Daftar kontrol keamanan teknis yang direkomendasikan untuk implementasi."
+    ],
+    "est_minutes": 50,
+    "rubric": [
+      {
+        "criterion_id": "asset_identification",
+        "label": "Identifikasi Aset dan Batas Kepercayaan",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Aset tidak teridentifikasi dengan jelas atau hanya mencantumkan 'website'." },
+          { "points": 3, "text": "Aset utama tercatat namun batas kepercayaan (misal publik vs zona demiliterisasi vs backend DB) belum dipetakan." },
+          { "points": 5, "text": "Aset dipetakan lengkap (data, infrastruktur, kredensial) beserta batas kepercayaan sistem yang akurat." }
+        ]
+      },
+      {
+        "criterion_id": "stride_analysis",
+        "label": "Kedalaman Analisis STRIDE",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Kategori STRIDE tertukar atau skenario ancaman tidak relevan dengan sistem web publik." },
+          { "points": 3, "text": "Sebagian kategori STRIDE terisi dengan skenario umum namun belum spesifik pada konteks layanan publik." },
+          { "points": 5, "text": "Seluruh 6 kategori STRIDE terisi skenario realistis (misal SQLi, IDOR, brute force, kebocoran NIK, DoS unggahan berkas)." }
+        ]
+      },
+      {
+        "criterion_id": "mitigation_controls",
+        "label": "Kelayakan Kontrol Mitigasi Keamanan",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tidak memberikan rekomendasi solusi atau solusi tidak realistis." },
+          { "points": 3, "text": "Rekomendasi bersifat generik tanpa standar teknis (misal hanya menyebut 'pakai antivirus')." },
+          { "points": 5, "text": "Rekomendasi teknis presisi dan berbasis standar (WAF, parameterized queries, RBAC, enkripsi TLS 1.3/AES-256, rate limiting, audit log anti-tamper)." }
+        ]
+      }
+    ],
+    "model_answer": "Model Jawaban Ringkas:\n1. Aset Kritis: Data NIK/KK warga (PII), token otentikasi sesi, integritas basis data permohonan, ketersediaan portal.\n2. Analisis STRIDE:\n- Spoofing: Penyerang login sebagai warga lain -> Mitigasi: Autentikasi 2FA / OTP via SMS/email terverifikasi.\n- Tampering: Mengubah ID permohonan di URL (IDOR) untuk melihat berkas orang lain -> Mitigasi: Validasi otorisasi kepemilikan data di tingkat server.\n- Repudiation: Petugas membantah telah menyetujui permohonan palsu -> Mitigasi: Centralized audit log dengan digital signature atau append-only storage.\n- Information Disclosure: Kesalahan konfigurasi membuka direktori berkas unggahan -> Mitigasi: Simpan berkas di luar web root atau bucket privat dengan pre-signed URL kedaluwarsa cepat.\n- Denial of Service: Unggahan berkas ukuran raksasa bertubi-tubi -> Mitigasi: Batasan ukuran berkas max 2MB, validasi magic bytes MIME-type, dan rate limiting per IP.\n- Elevation of Privilege: Bypass hak akses dari user biasa ke admin -> Mitigasi: Role-Based Access Control (RBAC) ketat divalidasi di backend setiap request.",
+    "safety_notice": "Latihan ini adalah pemodelan konseptual-defensif pada lingkungan fiktif. Dilarang keras melakukan pemindaian aktif (port scan, vulnerability scan), eksploitasi, atau pengujian penetrasi terhadap infrastruktur pemerintah tanpa surat tugas dan otorisasi resmi tertulis (UU ITE Pasal 30-33).",
+    "authored_for_app": true,
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "sources": [
+      {
+        "title": "Bab 9 §9.8 Mini-lab SKB IT — Pemodelan Ancaman",
+        "url": null,
+        "citation_type": "official_guide",
+        "accessed_at": "2026-11-08"
+      }
+    ]
+  },
+  {
+    "lab_id": "lab-03-inspeksi-os-server",
+    "kind": "mini_lab",
+    "topic_id": "skb-it-04-jaringan-os",
+    "title": "Inspeksi Kinerja dan Diagnostik Server Linux Layanan Publik",
+    "scenario": "Server basis data Linux Ubuntu Server instansi mengalami keluhan respons lambat pada jam kerja sibuk. Kamu diminta melakukan inspeksi menyeluruh menggunakan terminal baris perintah (CLI) untuk memeriksa penggunaan CPU, memori, kapasitas disk, status layanan sistem, dan penelusuran berkas log guna menemukan penyebab bottleneck.",
+    "steps": [
+      "Langkah 1: Periksa penggunaan CPU dan daftar proses dengan konsumsi sumber daya tertinggi (perintah top / htop / ps aux --sort=-%cpu).",
+      "Langkah 2: Periksa status memori fisik dan swap (perintah free -h, vmstat) untuk mengecek potensi memory pressure atau swap thrashing.",
+      "Langkah 3: Periksa ruang disk dan penggunaan inode partisi (perintah df -h, df -i, du -sh /var/log/*).",
+      "Langkah 4: Periksa status layanan database dan web server (perintah systemctl status mysql / nginx / postgresql).",
+      "Langkah 5: Telusuri berkas log error sistem dan layanan terkait (journalctl -xe, tail -n 100 /var/log/syslog, log error database) untuk mengidentifikasi anomali."
+    ],
+    "deliverables": [
+      "Daftar perintah CLI Linux yang digunakan beserta fungsi dan opsi argumennya.",
+      "Hasil interpretasi metrik sistem hipotetis (menentukan apakah bottleneck berada pada CPU, RAM, Disk I/O, atau crash layanan).",
+      "Rencana tindakan korektif cepat (quick-fix) dan langkah mitigasi jangka panjang."
+    ],
+    "est_minutes": 40,
+    "rubric": [
+      {
+        "criterion_id": "cli_correctness",
+        "label": "Ketepatan Perintah Diagnostik CLI",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Perintah salah atau tidak relevan untuk lingkungan server Linux." },
+          { "points": 3, "text": "Perintah benar tetapi kurang parameter penting (misalnya hanya ps tanpa sorting, atau df tanpa opsi human-readable)." },
+          { "points": 5, "text": "Perintah diagnostik sangat tepat, terstruktur dari level ringkasan metrik hingga detail log spesifik." }
+        ]
+      },
+      {
+        "criterion_id": "metric_interpretation",
+        "label": "Kemampuan Analisis dan Interpretasi Metrik",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tidak mampu membaca output metrik atau salah menarik kesimpulan." },
+          { "points": 3, "text": "Mengetahui komponen yang bermasalah tetapi belum mampu menjelaskan korelasi antar metrik (misal tingginya I/O wait terhadap load average)." },
+          { "points": 5, "text": "Mampu menginterpretasi nilai load average, si/so pada swap, %iowait, dan membedakan memory used vs buffer/cache secara tepat." }
+        ]
+      },
+      {
+        "criterion_id": "action_plan",
+        "label": "Kelayakan Rencana Tindakan Perbaikan",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tidak memberikan rekomendasi atau hanya menyarankan 'restart server' tanpa analisa akar masalah." },
+          { "points": 3, "text": "Solusi bersifat reaktif tanpa langkah preventif." },
+          { "points": 5, "text": "Rencana tindakan realistis: kill proses abnormal yang hang, rotasi log /var/log yang penuh, optimasi indeks database, dan pengaturan swapiness." }
+        ]
+      }
+    ],
+    "model_answer": "Model Jawaban Ringkas:\n1. CLI Tools:\n- CPU & Proses: `top` (tekan P untuk sort CPU, M untuk RAM), `ps aux --sort=-%cpu | head -10`.\n- Memori: `free -h` (perhatikan kolom available, bukan hanya free; cek swap used).\n- Disk & I/O: `df -h` (partisi penuh?), `iostat -xz 1 5` (cek %util disk), `du -sh /var/log/* | sort -hr | head -5`.\n- Layanan & Log: `systemctl status postgresql`, `journalctl -u postgresql -n 50 --no-pager`.\n2. Analisis Kasus: Jika load average tinggi namun %CPU rendah dan %iowait tinggi di atas 40%, masalah utama adalah disk bottleneck (misal full table scan query besar tanpa indeks atau disk I/O jenuh).\n3. Solusi: Matikan query runaway via database engine (pg_cancel_backend / kill), periksa query lambat (slow query log), buat indeks tabel yang sesuai, dan siapkan cron rotasi log berkala (logrotate).",
+    "safety_notice": null,
+    "authored_for_app": true,
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "sources": [
+      {
+        "title": "Bab 9 §9.8 Mini-lab SKB IT — Inspeksi Sistem Operasi",
+        "url": null,
+        "citation_type": "official_guide",
+        "accessed_at": "2026-11-08"
+      }
+    ]
+  },
+  {
+    "lab_id": "lab-04-arsitektur-cloud-persuratan",
+    "kind": "mini_lab",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "title": "Analisis Model Cloud dan Tanggung Jawab Bersama (Shared Responsibility)",
+    "scenario": "Instansi pemerintah merencanakan modernisasi aplikasi persuratan dinas (Tata Naskah Dinas Elektronik - TNDE) dari server fisik on-premises lokal ke lingkungan Cloud Pemerintah / Pusat Data Nasional (PDN). Anda diminta membuat kajian perbandingan model layanan (IaaS vs PaaS vs SaaS), menyusun pembagian tanggung jawab keamanan (Shared Responsibility), serta merumuskan parameter Recovery Point Objective (RPO) dan Recovery Time Objective (RTO).",
+    "steps": [
+      "Langkah 1: Bandingkan opsi IaaS (Virtual Machine), PaaS (Managed Container / Database Service), dan SaaS (Aplikasi Persuratan Siap Pakai) dari sisi kontrol, beban pemeliharaan, dan biaya.",
+      "Langkah 2: Susun tabel Matriks Tanggung Jawab Keamanan Bersama untuk model PaaS antara penyedia cloud (provider) dan instansi pemerintah (konsumen).",
+      "Langkah 3: Tentukan batas toleransi RPO (maksimal data yang hilang) dan RTO (maksimal durasi pemulihan sistem setelah insiden) untuk layanan persuratan dinas.",
+      "Langkah 4: Rancang arsitektur pencadangan (backup 3-2-1) yang tahan terhadap bencana geografis."
+    ],
+    "deliverables": [
+      "Tabel perbandingan model cloud (IaaS, PaaS, SaaS) dengan rekomendasi model terpilih.",
+      "Matriks Shared Responsibility Model (Keamanan Fisik, Virtualisasi, OS, Jaringan, Aplikasi, Data, Akses).",
+      "Spesifikasi target RPO/RTO dan strategi cadangan berkala terenkripsi."
+    ],
+    "est_minutes": 45,
+    "rubric": [
+      {
+        "criterion_id": "cloud_comparison",
+        "label": "Ketepatan Analisis Komparasi Model Cloud",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Konsep IaaS, PaaS, dan SaaS tertukar atau pemahaman keliru." },
+          { "points": 3, "text": "Mampu membedakan model cloud namun pertimbangan kebutuhan instansi pemerintah kurang mendalam." },
+          { "points": 5, "text": "Analisis komprehensif mempertimbangkan fleksibilitas kustomisasi aplikasi pemerintah, kemudahan patching, dan efisiensi SDM pengelola." }
+        ]
+      },
+      {
+        "criterion_id": "shared_responsibility",
+        "label": "Ketepatan Matriks Shared Responsibility",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Menganggap penyedia cloud bertanggung jawab atas semua hal termasuk keamanan data instansi." },
+          { "points": 3, "text": "Mengetahui pembagian tanggung jawab namun batas pemisah pada tingkat middleware/aplikasi kurang jelas." },
+          { "points": 5, "text": "Memetakan batas tanggung jawab dengan tepat: provider mengamankan infrastruktur cloud ('security of the cloud'), instansi mengamankan data, konfigurasi akses IAM, dan kode aplikasi ('security in the cloud')." }
+        ]
+      },
+      {
+        "criterion_id": "rpo_rto_backup",
+        "label": "Definisi RPO, RTO, dan Strategi Cadangan",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Definisi RPO dan RTO tertukar atau tidak dicantumkan." },
+          { "points": 3, "text": "Nilai RPO dan RTO ditentukan namun belum ada penjabaran teknis bagaimana mencapainya." },
+          { "points": 5, "text": "Target RPO dan RTO realistis (misal RPO <= 1 jam, RTO <= 4 jam) didukung strategi replikasi data asinkron/sinkron lintas zona dan backup 3-2-1." }
+        ]
+      }
+    ],
+    "model_answer": "Model Jawaban Ringkas:\n1. Model Terpilih: PaaS (misal Managed Container / Kubernetes Service + Managed PostgreSQL) sangat ideal karena instansi tidak terbebani patching kernel/OS fisik, namun tetap memiliki kontrol penuh atas kode aplikasi TNDE dan skema basis data.\n2. Matriks Shared Responsibility (PaaS):\n- Keamanan Fisik Datacenter & Hardware: Tanggung jawab Provider PDN.\n- Virtualisasi & Patching Host OS: Tanggung jawab Provider PDN.\n- Patching Runtime & DB Engine: Dikelola Provider bersama notifikasi ke Instansi.\n- Keamanan Kode Aplikasi, Konfigurasi IAM, Enkripsi Data: Tanggung Jawab Penuh Instansi Pemerintah.\n3. RPO & RTO:\n- Target RPO <= 1 jam (maksimal transaksi surat yang belum tersimpan ke backup jika terjadi disaster).\n- Target RTO <= 2 jam (sistem siap melayani kembali di disaster recovery site).\n4. Strategi Backup 3-2-1: 3 salinan data (1 produksi, 2 cadangan), 2 media berbeda (blok storage dan object storage), 1 salinan disimpan di lokasi geografis berbeda (off-site multi-region PDN).",
+    "safety_notice": null,
+    "authored_for_app": true,
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "sources": [
+      {
+        "title": "Bab 9 §9.8 Mini-lab SKB IT — Arsitektur Cloud & Shared Responsibility",
+        "url": null,
+        "citation_type": "official_guide",
+        "accessed_at": "2026-11-08"
+      }
+    ]
+  },
+  {
+    "lab_id": "lab-05-skema-bintang-bi",
+    "kind": "mini_lab",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "title": "Desain Skema Bintang (Star Schema) Dashboard Layanan Publik",
+    "scenario": "Pimpinan instansi pemerintah menghendaki dashboard analitik Business Intelligence (BI) untuk memantau performa penyelesaian permohonan izin/layanan di seluruh kantor perwakilan daerah. Kamu ditugaskan merancang model data dimensional skema bintang (Fact dan Dimension Tables) yang dioptimasi untuk kueri agregasi cepat dan laporan Service Level Agreement (SLA).",
+    "steps": [
+      "Langkah 1: Identifikasi proses bisnis dan tetapkan tabel Fakta (Fact_Permohonan_Layanan) beserta grain (satu baris merepresentasikan satu permohonan layanan).",
+      "Langkah 2: Tentukan ukuran numerik (measures/metrics) pada tabel fakta: durasi_penyelesaian_hari, biaya_layanan, skor_kepuasan, status_tepat_sla (flag 1 atau 0).",
+      "Langkah 3: Rancang tabel-tabel dimensi pendukung: Dim_Waktu, Dim_Jenis_Layanan, Dim_Lokasi_Kantor, dan Dim_Pegawai_Pemeriksa.",
+      "Langkah 4: Tetapkan kunci pengganti (surrogate key) pada setiap tabel dimensi dan hubungkan sebagai foreign key pada tabel fakta (relasi bintang 1:N).",
+      "Langkah 5: Tuliskan contoh kueri SQL analitik untuk menghitung rata-rata waktu penyelesaian dan persentase kepatuhan SLA per jenis layanan per bulan."
+    ],
+    "deliverables": [
+      "Diagram rancangan skema bintang (Fact table di tengah dikelilingi Dimension tables).",
+      "Kamus data ringkas atribut kunci dan measures dari masing-masing tabel.",
+      "Sintaks kueri SQL analitik agregasi dashboard pimpinan."
+    ],
+    "est_minutes": 45,
+    "rubric": [
+      {
+        "criterion_id": "dimensional_modeling",
+        "label": "Ketepatan Desain Pemodelan Dimensional",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Masih menggunakan struktur OLTP transaksional normalisasi 3NF tanpa konsep tabel fakta dan dimensi." },
+          { "points": 3, "text": "Membuat tabel fakta dan dimensi namun grain tidak jelas atau measure non-aditif ditempatkan keliru." },
+          { "points": 5, "text": "Skema bintang terstruktur sangat baik; grain tegas, ukuran aditif jelas, surrogate key diterapkan konsisten." }
+        ]
+      },
+      {
+        "criterion_id": "dimension_design",
+        "label": "Kelengkapan dan Desain Tabel Dimensi",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tabel dimensi tidak lengkap atau atribut esensial hilang." },
+          { "points": 3, "text": "Tabel dimensi lengkap namun belum memuat hirarki analitik (misal waktu tanpa hirarki bulan/kuartal/tahun)." },
+          { "points": 5, "text": "Tabel dimensi memuat atribut hirarki kaya (wilayah/kantor, kategori layanan, tanggal/bulan/tahun) siap pakai untuk slicing & dicing." }
+        ]
+      },
+      {
+        "criterion_id": "sql_analytics",
+        "label": "Kebenaran Kueri SQL Analitik",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Kueri SQL keliru secara sintaks atau salah dalam logika join dan agregasi." },
+          { "points": 3, "text": "Kueri berjalan namun agregasi rasio SLA tidak tepat." },
+          { "points": 5, "text": "Kueri SQL efisien, join tabel fakta-dimensi tepat, kalkulasi AVG durasi dan persentase SLA akurat menggunakan fungsi agregat dan GROUP BY." }
+        ]
+      }
+    ],
+    "model_answer": "Model Jawaban Ringkas:\n1. Skema Bintang:\n- Fact_Permohonan (permohonan_id [PK], tgl_sk [FK], jenis_layanan_sk [FK], kantor_sk [FK], pegawai_sk [FK], durasi_hari, biaya_layanan, tepat_sla_flag [1/0], skor_kepuasan).\n- Dim_Waktu (tgl_sk [PK], tanggal_penuh, hari, bulan, nama_bulan, kuartal, tahun, hari_kerja_flag).\n- Dim_Jenis_Layanan (jenis_layanan_sk [PK], kode_layanan, nama_layanan, kategori, target_sla_hari).\n- Dim_Lokasi_Kantor (kantor_sk [PK], kode_kantor, nama_kantor, kota, provinsi, regional).\n- Dim_Pegawai (pegawai_sk [PK], nip, nama_pegawai, jabatan, unit_kerja).\n2. Contoh SQL Query Analitik:\nSELECT \n  djl.nama_layanan,\n  dw.tahun,\n  dw.nama_bulan,\n  COUNT(f.permohonan_id) AS total_berkas,\n  ROUND(AVG(f.durasi_hari), 1) AS rerata_hari_proses,\n  ROUND((SUM(f.tepat_sla_flag) * 100.0 / COUNT(f.permohonan_id)), 2) AS persentase_patuh_sla\nFROM Fact_Permohonan f\nJOIN Dim_Jenis_Layanan djl ON f.jenis_layanan_sk = djl.jenis_layanan_sk\nJOIN Dim_Waktu dw ON f.tgl_sk = dw.tgl_sk\nGROUP BY djl.nama_layanan, dw.tahun, dw.nama_bulan\nORDER BY dw.tahun DESC, dw.nama_bulan, total_berkas DESC;",
+    "safety_notice": null,
+    "authored_for_app": true,
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "sources": [
+      {
+        "title": "Bab 9 §9.8 Mini-lab SKB IT — Skema Bintang Data Warehouse / BI",
+        "url": null,
+        "citation_type": "official_guide",
+        "accessed_at": "2026-11-08"
+      }
+    ]
+  },
+  {
+    "lab_id": "lab-06-scrum-sprint-planning",
+    "kind": "mini_lab",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "title": "Perencanaan Sprint dan Manajemen Backlog Aplikasi SPBE",
+    "scenario": "Instansi pemerintah membentuk tim in-house pengembang aplikasi untuk membuat fitur antrean terpadu masyarakat pada Mal Pelayanan Publik (MPP). Tim sepakat menggunakan kerangka kerja Scrum dengan siklus sprint 2 pekan. Sebagai analis sistem / Scrum Master, kamu diminta memfasilitasi Sprint Planning pertama: merumuskan User Story, menyusun kriteria penerimaan (Acceptance Criteria), menetapkan Definition of Done (DoD), dan menyusun estimasi beban kerja.",
+    "steps": [
+      "Langkah 1: Susun 3–4 User Story untuk fitur inti pendaftaran antrean (format: 'Sebagai [aktor], saya ingin [tindakan] sehingga [manfaat]').",
+      "Langkah 2: Tuliskan Acceptance Criteria yang jelas dan teruji untuk masing-masing User Story.",
+      "Langkah 3: Tetapkan Definition of Done (DoD) tingkat tim (standar kualitas kode, uji unit, tinjauan keamanan dasar, deployment staging).",
+      "Langkah 4: Lakukan estimasi Story Points (menggunakan deret Fibonacci: 1, 2, 3, 5, 8) berdasarkan kompleksitas dan ketidakpastian.",
+      "Langkah 5: Rancang agenda Sprint Backlog yang realistis dengan asumsi kapasitas tim (velocity) 20 story points."
+    ],
+    "deliverables": [
+      "Daftar User Story lengkap dengan format baku dan Acceptance Criteria terukur.",
+      "Daftar periksa Definition of Done (DoD) tim.",
+      "Tabel Sprint Backlog Sprint 1 dengan estimasi bobot points dan pembagian tugas awal."
+    ],
+    "est_minutes": 40,
+    "rubric": [
+      {
+        "criterion_id": "user_story_quality",
+        "label": "Kualitas Format dan Relevansi User Story",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Format story salah (hanya menulis judul fitur tanpa aktor dan manfaat pengguna)." },
+          { "points": 3, "text": "Format story benar namun fokus pada detail teknis internal, bukan nilai manfaat pengguna." },
+          { "points": 5, "text": "User Story memenuhi prinsip INVEST, aktor jelas (Warga, Petugas Loket, Supervisor), dan manfaat bisnis pelayanan publik tegas." }
+        ]
+      },
+      {
+        "criterion_id": "acceptance_criteria_dod",
+        "label": "Keterukuran Acceptance Criteria dan Definition of Done",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tidak ada acceptance criteria atau kriteria sangat ambigu (misal 'harus bagus')." },
+          { "points": 3, "text": "Acceptance criteria ada namun belum mencakup skenario gagal/validasi input." },
+          { "points": 5, "text": "Kriteria penerimaan presisi (Given-When-Then atau checklist spesifik) dan DoD mencakup uji otomatis, review rekan, dan sanitasi keamanan." }
+        ]
+      },
+      {
+        "criterion_id": "estimation_planning",
+        "label": "Kewajaran Estimasi dan Perencanaan Kapasitas",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tidak ada estimasi atau memasukkan semua fitur tanpa mempertimbangkan kapasitas tim." },
+          { "points": 3, "text": "Estimasi ada tetapi alokasi sprint melebihi kapasitas tanpa justifikasi." },
+          { "points": 5, "text": "Estimasi Story Points proporsional, total backlog sesuai velocity tim (<= 20 SP), dan ada prioritas nilai bisnis tertinggi." }
+        ]
+      }
+    ],
+    "model_answer": "Model Jawaban Ringkas:\n1. User Stories:\n- US-01: 'Sebagai warga, saya ingin mengambil nomor antrean daring dari ponsel sehingga tidak perlu mengantre lama di kantor MPP.' (Estimasi: 5 SP)\n  Acceptance Criteria: Input NIK 16 digit valid, pilih jenis layanan, pilih jam kedatangan, sistem terbitkan tiket QR code & nomor antrean dalam format PDF/tampilan layar.\n- US-02: 'Sebagai petugas loket, saya ingin memanggil nomor antrean berikutnya via tombol aplikasi sehingga pemanggilan teratur.' (Estimasi: 3 SP)\n  Acceptance Criteria: Tombol panggil menampilkan nomor aktif di layar monitor ruang tunggu, tombol panggil ulang, tombol tandai selesai.\n- US-03: 'Sebagai supervisor, saya ingin melihat jumlah antrean real-time per loket sehingga dapat menambah loket bila terjadi penumpukan.' (Estimasi: 5 SP)\n  Acceptance Criteria: Tabel per loket terbarui setiap 10 detik tanpa reload penuh, indikator warna merah jika antrean > 10 orang.\n2. Definition of Done (DoD):\n- Kode lolos static code analysis (linter 0 error) dan unit test code coverage >= 80%.\n- Telah melalui code review oleh minimal 1 rekan pengembang.\n- Desain responsif diuji pada peramban seluler dan desktop.\n- Tidak ada kerentanan kritis OWASP (SQLi/XSS).\n- Berhasil di-deploy ke server staging.",
+    "safety_notice": null,
+    "authored_for_app": true,
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "sources": [
+      {
+        "title": "Bab 9 §9.8 Mini-lab SKB IT — Scrum & Manajemen Proyek TI",
+        "url": null,
+        "citation_type": "official_guide",
+        "accessed_at": "2026-11-08"
+      }
+    ]
+  },
+  {
+    "lab_id": "lab-07-integrasi-spbe-layanan",
+    "kind": "mini_case",
+    "topic_id": "skb-it-09-spbe",
+    "title": "Integrasi Antarlayanan SPBE dan Manajemen Walidata Instansi",
+    "scenario": "Dinas Sosial (Dinsos) sedang menyalurkan program bantuan sosial daerah. Untuk memvalidasi kelayakan penerima, Dinsos perlu memeriksa data kependudukan (status hidup/meninggal dan domisili) ke Dinas Kependudukan dan Catatan Sipil (Disdukcapil) secara elektronik melalui Jaringan Intra Pemerintah. Sesuai Perpres No. 95 Tahun 2018 tentang SPBE dan Perpres No. 39 Tahun 2019 tentang SDI, Anda diminta merancang arsitektur integrasi data antarlayanan ini dengan menegaskan peran kelembagaan, otentikasi aman, dan pemenuhan audit log.",
+    "steps": [
+      "Langkah 1: Identifikasi peran tata kelola data: Produsen Data (Disdukcapil), Walidata Daerah (Diskominfo), dan Pengguna Data (Dinsos).",
+      "Langkah 2: Rancang arsitektur integrasi berbasis API Gateway / Sistem Penghubung Layanan Pemerintah (SPLP) terpadu.",
+      "Langkah 3: Tentukan protokol keamanan antarmuka: penggunaan mTLS (Mutual TLS), token otorisasi OAuth2 Client Credentials, dan enkripsi payload.",
+      "Langkah 4: Tetapkan mekanisme audit trail yang mencatat waktu akses, identitas sistem pemanggil, NIK yang ditanyakan, dan alasan kedinasan tanpa menyimpan data pribadi secara berlebihan."
+    ],
+    "deliverables": [
+      "Diagram konteks arsitektur integrasi SPBE antardinas melalui SPLP / API Gateway.",
+      "Tabel matriks peran tata kelola data (Kewenangan Produsen, Walidata, Pengguna).",
+      "Spesifikasi keamanan transaksi data dan format rekaman jejak audit (audit log)."
+    ],
+    "est_minutes": 50,
+    "rubric": [
+      {
+        "criterion_id": "spbe_governance",
+        "label": "Kesesuaian Tata Kelola SPBE dan Satu Data Indonesia",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Konsep Walidata, Produsen Data, dan Pengguna Data tidak dipahami atau dibalik-balik." },
+          { "points": 3, "text": "Peran dipahami namun koordinasi Walidata Daerah (Diskominfo) sebagai verifikator standar data belum dijabarkan." },
+          { "points": 5, "text": "Tata kelola sesuai persis Perpres 95/2018 dan 39/2019: Disdukcapil memproduksi data, Diskominfo mengelola gateway & interoperabilitas, Dinsos memanfaatkan data sesuai tugas fungsi." }
+        ]
+      },
+      {
+        "criterion_id": "integration_architecture",
+        "label": "Ketepatan Desain Arsitektur Integrasi Layanan",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Rancangan menggunakan pertukaran file manual (misal kirim flashdisk/email) atau koneksi langsung ke basis data produksi." },
+          { "points": 3, "text": "Menggunakan web service namun point-to-point tanpa gerbang API / SPLP terpusat." },
+          { "points": 5, "text": "Arsitektur mengadopsi Service Oriented Architecture (SOA) via API Gateway / SPLP resmi melalui Jaringan Intra Pemerintah." }
+        ]
+      },
+      {
+        "criterion_id": "security_and_audit",
+        "label": "Keamanan Pertukaran Data dan Audit Trail",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tidak ada pengamanan data; API terbuka tanpa autentikasi atau logging." },
+          { "points": 3, "text": "Menggunakan autentikasi sederhana (API key statis) tanpa mTLS atau audit trail minim." },
+          { "points": 5, "text": "Keamanan berlapis: mTLS pada level transport, OAuth2 token per sesi mesin, pembatasan query (rate limit), dan audit log append-only." }
+        ]
+      }
+    ],
+    "model_answer": "Model Jawaban Ringkas:\n1. Peran Kelembagaan:\n- Produsen Data: Disdukcapil (memiliki hak validasi dan penerbitan data kependudukan master).\n- Walidata Daerah: Diskominfo (memeriksa standar data, metadata, menyediakan SPLP / API Gateway, serta memonitor traffic).\n- Pengguna Data: Dinsos (meminta izin akses melalui formulir interoperabilitas SPBE untuk tujuan verifikasi bansos).\n2. Arsitektur Alur:\nAplikasi Dinsos -> (mTLS + Token OAuth2 via Jaringan Intra Pemerintah) -> API Gateway SPLP Diskominfo (Validasi kuota, rate-limit, logging) -> API Server Disdukcapil -> Response JSON status NIK valid/tidak valid.\n3. Audit Logging Format:\nSetiap hit mencatat: timestamp_utc, source_ip, requester_system_id, endpoint_called, query_subject_hash (bukan plain NIK bila memungkinkan), http_status, response_time_ms. Log disimpan pada sentral log Diskominfo minimal selama 1 tahun.",
+    "safety_notice": null,
+    "authored_for_app": true,
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "sources": [
+      {
+        "title": "Bab 10 §10.8 Latihan Praktik — Mini-case 1 Integrasi Layanan SPBE",
+        "url": null,
+        "citation_type": "official_guide",
+        "accessed_at": "2026-11-08"
+      }
+    ]
+  },
+  {
+    "lab_id": "lab-08-interoperabilitas-sdi-api",
+    "kind": "mini_case",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "title": "Rancang Bangun Kontrak REST API Standar Satu Data Indonesia",
+    "scenario": "Dinas Pendidikan daerah perlu membuka katalog data fasilitas sekolah (SD, SMP, SMA) kepada publik dan portal Satu Data Indonesia. Sesuai 4 Prinsip Satu Data Indonesia (Standar Data, Metadata, Interoperabilitas, dan Kode Referensi), kamu diminta merancang spesifikasi kontrak REST API JSON yang mematuhi konvensi penamaan baku, menyertakan metadata SDI, menggunakan kode referensi wilayah Kemendagri, dan menangani pesan galat terstandar tanpa kebocoran data sensitif.",
+    "steps": [
+      "Langkah 1: Terapkan 4 Prinsip SDI pada skema respons (format data terbuka, metadata standar ISO 19115/SDI, kode wilayah Kemendagri/BPS).",
+      "Langkah 2: Rancang endpoint API: `GET /api/v1/fasilitas-sekolah` dengan parameter query filter (`kode_wilayah`, `jenjang`, `page`, `limit`).",
+      "Langkah 3: Tentukan struktur respons JSON standar memuat objek `data`, `meta` (paginasi dan sumber data), serta tautan navigasi.",
+      "Langkah 4: Rancang struktur respons galat (Error Handling) mengikuti standar RFC 7807 (Problem Details for HTTP APIs) untuk kode status 400, 404, dan 500."
+    ],
+    "deliverables": [
+      "Spesifikasi skema JSON sukses memuat metadata SDI (produsen, tanggal_rilis, lisensi, kode referensi).",
+      "Dokumentasi parameter kueri dan aturan validasi input.",
+      "Contoh respons JSON galat terstandar RFC 7807."
+    ],
+    "est_minutes": 45,
+    "rubric": [
+      {
+        "criterion_id": "sdi_principles",
+        "label": "Penerapan 4 Prinsip Satu Data Indonesia",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tidak menerapkan prinsip SDI; format data tertutup atau tidak beraturan." },
+          { "points": 3, "text": "Format data JSON terbuka namun kode referensi wilayah dan metadata baku belum terintegrasi." },
+          { "points": 5, "text": "Keempat prinsip SDI terpenuhi penuh: format terbuka (JSON), metadata terstandar, kode referensi resmi nasional (wilayah Kemendagri), dan interoperabilitas API." }
+        ]
+      },
+      {
+        "criterion_id": "api_contract_design",
+        "label": "Kualitas Desain Kontrak RESTful API",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Penamaan endpoint tidak mengikuti kaidah REST (misal memakai kata kerja di URL: /ambilDataSekolah)." },
+          { "points": 3, "text": "Kaidah penamaan kata benda jamak benar namun paginasi data besar belum diatur." },
+          { "points": 5, "text": "Kontrak API sangat rapi, RESTful murni, paginasi terstruktur (page, limit, total_records), dan konsisten." }
+        ]
+      },
+      {
+        "criterion_id": "error_sanitization",
+        "label": "Penanganan Galat dan Sanitasi Informasi",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Galat menampilkan raw database error / stack trace yang mengekspos struktur server." },
+          { "points": 3, "text": "Galat menggunakan kode status HTTP tepat namun badan pesan tidak memiliki skema baku." },
+          { "points": 5, "text": "Pesan galat mengadopsi standar RFC 7807, ramah klien, dan sepenuhnya bersih dari bocoran informasi internal (stack trace / credentials)." }
+        ]
+      }
+    ],
+    "model_answer": "Model Jawaban Ringkas:\n1. Contoh Respons Sukses (GET /api/v1/fasilitas-sekolah?kode_wilayah=32.01&limit=2):\n{\n  \"status\": \"success\",\n  \"meta\": {\n    \"standar_data\": \"SDI-DIK-2024-01\",\n    \"produsen_data\": \"Dinas Pendidikan Kab. Bogor\",\n    \"kode_wilayah_referensi\": \"Kemendagri 32.01\",\n    \"lisensi\": \"Open Data Commons PDDL\",\n    \"page\": 1,\n    \"limit\": 2,\n    \"total_items\": 420,\n    \"total_pages\": 210\n  },\n  \"data\": [\n    {\n      \"npsn\": \"20200101\",\n      \"nama_satuan\": \"SMP Negeri 1 Cibinong\",\n      \"jenjang\": \"SMP\",\n      \"status_sekolah\": \"Negeri\",\n      \"kode_wilayah\": \"32.01.01\",\n      \"alamat\": \"Jl. Mayor Oking No. 1\",\n      \"koordinat\": { \"lat\": -6.483, \"lng\": 106.852 }\n    }\n  ]\n}\n2. Contoh Respons Galat Terstandar RFC 7807 (400 Bad Request):\n{\n  \"type\": \"https://sdi.kotabogor.go.id/errors/invalid-parameter\",\n  \"title\": \"Parameter Kueri Tidak Valid\",\n  \"status\": 400,\n  \"detail\": \"Parameter 'kode_wilayah' harus terdiri dari kode numerik referensi wilayah yang sah (contoh: 32.01).\",\n  \"instance\": \"/api/v1/fasilitas-sekolah?kode_wilayah=abc\"\n}",
+    "safety_notice": null,
+    "authored_for_app": true,
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "sources": [
+      {
+        "title": "Bab 10 §10.8 Latihan Praktik — Mini-case 4 Integrasi API Satu Data",
+        "url": null,
+        "citation_type": "official_guide",
+        "accessed_at": "2026-11-08"
+      }
+    ]
+  },
+  {
+    "lab_id": "lab-09-privacy-impact-review",
+    "kind": "mini_case",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "title": "Penilaian Dampak Pelindungan Data Pribadi (DPIA) Aplikasi Pegawai",
+    "scenario": "Badan Kepegawaian Daerah (BKD) berencana memperbarui aplikasi absensi kehadiran ASN berbasis ponsel dengan menambahkan fitur verifikasi pengenalan wajah biometrik (face recognition) dan pelacakan lokasi GPS waktu-nyata (live tracking). Mengingat data biometrik dikategorikan sebagai Data Pribadi yang Bersifat Spesifik menurut UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP), Anda ditugaskan menyusun analisis Penilaian Dampak Pelindungan Data Pribadi (DPIA).",
+    "steps": [
+      "Langkah 1: Identifikasi jenis data pribadi yang dikumpulkan dan kategorisasikan (Umum vs Spesifik: Biometrik dan Lokasi Geo).",
+      "Langkah 2: Telaah dasar pemrosesan data (apakah berdasarkan kewajiban hukum, persetujuan eksplisit, atau pelaksanaan tugas instansi pemerintah per Pasal 20 UU PDP).",
+      "Langkah 3: Analisis prinsip proporsionalitas dan minimalisasi data (apakah data foto biometrik mentah harus disimpan atau cukup representasi template hash matematis).",
+      "Langkah 4: Identifikasi potensi ancaman risiko terhadap hak subjek data (pegawai) bila terjadi kebocoran basis data.",
+      "Langkah 5: Rumuskan rekomendasi pengamanan teknis (enkripsi AES-256, hashing token, masa retensi data, dan hak penghapusan data setelah pensiun/mutasi)."
+    ],
+    "deliverables": [
+      "Tabel inventaris data pribadi yang diproses beserta kategori dan dasar pemrosesan hukumnya.",
+      "Matriks analisis risiko pelanggaran privasi terhadap subjek data.",
+      "Daftar rekomendasi kontrol mitigasi teknis dan kebijakan retensi data sesuai UU PDP."
+    ],
+    "est_minutes": 50,
+    "rubric": [
+      {
+        "criterion_id": "pdp_classification",
+        "label": "Klasifikasi Data Pribadi Menurut UU PDP",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tidak mampu membedakan data pribadi umum dan data pribadi spesifik." },
+          { "points": 3, "text": "Mampu mengelompokkan data biometrik sebagai data spesifik namun dasar hukum pemrosesan belum tepat dikutip." },
+          { "points": 5, "text": "Klasifikasi akurat sesuai UU PDP Pasal 4: NIK & nama adalah umum, data biometrik wajah adalah spesifik; dasar pemrosesan UU PDP Pasal 20 dijabarkan lugas." }
+        ]
+      },
+      {
+        "criterion_id": "privacy_risk_analysis",
+        "label": "Kedalaman Analisis Risiko Privasi Subjek Data",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Menganggap tidak ada risiko karena pengguna adalah pegawai pemerintah sendiri." },
+          { "points": 3, "text": "Risiko kebocoran data disebut namun dampak pada penyalahgunaan identitas belum dievaluasi." },
+          { "points": 5, "text": "Analisis tajam: data biometrik bersifat permanen dan tidak dapat diubah (un-revocable), risiko deepfake, pelacakan di luar jam dinas melanggar privasi." }
+        ]
+      },
+      {
+        "criterion_id": "technical_controls_retention",
+        "label": "Kelayakan Rekomendasi Teknis dan Kebijakan Retensi",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tidak ada rekomendasi enkripsi atau menyarankan penyimpanan foto mentah tanpa proteksi." },
+          { "points": 3, "text": "Rekomendasi enkripsi ada namun kebijakan retensi data belum terdefinisi." },
+          { "points": 5, "text": "Rekomendasi teknis komprehensif: minimalisasi data (simpan feature vector matematis, bukan foto resolusi tinggi), enkripsi at-rest/in-transit, pemusnahan berkas riwayat GPS setelah 30 hari, pembatasan pelacakan hanya saat jam kerja dinas." }
+        ]
+      }
+    ],
+    "model_answer": "Model Jawaban Ringkas:\n1. Inventaris & Dasar Hukum:\n- Data Umum: Nama, NIP, Jabatan. Dasar: Pelaksanaan tugas kedinasan pemerintah.\n- Data Spesifik: Template biometrik wajah, koordinat GPS. Dasar: Pemenuhan kewajiban peraturan perundang-undangan (PP Disiplin PNS) dengan kewajiban keamanan ekstra tinggi.\n2. Analisis Risiko:\n- Penyimpanan foto wajah mentah rentan kebocoran yang berakibat penyalahgunaan identitas di luar kendali pemilik data.\n- Pelacakan lokasi terus menerus berpotensi melanggar privasi personal di luar jam kerja kedinasan.\n3. Rekomendasi DPIA:\n- Terapkan prinsip Minimalisasi Data: Aplikasi di perangkat seluler menghitung vector embedding biometrik lokal; hanya hash vector terenkripsi yang dicocokkan ke server, foto mentah tidak disimpan permanen.\n- Batasan Pelacakan: GPS hanya dibaca satu kali pada saat tombol presensi ditekan (geofencing radius kantor), bukan pelacakan latar belakang terus-menerus.\n- Enkripsi: AES-256 pada level basis data, TLS 1.3 pada transmisi data.\n- Kebijakan Retensi: Riwayat presensi dan titik koordinat otomatis dianonimkan/dimusnahkan setelah 1 tahun; data biometrik pegawai yang mutasi/pensiun dihapus dalam waktu 30 hari kalender.",
+    "safety_notice": "Latihan ini adalah telaah kepatuhan kebijakan dan teknis untuk lingkungan pembelajaran. Jangan pernah menyimpan, mengumpulkan, atau membagikan rekaman data biometrik riil warga negara tanpa persetujuan eksplisit dan dasar hukum yang sah.",
+    "authored_for_app": true,
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "sources": [
+      {
+        "title": "Bab 10 §10.8 Latihan Praktik — Mini-case 2 Privacy Review & UU PDP",
+        "url": null,
+        "citation_type": "official_guide",
+        "accessed_at": "2026-11-08"
+      }
+    ]
+  },
+  {
+    "lab_id": "lab-10-runbook-insiden-pdp",
+    "kind": "mini_case",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "title": "Penyusunan Runbook Tanggap Insiden Kebocoran Data Pribadi (3x24 Jam)",
+    "scenario": "Pukul 09.00 WIB, tim keamanan informasi menerima laporan bahwa sebuah berkas dump cadangan basis data (.sql) yang memuat 10.000 data pemohon bantuan (berisi NIK, Nama Lengkap, Nomor HP, Alamat Domisili, dan Nomor Rekening Bank) tidak sengaja terunggah ke repositori publik. Sesuai Pasal 46 UU No. 27 Tahun 2022 tentang PDP, Pengendali Data Pribadi wajib memberitahukan terjadinya kegagalan pelindungan data pribadi secara tertulis dalam waktu paling lambat 3 x 24 jam kepada lembaga pengawas dan subjek data pribadi. Kamu ditugaskan menyusun Runbook Tanggap Darurat Insiden 72 Jam.",
+    "steps": [
+      "Langkah 1: Tahap 0–2 Jam (Containment Awal): Menghapus/mengubah repositori menjadi privat, membatalkan kredensial yang terpapar, mencatat timestamp kejadian, dan mengamankan bukti elektronik digital.",
+      "Langkah 2: Tahap 2–12 Jam (Investigasi & Analisis Dampak): Menghitung volume dan jenis data yang bocor, memeriksa access log untuk mengetahui apakah berkas telah diunduh oleh pihak luar, menilai tingkat keparahan risiko.",
+      "Langkah 3: Tahap 12–48 Jam (Penyusunan Notifikasi Resmi): Menyiapkan draf surat pemberitahuan tertulis kepada Lembaga Pengawas PDP dan Subjek Data Pribadi dengan muatan wajib sesuai ketentuan UU PDP.",
+      "Langkah 4: Tahap 48–72 Jam (Pengiriman Notifikasi & Komunikasi Publik): Mengirimkan laporan resmi kepada otoritas pengawas dan kanal informasi resmi bagi warga terdampak.",
+      "Langkah 5: Tahap Pasca-Insiden (Post-Incident Review): Audit keamanan menyeluruh, perbaikan pipeline CI/CD dengan pre-commit hook pendeteksi secrets, dan penegakan sanksi/pelatihan internal."
+    ],
+    "deliverables": [
+      "Dokumen Runbook Tanggap Insiden dengan alur waktu (timeline) 0 s.d. 72 jam terperinci.",
+      "Draf surat pemberitahuan resmi kegagalan pelindungan data pribadi sesuai Pasal 46 UU PDP.",
+      "Rencana tindakan pencegahan preventif agar insiden serupa tidak terulang."
+    ],
+    "est_minutes": 50,
+    "rubric": [
+      {
+        "criterion_id": "containment_evidence",
+        "label": "Kecepatan Containment dan Preservasi Bukti Digital",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tidak melakukan tindakan penahanan kebocoran atau langsung menghapus log tanpa preservasi bukti forensik." },
+          { "points": 3, "text": "Akses publik dicabut namun rotasi kredensial sistem yang berpotensi bocor terabaikan." },
+          { "points": 5, "text": "Tindakan isolasi cepat (under 2 hours), rotasi seluruh kredensial basis data, serta preservasi snapshot log dengan hash integritas (SHA-256) untuk audit forensik." }
+        ]
+      },
+      {
+        "criterion_id": "notification_compliance",
+        "label": "Kepatuhan Prosedur Notifikasi 3x24 Jam UU PDP",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Menyarankan merahasiakan kebocoran dari publik atau melanggar tenggat 3x24 jam." },
+          { "points": 3, "text": "Mengetahui kewajiban notifikasi namun format surat belum memuat seluruh elemen wajib UU PDP." },
+          { "points": 5, "text": "Kepatuhan penuh pada Pasal 46 UU PDP: surat resmi dikirim <= 72 jam memuat jenis data yang terungkap, waktu kejadian, kontak resmi penanganan, dan langkah penanganan yang telah dilakukan." }
+        ]
+      },
+      {
+        "criterion_id": "preventive_hardening",
+        "label": "Kelayakan Rencana Hardening Pasca-Insiden",
+        "max_points": 5,
+        "descriptors": [
+          { "points": 0, "text": "Tidak ada rencana perbaikan proses pengkodean dan pengujian." },
+          { "points": 3, "text": "Hanya menyalahkan individu pengunggah tanpa perbaikan sistemik." },
+          { "points": 5, "text": "Perbaikan struktural: implementasi git-secrets / Trufflehog pada pre-commit hook, larangan dump data produksi ke dev environment (data masking wajib), dan review berkala akses cloud." }
+        ]
+      }
+    ],
+    "model_answer": "Model Jawaban Ringkas:\n1. Timeline Runbook:\n- Jam 0-2 (Isolasi): Ubah repo ke private segera, hubungi support platform untuk purging commit history/cache, revoke semua credential database yang terpapar, copy audit log server dan amankan hash SHA-256 berkas bukti.\n- Jam 2-12 (Triage): Periksa access log git (apakah ada IP anonim melakukan clone selama repo terbuka), verifikasi 10.000 baris data yang terdampak (data rekening & NIK tergolong risiko tinggi fraud finansial).\n- Jam 12-48 (Penyusunan Berkas): Bentuk Tim Tanggap Insiden Keamanan Siber (CSIRT), susun draf pemberitahuan resmi untuk Otoritas PDP dan narasi bagi subjek data.\n- Jam 48-72 (Notifikasi Resmi): Kirim surat resmi ke Komisi/Otoritas PDP dan siapkan call center/portal informasi pengecekan bagi warga terdampak.\n2. Muatan Surat Notifikasi Resmi (Pasal 46 UU PDP):\n- Data pribadi yang terungkap: NIK, Nama, No HP, Alamat, No Rekening Bantuan.\n- Kapan dan bagaimana data pribadi terungkap: Tanggal X pukul 09.00 WIB melalui kelalaian konfigurasi repositori kode.\n- Upaya penanganan dan pemulihan: Akses telah ditutup dalam 30 menit, seluruh kredensial telah dirotasi, koordinasi dengan bank penyalur untuk pengamanan transaksi rekening bansos.\n- Narahubung resmi bagi subjek data: Disediakan hotline resmi Tim CSIRT dinas.\n3. Tindakan Pencegahan:\n- Wajibkan automated secret scanning di repositori Git.\n- Terapkan data masking / dummy data sintesis untuk lingkungan pengembangan (dilarang menggunakan data produksi di laptop pegawai).",
+    "safety_notice": "Latihan ini merupakan simulasi respons insiden berbasis regulasi. Tindakan isolasi dan tanggap insiden harus mematuhi SOP resmi instansi dan tidak boleh merusak bukti elektronik (digital evidence) yang dibutuhkan untuk penyelidikan hukum.",
+    "authored_for_app": true,
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "sources": [
+      {
+        "title": "Bab 10 §10.8 Latihan Praktik — Mini-case 3 Insiden Pelanggaran Data Pribadi",
+        "url": null,
+        "citation_type": "official_guide",
+        "accessed_at": "2026-11-08"
+      }
+    ]
+  }
+]

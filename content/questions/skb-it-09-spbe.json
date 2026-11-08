@@ -973,5 +973,993 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-001",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "regulasi-dasar-spbe",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Peraturan Presiden Republik Indonesia yang menjadi landasan hukum utama penyelenggaraan Sistem Pemerintahan Berbasis Elektronik (SPBE) terpadu secara nasional adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Perpres Nomor 95 Tahun 2018"
+      },
+      {
+        "option_id": "b",
+        "text": "Perpres Nomor 39 Tahun 2019"
+      },
+      {
+        "option_id": "c",
+        "text": "Undang-Undang Nomor 1 Tahun 2024"
+      },
+      {
+        "option_id": "d",
+        "text": "Peraturan Pemerintah Nomor 71 Tahun 2019"
+      },
+      {
+        "option_id": "e",
+        "text": "Instruksi Presiden Nomor 3 Tahun 2003"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Peraturan Presiden Nomor 95 Tahun 2018 adalah dasar hukum utama SPBE nasional untuk mewujudkan tata kelola pemerintahan yang bersih, efektif, transparan, dan akuntabel.",
+      "per_option": {
+        "a": "Benar; Perpres No. 95 Tahun 2018 mengatur tentang Sistem Pemerintahan Berbasis Elektronik.",
+        "b": "Perpres No. 39 Tahun 2019 mengatur tentang Satu Data Indonesia (SDI).",
+        "c": "UU No. 1 Tahun 2024 mengatur tentang Perubahan Kedua UU ITE.",
+        "d": "PP No. 71 Tahun 2019 mengatur tentang Penyelenggaraan Sistem dan Transaksi Elektronik (PSTE).",
+        "e": "Inpres No. 3 Tahun 2003 adalah kebijakan awal e-Government masa lampau."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "regulasi-dasar-spbe"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 95/2018 JDIH BPK"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres Nomor 95 Tahun 2018 tentang SPBE",
+        "url": "https://peraturan.bpk.go.id/Details/96913/perpres-no-95-tahun-2018",
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-002",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "arsitektur-spbe-nasional",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Perpres No. 132 Tahun 2022 tentang Arsitektur SPBE Nasional, kerangka kerja Arsitektur SPBE terdiri atas enam domain terintegrasi. Manakah yang BUKAN merupakan salah satu dari enam domain tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Domain Proses Bisnis"
+      },
+      {
+        "option_id": "b",
+        "text": "Domain Data dan Informasi"
+      },
+      {
+        "option_id": "c",
+        "text": "Domain Layanan SPBE"
+      },
+      {
+        "option_id": "d",
+        "text": "Domain Komersialisasi Produk Digital"
+      },
+      {
+        "option_id": "e",
+        "text": "Domain Keamanan SPBE"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Enam domain Arsitektur SPBE Nasional adalah: 1. Proses Bisnis, 2. Data dan Informasi, 3. Layanan SPBE, 4. Aplikasi SPBE, 5. Infrastruktur SPBE, dan 6. Keamanan SPBE. Domain Komersialisasi tidak ada dalam arsitektur pemerintahan.",
+      "per_option": {
+        "a": "Domain Proses Bisnis adalah domain resmi SPBE.",
+        "b": "Domain Data dan Informasi adalah domain resmi SPBE.",
+        "c": "Domain Layanan SPBE adalah domain resmi SPBE.",
+        "d": "Benar; Komersialisasi bukan domain Arsitektur SPBE Nasional.",
+        "e": "Domain Keamanan SPBE adalah domain resmi SPBE."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "arsitektur-spbe-nasional"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 132/2022 tentang Arsitektur SPBE Nasional"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres No. 132 Tahun 2022",
+        "url": "https://peraturan.bpk.go.id/Details/233483",
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-003",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "tingkat-kematangan-spbe",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam evaluasi indeks kematangan SPBE oleh KemenPANRB, indikator penerapan layanan SPBE yang telah terintegrasi secara dinamis antarsistem instansi dan adaptif terhadap perubahan kebutuhan publik berada pada tingkat (level) kematangan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tingkat 1: Rintisan"
+      },
+      {
+        "option_id": "b",
+        "text": "Tingkat 2: Terkelola"
+      },
+      {
+        "option_id": "c",
+        "text": "Tingkat 3: Terstandarisasi"
+      },
+      {
+        "option_id": "d",
+        "text": "Tingkat 4: Terintegrasi / Terpadu"
+      },
+      {
+        "option_id": "e",
+        "text": "Tingkat 5: Optimum"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Tingkat kematangan SPBE (skala 1-5): Level 1 (Rintisan/informasi), Level 2 (Terkelola/interaksi dua arah), Level 3 (Terstandarisasi/transaksi), Level 4 (Terintegrasi antarlayanan), Level 5 (Optimum/adaptif dan kolaboratif berkelanjutan).",
+      "per_option": {
+        "a": "Level 1: Rintisan (layanan informasi satu arah).",
+        "b": "Level 2: Terkelola (layanan interaksi).",
+        "c": "Level 3: Terstandarisasi (layanan transaksi daring).",
+        "d": "Level 4: Terintegrasi (kolaborasi data antar-layanan instansi).",
+        "e": "Benar; Level 5 (Optimum) adalah tingkat tertinggi yang adaptif, dinamis, dan terus berimprovisasi."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "tingkat-kematangan-spbe"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "PermenPANRB No. 59 Tahun 2020 tentang Pemantauan dan Evaluasi SPBE"
+    },
+    "source_refs": [
+      {
+        "title": "Pedoman Evaluasi SPBE KemenPANRB",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-004",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pusat-data-nasional",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Infrastruktur SPBE terbagi (shared infrastructure) yang disediakan oleh pemerintah pusat untuk menyatukan penempatan server dan basis data seluruh kementerian, lembaga, dan pemerintah daerah guna efisiensi anggaran adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pusat Data Nasional (PDN)"
+      },
+      {
+        "option_id": "b",
+        "text": "Server Komputer Lokal Dinas"
+      },
+      {
+        "option_id": "c",
+        "text": "Cloud Server Publik Asing"
+      },
+      {
+        "option_id": "d",
+        "text": "Warnet Pemerintah"
+      },
+      {
+        "option_id": "e",
+        "text": "Jaringan VPN Komersial"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pusat Data Nasional (PDN) adalah fasilitas komputasi awan dan data center bersama yang dibangun Kementerian Kominfo/Kemkomdigi untuk menampung sistem elektronik instansi pemerintah sesuai mandat Perpres 95/2018.",
+      "per_option": {
+        "a": "Benar; Pusat Data Nasional (PDN) adalah infrastruktur SPBE berbagi pakai nasional.",
+        "b": "Data center lokal mandiri yang terfragmentasi justru dihindari untuk efisiensi belanja negara.",
+        "c": "Server publik asing di luar yurisdiksi regulasi melanggar kedaulatan data pemerintah.",
+        "d": "Bukan infrastruktur resmi pemerintah.",
+        "e": "Bukan infrastruktur resmi pusat data SPBE."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pusat-data-nasional"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 95/2018 Pasal 27 tentang Pusat Data Nasional"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres SPBE No. 95/2018",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-005",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "splp-interoperabilitas",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Komponen Sistem Penghubung Layanan Pemerintah (SPLP) dalam arsitektur SPBE berfungsi sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Platform media sosial interaksi pegawai antar dinas"
+      },
+      {
+        "option_id": "b",
+        "text": "Perangkat lunak middleware integrasi dan jembatan pertukaran data (Enterprise Service Bus / API Gateway) antar-sistem elektronik instansi pemerintah"
+      },
+      {
+        "option_id": "c",
+        "text": "Antivirus terpusat untuk komputer desktop ASN"
+      },
+      {
+        "option_id": "d",
+        "text": "Mesin pencetak kartu identitas pegawai otomatis"
+      },
+      {
+        "option_id": "e",
+        "text": "Server pemutar video sosialisasi program dinas"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Sistem Penghubung Layanan Pemerintah (SPLP) berfungsi sebagai gerbang integrasi data dan interoperabilitas antarlayanan SPBE melalui API terstandar, routing pesan, dan audit log pertukaran data lintas instansi.",
+      "per_option": {
+        "a": "Bukan media sosial pegawai.",
+        "b": "Benar; SPLP adalah middleware interoperabilitas pertukaran data resmi SPBE.",
+        "c": "Bukan antivirus desktop.",
+        "d": "Bukan alat pencetak kartu fisik.",
+        "e": "Bukan media streaming video."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "splp-interoperabilitas"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 95/2018 Pasal 29 tentang Sistem Penghubung Layanan Pemerintah"
+    },
+    "source_refs": [
+      {
+        "title": "Pedoman Interoperabilitas SPLP Kominfo",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-006",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "jaringan-intra-pemerintah",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jaringan Intra Pemerintah (JIP) menurut regulasi SPBE diselenggarakan dengan tujuan untuk...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyediakan akses Wi-Fi gratis tanpa sandi di seluruh ruang publik"
+      },
+      {
+        "option_id": "b",
+        "text": "Menghubungkan jaringan komputer tertutup antar-instansi pemerintah secara aman, terisolasi dari internet publik, dan berkecepatan tinggi"
+      },
+      {
+        "option_id": "c",
+        "text": "Menggantikan seluruh operator seluler komersial di Indonesia"
+      },
+      {
+        "option_id": "d",
+        "text": "Menyiarkan siaran radio pemerintah daerah"
+      },
+      {
+        "option_id": "e",
+        "text": "Memblokir akses ke seluruh website luar negeri"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Jaringan Intra Pemerintah (JIP) adalah jaringan komunikasi tertutup (closed private network) yang aman dan terenkripsi untuk menghubungkan simpul komunikasi antar-instansi pemerintah.",
+      "per_option": {
+        "a": "Bukan layanan Wi-Fi publik terbuka.",
+        "b": "Benar; JIP adalah jaringan tertutup antarpemerintah yang aman dari intrik internet publik.",
+        "c": "Bukan operator seluler komersial.",
+        "d": "Bukan pemancar radio penyiaran.",
+        "e": "Bukan firewall sensor internet nasional."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "jaringan-intra-pemerintah"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 95/2018 Pasal 28 tentang Jaringan Intra Pemerintah"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres SPBE No. 95/2018",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-007",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "aplikasi-umum-vs-khusus",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sesuai ketentuan SPBE, aplikasi yang dibangun oleh pemerintah pusat untuk digunakan secara bersama oleh seluruh kementerian, lembaga, dan pemda dengan fungsi standar yang sama (contoh: SRIKANDI untuk kearsipan persuratan dinas) dikategorikan sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Aplikasi Khusus"
+      },
+      {
+        "option_id": "b",
+        "text": "Aplikasi Umum"
+      },
+      {
+        "option_id": "c",
+        "text": "Aplikasi Komersial"
+      },
+      {
+        "option_id": "d",
+        "text": "Aplikasi Open Source Pihak Ketiga"
+      },
+      {
+        "option_id": "e",
+        "text": "Aplikasi Uji Coba"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Aplikasi Umum SPBE adalah aplikasi yang sama, standar, dan diterapkan bersama oleh berbagai instansi pemerintah (contoh: SRIKANDI untuk persuratan, SP4N-LAPOR! untuk aspirasi). Aplikasi Khusus dibangun untuk kebutuhan unik tugas fungsi instansi tertentu.",
+      "per_option": {
+        "a": "Aplikasi Khusus dibangun khusus untuk fungsi spesifik yang tidak ada pada aplikasi umum.",
+        "b": "Benar; Aplikasi Umum adalah aplikasi standar bersama lintas instansi pemerintah.",
+        "c": "Bukan aplikasi komersial berbayar perorangan.",
+        "d": "Kategori resmi Perpres 95/2018 hanya membedakan Aplikasi Umum dan Aplikasi Khusus.",
+        "e": "Bukan status pengujian."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "aplikasi-umum-vs-khusus"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 95/2018 Pasal 32 tentang Aplikasi SPBE"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres SPBE No. 95/2018",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-008",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "tim-koordinasi-spbe",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kementerian yang bertindak sebagai Koordinator Tim Koordinasi SPBE Nasional yang memimpin perumusan kebijakan, evaluasi, dan pemantauan SPBE nasional adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kementerian Keuangan"
+      },
+      {
+        "option_id": "b",
+        "text": "Kementerian Dalam Negeri"
+      },
+      {
+        "option_id": "c",
+        "text": "Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (KemenPANRB)"
+      },
+      {
+        "option_id": "d",
+        "text": "Kementerian Hukum dan HAM"
+      },
+      {
+        "option_id": "e",
+        "text": "Badan Pengawas Keuangan dan Pembangunan (BPKP)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kementerian PANRB memimpin Tim Koordinasi SPBE Nasional yang beranggotakan Kementerian Kominfo, Bappenas, Kemenkeu, Kemendagri, BSSN, dan BRIN.",
+      "per_option": {
+        "a": "Kemenkeu mengkoordinasikan penganggaran SPBE terpadu.",
+        "b": "Kemendagri mengkoordinasikan penerapan SPBE di tingkat pemerintah daerah.",
+        "c": "Benar; KemenPANRB adalah Ketua Koordinator Tim Koordinasi SPBE Nasional.",
+        "d": "Kemenkumham membidangi harmonisasi regulasi hukum perundang-undangan.",
+        "e": "BPKP membidangi pengawasan dan audit akuntabilitas."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "tim-koordinasi-spbe"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 95/2018 Pasal 63 Tim Koordinasi SPBE Nasional"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres Nomor 95 Tahun 2018",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-009",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "moratorium-aplikasi-spbe",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kebijakan pemerintah dalam transformasi digital melarang kementerian/lembaga/pemda membuat aplikasi baru yang fungsinya telah tersedia pada Aplikasi Umum SPBE Nasional. Kebijakan ini dikenal sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Moratorium Pembangunan Aplikasi Sejenis / Integrasi Aplikasi"
+      },
+      {
+        "option_id": "b",
+        "text": "Privatisasi Server Daerah"
+      },
+      {
+        "option_id": "c",
+        "text": "Pembatasan Lisensi Software"
+      },
+      {
+        "option_id": "d",
+        "text": "Audit Forensik Tahunan"
+      },
+      {
+        "option_id": "e",
+        "text": "Standardisasi Gaji Programmer ASN"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pemerintah menerbitkan kebijakan moratorium pembuatan aplikasi baru yang duplikatif untuk mencegah pemborosan anggaran APBN/APBD dan mendorong konsolidasi ke Aplikasi SPBE Berbagi Pakai.",
+      "per_option": {
+        "a": "Benar; Moratorium aplikasi duplikatif mewajibkan pemanfaatan aplikasi umum nasional.",
+        "b": "Pemerintah tidak memprivatisasi server.",
+        "c": "Bukan pembatasan lisensi komersial.",
+        "d": "Audit forensik adalah respons insiden kejahatan digital.",
+        "e": "Standardisasi gaji ASN diatur tersendiri dalam manajemen kepegawaian."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "moratorium-aplikasi-spbe"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Surat Edaran MenPANRB tentang Keterpaduan Layanan Digital Nasional"
+    },
+    "source_refs": [
+      {
+        "title": "SE MenPANRB Keterpaduan Layanan Digital",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-010",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "csirt-keamanan-spbe",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Unit kerja tanggap darurat yang wajib dibentuk pada setiap instansi pemerintah untuk menangani dan merespons insiden keamanan siber pada sistem SPBE disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Computer Security Incident Response Team (CSIRT)"
+      },
+      {
+        "option_id": "b",
+        "text": "Helpdesk Layanan Publik"
+      },
+      {
+        "option_id": "c",
+        "text": "Satuan Polisi Pamong Praja"
+      },
+      {
+        "option_id": "d",
+        "text": "Panitia Pengadaan Barang dan Jasa"
+      },
+      {
+        "option_id": "e",
+        "text": "Pejabat Pengelola Informasi dan Dokumentasi (PPID)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "CSIRT (Computer Security Incident Response Team) instansi pemerintah bertindak sebagai garda terdepan penanganan insiden siber yang dikoordinasikan oleh BSSN (Pusat CSIRT Nasional).",
+      "per_option": {
+        "a": "Benar; CSIRT (di instansi disebut Tim Tanggap Insiden Siber) mengamankan SPBE.",
+        "b": "Helpdesk melayani keluhan umum pengguna, bukan investigasi teknis siber.",
+        "c": "Satpol PP adalah penegak perda ketertiban umum fisik.",
+        "d": "Panitia pengadaan bertugas memproses lelang belanja barang dan jasa.",
+        "e": "PPID melayani keterbukaan informasi publik UU KIP."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "csirt-keamanan-spbe"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Peraturan BSSN No. 10 Tahun 2020 tentang Pembentukan CSIRT"
+    },
+    "source_refs": [
+      {
+        "title": "Peraturan BSSN tentang CSIRT",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-011",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "govtech-indonesia",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Perpres No. 82 Tahun 2023 tentang Percepatan Transformasi Digital dan Keterpaduan Layanan Digital Nasional, penyelenggara teknologi pemerintah terpadu (GovTech Indonesia) yang ditugaskan adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Perum Percetakan Uang Republik Indonesia (INA DIGITAL / Perum Peruri)"
+      },
+      {
+        "option_id": "b",
+        "text": "PT Telkom Indonesia"
+      },
+      {
+        "option_id": "c",
+        "text": "Badan Siber dan Sandi Negara"
+      },
+      {
+        "option_id": "d",
+        "text": "PT Pos Indonesia"
+      },
+      {
+        "option_id": "e",
+        "text": "Kementerian Perhubungan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Perpres No. 82 Tahun 2023 menugaskan BUMN Perum Peruri sebagai GovTech Indonesia (INA DIGITAL) untuk mengintegrasikan layanan digital prioritas nasional.",
+      "per_option": {
+        "a": "Benar; Perum Peruri ditugaskan sebagai GovTech Indonesia pengelola INA DIGITAL.",
+        "b": "PT Telkom adalah BUMN telekomunikasi, bukan institusi GovTech pelaksana mandat Perpres 82/2023.",
+        "c": "BSSN membidangi keamanan siber dan persandian negara.",
+        "d": "PT Pos Indonesia membidangi logistik dan kurir.",
+        "e": "Kemenhub membidangi sektor transportasi."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "govtech-indonesia"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 82 Tahun 2023 Pasal 6 tentang Penugasan GovTech"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres No. 82 Tahun 2023",
+        "url": "https://peraturan.bpk.go.id/Details/273981/perpres-no-82-tahun-2023",
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-012",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "prinsip-spbe",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prinsip tata kelola SPBE yang menyatakan bahwa layanan publik digital harus mudah diakses oleh seluruh lapisan masyarakat termasuk penyandang disabilitas adalah prinsip...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Keterpaduan"
+      },
+      {
+        "option_id": "b",
+        "text": "Aksesibilitas dan Kemudahan"
+      },
+      {
+        "option_id": "c",
+        "text": "Komersialisasi"
+      },
+      {
+        "option_id": "d",
+        "text": "Kerahasiaan Tertutup"
+      },
+      {
+        "option_id": "e",
+        "text": "Sentralisasi Absolut"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Prinsip penyelenggaraan SPBE meliputi: efektivitas, keterpaduan, kesinambungan, efisiensi, akuntabilitas, interoperabilitas, dan keamanan serta kemudahan aksesibilitas bagi semua pengguna.",
+      "per_option": {
+        "a": "Keterpaduan adalah integrasi antarsistem pemerintah.",
+        "b": "Benar; Aksesibilitas menjamin layanan ramah difabel dan mudah digunakan.",
+        "c": "Komersialisasi bukan prinsip pelayanan publik pemerintah.",
+        "d": "Kerahasiaan tertutup bertentangan dengan prinsip transparansi pelayanan publik.",
+        "e": "Sentralisasi absolut bukan prinsip SPBE."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "prinsip-spbe"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 95/2018 Pasal 2 Prinsip SPBE"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres SPBE No. 95/2018",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-013",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "audit-tik-spbe",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Ruang lingkup pelaksanaan Audit TIK dalam penyelenggaraan SPBE menurut Perpres No. 95 Tahun 2018 mencakup audit atas tiga komponen utama, yaitu...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Audit Tata Kelola TIK, Audit Manajemen TIK, dan Audit Fungsionalitas TIK"
+      },
+      {
+        "option_id": "b",
+        "text": "Audit Penggajian, Audit Pajak, dan Audit Gedung"
+      },
+      {
+        "option_id": "c",
+        "text": "Audit Kecepatan Internet, Kuota Bandwidth, dan Jumlah Komputer"
+      },
+      {
+        "option_id": "d",
+        "text": "Audit Kehadiran ASN, Pakaian Dinas, dan Jam Pulang Kantor"
+      },
+      {
+        "option_id": "e",
+        "text": "Audit Merek Laptop, Ukuran Monitor, dan Jenis Mouse"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Sesuai Pasal 56 Perpres 95/2018, Audit TIK SPBE terdiri atas: 1. Audit Tata Kelola TIK, 2. Audit Manajemen TIK, dan 3. Audit Fungsionalitas TIK (infrastruktur, aplikasi, dan keamanan).",
+      "per_option": {
+        "a": "Benar; tiga pilar Audit TIK SPBE adalah Tata Kelola, Manajemen, dan Fungsionalitas TIK.",
+        "b": "Bukan ranah audit TIK melainkan audit keuangan dan aset umum.",
+        "c": "Bukan pengelompokan resmi regulasi audit SPBE.",
+        "d": "Itu adalah pengawasan disiplin pegawai ASN.",
+        "e": "Bukan pengelompokan audit profesional."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "audit-tik-spbe"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Perpres 95/2018 Pasal 56 tentang Audit TIK"
+    },
+    "source_refs": [
+      {
+        "title": "Perpres Nomor 95 Tahun 2018",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

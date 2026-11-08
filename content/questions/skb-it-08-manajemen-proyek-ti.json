@@ -973,5 +973,993 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-001",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "itil-incident-vs-problem",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan kerangka kerja tata kelola layanan ITIL (IT Service Management), perbedaan mendasar antara Manajemen Insiden (Incident Management) dan Manajemen Masalah (Problem Management) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Incident menangani hardware sedangkan Problem menangani software"
+      },
+      {
+        "option_id": "b",
+        "text": "Incident Management fokus memulihkan operasional layanan normal secepat mungkin bagi pengguna, sedangkan Problem Management fokus mengidentifikasi dan menganalisis akar penyebab (root cause) untuk mencegah insiden berulang"
+      },
+      {
+        "option_id": "c",
+        "text": "Problem Management dilakukan oleh pengguna eksternal sedangkan Incident Management oleh pimpinan instansi"
+      },
+      {
+        "option_id": "d",
+        "text": "Incident Management tidak memerlukan pencatatan tiket"
+      },
+      {
+        "option_id": "e",
+        "text": "Problem Management selalu diselesaikan dalam hitungan menit"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Tujuan Incident Management adalah memulihkan layanan secepat mungkin (misal dengan workaround). Tujuan Problem Management adalah mencari akar masalah (root cause analysis) dan mengeliminasi penyebab insiden secara permanen.",
+      "per_option": {
+        "a": "Keduanya menangani baik hardware maupun software layanan.",
+        "b": "Benar; Incident berorientasi pada kecepatan pemulihan, Problem berorientasi pada pencarian akar penyebab.",
+        "c": "Keduanya adalah proses operasional tim internal pengelola layanan TI.",
+        "d": "Pencatatan tiket logging wajib pada semua insiden.",
+        "e": "Problem management membutuhkan investigasi mendalam yang bisa memakan waktu berhari-hari."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "itil-incident-vs-problem"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "ITIL 4 Foundation: Service Management Concepts"
+    },
+    "source_refs": [
+      {
+        "title": "ITIL Foundation, ITIL 4 Edition (AXELOS)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-002",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "scrum-roles",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam tim pengembang aplikasi SPBE berbasis kerangka kerja Scrum, peran yang bertanggung jawab memaksimalkan nilai bisnis produk dan mengelola prioritas daftar tugas (Product Backlog) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Scrum Master"
+      },
+      {
+        "option_id": "b",
+        "text": "Product Owner"
+      },
+      {
+        "option_id": "c",
+        "text": "Lead Developer"
+      },
+      {
+        "option_id": "d",
+        "text": "Project Sponsor"
+      },
+      {
+        "option_id": "e",
+        "text": "Quality Assurance"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Product Owner adalah perwakilan pemangku kepentingan yang memiliki wewenang penuh atas visi produk, menyusun User Story, dan memprioritaskan urutan Product Backlog berdasarkan nilai manfaat publik tertinggi.",
+      "per_option": {
+        "a": "Scrum Master bertugas memfasilitasi proses Scrum dan menghilangkan hambatan kerja (impediments).",
+        "b": "Benar; Product Owner bertanggung jawab atas prioritas Product Backlog dan nilai produk.",
+        "c": "Lead Developer memimpin aspek teknis implementasi kode.",
+        "d": "Project Sponsor menyediakan anggaran dan otorisasi strategis organisasi.",
+        "e": "Quality Assurance memastikan kualitas pengujian perangkat lunak."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "scrum-roles"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "The Scrum Guide 2020 oleh Ken Schwaber & Jeff Sutherland"
+    },
+    "source_refs": [
+      {
+        "title": "Scrum Guide",
+        "url": "https://scrumguides.org",
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-003",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "wbs-project-management",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Alat bantu manajemen proyek yang mendekomposisi ruang lingkup total proyek aplikasi menjadi paket-paket pekerjaan (deliverables) hierarkis yang lebih kecil dan mudah dikelola disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Gantt Chart"
+      },
+      {
+        "option_id": "b",
+        "text": "Work Breakdown Structure (WBS)"
+      },
+      {
+        "option_id": "c",
+        "text": "Risk Register"
+      },
+      {
+        "option_id": "d",
+        "text": "Critical Path Method"
+      },
+      {
+        "option_id": "e",
+        "text": "Burndown Chart"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Work Breakdown Structure (WBS) adalah dekomposisi hierarkis berorientasi hasil (deliverable-oriented) dari total cakupan pekerjaan yang harus dilaksanakan oleh tim proyek.",
+      "per_option": {
+        "a": "Gantt Chart menampilkan jadwal urutan waktu dan durasi kalender aktivitas.",
+        "b": "Benar; WBS mendekomposisi ruang lingkup proyek secara hierarkis.",
+        "c": "Risk register mencatat daftar potensi risiko dan mitigasinya.",
+        "d": "Critical Path Method menghitung jalur kritis durasi proyek terpanjang.",
+        "e": "Burndown chart memantau sisa beban kerja dalam sprint."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "wbs-project-management"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "PMBOK Guide 7th Edition Project Management Institute"
+    },
+    "source_refs": [
+      {
+        "title": "A Guide to the Project Management Body of Knowledge (PMBOK Guide)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-004",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "critical-path-method",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jalur Kritis (Critical Path) dalam diagram jaringan jadwal proyek TI didefinisikan sebagai urutan aktivitas yang...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memiliki durasi paling pendek di antara semua jalur"
+      },
+      {
+        "option_id": "b",
+        "text": "Memiliki nilai float/slack nol (zero slack) dan menentukan durasi total penyelesaian proyek paling singkat yang dimungkinkan"
+      },
+      {
+        "option_id": "c",
+        "text": "Memiliki risiko biaya pengadaan paling murah"
+      },
+      {
+        "option_id": "d",
+        "text": "Hanya berisi aktivitas pengujian sistem di akhir proyek"
+      },
+      {
+        "option_id": "e",
+        "text": "Dapat ditunda pengerjaannya tanpa mempengaruhi tanggal selesai proyek"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Critical Path adalah jalur terpanjang aktivitas dependen dari awal hingga akhir proyek yang memiliki float/slack nol. Penundaan pada aktivitas apa pun di jalur kritis akan langsung menyebabkan keterlambatan pada keseluruhan proyek.",
+      "per_option": {
+        "a": "Bukan paling pendek, tetapi jalur terpanjang dari segi total durasi.",
+        "b": "Benar; zero slack dan keterlambatannya langsung memundurkan deadline proyek.",
+        "c": "Jalur kritis tidak diukur dari nilai biaya rupiah.",
+        "d": "Jalur kritis melintasi seluruh fase dari analisis hingga serah terima.",
+        "e": "Aktivitas yang dapat ditunda adalah aktivitas non-kritis yang memiliki nilai float positif."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "critical-path-method"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Metode Jalur Kritis (CPM) PMBOK"
+    },
+    "source_refs": [
+      {
+        "title": "Project Management: A Systems Approach",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-005",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "scrum-events",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pertemuan rutin singkat berdurasi 15 menit setiap hari kerja yang dilakukan oleh tim pengembang Scrum untuk menyinkronkan aktivitas dan mengidentifikasi kendala kerja disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Sprint Planning"
+      },
+      {
+        "option_id": "b",
+        "text": "Daily Scrum (Daily Standup)"
+      },
+      {
+        "option_id": "c",
+        "text": "Sprint Review"
+      },
+      {
+        "option_id": "d",
+        "text": "Sprint Retrospective"
+      },
+      {
+        "option_id": "e",
+        "text": "Backlog Refinement"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Daily Scrum adalah pertemuan harian time-boxed 15 menit bagi tim pengembang untuk memeriksa progres menuju Sprint Goal dan mengoordinasikan rencana kerja 24 jam ke depan.",
+      "per_option": {
+        "a": "Sprint Planning dilakukan di awal sprint untuk merencanakan backlog.",
+        "b": "Benar; Daily Scrum adalah sinkronisasi harian 15 menit.",
+        "c": "Sprint Review mendemokan hasil increment kepada pemangku kepentingan di akhir sprint.",
+        "d": "Sprint Retrospective mengevaluasi proses kerja tim untuk perbaikan berkelanjutan.",
+        "e": "Backlog Refinement memperinci dan mengestimasi item backlog untuk sprint mendatang."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "scrum-events"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Event Resmi Scrum Guide"
+    },
+    "source_refs": [
+      {
+        "title": "Scrum Guide 2020",
+        "url": "https://scrumguides.org",
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-006",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "sla-service-level-agreement",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dokumen perjanjian formal antara penyedia layanan TI dan pengguna layanan yang mendefinisikan standar mutu layanan (seperti jaminan ketersediaan server 99.9% dan waktu respons penanganan tiket) disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Service Level Agreement (SLA)"
+      },
+      {
+        "option_id": "b",
+        "text": "Operational Level Agreement (OLA)"
+      },
+      {
+        "option_id": "c",
+        "text": "Underpinning Contract (UC)"
+      },
+      {
+        "option_id": "d",
+        "text": "Non-Disclosure Agreement (NDA)"
+      },
+      {
+        "option_id": "e",
+        "text": "Memorandum of Understanding (MoU)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Service Level Agreement (SLA) adalah kesepakatan tertulis mengenai target tingkat layanan antara penyedia dan pelanggan (misal uptime, resolusi waktu henti). OLA adalah kesepakatan antar unit internal penyedia.",
+      "per_option": {
+        "a": "Benar; SLA mendefinisikan komitmen kualitas layanan kepada pengguna.",
+        "b": "OLA mengatur kesepakatan antar-tim teknis internal instansi.",
+        "c": "Underpinning Contract adalah kontrak hukum dengan pihak vendor eksternal.",
+        "d": "NDA adalah perjanjian kerahasiaan informasi.",
+        "e": "MoU adalah nota kesepahaman awal kerja sama non-teknis."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "sla-service-level-agreement"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "ITIL Service Design: SLA Management"
+    },
+    "source_refs": [
+      {
+        "title": "ITIL 4 Service Design",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-007",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "manajemen-perubahan-itil",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam tata kelola layanan TI (Change Enablement / Change Management), komite yang bertugas mengevaluasi kelayakan risiko, dampak, dan menyetujui perubahan besar pada arsitektur sistem produksi sebelum diterapkan adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Change Advisory Board (CAB)"
+      },
+      {
+        "option_id": "b",
+        "text": "Service Desk Team"
+      },
+      {
+        "option_id": "c",
+        "text": "Software Testing Council"
+      },
+      {
+        "option_id": "d",
+        "text": "Disaster Recovery Squad"
+      },
+      {
+        "option_id": "e",
+        "text": "Audit Internal BPK"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Change Advisory Board (CAB) adalah badan penasihat lintas fungsi yang menilai risiko operasional, dampak gangguan bisnis, dan kesiapan rencana rollback sebelum mengesahkan implementasi perubahan sistem produksi.",
+      "per_option": {
+        "a": "Benar; Change Advisory Board (CAB) mengevaluasi dan menyetujui permohonan perubahan sistem.",
+        "b": "Service Desk bertugas sebagai titik kontak pertama penanganan insiden pengguna.",
+        "c": "Dewan penguji fokus pada verifikasi fungsi aplikasi.",
+        "d": "Tim DR bertugas saat terjadi situasi darurat bencana.",
+        "e": "BPK bertugas memeriksa kepatuhan keuangan dan kinerja negara."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "manajemen-perubahan-itil"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "ITIL Change Enablement Practice"
+    },
+    "source_refs": [
+      {
+        "title": "ITIL 4 Practice Guides: Change Enablement",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-008",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "manajemen-risiko-proyek",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Strategi penanganan risiko negatif di mana instansi mengalihkan dampak finansial risiko server rusak kepada pihak ketiga melalui pembelian polis asuransi aset TI atau kontrak garansi vendor disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Risk Mitigation (Mitigasi)"
+      },
+      {
+        "option_id": "b",
+        "text": "Risk Avoidance (Penghindaran)"
+      },
+      {
+        "option_id": "c",
+        "text": "Risk Transference (Pengalihan)"
+      },
+      {
+        "option_id": "d",
+        "text": "Risk Acceptance (Penerimaan)"
+      },
+      {
+        "option_id": "e",
+        "text": "Risk Exploitation (Eksploitasi)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Risk Transference (Pengalihan Risiko) memindahkan dampak kepemilikan risiko dan tanggung jawab kompensasi kerugian kepada pihak ketiga (seperti asuransi, garansi SLA vendor, atau outsourcing).",
+      "per_option": {
+        "a": "Mitigasi adalah mengambil tindakan preventif mengurangi kemungkinan atau dampak risiko.",
+        "b": "Penghindaran adalah mengubah rencana proyek agar ancaman risiko hilang sepenuhnya.",
+        "c": "Benar; Pengalihan (Transference) melimpahkan risiko ke pihak ketiga.",
+        "d": "Penerimaan adalah memutuskan untuk menanggung sendiri risiko yang terjadi.",
+        "e": "Eksploitasi adalah strategi untuk risiko positif (peluang), bukan ancaman negatif."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "manajemen-risiko-proyek"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Manajemen Risiko Proyek ISO 31000 & PMBOK"
+    },
+    "source_refs": [
+      {
+        "title": "PMBOK Guide: Project Risk Management",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-009",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "cobit-governance",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kerangka kerja tata kelola TI enterprise global yang membedakan secara tegas antara domain Tata Kelola (Governance: Evaluate, Direct, Monitor - EDM) dan domain Manajemen (Management: PBR, DSR, MEA) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "COBIT (Control Objectives for Information and Related Technologies)"
+      },
+      {
+        "option_id": "b",
+        "text": "Scrum Agile"
+      },
+      {
+        "option_id": "c",
+        "text": "Six Sigma"
+      },
+      {
+        "option_id": "d",
+        "text": "TOGAF Architecture"
+      },
+      {
+        "option_id": "e",
+        "text": "CMMI"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "COBIT (khususnya COBIT 2019 / 5 oleh ISACA) menegaskan pemisahan peran: Governance (Dewan Pengarah/Pimpinan melakukan Evaluasi, Pengarahan, dan Pemantauan) vs Management (Eksekutif merencanakan, membangun, menjalankan, dan mengawasi aktivitas TI).",
+      "per_option": {
+        "a": "Benar; COBIT memisahkan EDM (Governance) dan Management domain secara formal.",
+        "b": "Scrum adalah kerangka kerja manajemen proyek tangkas pengembangan produk.",
+        "c": "Six Sigma berfokus pada pengendalian kualitas proses dan reduksi cacat.",
+        "d": "TOGAF berfokus pada pengembangan metodologi arsitektur enterprise.",
+        "e": "CMMI berfokus pada tingkat kematangan proses rekayasa perangkat lunak."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "cobit-governance"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "ISACA COBIT 2019 Framework: Governance and Management Objectives"
+    },
+    "source_refs": [
+      {
+        "title": "COBIT 2019 Framework (ISACA)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-010",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "scrum-burndown-chart",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Diagram visual dalam metode Scrum yang menyajikan sisa beban kerja (Story Points) terhadap sisa waktu hari kerja dalam sprint disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Sprint Burndown Chart"
+      },
+      {
+        "option_id": "b",
+        "text": "Burnup Portfolio Chart"
+      },
+      {
+        "option_id": "c",
+        "text": "Fishbone Diagram"
+      },
+      {
+        "option_id": "d",
+        "text": "Control Chart"
+      },
+      {
+        "option_id": "e",
+        "text": "Pareto Chart"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Sprint Burndown Chart memetakan sisa estimasi pekerjaan pada sumbu vertikal dan hari kalender sprint pada sumbu horizontal, menunjukkan apakah tim berada di jalur yang tepat (on track) untuk menyelesaikan Sprint Goal.",
+      "per_option": {
+        "a": "Benar; Burndown Chart melacak penurunan sisa beban kerja sprint harian.",
+        "b": "Burnup chart melacak akumulasi pekerjaan yang telah selesai meningkat ke atas.",
+        "c": "Fishbone diagram digunakan untuk analisis sebab-akibat masalah.",
+        "d": "Control chart memantau stabilitas proses statistik.",
+        "e": "Pareto chart menyajikan analisis aturan 80/20 penyebab masalah."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "scrum-burndown-chart"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Agile Metrics & Burndown Tracking"
+    },
+    "source_refs": [
+      {
+        "title": "Agile Estimating and Planning (Mike Cohn)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-011",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "cmmi-maturity-levels",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tingkatan kematangan proses CMMI (Capability Maturity Model Integration) di mana proses rekayasa perangkat lunak instansi telah terdokumentasi, terstandarisasi di seluruh organisasi, dan diintegrasikan ke dalam SOP resmi adalah tingkat...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Level 1: Initial (Ad-hoc)"
+      },
+      {
+        "option_id": "b",
+        "text": "Level 2: Managed"
+      },
+      {
+        "option_id": "c",
+        "text": "Level 3: Defined"
+      },
+      {
+        "option_id": "d",
+        "text": "Level 4: Quantitatively Managed"
+      },
+      {
+        "option_id": "e",
+        "text": "Level 5: Optimizing"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pada CMMI Level 3 (Defined), proses organisasi telah dibakukan secara menyeluruh (standard organization-wide processes) dan terdokumentasi rapi dalam standar prosedur operasional (SOP). Level 1 ad-hoc, Level 2 dikelola di level proyek individual.",
+      "per_option": {
+        "a": "Level 1 bersifat kacau, ad-hoc, dan bergantung pada pahlawan individu.",
+        "b": "Level 2 proses dikelola dan dapat diulang pada tingkat proyek spesifik.",
+        "c": "Benar; Level 3 (Defined) proses terstandarisasi di tingkat institusi organisasi.",
+        "d": "Level 4 proses diukur dan dikendalikan secara kuantitatif dengan metrik statistik.",
+        "e": "Level 5 proses terus dioptimasi secara adaptif melalui inovasi berkelanjutan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "cmmi-maturity-levels"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "CMMI Institute Maturity Models"
+    },
+    "source_refs": [
+      {
+        "title": "CMMI for Development",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-012",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "segregation-of-duties",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prinsip tata kelola TI dan audit yang melarang pengembang aplikasi (programmer) memiliki akses tulis langsung (write access) ke lingkungan server basis data produksi tanpa melalui prosedur rilis formal dikenal sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Single Point of Failure"
+      },
+      {
+        "option_id": "b",
+        "text": "Segregation of Duties (Pemisahan Tugas)"
+      },
+      {
+        "option_id": "c",
+        "text": "Continuous Deployment"
+      },
+      {
+        "option_id": "d",
+        "text": "Pair Programming"
+      },
+      {
+        "option_id": "e",
+        "text": "Disaster Recovery"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Segregation of Duties (SoD) adalah kontrol internal kepatuhan audit yang memisahkan wewenang antara pihak yang membuat kode (development) dan pihak yang mengoperasikan/mengakses data produksi (operations/DBA) untuk mencegah kecurangan atau kesalahan fatal.",
+      "per_option": {
+        "a": "SPOF adalah titik rentan tunggal yang dapat melumpuhkan keseluruhan sistem.",
+        "b": "Benar; Segregation of Duties mencegah potensi konflik kepentingan dan kesalahan fatal di lingkungan produksi.",
+        "c": "CD adalah pipeline otomatisasi rilis, yang tetap harus mematuhi aturan otorisasi gerbang.",
+        "d": "Pair programming adalah teknik dua programmer bekerja bersama pada satu komputer.",
+        "e": "Disaster recovery adalah strategi pemulihan sistem pasca-bencana."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "segregation-of-duties"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Standar Audit Sistem Informasi ISACA"
+    },
+    "source_refs": [
+      {
+        "title": "CISA Review Manual (ISACA)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-013",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "root-cause-5-whys",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Teknik analisis pemecahan masalah sederhana dalam manajemen operasional TI di mana tim berulang kali menanyakan \"Mengapa hal ini terjadi?\" secara berantai untuk menggali akar penyebab masalah teknis disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Teknik 5 Whys"
+      },
+      {
+        "option_id": "b",
+        "text": "SWOT Analysis"
+      },
+      {
+        "option_id": "c",
+        "text": "PESTLE Analysis"
+      },
+      {
+        "option_id": "d",
+        "text": "Monte Carlo Simulation"
+      },
+      {
+        "option_id": "e",
+        "text": "K-Fold Validation"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Teknik 5 Whys dikembangkan oleh Sakichi Toyoda (Toyota Production System) dan diadopsi luas dalam Problem Management ITIL untuk menembus gejala luar hingga menemukan akar penyebab kegagalan sistem.",
+      "per_option": {
+        "a": "Benar; Teknik 5 Whys menanyakan pertanyaan mengapa berulang kali untuk menemukan akar masalah.",
+        "b": "SWOT menganalisis kekuatan, kelemahan, peluang, dan ancaman strategis.",
+        "c": "PESTLE menganalisis faktor lingkungan makro eksternal organisasi.",
+        "d": "Simulasi Monte Carlo memodelkan probabilitas risiko dengan angka acak.",
+        "e": "K-Fold validation adalah teknik validasi silang pada machine learning."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "root-cause-5-whys"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Root Cause Analysis Techniques"
+    },
+    "source_refs": [
+      {
+        "title": "Root Cause Analysis: The Core of Problem Solving",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

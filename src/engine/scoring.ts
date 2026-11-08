@@ -86,6 +86,8 @@ export function scoreSession(
     | 'mode'
     | 'formation_category'
     | 'exam_profile_snapshot'
+    | 'exam_kind'
+    | 'skb_profile_snapshot'
   >,
   questionsMap: Record<
     string,
@@ -211,6 +213,26 @@ export function scoreSession(
     if (categoryRule) {
       initialResult.category_result = evaluateCategory(initialResult, categoryRule);
     }
+  }
+
+  // Hitung skb_result untuk simulasi SKB
+  if (session.exam_kind === 'skb') {
+    const totalQuestions = session.items.length;
+    let correct = 0;
+    for (const item of session.items) {
+      const q = questionsMap[item.question_id];
+      if (q && item.selected_option_id === q.answer_key) {
+        correct++;
+      }
+    }
+    const scaleMax =
+      session.skb_profile_snapshot?.components.find((c: { kind: string; cat?: { score_scale_max?: number } }) => c.kind === 'cat_skb')?.cat?.score_scale_max ?? 100;
+    const score100 = totalQuestions > 0 ? Math.round(((correct / totalQuestions) * scaleMax) * 100) / 100 : 0;
+    initialResult.skb_result = {
+      score_100: score100,
+      correct,
+      total: totalQuestions,
+    };
   }
 
   return initialResult;

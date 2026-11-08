@@ -973,5 +973,1010 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-001",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "kompleksitas-algoritma",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam algoritma pencarian biner (Binary Search) pada array terurut yang memiliki 128 elemen, berapa jumlah perbandingan maksimum pada kondisi terburuk (worst-case) untuk menemukan suatu elemen atau memastikan elemen tidak ada?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "5 kali perbandingan",
+        "value": 5
+      },
+      {
+        "option_id": "b",
+        "text": "7 kali perbandingan",
+        "value": 7
+      },
+      {
+        "option_id": "c",
+        "text": "14 kali perbandingan",
+        "value": 14
+      },
+      {
+        "option_id": "d",
+        "text": "64 kali perbandingan",
+        "value": 64
+      },
+      {
+        "option_id": "e",
+        "text": "128 kali perbandingan",
+        "value": 128
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kompleksitas pencarian biner adalah O(log2 N). Untuk N = 128, log2(128) = 7 langkah perbandingan maksimum.",
+      "per_option": {
+        "a": "Kurang tepat; 2^5 = 32 elemen.",
+        "b": "Benar; ceil(log2(128)) = 7 perbandingan.",
+        "c": "Kurang tepat; 14 adalah 2 x 7, bukan nilai logaritmik.",
+        "d": "Kurang tepat; 64 adalah N/2.",
+        "e": "Kurang tepat; 128 adalah worst-case pencarian linear O(N)."
+      },
+      "pitfall": "Jangan tertukar antara pencarian linear O(N) dan pencarian biner O(log N)."
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "kompleksitas-algoritma"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "algo-eval",
+      "params": {
+        "kind": "binary_search_steps",
+        "n": 128
+      },
+      "verified_at": "2026-11-08",
+      "notes": null
+    },
+    "source_refs": [
+      {
+        "title": "Introduction to Algorithms (CLRS)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-002",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "struktur-data-stack",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Struktur data manakah yang bekerja berdasarkan prinsip LIFO (Last In First Out) dan paling tepat digunakan untuk mengimplementasikan fitur tombol \"Undo\" pada aplikasi layanan publik?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Queue (Antrean)",
+        "value": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Binary Search Tree",
+        "value": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Stack (Tumpukan)",
+        "value": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Hash Table",
+        "value": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Graph Berbobot",
+        "value": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Stack beroperasi secara LIFO (Last In First Out); aksi terakhir yang dilakukan adalah aksi pertama yang dibatalkan pada operasi Undo.",
+      "per_option": {
+        "a": "Queue menerapkan FIFO (First In First Out), cocok untuk antrean tiket bukan undo.",
+        "b": "Binary Tree cocok untuk pencarian data hierarkis terurut.",
+        "c": "Benar; Stack LIFO mencatat riwayat aksi dan membatalkan aksi paling akhir terlebih dahulu.",
+        "d": "Hash Table digunakan untuk pencarian key-value O(1).",
+        "e": "Graph digunakan untuk pemodelan relasi dan rute jaringan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "struktur-data-stack"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Konsep baku struktur data LIFO pada ilmu komputer."
+    },
+    "source_refs": [
+      {
+        "title": "Struktur Data & Algoritma",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-003",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "oop-encapsulation",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam pemrograman berorientasi objek (OOP), konsep menyembunyikan rincian data internal suatu objek dan hanya mengizinkan modifikasi melalui method (getter/setter) resmi disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Polymorphism"
+      },
+      {
+        "option_id": "b",
+        "text": "Inheritance"
+      },
+      {
+        "option_id": "c",
+        "text": "Abstraction"
+      },
+      {
+        "option_id": "d",
+        "text": "Encapsulation"
+      },
+      {
+        "option_id": "e",
+        "text": "Overriding"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Enkapsulasi (Encapsulation) adalah pembungkusan data dan method menjadi satu unit serta membatasi akses langsung dari luar objek untuk menjaga integritas data.",
+      "per_option": {
+        "a": "Polymorphism adalah kemampuan objek memiliki banyak bentuk/perilaku berbeda.",
+        "b": "Inheritance adalah pewarisan atribut/method dari kelas induk ke anak.",
+        "c": "Abstraction adalah penyembunyian kompleksitas implementasi dan hanya menampilkan fungsi penting.",
+        "d": "Benar; Encapsulation memproteksi state internal menggunakan private modifier dan method akses khusus.",
+        "e": "Overriding adalah penulisan ulang method turunan dari kelas induk."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "oop-encapsulation"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "4 Pilar Utama Object-Oriented Programming"
+    },
+    "source_refs": [
+      {
+        "title": "OOP Principles",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-004",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "kompleksitas-sorting",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Algoritma pengurutan manakah di bawah ini yang memiliki kompleksitas waktu rata-rata O(N log N) dan menerapkan pendekatan Divide and Conquer?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bubble Sort"
+      },
+      {
+        "option_id": "b",
+        "text": "Selection Sort"
+      },
+      {
+        "option_id": "c",
+        "text": "Insertion Sort"
+      },
+      {
+        "option_id": "d",
+        "text": "Merge Sort"
+      },
+      {
+        "option_id": "e",
+        "text": "Counting Sort"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Merge Sort membagi array menjadi dua bagian rekursif (Divide), mengurutkan, lalu menggabungkannya kembali (Conquer) dengan kompleksitas O(N log N) pada best, average, dan worst case.",
+      "per_option": {
+        "a": "Bubble sort memiliki kompleksitas rata-rata O(N^2).",
+        "b": "Selection sort selalu O(N^2) pada semua kondisi.",
+        "c": "Insertion sort memiliki kompleksitas rata-rata O(N^2).",
+        "d": "Benar; Merge Sort menerapkan paradigma divide-and-conquer dengan waktu O(N log N).",
+        "e": "Counting sort bersifat non-perbandingan dan memiliki waktu O(N + K)."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "kompleksitas-sorting"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Kompleksitas standar algoritma sorting"
+    },
+    "source_refs": [
+      {
+        "title": "Algorithm Design Manual",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-005",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "struktur-data-queue",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam sistem tiket pelayanan satu pintu (PTSP), antrean pemohon diproses berurutan di mana pemohon yang pertama datang akan pertama kali dilayani. Struktur data yang paling tepat adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Queue (FIFO)"
+      },
+      {
+        "option_id": "b",
+        "text": "Stack (LIFO)"
+      },
+      {
+        "option_id": "c",
+        "text": "Priority Stack"
+      },
+      {
+        "option_id": "d",
+        "text": "Max Heap"
+      },
+      {
+        "option_id": "e",
+        "text": "Disjoint Set"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Queue bekerja dengan prinsip FIFO (First In First Out), elemen yang masuk paling awal pada enqueue akan keluar paling awal pada dequeue.",
+      "per_option": {
+        "a": "Benar; Queue FIFO mencerminkan antrean loket pelayanan nyata secara adil.",
+        "b": "Stack LIFO justru akan melayani pemohon yang paling akhir datang terlebih dahulu.",
+        "c": "Priority Stack bukan struktur standar FIFO.",
+        "d": "Max Heap mengeluarkan nilai terbesar, bukan urutan kedatangan.",
+        "e": "Disjoint Set digunakan untuk mendeteksi siklus graf atau partisi himpunan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "struktur-data-queue"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Prinsip antrean FIFO"
+    },
+    "source_refs": [
+      {
+        "title": "Data Structures and Algorithms in Java",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-006",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "kompleksitas-loop",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah potongan kode memiliki dua loop bersarang (nested loop) di mana loop luar berjalan N kali dan loop dalam berjalan N kali. Berapakah kompleksitas waktu Big-O dari operasi tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "O(N)"
+      },
+      {
+        "option_id": "b",
+        "text": "O(log N)"
+      },
+      {
+        "option_id": "c",
+        "text": "O(N log N)"
+      },
+      {
+        "option_id": "d",
+        "text": "O(N^2)"
+      },
+      {
+        "option_id": "e",
+        "text": "O(2^N)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Dua loop bersarang dengan batas N masing-masing mengeksekusi operasi sebanyak N x N = N^2 kali, sehingga kompleksitasnya O(N^2).",
+      "per_option": {
+        "a": "O(N) adalah untuk satu loop tunggal.",
+        "b": "O(log N) adalah untuk pembagian eksponensial (seperti binary search).",
+        "c": "O(N log N) adalah untuk algoritma divide and conquer efisien.",
+        "d": "Benar; perkalian iterasi N * N menghasilkan waktu kuadratik O(N^2).",
+        "e": "O(2^N) adalah waktu eksponensial (seperti brute-force rekursi subset)."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "kompleksitas-loop"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "algo-eval",
+      "params": {
+        "kind": "complexity_steps",
+        "n": 10,
+        "complexity": "n2"
+      },
+      "verified_at": "2026-11-08",
+      "notes": null
+    },
+    "source_refs": [
+      {
+        "title": "Big O Notation Guide",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-007",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pencarian-hash-table",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Keunggulan utama struktur data Hash Table dibandingkan Balanced Binary Search Tree dalam operasi pencarian data kunci unik adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Hash Table selalu menjamin data tersimpan dalam keadaan terurut alfabetis"
+      },
+      {
+        "option_id": "b",
+        "text": "Kompleksitas pencarian rata-rata Hash Table adalah O(1) konstan"
+      },
+      {
+        "option_id": "c",
+        "text": "Hash Table tidak membutuhkan memori tambahan sama sekali"
+      },
+      {
+        "option_id": "d",
+        "text": "Hash Table kebal terhadap masalah collision (tabrakan nilai hash)"
+      },
+      {
+        "option_id": "e",
+        "text": "Hash Table lebih efisien untuk operasi range query (pencarian rentang)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Hash table menghitung indeks lokasi memori via fungsi hash secara langsung sehingga waktu pencarian rata-rata adalah O(1), sedangkan balanced BST membutuhkan O(log N).",
+      "per_option": {
+        "a": "Salah; Hash Table tidak menyimpan elemen dalam keadaan terurut.",
+        "b": "Benar; operasi look-up rata-rata O(1) konstan berkat pemetaan fungsi hash.",
+        "c": "Salah; Hash Table membutuhkan alokasi bucket array memori yang memadai.",
+        "d": "Salah; Hash Table tetap memiliki potensi collision yang harus ditangani (chaining/open addressing).",
+        "e": "Salah; BST jauh lebih unggul untuk range query dibanding Hash Table."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pencarian-hash-table"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Karakteristik Hash Table vs BST"
+    },
+    "source_refs": [
+      {
+        "title": "Data Structures and Algorithm Analysis",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-008",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "rekursi-base-case",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam penulisan fungsi rekursif, komponen yang mutlak harus ada untuk mencegah terjadinya kesalahan Stack Overflow (rekursi tak terbatas) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Catch block exception"
+      },
+      {
+        "option_id": "b",
+        "text": "Base case (kondisi berhenti)"
+      },
+      {
+        "option_id": "c",
+        "text": "Deklarasi variabel global"
+      },
+      {
+        "option_id": "d",
+        "text": "Loop while bertingkat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pointer referensi ganda"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Base case adalah kondisi terminasi yang menghentikan pemanggilan rekursif lebih lanjut dan mengembalikan nilai tanpa menambah frame call stack baru.",
+      "per_option": {
+        "a": "Catch block menangani exception saat runtime, bukan mencegah pemanggilan berulang.",
+        "b": "Benar; Base case adalah kondisi syarat batas yang mutlak menghentikan rantai rekursi.",
+        "c": "Variabel global tidak mengontrol pemanggilan frame call stack.",
+        "d": "Loop while bertingkat adalah iterasi, bukan syarat rekursi.",
+        "e": "Pointer referensi tidak menjamin terminasi pemanggilan fungsi."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "rekursi-base-case"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Prinsip rekursi dasar"
+    },
+    "source_refs": [
+      {
+        "title": "Programming Fundamentals",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-009",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "linked-list",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kelebihan struktur data Singly Linked List dibandingkan Array statis konvensional saat menangani data transaksi dinamis adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Akses acak (random access) elemen ke-i dapat dilakukan dalam waktu O(1)"
+      },
+      {
+        "option_id": "b",
+        "text": "Penyisipan (insertion) di awal list dapat dilakukan dalam O(1) tanpa menggeser elemen lain"
+      },
+      {
+        "option_id": "c",
+        "text": "Linked List membutuhkan memori yang lebih sedikit per node dibanding array"
+      },
+      {
+        "option_id": "d",
+        "text": "Data tersimpan secara bersebelahan (contiguous) dalam memori fisik RAM"
+      },
+      {
+        "option_id": "e",
+        "text": "Pencarian elemen bernilai X dapat dilakukan dalam waktu O(log N)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pada Linked List, penyisipan elemen di awal (head) hanya memerlukan pengubahan pointer next dalam waktu O(1), sedangkan array harus menggeser seluruh elemen sebesar O(N).",
+      "per_option": {
+        "a": "Salah; Linked list membutuhkan traversal sekuensial O(N) untuk mencapai indeks ke-i.",
+        "b": "Benar; penambahan node baru di head hanya mengubah pointer head.next secara O(1).",
+        "c": "Salah; Linked list membutuhkan memori ekstra untuk menyimpan pointer next.",
+        "d": "Salah; node Linked List tersebar di heap memory, bukan contiguous.",
+        "e": "Salah; pencarian linear Linked List memerlukan O(N) karena tidak bisa binary search acak."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "linked-list"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Array vs Linked List"
+    },
+    "source_refs": [
+      {
+        "title": "Data Structures and Algorithms",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-010",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "tree-traversal",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pada Binary Search Tree (BST), teknik penelusuran (traversal) manakah yang menghasilkan urutan data tercetak secara berurutan dari nilai terkecil ke nilai terbesar (ascending)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pre-order Traversal (Root, Left, Right)"
+      },
+      {
+        "option_id": "b",
+        "text": "In-order Traversal (Left, Root, Right)"
+      },
+      {
+        "option_id": "c",
+        "text": "Post-order Traversal (Left, Right, Root)"
+      },
+      {
+        "option_id": "d",
+        "text": "Level-order Traversal (Breadth First)"
+      },
+      {
+        "option_id": "e",
+        "text": "Reverse Post-order Traversal"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "In-order traversal mengunjungi anak kiri (nilai lebih kecil), lalu root, lalu anak kanan (nilai lebih besar), sehingga menghasilkan urutan data terurut menaik (ascending).",
+      "per_option": {
+        "a": "Pre-order mencetak root terlebih dahulu, cocok untuk kloning struktur pohon.",
+        "b": "Benar; In-order (Left -> Root -> Right) pada BST selalu menghasilkan urutan terurut menaik.",
+        "c": "Post-order mencetak root paling akhir, cocok untuk pembebasan memori pohon.",
+        "d": "Level-order mencetak data per tingkat kedalaman, bukan urutan numerik.",
+        "e": "Reverse post-order digunakan untuk topological sort pada graf terarah."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "tree-traversal"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Traversal BST In-order"
+    },
+    "source_refs": [
+      {
+        "title": "Tree Traversal Principles",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-011",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "algoritma-greedy",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prinsip utama yang membedakan Algoritma Greedy dari Pemrograman Dinamis (Dynamic Programming) dalam memecahkan masalah optimasi adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Greedy membuat keputusan terbaik pada setiap langkah lokal tanpa mempertimbangkan konsekuensi masa depan"
+      },
+      {
+        "option_id": "b",
+        "text": "Greedy selalu menjamin solusi global optimal pada semua jenis masalah"
+      },
+      {
+        "option_id": "c",
+        "text": "Greedy memecah masalah menjadi submasalah yang saling tumpang tindih (overlapping subproblems)"
+      },
+      {
+        "option_id": "d",
+        "text": "Greedy menyimpan hasil komputasi sebelumnya ke dalam tabel memoization"
+      },
+      {
+        "option_id": "e",
+        "text": "Greedy memerlukan evaluasi seluruh pohon kemungkinan secara exhaustive"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Algoritma Greedy mengambil pilihan terbaik yang tampak saat itu (local optimum) dengan harapan mencapai global optimum, tanpa melakukan evaluasi ulang atau memoization seperti Dynamic Programming.",
+      "per_option": {
+        "a": "Benar; strategi greedy memilih langkah terbaik saat ini secara lokal tanpa mundur (no backtracking).",
+        "b": "Salah; greedy tidak selalu menghasilkan solusi global optimal untuk semua masalah (misal 0/1 knapsack).",
+        "c": "Salah; overlapping subproblems adalah karakteristik Dynamic Programming.",
+        "d": "Salah; memoization adalah teknik khas Dynamic Programming.",
+        "e": "Salah; evaluasi seluruh kemungkinan adalah pendekatan Brute Force / Backtracking."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "algoritma-greedy"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Greedy vs Dynamic Programming"
+    },
+    "source_refs": [
+      {
+        "title": "Algorithms by Robert Sedgewick",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-012",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "solid-principles",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prinsip \"Single Responsibility Principle\" (SRP) dalam desain perangkat lunak SOLID menyatakan bahwa suatu class harus...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memiliki tepat satu alasan untuk berubah (hanya mengemban satu tanggung jawab bisnis spesifik)"
+      },
+      {
+        "option_id": "b",
+        "text": "Hanya boleh memiliki tepat satu method publik"
+      },
+      {
+        "option_id": "c",
+        "text": "Terbuka untuk modifikasi kode namun tertutup untuk ekstensi fungsional"
+      },
+      {
+        "option_id": "d",
+        "text": "Dapat diinstansiasi menjadi tepat satu objek tunggal (Singleton)"
+      },
+      {
+        "option_id": "e",
+        "text": "Hanya boleh diwarisi oleh satu sub-class turunan saja"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "SRP menyatakan bahwa setiap modul atau kelas hanya boleh memiliki satu tanggung jawab atau satu alasan untuk berubah (single reason to change).",
+      "per_option": {
+        "a": "Benar; kelas hanya menangani satu domain fungsi spesifik sehingga mudah diuji dan dipelihara.",
+        "b": "Salah; kelas dapat memiliki banyak method asalkan semuanya mendukung tanggung jawab tunggal tersebut.",
+        "c": "Salah; itu adalah kebalikan dari Open/Closed Principle.",
+        "d": "Salah; itu adalah definisi pola desain Singleton, bukan SRP.",
+        "e": "Salah; pewarisan kelas tidak dibatasi oleh prinsip SRP."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "solid-principles"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "SOLID Design Principles oleh Robert C. Martin"
+    },
+    "source_refs": [
+      {
+        "title": "Clean Architecture",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-013",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "penanganan-eksepsi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam blok penanganan galat try-catch-finally pada sebagian besar bahasa pemrograman modern, blok `finally` berfungsi untuk...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menangkap jenis error yang tidak terduga"
+      },
+      {
+        "option_id": "b",
+        "text": "Mengeksekusi kode pembersihan (seperti menutup koneksi basis data atau file stream) baik terjadi error maupun tidak"
+      },
+      {
+        "option_id": "c",
+        "text": "Melempar kembali (re-throw) eksepsi ke level pemanggil teratas"
+      },
+      {
+        "option_id": "d",
+        "text": "Hanya dieksekusi bila tidak ada satupun exception yang terjadi pada blok try"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengabaikan seluruh error yang terlempar dan memaksa program terus berjalan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Blok `finally` selalu dieksekusi setelah try dan catch selesai, terlepas dari apakah terjadi eksepsi atau tidak. Sangat ideal untuk pelepasan sumber daya (cleanup/closing connections).",
+      "per_option": {
+        "a": "Menangkap error adalah fungsi blok `catch`.",
+        "b": "Benar; `finally` menjamin pembersihan resource dijalankan tanpa terkecuali.",
+        "c": "Re-throw dilakukan dengan keyword `throw` di dalam blok catch.",
+        "d": "Salah; `finally` tetap dieksekusi meskipun terjadi eksepsi di blok try.",
+        "e": "Mengabaikan error secara diam-diam (swallowing exception) adalah anti-pattern dalam blok catch."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "penanganan-eksepsi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Exception handling semantics"
+    },
+    "source_refs": [
+      {
+        "title": "Clean Code: A Handbook of Agile Software Craftsmanship",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

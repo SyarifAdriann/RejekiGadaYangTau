@@ -973,5 +973,993 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-001",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "etika-insiden-pelayanan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Saat hari pertama pembukaan layanan publik penting, server aplikasi antrean daring instansi Anda tiba-tiba down akibat lonjakan pengunjung. Antrean fisik di kantor mulai ricuh dan pimpinan meminta penjelasan segera. Tindakan prioritas yang paling profesional dan beretika sebagai ASN IT adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyalahkan vendor pihak ketiga pembuat aplikasi di depan publik dan media"
+      },
+      {
+        "option_id": "b",
+        "text": "Segera berkoordinasi dengan tim teknis melakukan diagnosa bottleneck/restart layanan, mengaktifkan prosedur darurat (contingency plan) tiket antrean manual sementara agar warga tetap terlayani, dan menyampaikan laporan kendala secara transparan kepada pimpinan beserta estimasi waktu pemulihan"
+      },
+      {
+        "option_id": "c",
+        "text": "Mematikan ponsel dan meninggalkan kantor agar tidak dimarahi pimpinan"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengunci pintu ruang server dan melarang siapa pun masuk tanpa memberi solusi"
+      },
+      {
+        "option_id": "e",
+        "text": "Membuat postingan klarifikasi di media sosial pribadi menyalahkan keterbatasan server dinas"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Sebagai ASN profesional yang berorientasi pelayanan, fokus utama adalah kelangsungan layanan publik (mengaktifkan SOP darurat antrean manual), penanganan teknis cepat, dan komunikasi transparan tanpa menyalahkan pihak lain.",
+      "per_option": {
+        "a": "Menyalahkan pihak lain melanggar kode etik akuntabilitas dan merusak citra instansi.",
+        "b": "Benar; mengaktifkan rencana darurat demi melayani warga, penanganan teknis segera, dan pelaporan jelas ke pimpinan.",
+        "c": "Lari dari tanggung jawab adalah pelanggaran disiplin berat ASN.",
+        "d": "Panik dan menutup diri memperparah situasi krisis.",
+        "e": "Mengumbar kelemahan internal dinas di medsos pribadi melanggar integritas dan kode etik ASN."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "etika-insiden-pelayanan"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Core Values BerAKHLAK: Berorientasi Pelayanan & Akuntabel"
+    },
+    "source_refs": [
+      {
+        "title": "SE MenPANRB No. 20 Tahun 2021",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-002",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "perintah-atasan-menyimpang",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pimpinan instansi meminta Anda secara lisan untuk mengekstrak dan memberikan basis data lengkap berisi nama, NIK, dan nomor HP pelamar kerja dari server dinas untuk dibagikan kepada tim sukses partai politik. Sikap Anda yang paling tepat sesuai UU ASN dan UU PDP adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Langsung mematuhi perintah karena pimpinan memegang jabatan tertinggi di dinas"
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak secara santun dan profesional dengan menjelaskan ketentuan hukum larangan penyalahgunaan data pribadi (UU PDP) serta asas netralitas ASN (UU ASN), serta meminta arahan tertulis resmi jika pimpinan tetap bersikeras"
+      },
+      {
+        "option_id": "c",
+        "text": "Menjual data tersebut untuk keuntungan pribadi sebelum memberikannya ke pimpinan"
+      },
+      {
+        "option_id": "d",
+        "text": "Menghapus seluruh database server agar pimpinan tidak bisa mengakses data lagi"
+      },
+      {
+        "option_id": "e",
+        "text": "Menuruti perintah dengan syarat Anda dijanjikan kenaikan pangkat lebih cepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "ASN wajib netral dan mematuhi peraturan perundang-undangan. Membagikan data pribadi warga untuk kepentingan politik melanggar UU PDP dan asas netralitas ASN. Pasal 24 UU ASN menegaskan kewajiban menolak perintah yang bertentangan dengan hukum.",
+      "per_option": {
+        "a": "Kepatuhan ASN dibatasi oleh hukum; perintah yang melanggar undang-undang wajib ditolak.",
+        "b": "Benar; menolak secara santun berbasis aturan hukum dan menjaga netralitas serta keamanan data.",
+        "c": "Menjual data adalah tindak pidana kejahatan siber berat.",
+        "d": "Merusak database negara adalah sabotase ilegal yang melanggar UU ITE.",
+        "e": "Kolusi untuk kenaikan pangkat adalah pelanggaran kode etik integritas."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "perintah-atasan-menyimpang"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "UU No. 20 Tahun 2023 tentang ASN & UU PDP No. 27/2022"
+    },
+    "source_refs": [
+      {
+        "title": "UU Nomor 20 Tahun 2023 tentang ASN",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-003",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "komunikasi-teknis-ke-non-teknis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam wawancara SKB, Anda ditanya: \"Bagaimana cara Anda menjelaskan usulan anggaran migrasi server ke cloud kepada Kepala Dinas yang berlatar belakang non-TI agar beliau menyetujuinya?\". Jawaban terbaik Anda adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menggunakan istilah teknis bahasa Inggris serumit mungkin agar terlihat sangat kompeten"
+      },
+      {
+        "option_id": "b",
+        "text": "Menerjemahkan manfaat teknis ke dalam bahasa nilai bisnis dan pelayanan publik: menjelaskan efisiensi anggaran jangka panjang, jaminan sistem tidak mudah down saat jam kerja, keamanan data dari bencana fisik, serta perbandingan biaya CAPEX vs OPEX yang mudah dipahami"
+      },
+      {
+        "option_id": "c",
+        "text": "Menyatakan bahwa pimpinan tidak perlu tahu rincian teknis dan cukup menandatangani berkas pencairan"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengancam bahwa jika usulan tidak disetujui maka sistem dinas pasti akan diretas"
+      },
+      {
+        "option_id": "e",
+        "text": "Meminta staf humas yang menjelaskan karena merasa bukan tugas seorang programmer"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kompetensi komunikasi strategis ASN IT diuji pada kemampuan mengonversi arsitektur teknis rumit menjadi argumen nilai publik (manfaat layanan warga, efisiensi anggaran, mitigasi risiko) yang relevan bagi pengambil kebijakan non-teknis.",
+      "per_option": {
+        "a": "Jargon teknis berlebihan justru membingungkan dan menghambat komunikasi efektif.",
+        "b": "Benar; menyelaraskan teknologi dengan tujuan organisasi dan bahasa nilai publik.",
+        "c": "Sikap arogan yang meremehkan pimpinan melanggar etika birokrasi.",
+        "d": "Menakut-nakuti pimpinan tanpa dasar analisis risiko profesional adalah tindakan manipulatif.",
+        "e": "ASN IT harus mampu mempresentasikan dan mempertanggungjawabkan usulan teknologinya sendiri."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "komunikasi-teknis-ke-non-teknis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Kompetensi Sosio-Kultural & Teknis JF Pranata Komputer"
+    },
+    "source_refs": [
+      {
+        "title": "Kamus Kompetensi Teknis JF Pranata Komputer BKN",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-004",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "kolaborasi-ego-sektoral",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Saat instansi Anda hendak mengintegrasikan data layanan perizinan dengan dinas lain, kepala bidang di dinas mitra enggan berbagi data karena menganggap basis data tersebut adalah milik eksklusif dinasnya (ego sektoral). Upaya Anda sebagai ASN IT adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Melakukan peretasan (hacking) diam-diam ke server dinas mitra untuk menyalin data"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyerah dan membiarkan warga menginput data yang sama berulang kali di kedua dinas"
+      },
+      {
+        "option_id": "c",
+        "text": "Mengajak tim teknis dinas mitra berdialog, menjelaskan mandat regulasi SPBE dan SDI tentang bagi pakai data antar-instansi, menjamin keamanan pertukaran data via API terenkripsi, serta menyusun MoU teknis interoperabilitas yang menguntungkan kedua belah pihak"
+      },
+      {
+        "option_id": "d",
+        "text": "Membuat berita viral di media sosial tentang keburukan dinas mitra tersebut"
+      },
+      {
+        "option_id": "e",
+        "text": "Melaporkan dinas mitra ke pihak kepolisian dengan tuduhan makar"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Tantangan integrasi SPBE terbesar sering kali bersifat non-teknis (kultur ego sektoral). Pendekatan kolaboratif (nilai Kolaboratif BerAKHLAK) melalui dialog, dasar hukum resmi (Perpres 95/2018 & 39/2019), dan jaminan tata kelola teknis adalah solusi yang profesional.",
+      "per_option": {
+        "a": "Peretasan adalah tindak pidana ilegal access yang melanggar hukum berat.",
+        "b": "Sikap pasif merugikan pelayanan publik masyarakat.",
+        "c": "Benar; pendekatan kolaboratif, sosialisasi regulasi, dan kepastian tata kelola keamanan data.",
+        "d": "Membuat viral merusak hubungan kerja sama antar-instansi pemerintah.",
+        "e": "Tuduhan berlebihan yang tidak berdasar hukum."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "kolaborasi-ego-sektoral"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Core Values BerAKHLAK: Kolaboratif & Harmonis"
+    },
+    "source_refs": [
+      {
+        "title": "Pedoman Transformasi Budaya Digital ASN",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-005",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pengelolaan-kode-sumber-milik-negara",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Setelah aplikasi sistem informasi dinas selesai dibangun oleh tim pengembang internal ASN, seluruh kode sumber (source code) dan dokumentasi arsitektur aplikasi tersebut berstatus sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kekayaan intelektual pribadi programmer yang boleh dijual kembali ke daerah lain"
+      },
+      {
+        "option_id": "b",
+        "text": "Aset Tak Berwujud milik Pemerintah Negara Republik Indonesia yang wajib didokumentasikan, disimpan di repositori resmi pemerintah, dan dilindungi keamanannya"
+      },
+      {
+        "option_id": "c",
+        "text": "File sampah yang harus dihapus setelah aplikasi berjalan di server"
+      },
+      {
+        "option_id": "d",
+        "text": "Milik pribadi pimpinan kantor secara turun-temurun"
+      },
+      {
+        "option_id": "e",
+        "text": "Domain publik yang wajib disebarkan kodenya beserta password root ke internet"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Perangkat lunak yang dikembangkan menggunakan sumber daya dan jam kerja kedinasan negara merupakan Barang Milik Negara (BMN) kategori Aset Tak Berwujud yang wajib dicatat dalam inventaris aset instansi.",
+      "per_option": {
+        "a": "Programmer dilarang mengklaim atau memperjualbelikan kode yang dibuat untuk kedinasan.",
+        "b": "Benar; Source code adalah Aset Tak Berwujud Milik Negara yang wajib diarsipkan di repositori resmi.",
+        "c": "Menghapus source code menghilangkan kemampuan pemeliharaan aplikasi (maintainability).",
+        "d": "Bukan warisan pribadi individu pejabat.",
+        "e": "Mengekspos rahasia kredensial sistem melanggar keamanan informasi negara."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pengelolaan-kode-sumber-milik-negara"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Standar Akuntansi Pemerintah (SAP) Aset Tak Berwujud TIK"
+    },
+    "source_refs": [
+      {
+        "title": "PMK tentang Pengelolaan Barang Milik Negara Berupa Aset Tak Berwujud",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-006",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "prioritas-fitur-keterbatasan-waktu",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Menjelang peluncuran sistem dalam 1 pekan, Anda menyadari masih ada 10 fitur tambahan yang belum selesai dikerjakan, sementara waktu sangat terbatas. Langkah terbaik yang Anda ambil adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memaksa menyelesaikan semua fitur dengan mengabaikan pengujian keamanan dan validasi input"
+      },
+      {
+        "option_id": "b",
+        "text": "Melakukan triase prioritas bersama Product Owner/Pimpinan: memastikan fitur inti pelayanan publik (core MVP) telah stabil, aman, dan teruji penuh, serta menunda fitur sekunder yang tidak krusial ke jadwal pembaruan (update) berikutnya"
+      },
+      {
+        "option_id": "c",
+        "text": "Membatalkan seluruh peluncuran sistem secara sepihak tanpa memberitahu siapa pun"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengundurkan diri dari ASN karena merasa beban kerja terlalu tinggi"
+      },
+      {
+        "option_id": "e",
+        "text": "Menyalin kode bajakan dari website luar negeri tanpa lisensi yang sah"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Dalam rekayasa perangkat lunak profesional, mengorbankan keamanan dan stabilitas demi mengejar kuantitas fitur adalah kesalahan fatal. Mengutamakan MVP (Minimum Viable Product) yang aman dan stabil adalah keputusan arsitektur yang bijak.",
+      "per_option": {
+        "a": "Mengabaikan keamanan akan berakibat fatal pada potensi kebocoran data saat rilis.",
+        "b": "Benar; triase prioritas memastikan fungsi inti stabil dan menjadwalkan sisanya secara realistis.",
+        "c": "Membatalkan sepihak tanpa koordinasi menunjukkan sikap tidak bertanggung jawab.",
+        "d": "Menyerah tanpa solusi adalah sikap tidak pantas bagi seorang abdi negara.",
+        "e": "Menggunakan kode bajakan melanggar hak cipta dan berisiko backdoor keamanan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "prioritas-fitur-keterbatasan-waktu"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Manajemen Ruang Lingkup Proyek Agile MVP"
+    },
+    "source_refs": [
+      {
+        "title": "The Lean Startup (Eric Ries)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-007",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "handling-user-resistance",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Saat aplikasi persuratan dinas baru diluncurkan, sejumlah pegawai senior menolak menggunakan aplikasi karena merasa lebih nyaman dengan sistem manual kertas yang sudah puluhan tahun mereka jalankan. Sikap dan tindakan Anda adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengejek pegawai senior tersebut sebagai orang yang gaptek (gagap teknologi)"
+      },
+      {
+        "option_id": "b",
+        "text": "Melakukan pendekatan persuasif dan empatik: menyelenggarakan bimbingan teknis (bimtek) ramah pengguna, menyederhanakan antarmuka (UI/UX) aplikasi, mendengarkan masukan kendala mereka, serta mendampingi secara sabar hingga mereka terbiasa"
+      },
+      {
+        "option_id": "c",
+        "text": "Mengunci komputer para pegawai senior tersebut agar tidak bisa bekerja"
+      },
+      {
+        "option_id": "d",
+        "text": "Membiarkan aplikasi ditinggalkan dan kembali ke sistem kertas sepenuhnya"
+      },
+      {
+        "option_id": "e",
+        "text": "Melaporkan mereka ke pimpinan agar dipotong gajinya"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Manajemen perubahan (Change Management) memerlukan empati dan pelatihan bertahap. Penolakan pengguna seringkali bukan karena membangkang, melainkan karena rasa cemas terhadap ketidaktahuan teknologi baru.",
+      "per_option": {
+        "a": "Mengejek rekan kerja melanggar nilai Harmonis dan etika ASN.",
+        "b": "Benar; bimbingan ramah, perbaikan UX, dan pendampingan bertahap memfasilitasi adopsi digital sukses.",
+        "c": "Mengunci komputer rekan kerja adalah sabotase internal yang tidak etis.",
+        "d": "Kembali ke kertas menggagalkan target modernisasi transformasi digital SPBE.",
+        "e": "Pendekatan hukuman represif justru menciptakan resistensi dan iklim kerja yang toksik."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "handling-user-resistance"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Prosci ADKAR Model for Change Management"
+    },
+    "source_refs": [
+      {
+        "title": "Change Management: The People Side of Change",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-008",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "manajemen-insiden-kebocoran",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Anda secara tidak sengaja menemukan bahwa salah satu API portal perizinan daerah mengekspos data pribadi foto KTP ribuan warga ke internet tanpa enkripsi dan tanpa autentikasi. Langkah pertama yang wajib Anda lakukan adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengunggah tangkapan layar celah keamanan tersebut ke forum media sosial agar viral dan dipuji sebagai hacker hebat"
+      },
+      {
+        "option_id": "b",
+        "text": "Segera mendokumentasikan temuan secara internal, melaporkannya langsung secara berjenjang kepada pimpinan dan tim penanggung jawab teknis/CSIRT untuk segera dilakukan penutupan akses (containment), serta menjaga kerahasiaan celah tersebut agar tidak dieksploitasi pihak luar"
+      },
+      {
+        "option_id": "c",
+        "text": "Mengabaikannya karena itu bukan aplikasi yang Anda kembangkan sendiri"
+      },
+      {
+        "option_id": "d",
+        "text": "Memeras kepala dinas dengan meminta imbalan uang jika ingin celah tersebut diperbaiki"
+      },
+      {
+        "option_id": "e",
+        "text": "Menghapus seluruh file foto KTP tersebut dari server"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Prinsip Responsible Disclosure mewajibkan temuan celah keamanan dilaporkan secara tertutup dan segera kepada pihak berwenang internal (pimpinan/CSIRT) guna penanganan cepat tanpa membahayakan data warga ke ruang publik.",
+      "per_option": {
+        "a": "Mengekspos celah ke publik sebelum ditambal membuka peluang peretas jahat mencuri data warga.",
+        "b": "Benar; pelaporan internal segera ke CSIRT/pimpinan untuk tindakan containment cepat dan bertanggung jawab.",
+        "c": "Sikap masa bodoh bertentangan dengan komitmen integritas pelindungan aset negara.",
+        "d": "Pemerasan adalah tindak pidana korupsi dan kejahatan hukum berat.",
+        "e": "Menghapus data sepihak merusak integritas operasional layanan kependudukan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "manajemen-insiden-kebocoran"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Responsible Vulnerability Disclosure Framework BSSN"
+    },
+    "source_refs": [
+      {
+        "title": "Panduan Penanganan Insiden Siber BSSN",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-009",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "penggunaan-ai-di-pemerintahan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam memanfaatkan teknologi kecerdasan buatan generatif (Generative AI / LLM) untuk membantu penyusunan draf naskah dinas, prinsip kehati-hatian yang wajib ditaati oleh ASN adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Dilarang memasukkan data rahasia negara, data pribadi warga, atau informasi berklasifikasi terbatas ke dalam prompt platform AI publik, serta wajib memverifikasi kebenaran fakta dan akurasi hukum sebelum naskah diterbitkan"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyerahkan seluruh keputusan persetujuan izin kepada AI tanpa peninjauan manusia sama sekali"
+      },
+      {
+        "option_id": "c",
+        "text": "Mempercayai 100% seluruh output jawaban AI tanpa perlu dicek ulang"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengharuskan seluruh pegawai menggunakan AI untuk semua pekerjaan pribadi"
+      },
+      {
+        "option_id": "e",
+        "text": "Memasukkan database NIK kependudukan ke prompt AI agar proses analisis cepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pemanfaatan AI di sektor publik harus mematuhi etika kecerdasan artifisial (SE Menkominfo No. 9 Tahun 2023): menjaga kerahasiaan data rahasia negara/pribadi, mencegah halusinasi AI, serta memastikan prinsip \"Human in the Loop\" (tanggung jawab akhir ada pada manusia).",
+      "per_option": {
+        "a": "Benar; perlindungan data rahasia dan verifikasi manusia (Human-in-the-loop) adalah kewajiban mutlak.",
+        "b": "Pemberian keputusan publik sepihak oleh AI melanggar asas akuntabilitas pemerintahan.",
+        "c": "Model AI rentan mengalami halusinasi fakta dan kesalahan rujukan regulasi.",
+        "d": "AI adalah alat bantu penunjang, bukan kewajiban mutlak seluruh pekerjaan.",
+        "e": "Memasukkan NIK warga ke server AI publik adalah pelanggaran fatal UU PDP."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "penggunaan-ai-di-pemerintahan"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Surat Edaran Menkominfo No. 9 Tahun 2023 tentang Etika Kecerdasan Artifisial"
+    },
+    "source_refs": [
+      {
+        "title": "SE Menkominfo tentang Etika AI",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-010",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pengelolaan-kata-sandi-asn",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tindakan seorang staf ASN yang menempelkan secarik kertas bertuliskan username dan password akun administrator database server pada monitor kantor dinas tergolong sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Praktik baik agar rekan kerja tidak lupa password"
+      },
+      {
+        "option_id": "b",
+        "text": "Pelanggaran berat terhadap standar keamanan informasi fisik dan kebijakan Clean Desk"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk transparansi birokrasi yang dianjurkan undang-undang"
+      },
+      {
+        "option_id": "d",
+        "text": "Cara paling aman menyimpan kredensial"
+      },
+      {
+        "option_id": "e",
+        "text": "Implementasi autentikasi dua faktor"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Menulis kredensial di tempat terbuka melanggar kebijakan Clean Desk / Clear Screen (ISO 27001) dan memicu risiko physical shoulder surfing, memungkinkan pihak yang tidak berhak menyusup ke sistem negara.",
+      "per_option": {
+        "a": "Bukan praktik baik, melainkan kelalaian keamanan fatal.",
+        "b": "Benar; pelanggaran serius terhadap keamanan fisik dan manajemen kredensial.",
+        "c": "Transparansi birokrasi terkait pelayanan publik, bukan membocorkan kata sandi sistem.",
+        "d": "Ini adalah cara paling rentan dan berbahaya.",
+        "e": "Menempel kertas bukan faktor autentikasi kedua."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "pengelolaan-kata-sandi-asn"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "ISO/IEC 27001 Clean Desk Policy"
+    },
+    "source_refs": [
+      {
+        "title": "Information Security Management Handbook",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-011",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "penanganan-perbedaan-pendapat-teknis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Saat merancang arsitektur aplikasi baru, terjadi perbedaan pendapat teknis yang tajam antara Anda (yang mengusulkan basis data PostgreSQL) dan rekan sejawat Anda (yang mengusulkan MongoDB). Cara penyelesaian yang paling tepat adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Melakukan pemungutan suara adu popularitas di antara pegawai non-teknis"
+      },
+      {
+        "option_id": "b",
+        "text": "Melakukan perbandingan objektif berbasis kebutuhan proses bisnis instansi: menyusun matriks analisis kebutuhan struktur data (relasional vs dokumen), kebutuhan transaksi ACID keuangan, kompetensi tim pengelola, serta membuat Proof of Concept (PoC) singkat sebelum menyepakati keputusan bersama"
+      },
+      {
+        "option_id": "c",
+        "text": "Bermusuhan dan menolak berbicara dengan rekan kerja tersebut selama proyek berlangsung"
+      },
+      {
+        "option_id": "d",
+        "text": "Memutuskan menggunakan kedua database sekaligus tanpa alasan kebutuhan yang jelas"
+      },
+      {
+        "option_id": "e",
+        "text": "Memaksa pimpinan memilih tanpa memberikan analisis kelebihan dan kekurangan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Keputusan arsitektur perangkat lunak harus didasarkan pada fakta objektif, kebutuhan bisnis, pertimbangan arsitektural (trade-off), dan bukti eksperimen (PoC), bukan ego pribadi atau debat kusir.",
+      "per_option": {
+        "a": "Pilihan arsitektur data tidak ditentukan oleh popularitas non-teknis.",
+        "b": "Benar; evaluasi kebutuhan teknis terstruktur dan pembuatan PoC adalah cara profesional.",
+        "c": "Merusak keharmonisan tim kerja dan melanggar kode etik ASN.",
+        "d": "Menggabungkan sembarangan menambah beban pemeliharaan (architectural bloat).",
+        "e": "Pimpinan memerlukan telaah staf yang komprehensif untuk mengambil keputusan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "penanganan-perbedaan-pendapat-teknis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Software Architecture Tradeoff Analysis Method (ATAM)"
+    },
+    "source_refs": [
+      {
+        "title": "Software Architecture in Practice (Bass, Clements, Kazman)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-012",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "dokumentasi-teknis-warisan",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Mengapa penyusunan dokumentasi teknis (kamus data, diagram arsitektur, panduan instalasi server, dan SOP pemeliharaan) mutlak wajib diselesaikan oleh ASN IT sebelum berpindah tugas/mutasi?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Hanya untuk formalitas pengumpulan laporan bulanan"
+      },
+      {
+        "option_id": "b",
+        "text": "Untuk menjamin keberlanjutan layanan (business continuity) dan memudahkan pegawai pengganti dalam memelihara serta mengembangkan sistem tanpa bergantung pada individu pembuat awal"
+      },
+      {
+        "option_id": "c",
+        "text": "Agar ukuran lemari arsip kantor dinas menjadi penuh"
+      },
+      {
+        "option_id": "d",
+        "text": "Karena dokumentasi dapat dijual secara bebas kepada masyarakat"
+      },
+      {
+        "option_id": "e",
+        "text": "Agar sistem tidak dapat diubah lagi oleh siapa pun"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Dokumentasi teknis yang lengkap mencegah ketergantungan pada sosok pahlawan individu (single person dependency) dan memastikan kelangsungan operasional sistem negara tetap terjaga saat terjadi rotasi/mutasi aparatur.",
+      "per_option": {
+        "a": "Dokumentasi adalah instrumen operasional kritis, bukan sekadar formalitas kertas.",
+        "b": "Benar; menjaga business continuity dan transfer pengetahuan antar-generasi pegawai ASN.",
+        "c": "Bukan untuk membebani ruang arsip fisik.",
+        "d": "Dokumentasi internal sistem negara bersifat rahasia kedinasan.",
+        "e": "Dokumentasi justru mempermudah pengembangan sistem di masa depan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "dokumentasi-teknis-warisan"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Knowledge Management & Business Continuity ISO 22301"
+    },
+    "source_refs": [
+      {
+        "title": "IT Service Continuity Management",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-013",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "prinsip-keamanan-data-pribadi-pribadi",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang teman seangkatan yang bertugas di dinas lain meminta tolong Anda secara pribadi untuk memeriksa data riwayat kesehatan dan alamat tempat tinggal calon pasangannya melalui hak akses database dinas kesehatan yang Anda miliki. Sikap Anda yang paling berintegritas adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Langsung membantunya karena dia adalah sahabat karib Anda"
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak permintaan tersebut dengan tegas dan sopan, karena hak akses data kedinasan hanya boleh digunakan untuk pelaksanaan tugas dinas resmi, dan menyalahgunakannya untuk kepentingan pribadi adalah pelanggaran etika ASN serta tindak pidana UU PDP"
+      },
+      {
+        "option_id": "c",
+        "text": "Membantunya dengan syarat dia mentraktir makan siang"
+      },
+      {
+        "option_id": "d",
+        "text": "Memberikan password akun database Anda agar dia mengecek sendiri"
+      },
+      {
+        "option_id": "e",
+        "text": "Menolak tetapi membocorkan data orang lain sebagai gantinya"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Penyalahgunaan hak akses sistem elektronik untuk kepentingan privat tanpa dasar kedinasan melanggar integritas ASN, kode etik pegawai, dan merupakan tindak pidana akses data pribadi tanpa hak per UU PDP.",
+      "per_option": {
+        "a": "Hubungan persahabatan tidak boleh mengalahkan kepatuhan hukum dan integritas negara.",
+        "b": "Benar; penolakan tegas berbasis aturan etika kedinasan dan kepatuhan undang-undang data pribadi.",
+        "c": "Menerima traktiran atas akses data adalah bentuk gratifikasi terlarang.",
+        "d": "Membagikan kredensial adalah pelanggaran keamanan sistem yang fatal.",
+        "e": "Membocorkan data orang lain tetap merupakan tindak pidana."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "prinsip-keamanan-data-pribadi-pribadi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Integritas ASN UU No. 20/2023 & UU PDP No. 27/2022"
+    },
+    "source_refs": [
+      {
+        "title": "Kode Etik dan Kode Perilaku ASN",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

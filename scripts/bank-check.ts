@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { computeBankCapacity } from '../src/engine/bank-capacity';
-import type { ExamProfile, QuestionSource, TopicCatalogEntry } from '../src/schema/content';
+import type { ExamProfile, QuestionSource, SkbProfile, TopicCatalogEntry } from '../src/schema/content';
 
 export interface Gap {
   gap_id: string;
@@ -110,11 +110,17 @@ export function checkBankReadiness(options?: {
     }
   }
 
-  // 2. Muat profil SKD dan soal
+  // 2. Muat profil SKD, profil SKB, dan soal
   const profilePath = path.join(configDir, 'exam-profiles', 'skd-ta2024.json');
   let examProfile: ExamProfile | null = null;
   if (fs.existsSync(profilePath)) {
     examProfile = JSON.parse(fs.readFileSync(profilePath, 'utf-8'));
+  }
+
+  const skbProfilePath = path.join(configDir, 'skb-profiles', 'skb-it-latihan-placeholder.json');
+  let skbProfile: SkbProfile | null = null;
+  if (fs.existsSync(skbProfilePath)) {
+    skbProfile = JSON.parse(fs.readFileSync(skbProfilePath, 'utf-8'));
   }
 
   const allQuestions: QuestionSource[] = [];
@@ -160,15 +166,32 @@ export function checkBankReadiness(options?: {
     answer_key: q.answer_key,
   }));
 
-  const eligibleQuestions = qindex.filter((q) => q.eligible_for_exam && q.scope === 'skd' && q.subtest);
+  const eligibleQuestions = qindex.filter((q) => q.eligible_for_exam);
 
   // 3. Hitung kapasitas bank jika profil tersedia
   if (examProfile) {
-    const capacityReport = computeBankCapacity(qindex, topicsCatalog, examProfile);
+    const capacityReport = computeBankCapacity(eligibleQuestions, topicsCatalog, examProfile, skbProfile);
     const distinctSessions = capacityReport.per_mode.ujian_penuh.max_distinct_sessions;
     console.log(`[bank:check] Kapasitas simulasi SKD penuh: ${distinctSessions} sesi (Target: ${requiredCapacity})`);
     console.log(`[bank:check] Kapasitas mini test: ${capacityReport.per_mode.mini_test.max_distinct_sessions} sesi`);
     console.log(`[bank:check] Kapasitas diagnostik: ${capacityReport.per_mode.diagnostik.max_distinct_sessions} sesi`);
+
+    if (skbProfile && capacityReport.per_mode.skb_cat) {
+      const skbSessions = capacityReport.per_mode.skb_cat.max_distinct_sessions;
+      console.log(`[bank:check] Kapasitas simulasi SKB CAT: ${skbSessions} sesi (Target: 3)`);
+      if (skbSessions < 3) {
+        gaps.push({
+          gap_id: 'g-cap-skb-cat',
+          kind: 'sel_simulasi',
+          subtest: 'skb_it',
+          have: skbSessions,
+          need: 3 - skbSessions,
+          reason: `Kapasitas simulasi SKB CAT (${skbSessions}) kurang dari target (3 sesi).`,
+          priority: 1,
+          how_to_fix: 'Tambahkan soal bank SKB IT terverifikasi.',
+        });
+      }
+    }
 
     if (distinctSessions < requiredCapacity) {
       const limitings = capacityReport.per_mode.ujian_penuh.limiting;

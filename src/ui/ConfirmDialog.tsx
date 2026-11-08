@@ -66,14 +66,14 @@ export function ConfirmDialog({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-fade-in"
+      className="fixed inset-0 z-[1050] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-fade-in"
       role="dialog"
       aria-modal="true"
       aria-labelledby="confirm-dialog-title"
       onKeyDown={handleKeyDown}
       ref={dialogRef}
     >
-      <div className="bg-surface border rounded-xl max-w-lg w-full p-6 shadow-2xl space-y-5 animate-scale-up">
+      <div className="bg-surface border rounded-xl max-w-lg w-full p-6 shadow-2xl space-y-5 animate-scale-up max-h-[90vh] overflow-y-auto">
         {/* Header */}
         <div className="space-y-1 border-b pb-3">
           <h2 id="confirm-dialog-title" className="text-xl font-bold text-text">

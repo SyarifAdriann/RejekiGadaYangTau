@@ -193,54 +193,71 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
           )}
         </div>
 
-        {/* Rincian Skor Per Subtes */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          {/* TWK */}
-          <div className="p-4 rounded-xl bg-surface-2 border border-border space-y-2">
+        {/* Rincian Skor Per Subtes / SKB */}
+        {session.exam_kind === 'skb' && result.skb_result ? (
+          <div className="p-4 rounded-xl bg-surface-2 border border-border space-y-3">
             <div className="flex items-center justify-between">
-              <span className="font-bold text-sm text-text">TWK</span>
+              <span className="font-bold text-sm text-text">Simulasi CAT SKB IT</span>
               <span className="text-xs text-muted">
-                {result.subtest_scores.twk?.correct ?? 0} Benar
+                {result.skb_result.correct} Benar dari {result.skb_result.total} Butir
               </span>
             </div>
-            <div className="text-2xl font-bold font-mono text-primary">
-              {twkScore} <span className="text-xs text-muted font-normal">/ {result.subtest_scores.twk?.max_score ?? 150}</span>
+            <div className="text-3xl font-bold font-mono text-primary">
+              {result.skb_result.score_100.toFixed(2)} <span className="text-sm text-muted font-normal">/ 100</span>
             </div>
-            <div className="text-[11px] text-muted">
-              Terjawab: {result.subtest_scores.twk?.answered} • Kosong: {result.subtest_scores.twk?.blank}
+            <div className="text-xs text-muted">
+              Profil: {session.skb_profile_snapshot?.title ?? 'Latihan SKB IT'} • Format resmi ditentukan instansi (asumsi A-07).
             </div>
           </div>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            {/* TWK */}
+            <div className="p-4 rounded-xl bg-surface-2 border border-border space-y-2">
+              <div className="flex items-center justify-between">
+                <span className="font-bold text-sm text-text">TWK</span>
+                <span className="text-xs text-muted">
+                  {result.subtest_scores.twk?.correct ?? 0} Benar
+                </span>
+              </div>
+              <div className="text-2xl font-bold font-mono text-primary">
+                {twkScore} <span className="text-xs text-muted font-normal">/ {result.subtest_scores.twk?.max_score ?? 150}</span>
+              </div>
+              <div className="text-[11px] text-muted">
+                Terjawab: {result.subtest_scores.twk?.answered} • Kosong: {result.subtest_scores.twk?.blank}
+              </div>
+            </div>
 
-          {/* TIU */}
-          <div className="p-4 rounded-xl bg-surface-2 border border-border space-y-2">
-            <div className="flex items-center justify-between">
-              <span className="font-bold text-sm text-text">TIU</span>
-              <span className="text-xs text-muted">
-                {result.subtest_scores.tiu?.correct ?? 0} Benar
-              </span>
+            {/* TIU */}
+            <div className="p-4 rounded-xl bg-surface-2 border border-border space-y-2">
+              <div className="flex items-center justify-between">
+                <span className="font-bold text-sm text-text">TIU</span>
+                <span className="text-xs text-muted">
+                  {result.subtest_scores.tiu?.correct ?? 0} Benar
+                </span>
+              </div>
+              <div className="text-2xl font-bold font-mono text-primary">
+                {tiuScore} <span className="text-xs text-muted font-normal">/ {result.subtest_scores.tiu?.max_score ?? 175}</span>
+              </div>
+              <div className="text-[11px] text-muted">
+                Terjawab: {result.subtest_scores.tiu?.answered} • Kosong: {result.subtest_scores.tiu?.blank}
+              </div>
             </div>
-            <div className="text-2xl font-bold font-mono text-primary">
-              {tiuScore} <span className="text-xs text-muted font-normal">/ {result.subtest_scores.tiu?.max_score ?? 175}</span>
-            </div>
-            <div className="text-[11px] text-muted">
-              Terjawab: {result.subtest_scores.tiu?.answered} • Kosong: {result.subtest_scores.tiu?.blank}
-            </div>
-          </div>
 
-          {/* TKP */}
-          <div className="p-4 rounded-xl bg-surface-2 border border-border space-y-2">
-            <div className="flex items-center justify-between">
-              <span className="font-bold text-sm text-text">TKP</span>
-              <span className="text-xs text-muted">Model Bobot 1–5</span>
-            </div>
-            <div className="text-2xl font-bold font-mono text-primary">
-              {tkpScore} <span className="text-xs text-muted font-normal">/ {result.subtest_scores.tkp?.max_score ?? 225}</span>
-            </div>
-            <div className="text-[11px] text-muted">
-              Terjawab: {result.subtest_scores.tkp?.answered} • Kosong: {result.subtest_scores.tkp?.blank}
+            {/* TKP */}
+            <div className="p-4 rounded-xl bg-surface-2 border border-border space-y-2">
+              <div className="flex items-center justify-between">
+                <span className="font-bold text-sm text-text">TKP</span>
+                <span className="text-xs text-muted">Model Bobot 1–5</span>
+              </div>
+              <div className="text-2xl font-bold font-mono text-primary">
+                {tkpScore} <span className="text-xs text-muted font-normal">/ {result.subtest_scores.tkp?.max_score ?? 225}</span>
+              </div>
+              <div className="text-[11px] text-muted">
+                Terjawab: {result.subtest_scores.tkp?.answered} • Kosong: {result.subtest_scores.tkp?.blank}
+              </div>
             </div>
           </div>
-        </div>
+        )}
 
         {/* Tabel Pemeriksaan Ambang Batas Kategori (SC-14, SC-15) */}
         {categoryResult && (

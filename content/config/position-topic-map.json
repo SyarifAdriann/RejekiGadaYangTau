@@ -2,80 +2,83 @@
   "pranata_komputer": {
     "title": "Pranata Komputer (Ahli Pertama)",
     "core_topic_ids": [
-      "skb-it-01-algoritma-pemrograman",
-      "skb-it-02-struktur-data",
-      "skb-it-03-basis-data-sql",
-      "skb-it-04-rekayasa-perangkat-lunak",
-      "skb-it-05-jaringan-komputer",
-      "skb-it-07-sistem-operasi-cloud"
+      "skb-it-01-pemrograman-algoritma-struktur-data",
+      "skb-it-02-basis-data-sql",
+      "skb-it-03-rpl-analisis-desain",
+      "skb-it-04-jaringan-os",
+      "skb-it-06-cloud-virtualisasi"
     ],
     "secondary_topic_ids": [
-      "skb-it-06-keamanan-informasi-cyber",
-      "skb-it-08-arsitektur-sistem-manajemen-data",
-      "skb-it-09-manajemen-layanan-proyek-ti",
-      "skb-it-10-spbe-arsitektur-pemerintah",
-      "skb-it-11-satu-data-indonesia-interoperabilitas",
-      "skb-it-12-pelindungan-data-pribadi-keamanan-spbe"
+      "skb-it-05-keamanan-siber",
+      "skb-it-07-data-bi-ml",
+      "skb-it-08-manajemen-proyek-ti",
+      "skb-it-09-spbe",
+      "skb-it-10-satu-data-indonesia",
+      "skb-it-11-uu-ite-pdp",
+      "skb-it-12-tata-kelola-wawancara-praktik"
     ]
   },
   "penata_kelola_sistem_ti": {
     "title": "Penata Kelola Sistem dan Teknologi Informasi",
     "core_topic_ids": [
-      "skb-it-08-arsitektur-sistem-manajemen-data",
-      "skb-it-09-manajemen-layanan-proyek-ti",
-      "skb-it-10-spbe-arsitektur-pemerintah",
-      "skb-it-11-satu-data-indonesia-interoperabilitas",
-      "skb-it-12-pelindungan-data-pribadi-keamanan-spbe"
+      "skb-it-08-manajemen-proyek-ti",
+      "skb-it-09-spbe",
+      "skb-it-10-satu-data-indonesia",
+      "skb-it-11-uu-ite-pdp",
+      "skb-it-12-tata-kelola-wawancara-praktik"
     ],
     "secondary_topic_ids": [
-      "skb-it-03-basis-data-sql",
-      "skb-it-04-rekayasa-perangkat-lunak",
-      "skb-it-05-jaringan-komputer",
-      "skb-it-06-keamanan-informasi-cyber",
-      "skb-it-07-sistem-operasi-cloud"
+      "skb-it-02-basis-data-sql",
+      "skb-it-03-rpl-analisis-desain",
+      "skb-it-04-jaringan-os",
+      "skb-it-05-keamanan-siber",
+      "skb-it-06-cloud-virtualisasi",
+      "skb-it-07-data-bi-ml"
     ]
   },
   "statistisi": {
     "title": "Statistisi / Analis Data",
     "core_topic_ids": [
-      "skb-it-03-basis-data-sql",
-      "skb-it-08-arsitektur-sistem-manajemen-data",
-      "skb-it-11-satu-data-indonesia-interoperabilitas"
+      "skb-it-02-basis-data-sql",
+      "skb-it-07-data-bi-ml",
+      "skb-it-10-satu-data-indonesia"
     ],
     "secondary_topic_ids": [
-      "skb-it-01-algoritma-pemrograman",
-      "skb-it-02-struktur-data",
-      "skb-it-10-spbe-arsitektur-pemerintah"
+      "skb-it-01-pemrograman-algoritma-struktur-data",
+      "skb-it-08-manajemen-proyek-ti",
+      "skb-it-09-spbe",
+      "skb-it-11-uu-ite-pdp"
     ]
   },
   "sandiman": {
     "title": "Sandiman / Manggala Siber",
     "core_topic_ids": [
-      "skb-it-05-jaringan-komputer",
-      "skb-it-06-keamanan-informasi-cyber",
-      "skb-it-07-sistem-operasi-cloud",
-      "skb-it-12-pelindungan-data-pribadi-keamanan-spbe"
+      "skb-it-04-jaringan-os",
+      "skb-it-05-keamanan-siber",
+      "skb-it-06-cloud-virtualisasi",
+      "skb-it-11-uu-ite-pdp"
     ],
     "secondary_topic_ids": [
-      "skb-it-01-algoritma-pemrograman",
-      "skb-it-03-basis-data-sql",
-      "skb-it-10-spbe-arsitektur-pemerintah"
+      "skb-it-01-pemrograman-algoritma-struktur-data",
+      "skb-it-02-basis-data-sql",
+      "skb-it-09-spbe",
+      "skb-it-12-tata-kelola-wawancara-praktik"
     ]
   },
   "manggala_informatika": {
     "title": "Manggala Informatika",
     "core_topic_ids": [
-      "skb-it-04-rekayasa-perangkat-lunak",
-      "skb-it-08-arsitektur-sistem-manajemen-data",
-      "skb-it-09-manajemen-layanan-proyek-ti",
-      "skb-it-10-spbe-arsitektur-pemerintah"
+      "skb-it-03-rpl-analisis-desain",
+      "skb-it-07-data-bi-ml",
+      "skb-it-08-manajemen-proyek-ti",
+      "skb-it-09-spbe"
     ],
     "secondary_topic_ids": [
-      "skb-it-05-jaringan-komputer",
-      "skb-it-06-keamanan-informasi-cyber",
-      "skb-it-11-satu-data-indonesia-interoperabilitas",
-      "skb-it-12-pelindungan-data-pribadi-keamanan-spbe"
+      "skb-it-04-jaringan-os",
+      "skb-it-05-keamanan-siber",
+      "skb-it-10-satu-data-indonesia",
+      "skb-it-11-uu-ite-pdp",
+      "skb-it-12-tata-kelola-wawancara-praktik"
     ]
   }
 }
-

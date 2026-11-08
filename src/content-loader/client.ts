@@ -5,6 +5,8 @@ import type {
   QuestionCompiled,
   QuestionIndexEntry,
   ExamProfile,
+  SkbProfile,
+  LabSource,
 } from '../schema/content';
 
 const defaultBaseUrl =
@@ -97,20 +99,55 @@ export class ContentClient {
     return this.fetchChunk<QuestionCompiled[]>('questions', topicId);
   }
 
+  public async fetchByPattern<T>(pattern: string | RegExp): Promise<T> {
+    const manifest = await this.getManifest();
+    const file = manifest.files.find((f) =>
+      typeof pattern === 'string' ? f.path.includes(pattern) : pattern.test(f.path)
+    );
+    if (!file) {
+      throw new Error(`Chunk tidak ditemukan untuk pola: ${pattern}`);
+    }
+
+    const cacheKey = file.path;
+    if (this.cache.has(cacheKey)) {
+      return this.cache.get(cacheKey) as T;
+    }
+
+    const res = await fetch(`${this.baseContentUrl}/${file.path}`);
+    if (!res.ok) {
+      throw new Error(`Gagal mengambil ${file.path}: ${res.statusText}`);
+    }
+    const data: T = await res.json();
+    this.cache.set(cacheKey, data);
+    return data;
+  }
+
+  public async getLabs(): Promise<LabSource[]> {
+    return this.fetchByPattern<LabSource[]>('.labs.json');
+  }
+
+  public async getSearchIndex(): Promise<unknown> {
+    return this.fetchByPattern<unknown>('.search.json');
+  }
+
   public async getQuestionIndex(): Promise<QuestionIndexEntry[]> {
     return this.fetchChunk<QuestionIndexEntry[]>('qindex');
   }
 
   public async getMeta(): Promise<Record<string, unknown>> {
-    return this.fetchChunk<Record<string, unknown>>('meta');
+    return this.fetchByPattern<Record<string, unknown>>('.meta.json');
   }
 
   public async getConfig(): Promise<{
     exam_profiles?: ExamProfile[];
-    skb_profiles?: unknown[];
+    skb_profiles?: SkbProfile[];
     position_topic_map?: Record<string, unknown>;
   }> {
-    return this.fetchChunk('config');
+    return this.fetchByPattern<{
+      exam_profiles?: ExamProfile[];
+      skb_profiles?: SkbProfile[];
+      position_topic_map?: Record<string, unknown>;
+    }>('.config.json');
   }
 }
 

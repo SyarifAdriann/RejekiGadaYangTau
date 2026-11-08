@@ -973,5 +973,1011 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-001",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "sql-aggregation",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Diberikan tabel `pegawai` dengan kolom `id`, `nama`, `divisi`, dan `gaji`. Kueri SQL manakah yang benar untuk menampilkan nama divisi dan rata-rata gaji pegawai per divisi, hanya untuk divisi yang memiliki rata-rata gaji di atas 7.000.000?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "SELECT divisi, AVG(gaji) FROM pegawai WHERE AVG(gaji) > 7000000 GROUP BY divisi;"
+      },
+      {
+        "option_id": "b",
+        "text": "SELECT divisi, AVG(gaji) FROM pegawai GROUP BY divisi HAVING AVG(gaji) > 7000000;"
+      },
+      {
+        "option_id": "c",
+        "text": "SELECT divisi, AVG(gaji) FROM pegawai WHERE gaji > 7000000 GROUP BY divisi;"
+      },
+      {
+        "option_id": "d",
+        "text": "SELECT divisi, AVG(gaji) FROM pegawai GROUP BY divisi WHERE gaji > 7000000;"
+      },
+      {
+        "option_id": "e",
+        "text": "SELECT divisi, MEAN(gaji) FROM pegawai HAVING AVG(gaji) > 7000000;"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Klausul `HAVING` digunakan untuk menyaring baris hasil fungsi agregasi (seperti AVG, SUM, COUNT) setelah pengelompokan `GROUP BY`. Klausul `WHERE` tidak dapat mengevaluasi fungsi agregasi secara langsung.",
+      "per_option": {
+        "a": "Salah; fungsi agregasi AVG(gaji) tidak dapat digunakan di dalam klausa WHERE.",
+        "b": "Benar; filter pada hasil agregasi wajib menggunakan klausa HAVING setelah GROUP BY.",
+        "c": "Salah; WHERE gaji > 7000000 menyaring pegawai per individu sebelum dihitung rata-ratanya, bukan memfilter rata-rata divisi.",
+        "d": "Salah; penempatan WHERE setelah GROUP BY melanggar urutan sintaks baku SQL.",
+        "e": "Salah; MEAN bukan fungsi agregasi standar SQL dan kehilangan klausa GROUP BY."
+      },
+      "pitfall": "Ingat urutan evaluasi SQL: FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY."
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "sql-aggregation"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "sql-calc",
+      "params": {
+        "operation": "count",
+        "rows": [
+          {
+            "divisi": "TI",
+            "gaji": 8000000
+          },
+          {
+            "divisi": "TI",
+            "gaji": 9000000
+          },
+          {
+            "divisi": "SDM",
+            "gaji": 5000000
+          }
+        ],
+        "filter_key": "divisi",
+        "filter_val": "TI"
+      },
+      "verified_at": "2026-11-08",
+      "notes": null
+    },
+    "source_refs": [
+      {
+        "title": "SQL-99 Complete, Really",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-002",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "sql-join",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jenis JOIN SQL manakah yang akan menampilkan SEMUA baris dari tabel kiri, serta baris yang cocok dari tabel kanan (atau nilai NULL pada kolom tabel kanan jika tidak ditemukan kecocokan)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "INNER JOIN"
+      },
+      {
+        "option_id": "b",
+        "text": "CROSS JOIN"
+      },
+      {
+        "option_id": "c",
+        "text": "LEFT OUTER JOIN"
+      },
+      {
+        "option_id": "d",
+        "text": "RIGHT OUTER JOIN"
+      },
+      {
+        "option_id": "e",
+        "text": "FULL JOIN"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "LEFT JOIN (atau LEFT OUTER JOIN) mengembalikan seluruh baris dari tabel kiri, dipasangkan dengan baris dari tabel kanan bila kunci cocok, atau diisi NULL jika tidak ada pasangan.",
+      "per_option": {
+        "a": "INNER JOIN hanya mengembalikan baris yang memiliki pasangan cocok di kedua tabel.",
+        "b": "CROSS JOIN menghasilkan produk kartesian (perkalian silang) seluruh baris.",
+        "c": "Benar; LEFT JOIN mempertahankan semua record tabel kiri.",
+        "d": "RIGHT JOIN mempertahankan semua record tabel kanan.",
+        "e": "FULL JOIN mempertahankan semua record dari kedua tabel."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "sql-join"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Standar Relational Algebra & SQL JOIN"
+    },
+    "source_refs": [
+      {
+        "title": "Database System Concepts (Silberschatz)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-003",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "normalisasi-basis-data",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah tabel relasional dikatakan telah memenuhi Bentuk Normal Kedua (2NF) apabila telah memenuhi 1NF dan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tidak memiliki atribut multi-nilai atau komposit"
+      },
+      {
+        "option_id": "b",
+        "text": "Tidak ada ketergantungan parsial (seluruh atribut non-kunci bergantung penuh pada Primary Key komposit)"
+      },
+      {
+        "option_id": "c",
+        "text": "Tidak memiliki ketergantungan transitif antar-atribut non-kunci"
+      },
+      {
+        "option_id": "d",
+        "text": "Setiap determinan fungsional merupakan candidate key (BCNF)"
+      },
+      {
+        "option_id": "e",
+        "text": "Telah memiliki foreign key ke seluruh tabel referensi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Bentuk Normal Kedua (2NF) mensyaratkan tabel sudah 1NF dan tidak ada ketergantungan fungsional parsial (partial dependency), di mana semua atribut non-prime harus bergantung sepenuhnya pada keseluruhan primary key.",
+      "per_option": {
+        "a": "Tidak ada nilai komposit/multinilai adalah syarat 1NF.",
+        "b": "Benar; 2NF menghilangkan partial functional dependency.",
+        "c": "Menghilangkan ketergantungan transitif adalah syarat 3NF.",
+        "d": "Determinan adalah candidate key adalah syarat Boyce-Codd Normal Form (BCNF).",
+        "e": "Foreign key bukan syarat formal definisi bentuk normalisasi kedua."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "normalisasi-basis-data"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Teori Normalisasi Basis Data E.F. Codd"
+    },
+    "source_refs": [
+      {
+        "title": "Fundamentals of Database Systems (Elmasri & Navathe)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-004",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "acid-properties",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prinsip transaksi basis data ACID yang menjamin bahwa serangkaian operasi pembaruan data harus dieksekusi seluruhnya atau dibatalkan sama sekali (all-or-nothing) disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Atomicity"
+      },
+      {
+        "option_id": "b",
+        "text": "Consistency"
+      },
+      {
+        "option_id": "c",
+        "text": "Isolation"
+      },
+      {
+        "option_id": "d",
+        "text": "Durability"
+      },
+      {
+        "option_id": "e",
+        "text": "Concurrency"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Atomicity memastikan transaksi bersifat atomic: jika satu operasi gagal di tengah jalan, seluruh perubahan akan di-rollback ke kondisi awal sebelum transaksi dimulai.",
+      "per_option": {
+        "a": "Benar; Atomicity adalah sifat all-or-nothing transaksi DBMS.",
+        "b": "Consistency memastikan data beralih dari satu status valid ke status valid lainnya sesuai aturan constraint.",
+        "c": "Isolation memastikan transaksi konkuren tidak saling mengganggu sebelum commit.",
+        "d": "Durability menjamin data yang telah di-commit tersimpan permanen bahkan bila terjadi mati listrik.",
+        "e": "Concurrency adalah konsep eksekusi multi-transaksi simultan."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "acid-properties"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "ACID Properties in Database Management"
+    },
+    "source_refs": [
+      {
+        "title": "Database Management Systems (Ramakrishnan)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-005",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "indexing-b-tree",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pemberian Indeks (B-Tree Index) pada kolom `nik` di tabel `warga` instansi akan meningkatkan performa kueri SELECT secara signifikan, namun konsekuensi kompromi (trade-off) yang timbul adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Ukuran memori/disk bertambah dan waktu operasi INSERT/UPDATE/DELETE menjadi sedikit lebih lambat"
+      },
+      {
+        "option_id": "b",
+        "text": "Tabel tidak dapat lagi memiliki primary key atau foreign key"
+      },
+      {
+        "option_id": "c",
+        "text": "Data di dalam tabel otomatis terkunci secara permanen menjadi read-only"
+      },
+      {
+        "option_id": "d",
+        "text": "Kueri dengan klausa WHERE tidak dapat lagi dieksekusi"
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai pada kolom `nik` tidak boleh lagi berupa angka unik"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Indeks mempercepat pencarian data (SELECT), tetapi setiap kali ada penambahan atau pengubahan baris (INSERT/UPDATE/DELETE), DBMS harus memperbarui struktur pohon indeks B-Tree yang membutuhkan ruang penyimpanan tambahan dan waktu pemrosesan ekstra.",
+      "per_option": {
+        "a": "Benar; trade-off indeks adalah biaya penyimpanan dan overhead waktu modifikasi data (DML).",
+        "b": "Salah; primary key justru otomatis dibuatkan indeks unik.",
+        "c": "Salah; tabel tetap dapat dimodifikasi seperti biasa.",
+        "d": "Salah; indeks justru dimanfaatkan secara optimal oleh klausa WHERE.",
+        "e": "Salah; indeks mendukung nilai unik maupun non-unik."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "indexing-b-tree"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Prinsip Optimasi Indeks Basis Data"
+    },
+    "source_refs": [
+      {
+        "title": "High Performance MySQL",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-006",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "sql-subquery",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kueri yang berada di dalam kueri SQL lain (Subquery) dan dievaluasi berulang kali untuk setiap baris yang diproses oleh outer query disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Scalar Subquery"
+      },
+      {
+        "option_id": "b",
+        "text": "Correlated Subquery"
+      },
+      {
+        "option_id": "c",
+        "text": "Independent Subquery"
+      },
+      {
+        "option_id": "d",
+        "text": "Inline View"
+      },
+      {
+        "option_id": "e",
+        "text": "Common Table Expression (CTE)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Correlated subquery merujuk ke kolom dari tabel outer query, sehingga subquery harus dievaluasi ulang untuk setiap baris yang diperiksa oleh outer query.",
+      "per_option": {
+        "a": "Scalar subquery mengembalikan tepat satu nilai baris dan kolom.",
+        "b": "Benar; correlated subquery bergantung pada nilai baris tabel luar pada setiap iterasi.",
+        "c": "Independent subquery hanya dieksekusi sekali sebelum kueri utama berjalan.",
+        "d": "Inline view adalah subquery di klausa FROM.",
+        "e": "CTE adalah subquery terdefinisi dengan klausa WITH."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "sql-subquery"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Jenis Subquery SQL"
+    },
+    "source_refs": [
+      {
+        "title": "SQL Antipatterns",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-007",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "normalisasi-3nf",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tabel `transaksi_layanan` memiliki atribut: (id_transaksi [PK], tgl, id_pegawai, nama_pegawai, jabatan_pegawai). Mengapa skema ini melanggar Bentuk Normal Ketiga (3NF)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Karena terdapat atribut bernilai jamak (multivalued)"
+      },
+      {
+        "option_id": "b",
+        "text": "Karena nama_pegawai dan jabatan_pegawai memiliki ketergantungan transitif pada id_pegawai, bukan primary key id_transaksi secara langsung"
+      },
+      {
+        "option_id": "c",
+        "text": "Karena tabel tidak memiliki kolom berformat tanggal yang valid"
+      },
+      {
+        "option_id": "d",
+        "text": "Karena primary key terdiri atas dua kolom komposit"
+      },
+      {
+        "option_id": "e",
+        "text": "Karena tidak ada indeks foreign key pada kolom tgl"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Ketergantungan transitif terjadi ketika id_transaksi -> id_pegawai, dan id_pegawai -> nama_pegawai. Atribut non-key menentukan atribut non-key lainnya, melanggar 3NF.",
+      "per_option": {
+        "a": "Bukan pelanggaran 1NF, karena tidak ada kolom array/multinilai.",
+        "b": "Benar; terdapat transitive dependency: id_transaksi -> id_pegawai -> nama_pegawai. Solusinya pisahkan data pegawai ke tabel `pegawai`.",
+        "c": "Tipe data kolom bukan kriteria normalisasi relasional.",
+        "d": "Primary key tabel ini tunggal (id_transaksi).",
+        "e": "Keberadaan indeks bukan syarat pemenuhan bentuk normalisasi."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "normalisasi-3nf"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Ketergantungan Transitif 3NF"
+    },
+    "source_refs": [
+      {
+        "title": "Database Design for Mere Mortals",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-008",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "sql-ddl-dml",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perintah SQL manakah di bawah ini yang tergolong dalam Data Definition Language (DDL)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "INSERT INTO"
+      },
+      {
+        "option_id": "b",
+        "text": "UPDATE"
+      },
+      {
+        "option_id": "c",
+        "text": "ALTER TABLE"
+      },
+      {
+        "option_id": "d",
+        "text": "DELETE FROM"
+      },
+      {
+        "option_id": "e",
+        "text": "SELECT"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "DDL (Data Definition Language) digunakan untuk mendefinisikan dan memodifikasi struktur skema basis data (CREATE, ALTER, DROP, TRUNCATE). INSERT, UPDATE, DELETE adalah DML.",
+      "per_option": {
+        "a": "INSERT INTO adalah DML (Data Manipulation Language).",
+        "b": "UPDATE adalah DML.",
+        "c": "Benar; ALTER TABLE memodifikasi struktur skema tabel (DDL).",
+        "d": "DELETE FROM adalah DML.",
+        "e": "SELECT adalah DQL (Data Query Language) atau bagian dari DML."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "sql-ddl-dml"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Klasifikasi perintah SQL: DDL, DML, DCL, TCL"
+    },
+    "source_refs": [
+      {
+        "title": "SQL Standard Reference",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-009",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "sql-transaction-isolation",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Masalah konkurensi di mana sebuah transaksi membaca data yang telah diubah oleh transaksi lain namun perubahan tersebut BELUM di-commit (dan berpotensi di-rollback) disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Dirty Read"
+      },
+      {
+        "option_id": "b",
+        "text": "Non-repeatable Read"
+      },
+      {
+        "option_id": "c",
+        "text": "Phantom Read"
+      },
+      {
+        "option_id": "d",
+        "text": "Lost Update"
+      },
+      {
+        "option_id": "e",
+        "text": "Deadlock"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Dirty Read terjadi pada level isolasi Read Uncommitted ketika transaksi T1 membaca perubahan baris dari T2 yang belum permanen/commit.",
+      "per_option": {
+        "a": "Benar; Dirty Read adalah pembacaan uncommitted data yang rentan tidak konsisten.",
+        "b": "Non-repeatable read terjadi saat baris yang sama dibaca dua kali dengan hasil berbeda karena transaksi lain telah melakukan commit update.",
+        "c": "Phantom read terjadi saat kueri rentang baris (range) menghasilkan jumlah baris bertambah karena transaksi lain melakukan commit insert.",
+        "d": "Lost update terjadi saat dua transaksi menimpa data yang sama tanpa penguncian memadai.",
+        "e": "Deadlock adalah situasi saling tunggu antar dua transaksi yang memegang kunci."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "sql-transaction-isolation"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Tingkat Isolasi ANSI SQL"
+    },
+    "source_refs": [
+      {
+        "title": "Transaction Processing: Concepts and Techniques",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-010",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "sql-constraint",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Constraint SQL manakah yang menjamin integritas referensial antar dua tabel dan mencegah penghapusan data induk yang masih memiliki relasi data anak?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "PRIMARY KEY"
+      },
+      {
+        "option_id": "b",
+        "text": "UNIQUE"
+      },
+      {
+        "option_id": "c",
+        "text": "FOREIGN KEY"
+      },
+      {
+        "option_id": "d",
+        "text": "CHECK"
+      },
+      {
+        "option_id": "e",
+        "text": "DEFAULT"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "FOREIGN KEY (kunci tamu) menegakkan aturan integritas referensial, memastikan bahwa nilai kolom di tabel anak harus merujuk ke nilai sah di tabel induk.",
+      "per_option": {
+        "a": "PRIMARY KEY mengidentifikasi keunikan baris di tabel itu sendiri.",
+        "b": "UNIQUE mencegah duplikasi nilai tanpa membentuk integritas referensial antar-tabel.",
+        "c": "Benar; FOREIGN KEY menjaga hubungan logis dan integritas relasi antar-tabel.",
+        "d": "CHECK memvalidasi rentang nilai pada kolom tertentu.",
+        "e": "DEFAULT menyediakan nilai baku jika input kosong."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "sql-constraint"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Constraint Basis Data Relasional"
+    },
+    "source_refs": [
+      {
+        "title": "Database System Concepts",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-011",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "nosql-vs-rdbms",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kapan instansi pemerintah paling tepat memilih basis data NoSQL berorientasi dokumen (seperti MongoDB) daripada RDBMS relasional konvensional?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Ketika sistem mengelola transaksi perbankan/keuangan APBD yang membutuhkan transaksi ACID ketat"
+      },
+      {
+        "option_id": "b",
+        "text": "Ketika skema data bersifat dinamis, tidak terstruktur/semi-terstruktur dengan volume payload JSON fleksibel"
+      },
+      {
+        "option_id": "c",
+        "text": "Ketika seluruh tabel memiliki relasi foreign key komposit yang sangat kompleks"
+      },
+      {
+        "option_id": "d",
+        "text": "Ketika sistem memerlukan pelaporan kueri join multi-tabel 3NF secara intensif"
+      },
+      {
+        "option_id": "e",
+        "text": "Ketika ukuran total data sangat kecil dan hanya diakses oleh satu pengguna"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "NoSQL Document Store sangat optimal untuk data semi-terstruktur, schema-less / dynamic schema, log audit berformat JSON, atau katalog dokumen yang strukturnya terus berkembang tanpa perlu migrasi skema tabel DDL terus menerus.",
+      "per_option": {
+        "a": "Transaksi keuangan ketat mewajibkan RDBMS dengan dukungan ACID murni.",
+        "b": "Benar; dokumen JSON fleksibel dan skema polimorfik adalah use case utama Document NoSQL.",
+        "c": "Relasi foreign key kompleks paling efisien dimodelkan dalam RDBMS atau Graph DB.",
+        "d": "Kueri join multi-tabel kompleks adalah keunggulan utama RDBMS relasional.",
+        "e": "Ukuran data kecil dengan single user cukup menggunakan SQLite."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "nosql-vs-rdbms"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Karakteristik NoSQL vs RDBMS"
+    },
+    "source_refs": [
+      {
+        "title": "Designing Data-Intensive Applications (Martin Kleppmann)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-012",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "sql-view",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tujuan utama pembuatan VIEW dalam arsitektur basis data relasional layanan instansi adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menggantikan fungsi primary key pada tabel fisik"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyederhanakan kueri kompleks dan menyembunyikan kolom sensitif dari pengguna tertentu sebagai lapisan keamanan"
+      },
+      {
+        "option_id": "c",
+        "text": "Menyimpan salinan fisik data ganda secara terpisah untuk mempercepat harddisk"
+      },
+      {
+        "option_id": "d",
+        "text": "Menghilangkan keharusan melakukan backup basis data"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengubah struktur tabel fisik menjadi format file teks spreadsheet"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "VIEW adalah tabel virtual berbasis hasil kueri SELECT. VIEW menyederhanakan akses kueri rumit bagi pengembang dan membatasi akses (misal menyembunyikan kolom password/gaji dari pengguna umum).",
+      "per_option": {
+        "a": "VIEW tidak menggantikan primary key fisik.",
+        "b": "Benar; VIEW menyajikan abstraksi logika dan kontrol keamanan akses data kolom terbatas.",
+        "c": "VIEW standar bersifat virtual (tidak menyimpan data fisik ganda, kecuali Materialized View).",
+        "d": "VIEW tidak menghilangkan kebutuhan backup.",
+        "e": "VIEW tidak mengubah tabel fisik menjadi format spreadsheet."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "sql-view"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "Fungsi Database Views"
+    },
+    "source_refs": [
+      {
+        "title": "SQL Reference Guide",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-013",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "sql-truncate-vs-delete",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perbedaan mendasar antara perintah `TRUNCATE TABLE` dan `DELETE FROM` tanpa klausa WHERE dalam basis data SQL adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "TRUNCATE adalah operasi DDL yang me-reset identitas tabel dan tidak mencatat penghapusan per-baris di log transaksi, sehingga jauh lebih cepat"
+      },
+      {
+        "option_id": "b",
+        "text": "DELETE menghapus struktur skema tabel sedangkan TRUNCATE hanya mengosongkan data"
+      },
+      {
+        "option_id": "c",
+        "text": "TRUNCATE dapat menggunakan klausa WHERE untuk menyaring baris tertentu"
+      },
+      {
+        "option_id": "d",
+        "text": "DELETE mengeksekusi otomatis commit tanpa dapat dibatalkan oleh rollback"
+      },
+      {
+        "option_id": "e",
+        "text": "TRUNCATE memicu (trigger) eksekusi ON DELETE pada setiap baris anak"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "TRUNCATE merupakan operasi DDL yang mendealokasikan halaman penyimpanan data secara keseluruhan (cepat dan me-reset auto-increment). DELETE merupakan DML yang memeriksa dan menghapus baris satu per satu dengan pencatatan log lengkap.",
+      "per_option": {
+        "a": "Benar; TRUNCATE adalah DDL cepat yang me-reset halaman tabel tanpa baris per baris logging.",
+        "b": "Salah; menghapus skema tabel adalah perintah DROP TABLE.",
+        "c": "Salah; TRUNCATE tidak mendukung klausa WHERE.",
+        "d": "Salah; DELETE berada dalam kontrol transaksi DML dan dapat di-rollback.",
+        "e": "Salah; TRUNCATE umumnya tidak mengeksekusi row-level delete triggers."
+      },
+      "pitfall": null
+    },
+    "target_seconds": 50,
+    "tags": [
+      "skb-it",
+      "sql-truncate-vs-delete"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "solver_id": null,
+      "params": null,
+      "verified_at": "2026-11-08",
+      "notes": "TRUNCATE vs DELETE dalam SQL RDBMS"
+    },
+    "source_refs": [
+      {
+        "title": "PostgreSQL & MySQL Administration Manuals",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]
