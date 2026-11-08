@@ -108,3 +108,4 @@ export function ModuleDetailScreen({ moduleId }: ModuleDetailScreenProps): JSX.E
     </div>
   );
 }
+

@@ -1,4 +1,4 @@
-import { JSX, ComponentChildren } from 'preact';
+import { JSX, ComponentChildren, Ref } from 'preact';
 
 export interface ButtonProps {
   children: ComponentChildren;
@@ -10,6 +10,8 @@ export interface ButtonProps {
   onClick?: (e: JSX.TargetedMouseEvent<HTMLButtonElement>) => void;
   className?: string;
   'aria-label'?: string;
+  id?: string;
+  buttonRef?: Ref<HTMLButtonElement>;
 }
 
 export function Button({
@@ -22,9 +24,13 @@ export function Button({
   onClick,
   className = '',
   'aria-label': ariaLabel,
+  id,
+  buttonRef,
 }: ButtonProps): JSX.Element {
   return (
     <button
+      id={id}
+      ref={buttonRef}
       type={type}
       disabled={disabled || loading}
       onClick={onClick}

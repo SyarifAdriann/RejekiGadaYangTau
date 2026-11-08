@@ -16,6 +16,14 @@ import { GuideOverviewScreen } from '../features/guide/GuideOverviewScreen';
 import { ChecklistScreen } from '../features/guide/ChecklistScreen';
 import { PracticeSetupScreen } from '../features/practice/PracticeSetupScreen';
 import { PracticeSessionScreen } from '../features/practice/PracticeSessionScreen';
+import { CatLobbyScreen } from '../features/cat/CatLobbyScreen';
+import { CatExamScreen } from '../features/cat/CatExamScreen';
+import { CatResultScreen } from '../features/cat/CatResultScreen';
+import { CatHistoryScreen } from '../features/cat/CatHistoryScreen';
+import { CalculatorsScreen } from '../features/calculators/CalculatorsScreen';
+import { ExamProfileScreen } from '../features/info/ExamProfileScreen';
+import { UncertaintyScreen } from '../features/info/UncertaintyScreen';
+import { ReportsScreen } from '../features/reports/ReportsScreen';
 
 import '../styles/tokens.css';
 import '../styles/global.css';
@@ -77,19 +85,23 @@ export function App() {
             {(params) => <PracticeSessionScreen sessionId={params.sessionId} />}
           </Route>
 
-          {/* Placeholder Simulasi Lobi (F4) */}
-          <Route path="/simulasi">
-            <div className="p-8 text-center card space-y-4">
-              <h1 className="text-2xl font-bold">Lobi Simulasi CAT SKD</h1>
-              <p className="text-muted">
-                Engine simulasi CAT dan lobi kapasitas bank akan aktif pada tahap F4.
-              </p>
-              <div className="flex justify-center gap-3">
-                <a href="#/latihan" className="btn btn-primary">Latihan Soal Sekarang</a>
-                <a href="#/belajar" className="btn btn-outline">Pelajari Materi</a>
-              </div>
-            </div>
+          {/* Simulasi CAT SKD (F4) */}
+          <Route path="/simulasi" component={CatLobbyScreen} />
+          <Route path="/simulasi/riwayat" component={CatHistoryScreen} />
+          <Route path="/simulasi/ujian/:sessionId">
+            {(params) => <CatExamScreen sessionId={params.sessionId} />}
           </Route>
+          <Route path="/simulasi/hasil/:sessionId">
+            {(params) => <CatResultScreen sessionId={params.sessionId} />}
+          </Route>
+
+          {/* Kalkulator Seleksi CPNS (F4) */}
+          <Route path="/hitung" component={CalculatorsScreen} />
+
+          {/* Info Regulasi & Profil Ujian (F4) */}
+          <Route path="/profil" component={ExamProfileScreen} />
+          <Route path="/belum-pasti" component={UncertaintyScreen} />
+          <Route path="/laporan" component={ReportsScreen} />
 
           {/* Rute 404 */}
           <Route>

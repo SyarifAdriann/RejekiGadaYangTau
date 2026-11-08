@@ -7,3 +7,4 @@ export function SkipLink(): JSX.Element {
     </a>
   );
 }
+

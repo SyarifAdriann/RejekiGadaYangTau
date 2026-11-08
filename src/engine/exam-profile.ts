@@ -126,3 +126,4 @@ export function evaluateCategory(
     special_warning: rule.special_warning,
   };
 }
+

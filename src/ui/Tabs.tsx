@@ -53,3 +53,4 @@ export function Tabs({ tabs, activeTab, onSelect, className = '' }: TabsProps): 
     </div>
   );
 }
+

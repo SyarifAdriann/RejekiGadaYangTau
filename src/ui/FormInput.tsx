@@ -3,7 +3,7 @@ import { JSX } from 'preact';
 export interface FormInputProps {
   id: string;
   label: string;
-  value: string;
+  value: string | number;
   type?: 'text' | 'date' | 'number' | 'email';
   placeholder?: string;
   error?: string | null;
@@ -11,6 +11,7 @@ export interface FormInputProps {
   required?: boolean;
   min?: number | string;
   max?: number | string;
+  step?: number | string;
   onChange: (e: JSX.TargetedEvent<HTMLInputElement>) => void;
   className?: string;
 }
@@ -26,6 +27,7 @@ export function FormInput({
   required,
   min,
   max,
+  step,
   onChange,
   className = '',
 }: FormInputProps): JSX.Element {
@@ -50,6 +52,7 @@ export function FormInput({
         required={required}
         min={min}
         max={max}
+        step={step}
         aria-invalid={Boolean(error)}
         aria-describedby={describedBy || undefined}
         onInput={onChange}

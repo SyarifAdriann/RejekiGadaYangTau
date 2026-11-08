@@ -78,3 +78,13 @@ export const A11Y_ANNOUNCE_THRESHOLDS_MINUTES = [30, 10, 5, 1] as const;
 export function getEligibleA11yThresholds(durationMinutes: number): number[] {
   return A11Y_ANNOUNCE_THRESHOLDS_MINUTES.filter((m) => m < durationMinutes);
 }
+
+export const formatDuration = formatTimer;
+
+export function shouldAnnounceTime(remainingMs: number, durationMinutes: number = 100): boolean {
+  if (remainingMs <= 0) return false;
+  const remainingMinutes = Math.floor(remainingMs / 60000);
+  const remainingSeconds = Math.floor((remainingMs % 60000) / 1000);
+  const eligible = getEligibleA11yThresholds(durationMinutes);
+  return remainingSeconds <= 1 && eligible.includes(remainingMinutes);
+}

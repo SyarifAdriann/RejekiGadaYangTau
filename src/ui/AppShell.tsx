@@ -54,6 +54,10 @@ export function AppShell({
     if (location.startsWith('/belajar')) title = 'Kurikulum & Materi — Belajar CPNS IT';
     else if (location.startsWith('/latihan')) title = 'Latihan Soal — Belajar CPNS IT';
     else if (location.startsWith('/simulasi')) title = 'Simulasi CAT SKD — Belajar CPNS IT';
+    else if (location.startsWith('/hitung')) title = 'Kalkulator Seleksi — Belajar CPNS IT';
+    else if (location.startsWith('/profil')) title = 'Profil Ujian & Regulasi — Belajar CPNS IT';
+    else if (location.startsWith('/belum-pasti')) title = 'Hal yang Belum Pasti — Belajar CPNS IT';
+    else if (location.startsWith('/laporan')) title = 'Laporan Soal — Belajar CPNS IT';
     else if (location.startsWith('/panduan')) title = 'Panduan Seleksi & Administrasi — Belajar CPNS IT';
     else if (location.startsWith('/mulai')) title = 'Onboarding — Belajar CPNS IT';
     document.title = title;
@@ -70,6 +74,7 @@ export function AppShell({
     { href: '/belajar', label: 'Belajar', icon: '📖' },
     { href: '/latihan', label: 'Latihan', icon: '✏️' },
     { href: '/simulasi', label: 'Simulasi', icon: '⏱️' },
+    { href: '/hitung', label: 'Kalkulator', icon: '🧮' },
     { href: '/panduan', label: 'Panduan', icon: '📋' },
   ];
 

@@ -52,3 +52,4 @@ export type FigureRef = v.InferOutput<typeof FigureRefSchema>;
 
 export type HtmlString = string;
 export type Rich = string;
+

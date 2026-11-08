@@ -69,3 +69,4 @@ Aplikasi dibangun sebagai SPA statis dengan routing berbasis hash (`#/rute`).
 ## 5. Sumber Kebenaran
 
 Folder `research/` berisi Research Pack Bab 0–11 sebagai sumber kebenaran konten (**HANYA-BACA**). Seluruh soal berstatus `origin: "original"` dan materi bergantung regulasi disertai label tahun berlaku dan lencana keyakinan.
+

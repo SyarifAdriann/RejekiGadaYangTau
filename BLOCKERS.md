@@ -11,3 +11,4 @@
 | **BLK-05** | Menjalankan QA manual di ponsel/laptop fisik (MQ-01…08) | Menunggu Pemilik | Daftar periksa disediakan di TEST-PLAN.md §10. |
 
 Saat ini **tidak ada blocker teknis** yang menghentikan pengerjaan agen. Pengembangan dilanjutkan secara mandiri.
+

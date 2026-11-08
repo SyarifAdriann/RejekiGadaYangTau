@@ -28,3 +28,4 @@ export function LabelChip({ kind, className = '' }: LabelChipProps): JSX.Element
     </span>
   );
 }
+
