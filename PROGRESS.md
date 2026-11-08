@@ -2,7 +2,7 @@
 
 ## Ringkasan Eksekutif
 - **Tanggal Mulai:** 8 November 2026
-- **Status Terkini:** F2 Data & Pipeline Konten Selesai (Memulai F3 Shell & Kurikulum)
+- **Status Terkini:** F3 Shell, Kurikulum, Panduan, & Latihan Selesai (Memulai F4 Simulasi CAT SKD & Kalkulator)
 - **Kondisi Selesai:** 0/8 terpenuhi
 
 ---
@@ -14,7 +14,7 @@
 | **F0** | **Fondasi** | **SELESAI** | UT-SCH-01, UT-SCH-02, NF-12, UT-CFG-01, UT-I18N-01, NF-06 | Toolchain, CI, skema Valibot, token desain WCAG AA, 48 topik katalog diinisialisasi. |
 | **F1** | **Engine inti** | **SELESAI** | UT-SC-*, UT-EP-*, UT-CAL-*, UT-CAT-*, UT-TM-*, UT-RNG-01, UT-SEL-*, UT-CAP-* | Logika murni: rng, exam-profile, scoring, timer, reducer cat-session, selection, bank-capacity, calculators. Cakupan: 96.74% baris, 87.62% cabang. |
 | **F2** | **Data & pipeline konten** | **SELESAI** | UT-DB-*, UT-EX-*, UT-MG-01, UT-CL-*, CS-01…CS-06, CS-12…CS-25 | Repositori IndexedDB 22 store, kunci sesi, impor-ekspor (merge/replace), content-sync SHA-256, normalisasi 12 modul & 48 topik (624 soal awal), solver verifikasi 52 soal, generator figural SVG, kompilasi 114 chunk & MiniSearch offline pre-built, V-01..V-34 lolos, CI kode 0. |
-| **F3** | Shell & kurikulum | Belum Mulai | CT-01, 06-08, 10-11, 13, 15, E2E-01…03, 31, 33 | AppShell, router hash, pembaca materi, kuis penguasaan. |
+| **F3** | **Shell, UI, kurikulum, panduan, & latihan** | **SELESAI** | CT-01, 06-08, 10-11, 13, 15, E2E-01…03, 31, 33 | AppShell responsif, dark/light theme, router hash subpath, alur onboarding 5 langkah, kurikulum 12 modul & 48 topik, pembaca materi 8 komponen publik, kuis penguasaan 5 butir dengan proteksi DOM, panduan & checklist interaktif persisten, mesin latihan mandiri pembahasan instan, 10 unit test UI + 12 test Playwright E2E lolos, CI kode 0. |
 | **F4** | Simulasi CAT SKD & kalkulator | Belum Mulai | CT-02…05, 12, 14, E2E-04…09, 14, 15, 22, 23, 29, 32, NF-01 | Simulasi 110 soal, kalkulator, info terkini, lapor. |
 | **F5** | Offline, cadangan & a11y | Belum Mulai | E2E-10…13, 24…28, UT-DB-04, NF-02…05, 08…11 | PWA Service Worker, export/import, audit axe, rilis aplikasi R1. |
 | **F6** | Konten SKD penuh & kesiapan bank | Belum Mulai | CS-07…11, 21, 22, `bank:check --tier r1` | Loop konten sampai lolos kesiapan bank tier r1. |
