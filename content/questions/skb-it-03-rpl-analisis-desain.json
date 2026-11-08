@@ -1961,5 +1961,230 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-014",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pengujian-perangkat-lunak",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam teknik Boundary Value Analysis (BVA) untuk pengujian Black-Box, jika sebuah field input formulir web membatasi usia pendaftar antara 18 hingga 35 tahun secara inklusif, nilai uji manakah yang paling tepat mewakili batas bawah dan batas atas valid serta tidak valid?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "17, 18, 19 dan 34, 35, 36"
+      },
+      {
+        "option_id": "b",
+        "text": "0, 18, 35, dan 100"
+      },
+      {
+        "option_id": "c",
+        "text": "20, 25, 30"
+      },
+      {
+        "option_id": "d",
+        "text": "10, 20, 30, 40"
+      },
+      {
+        "option_id": "e",
+        "text": "-1, 18, 36"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "BVA menguji tepat pada batas (boundary), tepat di bawah batas (boundary - 1), dan tepat di atas batas (boundary + 1). Untuk rentang 18..35, himpunan ujinya adalah 17, 18, 19 dan 34, 35, 36.",
+      "per_option": {
+        "a": "Benar. Kombinasi 17 (invalid bawah), 18 (valid boundary), 19 (valid), serta 34 (valid), 35 (valid boundary), 36 (invalid atas) mewakili BVA 3-titik.",
+        "b": "Salah. 0 dan 100 adalah nilai ekstrem jauh, bukan nilai batas ketat.",
+        "c": "Salah. Ini adalah uji nilai tengah ekuivalen (Equivalence Partitioning), bukan boundary.",
+        "d": "Salah. Ini bukan nilai batas spesifikasi.",
+        "e": "Salah. Nilai -1 terlalu jauh dan tidak menguji batas atas."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-03-rpl-analisis-desain"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Software Testing: A Craftsman’s Approach (Jorgensen)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-015",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "uml-sequence-diagram",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pada Diagram Sekuens (UML Sequence Diagram), garis putus-putus vertikal yang memanjang ke bawah dari setiap objek/aktor yang melambangkan keberadaan objek tersebut selama berjalannya waktu dinamakan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Activation Bar"
+      },
+      {
+        "option_id": "b",
+        "text": "Lifeline"
+      },
+      {
+        "option_id": "c",
+        "text": "Message Flow"
+      },
+      {
+        "option_id": "d",
+        "text": "Execution Occurrence"
+      },
+      {
+        "option_id": "e",
+        "text": "Boundary Element"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Lifeline direpresentasikan sebagai garis vertikal putus-putus yang menunjukkan keberadaan atau daur hidup suatu partisipan/objek dalam diagram sekuens.",
+      "per_option": {
+        "a": "Salah. Activation bar adalah kotak tipis pada lifeline yang menunjukkan waktu objek aktif mengeksekusi aksi.",
+        "b": "Benar. Lifeline adalah garis putus-putus vertikal representasi waktu hidup objek.",
+        "c": "Salah. Message flow adalah panah horizontal penghubung antar lifeline.",
+        "d": "Salah. Execution occurrence adalah istilah teknis lain untuk activation bar.",
+        "e": "Salah. Boundary element adalah komponen arsitektural analisis."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-03-rpl-analisis-desain"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "UML 2.5 Specification (OMG)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-03-016",
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "solid-principles",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prinsip \"L\" dalam panduan desain berorientasi objek SOLID merujuk pada Liskov Substitution Principle (LSP). Apa intisari pernyataan aturan LSP tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Setiap modul perangkat lunak harus terbuka untuk modifikasi langsung dan tertutup untuk ekstensi"
+      },
+      {
+        "option_id": "b",
+        "text": "Objek dari superclass harus dapat digantikan oleh objek dari subclass-nya tanpa mengubah kebenaran logis jalannya program"
+      },
+      {
+        "option_id": "c",
+        "text": "Klien tidak boleh dipaksa bergantung pada antarmuka (interface) yang tidak mereka gunakan"
+      },
+      {
+        "option_id": "d",
+        "text": "Modul tingkat tinggi harus bergantung langsung pada detail implementasi modul tingkat rendah"
+      },
+      {
+        "option_id": "e",
+        "text": "Satu kelas hanya boleh memiliki paling banyak satu atribut publik dan satu metode privat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Liskov Substitution Principle menyatakan bahwa jika S adalah subtipe dari T, maka objek bertipe T dapat digantikan dengan objek bertipe S tanpa mengubah properti kebenaran program.",
+      "per_option": {
+        "a": "Salah. Open/Closed Principle menyatakan terbuka untuk ekstensi, tertutup untuk modifikasi.",
+        "b": "Benar. Subtipe harus dapat menggantikan supertipe tanpa merusak perilaku sistem.",
+        "c": "Salah. Ini adalah Interface Segregation Principle (ISP).",
+        "d": "Salah. Dependency Inversion Principle (DIP) justru melarang modul tingkat tinggi bergantung pada detail tingkat rendah.",
+        "e": "Salah. Ini bukan prinsip rekayasa perangkat lunak yang sah."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-03-rpl-analisis-desain"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Clean Architecture (Robert C. Martin)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

@@ -1498,5 +1498,605 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-013",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "asal-usul-semboyan-bhinneka",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Semboyan \"Bhinneka Tunggal Ika\" pertama kali dipopulerkan dari karya sastra Jawa Kuno, yaitu Kakawin Sutasoma yang dikarang oleh pujangga termasyhur Kerajaan Majapahit bernama...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mpu Tantular"
+      },
+      {
+        "option_id": "b",
+        "text": "Mpu Prapanca"
+      },
+      {
+        "option_id": "c",
+        "text": "Mpu Sedah"
+      },
+      {
+        "option_id": "d",
+        "text": "Mpu Panuluh"
+      },
+      {
+        "option_id": "e",
+        "text": "Mpu Gandring"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kutipan \"Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa\" terdapat pada Pupuh 139 bait 5 Kakawin Sutasoma karangan Mpu Tantular pada masa pemerintahan Raja Hayam Wuruk.",
+      "per_option": {
+        "a": "Benar. Mpu Tantular mengarang Kakawin Sutasoma yang memuat semboyan Bhinneka Tunggal Ika.",
+        "b": "Salah. Mpu Prapanca mengarang Kitab Negarakertagama.",
+        "c": "Salah. Mpu Sedah mengarang Kitab Bharatayuddha bersama Mpu Panuluh.",
+        "d": "Salah. Mpu Panuluh melanjutkan penulisan Bharatayuddha.",
+        "e": "Salah. Mpu Gandring adalah pembuat keris legenda Ken Arok."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-014",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pengaturan-lambang-negara-uu-24-2009",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pengaturan mengenai Bendera, Bahasa, dan Lambang Negara serta Lagu Kebangsaan Republik Indonesia diatur secara komprehensif dalam...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Undang-Undang No. 12 Tahun 2011"
+      },
+      {
+        "option_id": "b",
+        "text": "Undang-Undang No. 24 Tahun 2009"
+      },
+      {
+        "option_id": "c",
+        "text": "Undang-Undang No. 5 Tahun 2014"
+      },
+      {
+        "option_id": "d",
+        "text": "Undang-Undang No. 23 Tahun 2014"
+      },
+      {
+        "option_id": "e",
+        "text": "Undang-Undang No. 30 Tahun 2014"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "UU No. 24 Tahun 2009 mengatur Bendera Sang Merah Putih, Bahasa Indonesia, Lambang Garuda Pancasila, dan Lagu Kebangsaan Indonesia Raya.",
+      "per_option": {
+        "a": "Salah. UU 12/2011 mengatur pembentukan peraturan perundang-undangan.",
+        "b": "Benar. UU 24/2009 adalah undang-undang khusus lambang dan identitas kehormatan negara.",
+        "c": "Salah. UU 5/2014 mengatur Aparatur Sipil Negara.",
+        "d": "Salah. UU 23/2014 mengatur Pemerintahan Daerah.",
+        "e": "Salah. UU 30/2014 mengatur Administrasi Pemerintahan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-015",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "makna-jumlah-bulu-garuda",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jumlah helai bulu pada ekor Lambang Negara Garuda Pancasila melambangkan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tanggal kemerdekaan Republik Indonesia (tanggal 17)"
+      },
+      {
+        "option_id": "b",
+        "text": "Dua angka terakhir tahun kemerdekaan Republik Indonesia (tahun 45)"
+      },
+      {
+        "option_id": "c",
+        "text": "Bulan kemerdekaan Republik Indonesia (Agustus / bulan ke-8)"
+      },
+      {
+        "option_id": "d",
+        "text": "Jumlah sila dalam dasar negara Pancasila (5)"
+      },
+      {
+        "option_id": "e",
+        "text": "Jumlah provinsi awal pada saat proklamasi kemerdekaan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Konfigurasi helai bulu Garuda: 17 helai pada masing-masing sayap, 8 helai pada ekor, 19 helai di bawah perisai/pangkal ekor, dan 45 helai pada leher, melambangkan 17-8-1945.",
+      "per_option": {
+        "a": "Salah. 17 helai bulu sayap melambangkan tanggal 17.",
+        "b": "Salah. 45 helai bulu leher melambangkan tahun 1945.",
+        "c": "Benar. 8 helai bulu ekor melambangkan bulan Agustus (bulan ke-8).",
+        "d": "Salah. Sila Pancasila berjumlah lima.",
+        "e": "Salah. Provinsi awal berjumlah delapan namun bukan makna simbolik utama ekor."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-016",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "perancang-lambang-garuda",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tokoh nasional yang memimpin perancangan awal bentuk fisik Lambang Negara Garuda Pancasila yang kemudian disempurnakan oleh Presiden Soekarno adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mohammad Yamin"
+      },
+      {
+        "option_id": "b",
+        "text": "Ki Hajar Dewantara"
+      },
+      {
+        "option_id": "c",
+        "text": "Raden Saleh"
+      },
+      {
+        "option_id": "d",
+        "text": "Sultan Hamid II"
+      },
+      {
+        "option_id": "e",
+        "text": "Soepomo"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Sultan Hamid II (Syarif Abdul Hamid Alkadrie) adalah ketua panitia teknis lambang negara yang merancang sketsa awal Garuda Pancasila pada masa RIS.",
+      "per_option": {
+        "a": "Salah. Mohammad Yamin adalah anggota panitia yang mengusulkan ornamen sejarah.",
+        "b": "Salah. Ki Hajar Dewantara memberi masukan filosofis pendidikan kebangsaan.",
+        "c": "Salah. Raden Saleh adalah pelukis kenamaan era kolonial abad ke-19.",
+        "d": "Benar. Sultan Hamid II adalah perancang figuratif lambang Garuda Pancasila.",
+        "e": "Salah. Soepomo adalah perancang konstitusi dan dasar hukum adat."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-017",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "semboyan-pita-cengkeraman",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pita putih yang dicengkeram kokoh oleh kedua kaki burung Garuda Pancasila bertuliskan semboyan nasional...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Garuda Pancasila Jaya"
+      },
+      {
+        "option_id": "b",
+        "text": "Indonesia Raya Bersatu"
+      },
+      {
+        "option_id": "c",
+        "text": "Tut Wuri Handayani"
+      },
+      {
+        "option_id": "d",
+        "text": "Jalesveva Jayamahe"
+      },
+      {
+        "option_id": "e",
+        "text": "Bhinneka Tunggal Ika"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Kedua cakar Garuda mencengkeram pita putih bertuliskan huruf latin semboyan resmi negara \"Bhinneka Tunggal Ika\".",
+      "per_option": {
+        "a": "Salah. Bukan semboyan lambang negara.",
+        "b": "Salah. Semboyan tidak resmi.",
+        "c": "Salah. Tut Wuri Handayani adalah semboyan pendidikan nasional.",
+        "d": "Salah. Jalesveva Jayamahe adalah semboyan TNI Angkatan Laut.",
+        "e": "Benar. Bhinneka Tunggal Ika tertulis pada pita cengkeraman kaki Garuda."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-018",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "larangan-terhadap-lambang-negara",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan UU No. 24 Tahun 2009, tindakan manakah di bawah ini yang secara tegas DILARANG terhadap Lambang Negara Garuda Pancasila?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mencoret, menulisi, menggambari, atau membuat rusak Lambang Negara dengan maksud menodai, menghina, atau merendahkan kehormatannya"
+      },
+      {
+        "option_id": "b",
+        "text": "Memasang Lambang Negara di ruang kerja dinas kepala kantor pemerintah"
+      },
+      {
+        "option_id": "c",
+        "text": "Memasang Lambang Negara di gedung sidang pengadilan negeri"
+      },
+      {
+        "option_id": "d",
+        "text": "Menyematkan Lambang Negara pada ijazah resmi perguruan tinggi negeri"
+      },
+      {
+        "option_id": "e",
+        "text": "Menggunakan Lambang Negara pada stempel dinas instansi kementerian"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 67 UU 24/2009 memuat larangan perusakan, penodaan, penghinaan, atau penggunaan lambang negara untuk kepentingan komersial reklame yang merendahkan martabat negara.",
+      "per_option": {
+        "a": "Benar. Menodai atau merusak lambang negara adalah tindak pidana larangan UU 24/2009.",
+        "b": "Salah. Ruang kerja dinas justru diwajibkan memasang lambang negara.",
+        "c": "Salah. Gedung pengadilan adalah lokasi resmi penempatan lambang negara.",
+        "d": "Salah. Ijazah resmi berhak memuat lambang negara.",
+        "e": "Salah. Stempel dinas kementerian adalah penggunaan resmi yang sah."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-019",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "lagu-kebangsaan-indonesia-raya",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Lagu Kebangsaan Indonesia Raya yang digubah oleh Wage Rudolf Supratman pertama kali diperdengarkan secara instrumental biola di muka umum pada peristiwa bersejarah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kongres Budi Utomo tanggal 20 Mei 1908 di Yogyakarta"
+      },
+      {
+        "option_id": "b",
+        "text": "Kongres Pemuda II tanggal 28 Oktober 1928 di Jakarta"
+      },
+      {
+        "option_id": "c",
+        "text": "Rapat Raksasa Ikada tanggal 19 September 1945 di Jakarta"
+      },
+      {
+        "option_id": "d",
+        "text": "Proklamasi Kemerdekaan tanggal 17 Agustus 1945 di Pegangsaan Timur"
+      },
+      {
+        "option_id": "e",
+        "text": "Sidang Pertama BPUPKI tanggal 29 Mei 1945"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Lagu Indonesia Raya diperdengarkan pertama kali oleh W.R. Supratman saat malam penutupan Kongres Pemuda II pada 28 Oktober 1928 yang melahirkan Sumpah Pemuda.",
+      "per_option": {
+        "a": "Salah. 1908 adalah kelahiran organisasi Budi Utomo.",
+        "b": "Benar. Diperdengarkan pertama kali pada Kongres Pemuda II 28 Oktober 1928.",
+        "c": "Salah. Rapat Ikada terjadi sebulan pasca-proklamasi.",
+        "d": "Salah. Pada proklamasi dinyanyikan lagu secara vokal bersama pengibaran bendera.",
+        "e": "Salah. BPUPKI bersidang tahun 1945."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-020",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "empat-konsensus-dasar-kebangsaan",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Empat Konsensus Dasar Berbangsa dan Bernegara (sebelumnya dikenal sebagai Empat Pilar Kebangsaan) terdiri atas...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pancasila, GBHN, Orde Baru, dan Dekret Presiden"
+      },
+      {
+        "option_id": "b",
+        "text": "UUD 1945, Piagam PBB, Deklarasi HAM, dan Trisakti"
+      },
+      {
+        "option_id": "c",
+        "text": "Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika"
+      },
+      {
+        "option_id": "d",
+        "text": "Pancasila, Manifesto Politik, Tritura, dan Deklarasi Djuanda"
+      },
+      {
+        "option_id": "e",
+        "text": "UUD 1945, Bhinneka Tunggal Ika, Sumpah Pemuda, dan Konferensi Asia Afrika"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Empat pilar/konsensus dasar konsensus kebangsaan Indonesia: Pancasila (ideologi), UUD 1945 (konstitusi), NKRI (bentuk negara), dan Bhinneka Tunggal Ika (semboyan perekat keragaman).",
+      "per_option": {
+        "a": "Salah. GBHN dan Orde Baru adalah instrumen era lama.",
+        "b": "Salah. Piagam PBB bukan konsensus internal kebangsaan Indonesia.",
+        "c": "Benar. Empat konsensus dasar: Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika.",
+        "d": "Salah. Dokumen sejarah spesifik bukan empat pilar konsensus.",
+        "e": "Salah. Sumpah Pemuda adalah tonggak sejarah bukan pilar konsensus."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

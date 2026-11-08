@@ -1498,5 +1498,605 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-013",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pengamalan-sila-1-toleransi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam suatu tim kerja di instansi pemerintah yang memiliki keberagaman agama, bagaimana wujud pengamalan Sila Pertama Pancasila yang paling nyata saat memasuki waktu ibadah rekan kerja?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memberikan ruang, kesempatan, dan waktu yang memadai bagi rekan kerja untuk melaksanakan ibadah agamanya tanpa dipersulit"
+      },
+      {
+        "option_id": "b",
+        "text": "Meminta rekan kerja menunda ibadah hingga seluruh target harian selesai dikerjakan"
+      },
+      {
+        "option_id": "c",
+        "text": "Memaksakan seluruh anggota tim untuk mengikuti ritual keagamaan mayoritas di kantor"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengurangi penilaian kinerja pegawai yang izin menunaikan ibadah wajibnya"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengabaikan keberagaman dan melarang pembicaraan mengenai waktu ibadah"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Sila Pertama menuntut sikap saling menghormati dan memberi kebebasan menjalankan ibadah sesuai agama masing-masing.",
+      "per_option": {
+        "a": "Benar. Memberikan kesempatan ibadah menghormati kebebasan beragama sesuai butir Sila Pertama.",
+        "b": "Salah. Memaksa menunda ibadah melanggar hak asasi beragama.",
+        "c": "Salah. Pemaksaan ritual melanggar prinsip tiada paksaan dalam beragama.",
+        "d": "Salah. Mengurangi nilai kinerja karena ibadah adalah diskriminasi.",
+        "e": "Salah. Sikap acuh mengabaikan harmoni toleransi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-014",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pengamalan-sila-2-kemanusiaan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang ASN melihat warga rentan yang sedang antre di loket pelayanan mengalami pingsan karena kelelahan. Sikap yang mencerminkan pengamalan Sila Kedua Pancasila adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Melanjutkan pelayanan antrean berikutnya tanpa mempedulikan warga yang pingsan agar waktu tidak terbuang"
+      },
+      {
+        "option_id": "b",
+        "text": "Segera menghentikan aktivitas sejenak untuk memberikan pertolongan pertama, memanggil tim medis, dan memastikan warga tersebut ditangani dengan layak"
+      },
+      {
+        "option_id": "c",
+        "text": "Meminta warga sekitar yang antre untuk menggotongnya keluar gedung tanpa pendampingan petugas"
+      },
+      {
+        "option_id": "d",
+        "text": "Memarahi warga tersebut karena tidak sarapan sebelum datang mengantre di kantor dinas"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengambil foto insiden tersebut untuk diunggah ke status media sosial pribadi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Sila Kedua menekankan pengakuan atas martabat manusia, sikap tolong-menolong, dan empati kemanusiaan yang beradab.",
+      "per_option": {
+        "a": "Salah. Sikap dingin mengabaikan keselamatan jiwa melanggar nilai kemanusiaan.",
+        "b": "Benar. Pertolongan cepat berempati merupakan perwujudan konkret Sila Kedua.",
+        "c": "Salah. Lepas tanggung jawab kepada sesama warga antrean.",
+        "d": "Salah. Memarahi korban menunjukkan ketiadaan adab kemanusiaan.",
+        "e": "Salah. Menjadikan musibah sebagai konten media sosial nir-etika."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-015",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pengamalan-sila-3-persatuan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Ketika terjadi perbedaan pendapat kedaerahan di antara pegawai saat penentuan lokasi bakti sosial instansi, tindakan yang paling mencerminkan Sila Ketiga Pancasila adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memaksakan bakti sosial dilaksanakan di kampung halaman pimpinan tertinggi instansi"
+      },
+      {
+        "option_id": "b",
+        "text": "Membatalkan seluruh kegiatan bakti sosial karena tidak ada kesepakatan primordial"
+      },
+      {
+        "option_id": "c",
+        "text": "Mengutamakan kepentingan persatuan dan kemanfaatan sosial bagi masyarakat luas di atas sentimen kedaerahan kelompok tertentu"
+      },
+      {
+        "option_id": "d",
+        "text": "Membagi dana kegiatan hanya kepada kelompok pegawai yang satu suku saja"
+      },
+      {
+        "option_id": "e",
+        "text": "Membuat kubu-kubu kedaerahan di dalam lingkungan kantor dinas"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Sila Ketiga menempatkan persatuan, kesatuan, serta kepentingan dan keselamatan bangsa di atas kepentingan pribadi dan golongan.",
+      "per_option": {
+        "a": "Salah. Mengutamakan primordialisme pimpinan melanggar keadilan persatuan.",
+        "b": "Salah. Membatalkan kegiatan merugikan masyarakat penerima manfaat.",
+        "c": "Benar. Mengutamakan kemanfaatan umum di atas sentimen daerah menegakkan Sila Ketiga.",
+        "d": "Salah. Diskriminasi etnis melanggar semangat persatuan Indonesia.",
+        "e": "Salah. Membentuk kubu sektarian merusak kohesi sosial ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-016",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pengamalan-sila-4-musyawarah",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam rapat penyusunan SOP layanan TI, usulan Anda tidak disetujui dan forum menyepakati usulan rekan lain secara bulat. Sikap yang sesuai dengan pengamalan Sila Keempat Pancasila adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Melakukan boikot dan menolak mengerjakan tugas yang menjadi tanggung jawabnya"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyebarkan rumor negatif mengenai rekan yang usulannya disetujui di forum rapat"
+      },
+      {
+        "option_id": "c",
+        "text": "Membuat SOP tandingan secara diam-diam tanpa sepengetahuan atasan"
+      },
+      {
+        "option_id": "d",
+        "text": "Menerima dan melaksanakan keputusan rapat bersama dengan iktikad baik dan rasa penuh tanggung jawab"
+      },
+      {
+        "option_id": "e",
+        "text": "Meminta forum rapat diulang hingga usulan pribadi diterima"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Sila Keempat mengamanatkan musyawarah untuk mufakat dan menghormati serta menjunjung tinggi setiap keputusan yang dicapai.",
+      "per_option": {
+        "a": "Salah. Boikot melanggar etika dan kedisiplinan ASN.",
+        "b": "Salah. Fitnah merusak iklim kerja organisasi.",
+        "c": "Salah. Membuat aturan tandingan melanggar hierarki organisasi.",
+        "d": "Benar. Menjalankan hasil musyawarah mufakat secara bertanggung jawab adalah inti Sila Keempat.",
+        "e": "Salah. Memaksakan kehendak bertentangan dengan asas demokrasi Pancasila."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-017",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pengamalan-sila-5-keadilan-sosial",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang pejabat pengadaan teknologi informasi menolak permintaan kerabat dekatnya yang meminta perlakuan khusus tanpa melalui proses lelang resmi. Tindakan ini mencerminkan pengamalan Sila...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pertama (Ketuhanan Yang Maha Esa)"
+      },
+      {
+        "option_id": "b",
+        "text": "Kedua (Kemanusiaan yang Adil dan Beradab)"
+      },
+      {
+        "option_id": "c",
+        "text": "Ketiga (Persatuan Indonesia)"
+      },
+      {
+        "option_id": "d",
+        "text": "Keempat (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan)"
+      },
+      {
+        "option_id": "e",
+        "text": "Kelima (Keadilan Sosial bagi Seluruh Rakyat Indonesia)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Sila Kelima menekankan keadilan, penolakan perlakuan diskriminatif/nepotisme, serta menjaga keseimbangan antara hak dan kewajiban.",
+      "per_option": {
+        "a": "Salah. Sila 1 fokus pada aspek religiusitas dan toleransi.",
+        "b": "Salah. Sila 2 fokus pada hak asasi dan empati martabat manusiawi.",
+        "c": "Salah. Sila 3 fokus pada integrasi nasional dan cinta tanah air.",
+        "d": "Salah. Sila 4 fokus pada permusyawaratan perwakilan dan demokrasi.",
+        "e": "Benar. Memberikan kesempatan adil tanpa nepotisme adalah penegakan Sila Kelima."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-018",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kedudukan-pancasila-sumber-hukum",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kedudukan Pancasila sebagai \"Sumber dari Segala Sumber Hukum Negara\" ditegaskan dalam peraturan perundang-undangan nasional, yaitu...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pasal 2 Undang-Undang No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan"
+      },
+      {
+        "option_id": "b",
+        "text": "Pasal 1 UUD 1945 sebelum amendemen"
+      },
+      {
+        "option_id": "c",
+        "text": "Ketetapan MPRS No. XXV/MPRS/1966"
+      },
+      {
+        "option_id": "d",
+        "text": "Instruksi Presiden No. 12 Tahun 1968"
+      },
+      {
+        "option_id": "e",
+        "text": "Undang-Undang No. 5 Tahun 2014 tentang ASN"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "UU 12/2011 Pasal 2 secara eksplisit menetapkan Pancasila sebagai sumber dari segala sumber hukum negara Republik Indonesia.",
+      "per_option": {
+        "a": "Benar. Pasal 2 UU 12/2011 mengatur Pancasila sebagai sumber segala sumber hukum negara.",
+        "b": "Salah. Pasal 1 UUD 1945 mengatur bentuk negara dan kedaulatan.",
+        "c": "Salah. TAP MPRS XXV/1966 mengatur pembubaran PKI.",
+        "d": "Salah. Inpres 12/1968 mengatur tata urutan pengucapan Pancasila.",
+        "e": "Salah. UU 5/2014 mengatur manajemen ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-019",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pancasila-sebagai-pandangan-hidup",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pancasila berfungsi sebagai petunjuk arah dalam kehidupan sehari-hari masyarakat Indonesia dalam bersikap, bertingkah laku, dan bertutur kata. Dalam konteks ini Pancasila berkedudukan sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Dasar Negara (Philosophische Grondslag)"
+      },
+      {
+        "option_id": "b",
+        "text": "Pandangan Hidup Bangsa (Way of Life)"
+      },
+      {
+        "option_id": "c",
+        "text": "Perjanjian Luhur Bangsa"
+      },
+      {
+        "option_id": "d",
+        "text": "Ideologi Terbuka"
+      },
+      {
+        "option_id": "e",
+        "text": "Moral Pembangunan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pancasila sebagai pandangan hidup bangsa (Weltanschauung/way of life) menjadi pedoman moral dan etika perilaku warga dalam bermasyarakat.",
+      "per_option": {
+        "a": "Salah. Dasar negara berfungsi sebagai landasan yuridis penyelenggaraan tata negara.",
+        "b": "Benar. Pandangan hidup bangsa berfungsi sebagai pedoman perilaku harian warga negara.",
+        "c": "Salah. Perjanjian luhur merujuk pada konsensus pendiri bangsa pada 18 Agustus 1945.",
+        "d": "Salah. Ideologi terbuka merujuk pada sifat fleksibilitas nilai instrumentalnya.",
+        "e": "Salah. Moral pembangunan adalah istilah masa Orde Baru."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-020",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "dimensi-ideologi-pancasila",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebagai ideologi terbuka, Pancasila memiliki tiga dimensi utama. Dimensi yang menekankan bahwa nilai-nilai dasar Pancasila bersumber dari nilai-nilai nyata yang hidup dan berkembang dalam masyarakat Indonesia disebut dimensi...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Idealisme"
+      },
+      {
+        "option_id": "b",
+        "text": "Fleksibilitas"
+      },
+      {
+        "option_id": "c",
+        "text": "Realitas"
+      },
+      {
+        "option_id": "d",
+        "text": "Normatif"
+      },
+      {
+        "option_id": "e",
+        "text": "Teleologis"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Tiga dimensi ideologi terbuka (Koento Wibisono): 1) Dimensi Realitas (nilai berakar dari kenyataan hidup masyarakat), 2) Dimensi Idealisme (memuat harapan dan cita-cita), 3) Dimensi Fleksibilitas/Pengembangan (kemampuan berinteraksi dengan perkembangan zaman).",
+      "per_option": {
+        "a": "Salah. Dimensi Idealisme memuat cita-cita masa depan bangsa.",
+        "b": "Salah. Dimensi Fleksibilitas memuat keterbukaan terhadap inovasi zaman.",
+        "c": "Benar. Dimensi Realitas mencerminkan nilai yang bersumber dari kultur nyata masyarakat.",
+        "d": "Salah. Dimensi normatif bukan istilah dimensi ideologi tiga serangkai.",
+        "e": "Salah. Teleologis adalah terminologi filsafat tujuan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

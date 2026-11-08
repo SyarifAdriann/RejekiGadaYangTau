@@ -1733,5 +1733,765 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-016",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "sinonim-istilah-teknis",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sinonim dari kata DEFISIT adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kekurangan"
+      },
+      {
+        "option_id": "b",
+        "text": "Kelebihan"
+      },
+      {
+        "option_id": "c",
+        "text": "Keuntungan"
+      },
+      {
+        "option_id": "d",
+        "text": "Pemerataan"
+      },
+      {
+        "option_id": "e",
+        "text": "Kestabilan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Menurut KBBI, defisit berarti kekurangan (dalam anggaran belanja atau kas keuangan).",
+      "per_option": {
+        "a": "Benar. Sinonim defisit adalah kekurangan.",
+        "b": "Salah. Kelebihan adalah antonim defisit (surplus).",
+        "c": "Salah. Keuntungan adalah laba.",
+        "d": "Salah. Pemerataan adalah distribusi adil.",
+        "e": "Salah. Kestabilan adalah ketetapan/ekuilibrium."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-017",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "antonim-kata",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Antonim dari kata SPORADIS adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Jarang"
+      },
+      {
+        "option_id": "b",
+        "text": "Kerap / Teratur"
+      },
+      {
+        "option_id": "c",
+        "text": "Kadang-kadang"
+      },
+      {
+        "option_id": "d",
+        "text": "Menular"
+      },
+      {
+        "option_id": "e",
+        "text": "Terpencil"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Sporadis bermakna keadaan yang tidak tentu atau jarang terjadi; antonimnya adalah kerap, berkala, atau teratur.",
+      "per_option": {
+        "a": "Salah. Jarang adalah sinonim sporadis.",
+        "b": "Benar. Kerap atau teratur adalah lawan kata dari sporadis.",
+        "c": "Salah. Kadang-kadang adalah sinonim dari kondisi sporadis.",
+        "d": "Salah. Menular adalah epidemik.",
+        "e": "Salah. Terpencil adalah terisolasi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-018",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "sinonim-kata-formal",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sinonim dari kata ABRASI adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pengurukan"
+      },
+      {
+        "option_id": "b",
+        "text": "Penimbunan"
+      },
+      {
+        "option_id": "c",
+        "text": "Pengikisan"
+      },
+      {
+        "option_id": "d",
+        "text": "Pengendapan"
+      },
+      {
+        "option_id": "e",
+        "text": "Pembakaran"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Abrasi dalam KBBI adalah proses pengikisan batuan atau pesisir pantai oleh air, ombak, atau angin.",
+      "per_option": {
+        "a": "Salah. Pengurukan adalah penimbunan tanah.",
+        "b": "Salah. Penimbunan adalah akumulasi material.",
+        "c": "Benar. Abrasi bersinonim dengan pengikisan.",
+        "d": "Salah. Pengendapan adalah sedimentasi.",
+        "e": "Salah. Pembakaran adalah insinerasi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-019",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "antonim-kata-formal",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Antonim dari kata PROGRESIF adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Aktif"
+      },
+      {
+        "option_id": "b",
+        "text": "Dinamis"
+      },
+      {
+        "option_id": "c",
+        "text": "Revolusioner"
+      },
+      {
+        "option_id": "d",
+        "text": "Regresif"
+      },
+      {
+        "option_id": "e",
+        "text": "Visioner"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Progresif bermakna ke arah kemajuan; antonimnya adalah regresif (ke arah kemunduran) atau konservatif.",
+      "per_option": {
+        "a": "Salah. Aktif bukan lawan kata langsung.",
+        "b": "Salah. Dinamis adalah karakteristik perkembangan sejalan.",
+        "c": "Salah. Revolusioner memiliki konotasi perubahan cepat progresif.",
+        "d": "Benar. Regresif berarti bergerak mundur, lawan dari progresif.",
+        "e": "Salah. Visioner berarti memandang jauh ke depan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-020",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "sinonim-kata-serapan",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sinonim yang paling tepat untuk kata TANGIBEL adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Khayalan semu"
+      },
+      {
+        "option_id": "b",
+        "text": "Tidak teraba"
+      },
+      {
+        "option_id": "c",
+        "text": "Berbentuk gas"
+      },
+      {
+        "option_id": "d",
+        "text": "Hanya berupa konsep"
+      },
+      {
+        "option_id": "e",
+        "text": "Berwujud nyata"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Tangibel (tangible) berarti dapat diraba, dilihat, atau dirasakan secara fisik (berwujud nyata).",
+      "per_option": {
+        "a": "Salah. Khayalan semu adalah ilusi.",
+        "b": "Salah. Tidak teraba adalah intangibel.",
+        "c": "Salah. Berbentuk gas bukan definisi semantik tangibel.",
+        "d": "Salah. Konsep abstrak adalah antonim tangibel.",
+        "e": "Benar. Tangibel bermakna berwujud nyata dan nyata teraba."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-021",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "antonim-istilah-ilmiah",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Antonim dari kata HETEROGEN adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Homogen"
+      },
+      {
+        "option_id": "b",
+        "text": "Campuran"
+      },
+      {
+        "option_id": "c",
+        "text": "Majemuk"
+      },
+      {
+        "option_id": "d",
+        "text": "Beragam"
+      },
+      {
+        "option_id": "e",
+        "text": "Bervariasi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Heterogen berarti beraneka ragam atau tersusun atas unsur yang berbeda; antonimnya adalah homogen (serba sama).",
+      "per_option": {
+        "a": "Benar. Homogen (seragam/sejenis) adalah lawan kata dari heterogen.",
+        "b": "Salah. Campuran adalah karakteristik heterogenitas.",
+        "c": "Salah. Majemuk adalah sinonim heterogen.",
+        "d": "Salah. Beragam adalah sinonim.",
+        "e": "Salah. Bervariasi adalah sinonim."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-022",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "sinonim-istilah-kbbi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sinonim dari kata AMBIGU adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Jelas dan tegas"
+      },
+      {
+        "option_id": "b",
+        "text": "Bermakna ganda"
+      },
+      {
+        "option_id": "c",
+        "text": "Bermakna tunggal"
+      },
+      {
+        "option_id": "d",
+        "text": "Sangat rahasia"
+      },
+      {
+        "option_id": "e",
+        "text": "Tanpa arti sama sekali"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Ambigu dalam KBBI bermakna mempunyai lebih dari satu arti atau bermakna ganda sehingga menimbulkan keraguan.",
+      "per_option": {
+        "a": "Salah. Jelas dan tegas adalah antonim ambigu (gamblang).",
+        "b": "Benar. Ambigu bersinonim dengan bermakna ganda / taksa.",
+        "c": "Salah. Bermakna tunggal adalah univoce/eksplisit.",
+        "d": "Salah. Sangat rahasia adalah konfidensial.",
+        "e": "Salah. Tanpa arti adalah nonsens."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-023",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "antonim-kata-sifat",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Antonim dari kata STABIL adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kukuh"
+      },
+      {
+        "option_id": "b",
+        "text": "Kuat"
+      },
+      {
+        "option_id": "c",
+        "text": "Labil"
+      },
+      {
+        "option_id": "d",
+        "text": "Konstan"
+      },
+      {
+        "option_id": "e",
+        "text": "Tetap"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Stabil bermakna mantap, kokoh, atau tidak mudah bergoyang; antonimnya adalah labil (mudah berubah atau goyah).",
+      "per_option": {
+        "a": "Salah. Kukuh adalah sinonim stabil.",
+        "b": "Salah. Kuat berkaitan dengan daya tahan.",
+        "c": "Benar. Labil adalah lawan kata langsung dari stabil.",
+        "d": "Salah. Konstan adalah sifat keteraturan stabil.",
+        "e": "Salah. Tetap adalah kondisi stabil."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-024",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "sinonim-kata-kebijakan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sinonim dari kata AKUNTABILITAS adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kemampuan"
+      },
+      {
+        "option_id": "b",
+        "text": "Keberhasilan"
+      },
+      {
+        "option_id": "c",
+        "text": "Kewenangan"
+      },
+      {
+        "option_id": "d",
+        "text": "Pertanggungjawaban"
+      },
+      {
+        "option_id": "e",
+        "text": "Kedudukan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Akuntabilitas adalah keadaan untuk dipertanggungjawabkan atau pertanggungjawaban dalam pelaksanaan tugas publik.",
+      "per_option": {
+        "a": "Salah. Kemampuan adalah kapabilitas/kompetensi.",
+        "b": "Salah. Keberhasilan adalah pencapaian efektivitas.",
+        "c": "Salah. Kewenangan adalah otoritas.",
+        "d": "Benar. Akuntabilitas bersinonim dengan pertanggungjawaban.",
+        "e": "Salah. Kedudukan adalah jabatan atau status."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-025",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "antonim-kata-abstrak",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Antonim dari kata PARADOKS adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pertentangan nyata"
+      },
+      {
+        "option_id": "b",
+        "text": "Ironi"
+      },
+      {
+        "option_id": "c",
+        "text": "Kontradiksi"
+      },
+      {
+        "option_id": "d",
+        "text": "Antitesis"
+      },
+      {
+        "option_id": "e",
+        "text": "Selaras / Koheren"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Paradoks adalah pernyataan yang seolah-olah bertentangan dengan kenyataan umum; lawannya adalah pernyataan yang selaras, konsisten, atau koheren.",
+      "per_option": {
+        "a": "Salah. Pertentangan nyata adalah makna paradoks.",
+        "b": "Salah. Ironi memiliki nuansa pertentangan makna serupa.",
+        "c": "Salah. Kontradiksi adalah karakteristik paradoks.",
+        "d": "Salah. Antitesis adalah pasangan pertentangan.",
+        "e": "Benar. Selaras atau koheren adalah lawan dari sifat paradoks."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

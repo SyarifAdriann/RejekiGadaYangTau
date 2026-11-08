@@ -1498,5 +1498,605 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-013",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "tata-urutan-peraturan-uu-12-2011",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Pasal 7 ayat (1) UU No. 12 Tahun 2011, hierarki jenis peraturan perundang-undangan di Indonesia yang berada tepat satu tingkat di bawah Undang-Undang / Peraturan Pemerintah Pengganti Undang-Undang (Perppu) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Peraturan Pemerintah (PP)"
+      },
+      {
+        "option_id": "b",
+        "text": "Ketetapan MPR (TAP MPR)"
+      },
+      {
+        "option_id": "c",
+        "text": "Peraturan Presiden (Perpres)"
+      },
+      {
+        "option_id": "d",
+        "text": "Peraturan Daerah Provinsi (Perda Provinsi)"
+      },
+      {
+        "option_id": "e",
+        "text": "Peraturan Menteri (Permen)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Hierarki Pasal 7 UU 12/2011: 1) UUD 1945, 2) TAP MPR, 3) UU/Perppu, 4) PP, 5) Perpres, 6) Perda Provinsi, 7) Perda Kab/Kota.",
+      "per_option": {
+        "a": "Benar. PP berada tepat di bawah UU/Perppu.",
+        "b": "Salah. TAP MPR berada di atas UU/Perppu.",
+        "c": "Salah. Perpres berada di bawah PP.",
+        "d": "Salah. Perda Provinsi berada di bawah Perpres.",
+        "e": "Salah. Permen diatur di Pasal 8, bukan hierarki utama Pasal 7."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-014",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "amendemen-uud-periode-tahapan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Amendemen UUD 1945 berlangsung sebanyak empat kali dalam Sidang MPR. Pada amendemen ke berapakah pasal mengenai Dewan Perwakilan Daerah (DPD) dan Mahkamah Konstitusi (MK) pertama kali disahkan ke dalam naskah konstitusi?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Amendemen Pertama (Tahun 1999)"
+      },
+      {
+        "option_id": "b",
+        "text": "Amendemen Ketiga (Tahun 2001)"
+      },
+      {
+        "option_id": "c",
+        "text": "Amendemen Kedua (Tahun 2000)"
+      },
+      {
+        "option_id": "d",
+        "text": "Amendemen Keempat (Tahun 2002)"
+      },
+      {
+        "option_id": "e",
+        "text": "Dekret Presiden 5 Juli 1959"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Amendemen Ketiga (2001) mengesahkan pembentukan DPD (Pasal 22C-22D), Mahkamah Konstitusi (Pasal 24C), dan Komisi Yudisial (Pasal 24B).",
+      "per_option": {
+        "a": "Salah. Amendemen I (1999) membatasi masa jabatan presiden dan wewenang legislasi DPR.",
+        "b": "Benar. Amendemen III (2001) melahirkan lembaga MK, KY, dan DPD.",
+        "c": "Salah. Amendemen II (2000) fokus pada HAM, Pemda, DPR, dan lambang negara.",
+        "d": "Salah. Amendemen IV (2002) fokus pada penghapusan DPA, pendidikan, dan perekonomian.",
+        "e": "Salah. Dekret 1959 memberlakukan kembali UUD 1945 awal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-015",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pasal-keuangan-negara",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Pasal 23 ayat (1) UUD 1945 hasil amendemen, Anggaran Pendapatan dan Belanja Negara (APBN) sebagai wujud dari pengelolaan keuangan negara ditetapkan setiap tahun dengan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Peraturan Pemerintah"
+      },
+      {
+        "option_id": "b",
+        "text": "Peraturan Presiden"
+      },
+      {
+        "option_id": "c",
+        "text": "Undang-Undang"
+      },
+      {
+        "option_id": "d",
+        "text": "Ketetapan MPR"
+      },
+      {
+        "option_id": "e",
+        "text": "Keputusan Bersama Menteri Keuangan dan PPN"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pasal 23 ayat (1) UUD 1945 menyatakan: \"Anggaran pendapatan dan belanja negara sebagai wujud dari pengelolaan keuangan negara ditetapkan setiap tahun dengan undang-undang dan dilaksanakan secara terbuka dan bertanggung jawab untuk sebesar-besar kemakmuran rakyat.\"",
+      "per_option": {
+        "a": "Salah. APBN tidak ditetapkan dengan PP.",
+        "b": "Salah. Perpres bukan bentuk hukum penetapan APBN tahunan.",
+        "c": "Benar. Pasal 23 ayat (1) mewajibkan APBN ditetapkan dengan Undang-Undang.",
+        "d": "Salah. TAP MPR tidak lagi menetapkan APBN pasca-amendemen.",
+        "e": "Salah. Keputusan menteri adalah regulasi internal teknis."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-016",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kesepakatan-dasar-amendemen",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam melakukan perubahan (amendemen) UUD 1945, Panitia Ad Hoc MPR menyepakati lima kesepakatan dasar. Manakah yang BUKAN merupakan kesepakatan dasar amendemen UUD 1945?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tidak mengubah Pembukaan UUD 1945"
+      },
+      {
+        "option_id": "b",
+        "text": "Tetap mempertahankan Negara Kesatuan Republik Indonesia (NKRI)"
+      },
+      {
+        "option_id": "c",
+        "text": "Mempertegas sistem pemerintahan presidensial"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengubah bentuk Negara Kesatuan Republik Indonesia menjadi Negara Federasi Serikat"
+      },
+      {
+        "option_id": "e",
+        "text": "Memasukkan hal-hal normatif yang ada dalam Penjelasan ke dalam pasal-pasal"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Lima kesepakatan dasar amendemen: 1) Tidak mengubah Pembukaan UUD 1945, 2) Mempertahankan NKRI, 3) Mempertegas sistem presidensial, 4) Meniadakan Penjelasan dan memindahkan hal normatif ke pasal, 5) Perubahan secara adendum.",
+      "per_option": {
+        "a": "Salah. Tidak mengubah Pembukaan adalah kesepakatan sah.",
+        "b": "Salah. Mempertahankan NKRI adalah komitmen mutlak.",
+        "c": "Salah. Mempertegas presidensial adalah butir ke-3 kesepakatan dasar.",
+        "d": "Benar. Mengubah NKRI menjadi federasi bertentangan secara mutlak dengan kesepakatan dasar.",
+        "e": "Salah. Memindahkan penjelasan normatif adalah butir ke-4."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-017",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "hak-asasi-manusia-pasal-28",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hak setiap orang untuk berkomunikasi dan memperoleh informasi untuk mengembangkan pribadi dan lingkungan sosialnya, serta hak untuk mencari, memperoleh, memiliki, menyimpan, mengolah, dan menyampaikan informasi diatur dalam UUD 1945 Pasal...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pasal 28A"
+      },
+      {
+        "option_id": "b",
+        "text": "Pasal 28B"
+      },
+      {
+        "option_id": "c",
+        "text": "Pasal 28C"
+      },
+      {
+        "option_id": "d",
+        "text": "Pasal 28D"
+      },
+      {
+        "option_id": "e",
+        "text": "Pasal 28F"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pasal 28F UUD 1945 mengatur hak atas kebebasan informasi dan komunikasi, yang menjadi fondasi hukum keterbukaan informasi publik dan teknologi informatika.",
+      "per_option": {
+        "a": "Salah. Pasal 28A mengatur hak untuk hidup dan mempertahankan kehidupan.",
+        "b": "Salah. Pasal 28B mengatur hak membentuk keluarga dan hak kelangsungan anak.",
+        "c": "Salah. Pasal 28C mengatur hak mengembangkan diri dan pendidikan.",
+        "d": "Salah. Pasal 28D mengatur hak atas kepastian hukum yang adil.",
+        "e": "Benar. Pasal 28F mengatur hak berkomunikasi dan memperoleh informasi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-018",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pasal-pendidikan-anggaran",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Pasal 31 ayat (4) UUD 1945 hasil amendemen keempat, negara memprioritaskan anggaran pendidikan sekurang-kurangnya berapa persen dari APBN dan APBD untuk memenuhi kebutuhan penyelenggaraan pendidikan nasional?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "20 persen"
+      },
+      {
+        "option_id": "b",
+        "text": "10 persen"
+      },
+      {
+        "option_id": "c",
+        "text": "15 persen"
+      },
+      {
+        "option_id": "d",
+        "text": "25 persen"
+      },
+      {
+        "option_id": "e",
+        "text": "30 persen"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 31 ayat (4) UUD 1945 menetapkan alokasi anggaran pendidikan sekurang-kurangnya 20% dari APBN serta APBD.",
+      "per_option": {
+        "a": "Benar. Alokasi wajib (mandatory spending) pendidikan adalah minimal 20%.",
+        "b": "Salah. 10% sebelumnya merupakan mandatory spending kesehatan.",
+        "c": "Salah. 15% bukan angka konstitusional pasal pendidikan.",
+        "d": "Salah. 25% melebihi batas minimal undang-undang dasar.",
+        "e": "Salah. 30% bukan angka mandat konstitusi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-019",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "perubahan-uud-pasal-37",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sesuai dengan ketentuan Pasal 37 ayat (5) UUD 1945 hasil amendemen, pasal manakah dalam konstitusi yang ditegaskan secara absolut KHUSUS TIDAK DAPAT DILAKUKAN PERUBAHAN sama sekali?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Masa jabatan Presiden dan Wakil Presiden"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk Negara Kesatuan Republik Indonesia"
+      },
+      {
+        "option_id": "c",
+        "text": "Jumlah kementerian negara"
+      },
+      {
+        "option_id": "d",
+        "text": "Mata uang rupiah sebagai lambang moneter"
+      },
+      {
+        "option_id": "e",
+        "text": "Wewenang Dewan Perwakilan Rakyat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 37 ayat (5) menyatakan tegas: \"Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.\"",
+      "per_option": {
+        "a": "Salah. Masa jabatan presiden dapat diubah melalui prosedur amendemen standar.",
+        "b": "Benar. Pasal 37 ayat (5) melarang pengubahan bentuk NKRI secara absolut.",
+        "c": "Salah. Kementerian negara diatur lebih lanjut dengan UU.",
+        "d": "Salah. Mata uang dan lambang negara dapat disesuaikan UU.",
+        "e": "Salah. Wewenang DPR dapat diamendemen."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-020",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pemberhentian-presiden-impeachment",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam mekanisme pemakzulan (impeachment) Presiden/Wakil Presiden menurut Pasal 7B UUD 1945, lembaga peradilan manakah yang berwenang memeriksa, mengadili, dan memutus pendapat DPR mengenai dugaan pelanggaran hukum oleh Presiden?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mahkamah Agung"
+      },
+      {
+        "option_id": "b",
+        "text": "Komisi Yudisial"
+      },
+      {
+        "option_id": "c",
+        "text": "Mahkamah Konstitusi"
+      },
+      {
+        "option_id": "d",
+        "text": "Pengadilan Tinggi Tata Usaha Negara"
+      },
+      {
+        "option_id": "e",
+        "text": "Kejaksaan Agung"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pasal 7B ayat (1) UUD 1945 menetapkan Mahkamah Konstitusi wajib memeriksa, mengadili, dan memutus dengan seadil-adilnya pendapat DPR mengenai dugaan pelanggaran Presiden.",
+      "per_option": {
+        "a": "Salah. MA mengadili perkara kasasi dan uji materiil di bawah undang-undang.",
+        "b": "Salah. KY mengawasi perilaku etika hakim.",
+        "c": "Benar. MK memiliki wewenang konstitusional mengadili pendapat DPR terkait pemakzulan.",
+        "d": "Salah. PTUN mengadili sengketa tata usaha negara.",
+        "e": "Salah. Kejaksaan adalah lembaga penuntutan pidana."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

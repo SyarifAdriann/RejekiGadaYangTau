@@ -1979,5 +1979,230 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-014",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "normalisasi-basis-data",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah relasi tabel berada dalam Bentuk Normal Ketiga (3NF) jika memenuhi syarat Bentuk Normal Kedua (2NF) dan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Semua atribut non-kunci tidak memiliki ketergantungan transitif terhadap primary key"
+      },
+      {
+        "option_id": "b",
+        "text": "Semua atribut bernilai atomik dan tidak ada kelompok berulang (repeating groups)"
+      },
+      {
+        "option_id": "c",
+        "text": "Tidak ada ketergantungan parsial antara atribut non-kunci terhadap sebagian composite key"
+      },
+      {
+        "option_id": "d",
+        "text": "Setiap determinan fungsional merupakan superkey kandidat secara mutlak (BCNF)"
+      },
+      {
+        "option_id": "e",
+        "text": "Tabel tidak memiliki relasi foreign key ke tabel master lain"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Syarat 3NF adalah memenuhi 2NF dan tidak ada ketergantungan transitif (transitive dependency) di mana atribut non-kunci bergantung pada atribut non-kunci lainnya.",
+      "per_option": {
+        "a": "Benar. Penghapusan ketergantungan transitif adalah kriteria inti 3NF.",
+        "b": "Salah. Ini adalah syarat Bentuk Normal Pertama (1NF).",
+        "c": "Salah. Ini adalah syarat Bentuk Normal Kedua (2NF).",
+        "d": "Salah. Ini adalah syarat Boyce-Codd Normal Form (BCNF).",
+        "e": "Salah. Foreign key justru diperlukan untuk menjaga integritas referensial antar tabel ternormalisasi."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-02-basis-data-sql"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Database System Concepts (Silberschatz)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-015",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "sql-window-functions",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam SQL:2003 window function, apa perbedaan mendasar antara fungsi RANK() dan DENSE_RANK() ketika terdapat baris-baris data dengan nilai pemeringkatan yang bernilai sama (tie)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "RANK() memberikan nomor acak, sedangkan DENSE_RANK() mengurutkan berdasarkan nama kolom"
+      },
+      {
+        "option_id": "b",
+        "text": "RANK() melompati nomor urut berikutnya setelah nilai kembar, sedangkan DENSE_RANK() tidak melompati nomor"
+      },
+      {
+        "option_id": "c",
+        "text": "DENSE_RANK() hanya bisa digunakan pada kolom bertipe data numerik integer murni"
+      },
+      {
+        "option_id": "d",
+        "text": "RANK() memerlukan klausa ORDER BY, sedangkan DENSE_RANK() melarang klausa ORDER BY"
+      },
+      {
+        "option_id": "e",
+        "text": "Keduanya menghasilkan luaran yang identik tanpa ada perbedaan algoritma"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Jika ada dua nilai sama di peringkat 1, RANK() akan memberi peringkat 1, 1, lalu melompat ke 3. Sementara DENSE_RANK() memberi 1, 1, lalu melanjutkan ke 2 tanpa jeda lompatan.",
+      "per_option": {
+        "a": "Salah. Pemeringkatan window function deterministik sesuai ORDER BY.",
+        "b": "Benar. RANK() meninggalkan celah/gap setelah tie (1,1,3), sedangkan DENSE_RANK() padat tanpa celah (1,1,2).",
+        "c": "Salah. Keduanya dapat digunakan pada tipe data apapun yang dapat diurutkan.",
+        "d": "Salah. Keduanya memerlukan atau lazim menggunakan klausa ORDER BY di dalam OVER().",
+        "e": "Salah. Keduanya memiliki perilaku penanganan celah pemeringkatan yang berbeda."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-02-basis-data-sql"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "SQL-99 / SQL-2003 Standard Specifications",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-02-016",
+    "topic_id": "skb-it-02-basis-data-sql",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "transaksi-acid",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prinsip transaksi basis data manakah dalam akronim ACID yang menjamin bahwa perubahan data yang telah di-COMMIT akan tetap tersimpan secara permanen meskipun terjadi kegagalan daya atau crash sistem sesudahnya?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Atomicity"
+      },
+      {
+        "option_id": "b",
+        "text": "Consistency"
+      },
+      {
+        "option_id": "c",
+        "text": "Durability"
+      },
+      {
+        "option_id": "d",
+        "text": "Isolation"
+      },
+      {
+        "option_id": "e",
+        "text": "Availability"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Durability (Daya Tahan) memastikan bahwa begitu transaksi berhasil di-commit, seluruh perubahannya dicatat ke media penyimpanan persisten (seperti Write-Ahead Log/WAL) dan tidak akan hilang meski sistem mati tiba-tiba.",
+      "per_option": {
+        "a": "Salah. Atomicity menjamin transaksi bersifat all-or-nothing.",
+        "b": "Salah. Consistency menjamin transaksi membawa basis data dari satu status valid ke status valid lainnya.",
+        "c": "Benar. Durability menjamin perubahan yang telah di-commit bertahan secara permanen.",
+        "d": "Salah. Isolation mengatur agar transaksi konkuren tidak saling mengganggu.",
+        "e": "Salah. Availability adalah komponen teorema CAP, bukan pilar transaksi ACID."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-02-basis-data-sql"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Principles of Transaction Processing (Bernstein & Newcomer)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

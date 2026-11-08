@@ -66,7 +66,43 @@ Aplikasi dibangun sebagai SPA statis dengan routing berbasis hash (`#/rute`).
 
 ---
 
-## 5. Sumber Kebenaran
+## 5. Pembaruan Konten & Profil Ujian
 
-Folder `research/` berisi Research Pack Bab 0–11 sebagai sumber kebenaran konten (**HANYA-BACA**). Seluruh soal berstatus `origin: "original"` dan materi bergantung regulasi disertai label tahun berlaku dan lencana keyakinan.
+### Cara Memperbarui Konten Soal & Materi
+1. Tambahkan atau sunting berkas materi di `content/modules/<module-id>/` atau bank soal di `content/questions/<topic-id>.json`.
+2. Pastikan soal baru memenuhi kriteria skema `QuestionSourceSchema` (orisinal, bebas duplikat, kunci terverifikasi, label regulasi jika berlaku).
+3. Jalankan validasi dan verifikasi konten:
+   ```bash
+   npm run content:validate
+   npm run content:verify
+   ```
+4. Jalankan pemeriksa kesiapan bank:
+   ```bash
+   npm run bank:check -- --tier full --strict-freshness
+   ```
+5. Kompilasi chunk dan bangun ulang aplikasi:
+   ```bash
+   npm run content:build
+   npm run build
+   ```
+
+### Cara Memperbarui Profil Ujian (Regulasi Baru)
+1. Salin profil baseline `content/config/exam-profiles/skd-ta2024.json` ke berkas baru (misal `skd-ta2026.json`).
+2. Sesuaikan ambang batas passing grade, jumlah butir subtes, durasi waktu pengerjaan, dan bobot penilaian sesuai KepmenPANRB/PermenPANRB terbaru.
+3. Catat tanggal pemeriksaan dan tautan sumber resmi di `content/qa/freshness-recheck.json`.
+4. Jalankan pemeriksaan kesiapan bank dan uji otomatis:
+   ```bash
+   npm run test
+   npm run bank:check -- --tier full --strict-freshness
+   ```
+
+---
+
+## 6. Audit Kejujuran & Sumber Kebenaran
+
+- Folder `research/` berisi Research Pack Bab 0–11 sebagai sumber kebenaran konten (**HANYA-BACA**).
+- Seluruh butir soal bank berstatus `origin: "original"` dan terverifikasi secara independen (`confidence: "verified"`).
+- Materi dan soal bergantung regulasi dilengkapi tahun regulasi dan lencana kepastian.
+- Penaksir kelulusan menyertakan label kejujuran wajib tanpa menampilkan ilusi persentase tunggal (MQ-09).
+- Aplikasi berjalan 100% di sisi klien tanpa telemetri atau pengumpulan data pribadi.
 

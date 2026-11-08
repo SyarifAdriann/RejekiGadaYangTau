@@ -1961,5 +1961,230 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-014",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "arsitektur-spbe",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sesuai dengan Peraturan Presiden No. 95 Tahun 2018 tentang SPBE, Arsitektur SPBE Nasional disusun ke dalam berapa domain utama tata kelola dan keterpaduan layanan digital pemerintah?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "3 domain (Infrastruktur, Aplikasi, Data)"
+      },
+      {
+        "option_id": "b",
+        "text": "6 domain (Proses Bisnis, Data dan Informasi, Layanan SPBE, Aplikasi SPBE, Infrastruktur SPBE, dan Keamanan SPBE)"
+      },
+      {
+        "option_id": "c",
+        "text": "8 domain (Kepemimpinan, Regulasi, Anggaran, Pegawai, Hardware, Software, Jaringan, Evaluasi)"
+      },
+      {
+        "option_id": "d",
+        "text": "4 domain (Front-Office, Back-Office, Middleware, Database)"
+      },
+      {
+        "option_id": "e",
+        "text": "5 domain (Perencanaan, Pengadaan, Penerapan, Audit, Pengakhiran)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Perpres 95/2018 menetapkan 6 domain Arsitektur SPBE: 1) Domain Proses Bisnis, 2) Domain Data dan Informasi, 3) Domain Layanan SPBE, 4) Domain Aplikasi SPBE, 5) Domain Infrastruktur SPBE, dan 6) Domain Keamanan SPBE.",
+      "per_option": {
+        "a": "Salah. Terlalu sempit dan mengabaikan proses bisnis, layanan, serta keamanan.",
+        "b": "Benar. Enam domain Arsitektur SPBE sesuai Pasal 10 Perpres 95/2018.",
+        "c": "Salah. Delapan domain bukan klasifikasi resmi Arsitektur SPBE.",
+        "d": "Salah. Ini pembagian teknis fungsional aplikasi biasa.",
+        "e": "Salah. Ini tahapan siklus proyek, bukan domain arsitektur."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-09-spbe"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Perpres No. 95 Tahun 2018 tentang SPBE",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-015",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pusat-data-nasional",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Fasilitas komputasi dan penyimpanan terpadu yang disediakan oleh Pemerintah Pusat untuk digunakan bersama oleh seluruh instansi pusat dan pemerintah daerah dalam rangka efisiensi belanja TIK dinamakan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pusat Data Nasional (PDN)"
+      },
+      {
+        "option_id": "b",
+        "text": "Sistem Informasi Eksekutif (SIE)"
+      },
+      {
+        "option_id": "c",
+        "text": "Portal Single Identity Number"
+      },
+      {
+        "option_id": "d",
+        "text": "Jaringan Dokumentasi Hukum Terbuka"
+      },
+      {
+        "option_id": "e",
+        "text": "Server Mandiri Organisasi Perangkat Daerah"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pusat Data Nasional (PDN) adalah infrastruktur SPBE yang digunakan untuk penempatan sistem elektronik dan data bersama instansi pusat dan daerah.",
+      "per_option": {
+        "a": "Benar. Pusat Data Nasional adalah infrastruktur bersama sesuai amanat Perpres 95/2018 dan Perpres 132/2022.",
+        "b": "Salah. SIE adalah jenis aplikasi analitik pimpinan.",
+        "c": "Salah. SIN adalah konsep nomor pengenal identitas penduduk.",
+        "d": "Salah. JDIHN adalah jaringan pustaka dokumentasi produk hukum.",
+        "e": "Salah. Pembangunan server mandiri justru dibatasi demi efisiensi dan interoperabilitas terpusat."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-09-spbe"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Perpres No. 132 Tahun 2022 tentang Arsitektur SPBE Nasional",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-09-016",
+    "topic_id": "skb-it-09-spbe",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "evaluasi-spbe-menpanrb",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tingkat kematangan (maturity level) pelaksanaan SPBE dinilai dalam rentang indeks 1 sampai 5. Predikat indeks \"Sangat Baik\" diberikan kepada instansi yang meraih indeks nilai SPBE sebesar...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "1,80 s.d. 2,59"
+      },
+      {
+        "option_id": "b",
+        "text": "2,60 s.d. 3,49"
+      },
+      {
+        "option_id": "c",
+        "text": "3,50 s.d. 4,19"
+      },
+      {
+        "option_id": "d",
+        "text": "4,20 s.d. 5,00"
+      },
+      {
+        "option_id": "e",
+        "text": "Kurang dari 1,80"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Predikat indeks evaluasi SPBE KemenPANRB: Kurang (< 1,80), Cukup (1,80 - 2,59), Baik (2,60 - 3,49), Sangat Baik (3,50 - 4,19), dan Memuaskan (4,20 - 5,00).",
+      "per_option": {
+        "a": "Salah. Predikat untuk rentang 1,80 - 2,59 adalah \"Cukup\".",
+        "b": "Salah. Predikat untuk rentang 2,60 - 3,49 adalah \"Baik\".",
+        "c": "Benar. Rentang indeks 3,50 s.d. 4,19 berpredikat \"Sangat Baik\".",
+        "d": "Salah. Rentang 4,20 s.d. 5,00 berpredikat \"Memuaskan\".",
+        "e": "Salah. Nilai < 1,80 berpredikat \"Kurang\"."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-09-spbe"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "PermenPANRB No. 59 Tahun 2020 tentang Pedoman Evaluasi SPBE",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

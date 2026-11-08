@@ -1529,5 +1529,546 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-02-serial-atribut-010",
+    "topic_id": "tiu-figural-02-serial-atribut",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "serial-rotasi-konstan-30-derajat",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perhatikan pola serial bentuk: Gambar 1 berputar 30 derajat, Gambar 2 berputar 60 derajat, Gambar 3 berputar 90 derajat. Gambar berikutnya yang melanjutkan serial adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-10-010.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-02-serial-atribut-010"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk yang mengalami rotasi 150 derajat melompati interval"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk yang mengalami rotasi tepat 120 derajat searah jarum jam"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk yang kembali ke posisi 0 derajat"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk yang tetap di posisi 90 derajat"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk yang berputar berlawanan jarum jam"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pola aritmetika sudut konstan: pertambahan rotasi +30 derajat pada setiap langkah (30, 60, 90, maka berikutnya 120 derajat).",
+      "per_option": {
+        "a": "Pilihan A melompati interval pola sudut.",
+        "b": "Pilihan B melanjutkan pertambahan +30 derajat secara tepat (120 derajat).",
+        "c": "Pilihan C mengulang pola secara tidak sah.",
+        "d": "Pilihan D stagnan di langkah sebelumnya.",
+        "e": "Pilihan E berputar ke arah sebaliknya."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-02-serial-atribut"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial_rotasi_konstan",
+      "transformations": [
+        "penambahan rotasi +30 derajat"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 120,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 319,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-02-serial-atribut-011",
+    "topic_id": "tiu-figural-02-serial-atribut",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "serial-pergantian-arsiran-berulang",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Serial gambar memiliki siklus pengisian warna: Solid -> None -> Striped -> Solid -> None -> ... Gambar urutan ke-6 berikutnya adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-10-011.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-02-serial-atribut-011"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk dengan warna Solid pekat"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk transparan tanpa isi (None)"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk dengan arsiran Striped (bergaris arsip)"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk yang mengecil menjadi titik"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk yang hilang menjadi ruang kosong"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Siklus modular berulang periode 3: 1=Solid, 2=None, 3=Striped, 4=Solid, 5=None, maka 6=Striped.",
+      "per_option": {
+        "a": "Pilihan A adalah elemen periode ke-1 dan ke-4.",
+        "b": "Pilihan B adalah elemen periode ke-2 dan ke-5.",
+        "c": "Pilihan C adalah kelanjutan elemen siklus modular ke-6 (Striped).",
+        "d": "Pilihan D mengubah bentuk ukuran.",
+        "e": "Pilihan E menghilangkan bentuk sama sekali."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-02-serial-atribut"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial_siklus_arsiran",
+      "transformations": [
+        "siklus arsiran modular periode 3"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 320,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-02-serial-atribut-012",
+    "topic_id": "tiu-figural-02-serial-atribut",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "serial-penambahan-dan-pengurangan-ganda",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perhatikan dua atribut serial: jumlah sisi poligon bertambah satu (segitiga, segi empat, segi lima), sementara jumlah titik aksen berkurang satu (4, 3, 2). Gambar berikutnya adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-10-012.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-02-serial-atribut-012"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk segi lima dengan 2 titik aksen"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk segi tujuh dengan 0 titik aksen"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk lingkaran dengan 3 titik aksen"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk segi enam (heksagon) dengan tepat 1 titik aksen"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk segi empat dengan 1 titik aksen"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Aturan serial ganda: jumlah sisi n + 1 (5 -> 6 sisi heksagon) dan jumlah titik k - 1 (2 -> 1 titik).",
+      "per_option": {
+        "a": "Pilihan A tidak menambah sisi poligon.",
+        "b": "Pilihan B melompati pertambahan sisi dan titik langsung habis.",
+        "c": "Pilihan C mengubah poligon menjadi kurva halus lingkaran.",
+        "d": "Pilihan D memenuhi kedua aturan serial: segi enam dengan 1 titik aksen.",
+        "e": "Pilihan E mengurangi jumlah sisi poligon."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-02-serial-atribut"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial_ganda_sisi_titik",
+      "transformations": [
+        "pertambahan sisi +1",
+        "pengurangan titik -1"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 321,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-02-serial-atribut-013",
+    "topic_id": "tiu-figural-02-serial-atribut",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "serial-fibonacci-elemen",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah serial pola titik pada gambar mengikuti barisan: 1 titik, 1 titik, 2 titik, 3 titik, 5 titik. Jumlah titik pada gambar serial keenam adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-10-013.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-02-serial-atribut-013"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "8 titik elemen yang terdistribusi secara simetris"
+      },
+      {
+        "option_id": "b",
+        "text": "6 titik elemen"
+      },
+      {
+        "option_id": "c",
+        "text": "7 titik elemen"
+      },
+      {
+        "option_id": "d",
+        "text": "10 titik elemen"
+      },
+      {
+        "option_id": "e",
+        "text": "4 titik elemen"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pola deret Fibonacci: setiap suku berikutnya adalah penjumlahan dua suku sebelumnya: 3 + 5 = 8 titik.",
+      "per_option": {
+        "a": "Pilihan A adalah suku ke-6 deret Fibonacci (3 + 5 = 8 titik).",
+        "b": "Pilihan B mengasumsikan pertambahan +1 biasa.",
+        "c": "Pilihan C mengasumsikan pertambahan +2.",
+        "d": "Pilihan D mengasumsikan pelipatgandaan suku sebelumnya.",
+        "e": "Pilihan E mengabaikan aturan deret Fibonacci."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-02-serial-atribut"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial_fibonacci",
+      "transformations": [
+        "deret Fibonacci titik (3 + 5 = 8)"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 322,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-02-serial-atribut-014",
+    "topic_id": "tiu-figural-02-serial-atribut",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "serial-translasi-melingkar",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Titik hitam bergerak mengelilingi 4 sudut persegi: Pojok kiri atas -> Kanan atas -> Kanan bawah -> ... Posisi titik berikutnya pada serial adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-10-014.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-02-serial-atribut-014"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kembali melompat ke pojok kiri atas"
+      },
+      {
+        "option_id": "b",
+        "text": "Pojok kiri bawah persegi"
+      },
+      {
+        "option_id": "c",
+        "text": "Tetap diam di pojok kanan bawah"
+      },
+      {
+        "option_id": "d",
+        "text": "Berpindah ke titik tengah persegi"
+      },
+      {
+        "option_id": "e",
+        "text": "Keluar dari batas bidang persegi"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pergerakan translasi siklik searah jarum jam sepanjang sudut poligon: kiri atas -> kanan atas -> kanan bawah -> kiri bawah.",
+      "per_option": {
+        "a": "Pilihan A melompati langkah ke-4.",
+        "b": "Pilihan B adalah posisi keempat dari siklus edar (kiri bawah).",
+        "c": "Pilihan C tidak bergerak (stagnan).",
+        "d": "Pilihan D bergerak ke pusat bukan sudut keliling.",
+        "e": "Pilihan E keluar dari topologi bangun."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-02-serial-atribut"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial_sudut_siklik",
+      "transformations": [
+        "translasi titik sudut searah jarum jam"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 180,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 323,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-02-serial-atribut-015",
+    "topic_id": "tiu-figural-02-serial-atribut",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "serial-pertambahan-lapis-konsentris",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perhatikan serial lingkaran konsentris: Gambar 1 memiliki 1 lingkaran, Gambar 2 memiliki 2 lingkaran konsentris, Gambar 3 memiliki 3 lingkaran konsentris. Gambar selanjutnya adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-10-015.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-02-serial-atribut-015"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk geometris dengan 3 lapis lingkaran"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk geometris dengan 5 lapis lingkaran"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk geometris dengan 4 lapis lingkaran konsentris terpusat"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk persegi konsentris"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk lingkaran tunggal berukuran besar"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pola aritmetika sederhana n + 1 lapis konsentris terpusat (1, 2, 3, maka 4 lapis).",
+      "per_option": {
+        "a": "Pilihan A stagnan di langkah 3.",
+        "b": "Pilihan B melompati satu bilangan deret.",
+        "c": "Pilihan C melanjutkan serial secara akurat dengan 4 lapis lingkaran konsentris.",
+        "d": "Pilihan D mengubah bentuk dasar poligon menjadi persegi.",
+        "e": "Pilihan E kehilangan lapisan konsentris internal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-02-serial-atribut"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial_konsentris",
+      "transformations": [
+        "penambahan lapis konsentris +1"
+      ],
+      "shape_count": 4,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 324,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

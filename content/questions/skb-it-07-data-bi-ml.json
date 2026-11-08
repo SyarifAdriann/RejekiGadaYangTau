@@ -1961,5 +1961,230 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-014",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "evaluasi-model-ml",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pada kasus klasifikasi machine learning dengan dataset yang sangat tidak seimbang (imbalanced data), seperti deteksi transaksi fraud instansi (99,5% sah, 0,5% penipuan), metrik evaluasi manakah yang paling menyesatkan jika digunakan sebagai acuan utama performa model?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Akurasi (Accuracy)"
+      },
+      {
+        "option_id": "b",
+        "text": "Precision"
+      },
+      {
+        "option_id": "c",
+        "text": "Recall (Sensitivitas)"
+      },
+      {
+        "option_id": "d",
+        "text": "F1-Score"
+      },
+      {
+        "option_id": "e",
+        "text": "Area Under ROC Curve (AUC-ROC)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Akurasi sangat menyesatkan pada kelas timpang, karena model bodoh yang selalu memprediksi \"sah\" akan secara otomatis mendapat akurasi 99,5% tanpa pernah mendeteksi satu pun kasus fraud.",
+      "per_option": {
+        "a": "Benar. Accuracy paradox membuat model nir-manfaat tampak berkinerja sempurna pada data imbalanced.",
+        "b": "Salah. Precision fokus pada seberapa tepat prediksi kelas positif.",
+        "c": "Salah. Recall mengukur persentase kelas positif sebenarnya yang berhasil ditangkap.",
+        "d": "Salah. F1-Score menyeimbangkan precision dan recall sehingga tahan terhadap ketimpangan kelas.",
+        "e": "Salah. AUC-ROC mengukur kemampuan diskriminasi model lintas ambang probabilitas."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-07-data-bi-ml"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Hands-On Machine Learning with Scikit-Learn (Geron)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-015",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "arsitektur-data-warehouse",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam skema bintang (Star Schema) pada pemodelan dimensional Data Warehouse, tabel yang berada di pusat dan menyimpan metrik numerik transaksi serta foreign key ke tabel pendukung dinamakan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Fact Table"
+      },
+      {
+        "option_id": "b",
+        "text": "Dimension Table"
+      },
+      {
+        "option_id": "c",
+        "text": "Lookup Table"
+      },
+      {
+        "option_id": "d",
+        "text": "Staging Table"
+      },
+      {
+        "option_id": "e",
+        "text": "Aggregate View"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Fact table berada di tengah star schema, memuat pengukuran numerik kuantitatif (fakta) dan foreign keys yang merujuk ke tabel dimensi di sekelilingnya.",
+      "per_option": {
+        "a": "Benar. Fact table adalah inti dari pemodelan dimensional yang menyimpan metrik bisnis.",
+        "b": "Salah. Dimension table mengelilingi fact table dan menyimpan atribut kontekstual (siapa, kapan, di mana).",
+        "c": "Salah. Lookup table adalah tabel referensi kamus data.",
+        "d": "Salah. Staging table digunakan sementara selama proses ETL data ingestion.",
+        "e": "Salah. Aggregate view adalah objek kueri turunan yang diringkas."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-07-data-bi-ml"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "The Data Warehouse Toolkit (Ralph Kimball)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-07-016",
+    "topic_id": "skb-it-07-data-bi-ml",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "overfitting-regularisasi",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Metode regularisasi manakah dalam regresi linear yang menambahkan penalti berupa jumlah nilai absolut koefisien (penalti L1) sehingga mampu menghasilkan model dengan koefisien nol (sparse model) untuk seleksi fitur otomatis?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Ridge Regression (L2)"
+      },
+      {
+        "option_id": "b",
+        "text": "Lasso Regression (L1)"
+      },
+      {
+        "option_id": "c",
+        "text": "Ordinary Least Squares (OLS)"
+      },
+      {
+        "option_id": "d",
+        "text": "Support Vector Machine (SVM)"
+      },
+      {
+        "option_id": "e",
+        "text": "K-Means Clustering"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Lasso (Least Absolute Shrinkage and Selection Operator) menggunakan penalti L1 yang memaksa koefisien fitur yang tidak signifikan menjadi tepat nol, berfungsi sekaligus sebagai seleksi fitur otomatis.",
+      "per_option": {
+        "a": "Salah. Ridge menggunakan penalti kuadrat L2 yang mengecilkan koefisien mendekati nol tetapi jarang menjadikannya tepat nol.",
+        "b": "Benar. Lasso menggunakan penalti absolut L1 dan menghasilkan model jarang (sparse).",
+        "c": "Salah. OLS tidak memiliki komponen penalti regularisasi.",
+        "d": "Salah. SVM adalah algoritma pemisah hyperplane margin maksimal.",
+        "e": "Salah. K-Means adalah algoritma clustering tanpa supervisi."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-07-data-bi-ml"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "The Elements of Statistical Learning (Hastie et al.)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

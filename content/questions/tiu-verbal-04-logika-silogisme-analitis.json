@@ -1733,5 +1733,765 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-016",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "silogisme-kategorik-standar",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Semua pegawai negeri sipil (PNS) wajib menaati kode etik ASN.\nPremis 2: Sebagian pranata komputer di dinas ini adalah PNS.\n\nKesimpulan yang sah dan logis adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Sebagian pranata komputer di dinas ini wajib menaati kode etik ASN"
+      },
+      {
+        "option_id": "b",
+        "text": "Semua pranata komputer di dinas ini wajib menaati kode etik ASN"
+      },
+      {
+        "option_id": "c",
+        "text": "Semua yang menaati kode etik ASN adalah pranata komputer di dinas ini"
+      },
+      {
+        "option_id": "d",
+        "text": "Sebagian pranata komputer di dinas ini tidak perlu menaati peraturan kedinasan"
+      },
+      {
+        "option_id": "e",
+        "text": "Tidak ada pranata komputer yang menjadi pegawai negeri sipil"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Aturan silogisme universal positif + partikular positif = partikular positif: Sebagian pranata komputer yang berstatus PNS wajib menaati kode etik ASN.",
+      "per_option": {
+        "a": "Benar. Mengikuti kaidah premis partikular (\"sebagian\").",
+        "b": "Salah. Menggeneralisir \"semua\" padahal premis 2 hanya partikular.",
+        "c": "Salah. Terbalik hubungan logisnya.",
+        "d": "Salah. Melanggar fakta premis 1.",
+        "e": "Salah. Bertentangan langsung dengan Premis 2."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-017",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "modus-ponens",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Jika nilai SKD pelamar melampaui ambang batas passing grade dan masuk peringkat 3 kali formasi, maka pelamar berhak mengikuti tes SKB.\nPremis 2: Pelamar A memperoleh nilai SKD di atas ambang batas dan menempati peringkat kedua dari alokasi 1 formasi.\n\nKesimpulan yang tepat adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pelamar A otomatis dinyatakan lulus final CPNS tanpa perlu tes lanjutan"
+      },
+      {
+        "option_id": "b",
+        "text": "Pelamar A berhak mengikuti tes SKB"
+      },
+      {
+        "option_id": "c",
+        "text": "Pelamar A gugur karena bukan menempati peringkat pertama"
+      },
+      {
+        "option_id": "d",
+        "text": "Pelamar A harus mengulang ujian SKD pada sesi berikutnya"
+      },
+      {
+        "option_id": "e",
+        "text": "Pelamar A belum memenuhi syarat mengikuti tahapan lanjutan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Modus Ponens (p -> q, p, maka q): Pelamar A memenuhi kedua syarat antecedent (p), sehingga berhak mengikuti tes SKB (q).",
+      "per_option": {
+        "a": "Salah. Lulus SKD mengantarkan ke SKB, belum lulus final CPNS.",
+        "b": "Benar. Karena masuk peringkat 2 (kuota 3x formasi = 3 orang), pelamar A berhak ikut SKB.",
+        "c": "Salah. Kuota SKB adalah 3 kali formasi, peringkat 2 memenuhi kuota.",
+        "d": "Salah. Tidak ada ketentuan mengulang sesi SKD pada periode yang sama.",
+        "e": "Salah. Pelamar A memenuhi seluruh syarat formal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-018",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "modus-tollens",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Jika sebuah server basis data terhubung ke jaringan publik, maka firewall pelindung port wajib diaktifkan.\nPremis 2: Firewall pelindung port pada server X tidak diaktifkan.\n\nKesimpulan yang sah berdasarkan aturan Modus Tollens adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Server X sedang mengalami serangan malware dari luar"
+      },
+      {
+        "option_id": "b",
+        "text": "Server X terhubung ke jaringan publik tanpa perlindungan"
+      },
+      {
+        "option_id": "c",
+        "text": "Server X tidak terhubung ke jaringan publik"
+      },
+      {
+        "option_id": "d",
+        "text": "Semua server basis data tidak memiliki firewall"
+      },
+      {
+        "option_id": "e",
+        "text": "Port server X terbuka lebar untuk semua akses pengguna"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Modus Tollens (p -> q, ~q, maka ~p): Mengingat firewall tidak aktif (~q), maka server X tidak terhubung ke jaringan publik (~p).",
+      "per_option": {
+        "a": "Salah. Spekulasi yang tidak dapat ditarik dari premis formal.",
+        "b": "Salah. Menolak konsekuen (~q) menegasikan anteseden (~p), bukan sebaliknya.",
+        "c": "Benar. Kesimpulan Modus Tollens: Server X tidak terhubung ke jaringan publik.",
+        "d": "Salah. Bertentangan dengan aturan premis 1.",
+        "e": "Salah. Spekulasi di luar koridor logika deduktif."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-019",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "silogisme-hipotetik-rantai",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Jika jaringan internet kantor stabil, maka pembaruan repositori kode berjalan lancar.\nPremis 2: Jika pembaruan repositori kode berjalan lancar, maka deployment aplikasi selesai tepat waktu.\n\nKesimpulan yang sah dari kedua premis adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Jika deployment aplikasi selesai tepat waktu, maka internet kantor pasti stabil"
+      },
+      {
+        "option_id": "b",
+        "text": "Deployment aplikasi selesai tepat waktu meskipun jaringan internet padam total"
+      },
+      {
+        "option_id": "c",
+        "text": "Pembaruan repositori kode tidak berpengaruh pada jadwal deployment aplikasi"
+      },
+      {
+        "option_id": "d",
+        "text": "Jika jaringan internet kantor stabil, maka deployment aplikasi selesai tepat waktu"
+      },
+      {
+        "option_id": "e",
+        "text": "Jaringan internet kantor selalu stabil setiap hari kerja"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Silogisme Hipotetis (p -> q, q -> r, maka p -> r): Jika internet stabil, maka deployment selesai tepat waktu.",
+      "per_option": {
+        "a": "Salah. Kekeliruan membalik implikasi (affirming the consequent).",
+        "b": "Salah. Bertentangan dengan rantai sebab-akibat.",
+        "c": "Salah. Melanggar premis 2.",
+        "d": "Benar. Kesimpulan transitif silogisme hipotetis: p -> r.",
+        "e": "Salah. Kondisi faktual kestabilan internet harian tidak dinyatakan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-020",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "penalaran-analitis-urutan-posisi",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Lima orang calon ASN (A, B, C, D, E) duduk berderet menghadap panggung tes:\n1. B duduk tepat di sebelah kanan A.\n2. C duduk di antara B dan D.\n3. E duduk di ujung paling kiri barisan.\n\nSiapakah yang duduk di posisi tepat di tengah-tengah barisan (posisi ke-3 dari kiri)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "A"
+      },
+      {
+        "option_id": "b",
+        "text": "C"
+      },
+      {
+        "option_id": "c",
+        "text": "D"
+      },
+      {
+        "option_id": "d",
+        "text": "E"
+      },
+      {
+        "option_id": "e",
+        "text": "B"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Analisis posisi barisan dari kiri ke kanan: E di ujung paling kiri (1: E). B di sebelah kanan A, dan C di antara B dan D. Maka urutan lengkap: E, A, B, C, D. Posisi ke-3 di tengah adalah B.",
+      "per_option": {
+        "a": "A berada di posisi ke-2 dari kiri.",
+        "b": "C berada di posisi ke-4 dari kiri.",
+        "c": "D berada di ujung paling kanan (posisi ke-5).",
+        "d": "E berada di ujung paling kiri (posisi ke-1).",
+        "e": "Benar. B duduk di urutan ke-3 tepat di tengah barisan (E - A - B - C - D)."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-021",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "silogisme-negasi-parsial",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Tidak ada dokumen rahasia negara yang boleh difoto menggunakan gawai pribadi.\nPremis 2: Dokumen Z adalah dokumen rahasia negara.\n\nKesimpulan yang sah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Dokumen Z tidak boleh difoto menggunakan gawai pribadi"
+      },
+      {
+        "option_id": "b",
+        "text": "Dokumen Z boleh difoto jika telah mendapat izin lisan rekan kerja"
+      },
+      {
+        "option_id": "c",
+        "text": "Semua dokumen yang tidak boleh difoto adalah dokumen Z"
+      },
+      {
+        "option_id": "d",
+        "text": "Dokumen Z boleh diunggah ke media sosial pribadi jika akun dikunci privat"
+      },
+      {
+        "option_id": "e",
+        "text": "Sebagian dokumen rahasia negara boleh difoto tanpa batasan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Universal negatif (Semua A bukan B, x adalah A, maka x bukan B): Dokumen Z mutlak tidak boleh difoto dengan gawai pribadi.",
+      "per_option": {
+        "a": "Benar. Konsekuensi logis langsung dari premis universal negatif.",
+        "b": "Salah. Pengecualian izin lisan bertentangan dengan premis 1.",
+        "c": "Salah. Kekeliruan membalik himpunan universal.",
+        "d": "Salah. Bertentangan langsung dengan larangan kerahasiaan.",
+        "e": "Salah. Melanggar premis 1 yang meniadakan seluruh pengecualian (\"tidak ada\")."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-022",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "penalaran-analitis-jadwal-piket",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Empat analis TI (P, Q, R, S) dijadwalkan piket malam dari Senin hingga Kamis (satu orang per hari):\n- P piket pada hari sebelum R piket.\n- Q piket pada hari Kamis.\n- S tidak piket pada hari Senin.\n\nSiapakah yang bertugas piket pada hari Senin?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Q"
+      },
+      {
+        "option_id": "b",
+        "text": "P"
+      },
+      {
+        "option_id": "c",
+        "text": "R"
+      },
+      {
+        "option_id": "d",
+        "text": "S"
+      },
+      {
+        "option_id": "e",
+        "text": "Tidak dapat ditentukan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Hari: Sen, Sel, Rab, Kam. Q piket Kamis. P sebelum R (harus 2 hari berurutan: Sen-Sel atau Sel-Rab). S tidak piket Senin. Jika P-R di Sel-Rab, maka Senin harus diisi S (kontradiksi syarat S bukan Senin). Maka P-R harus di Sen-Sel, dan S di Rabu. Jadi, Senin adalah P.",
+      "per_option": {
+        "a": "Q bertugas pada hari Kamis sesuai premis langsung.",
+        "b": "Benar. P harus bertugas pada hari Senin agar S tidak bertugas di hari Senin dan P sebelum R.",
+        "c": "R bertugas pada hari Selasa.",
+        "d": "S bertugas pada hari Rabu.",
+        "e": "Jadwal dapat ditentukan secara unik dan pasti."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-023",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "silogisme-disjungtif",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Aplikasi pelayanan publik akan di-hosting di server Pusat Data Nasional (PDN) atau di cloud lokal bersertifikasi BSSN.\nPremis 2: Aplikasi pelayanan publik tidak di-hosting di cloud lokal bersertifikasi BSSN.\n\nKesimpulan yang sah menurut aturan silogisme disjungtif adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Aplikasi pelayanan publik tidak di-hosting di mana pun dan dibatalkan perilisannya"
+      },
+      {
+        "option_id": "b",
+        "text": "Aplikasi pelayanan publik di-hosting di server asing di luar negeri"
+      },
+      {
+        "option_id": "c",
+        "text": "Aplikasi pelayanan publik di-hosting di server Pusat Data Nasional (PDN)"
+      },
+      {
+        "option_id": "d",
+        "text": "Aplikasi pelayanan publik di-hosting di komputer jinjing pengembang"
+      },
+      {
+        "option_id": "e",
+        "text": "Pusat Data Nasional menolak melayani hosting instansi tersebut"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Silogisme Disjungtif (p v q, ~q, maka p): Karena opsi cloud lokal dinegasikan, maka opsi yang tersisa (PDN) wajib bernilai benar.",
+      "per_option": {
+        "a": "Salah. Pilihan disjungsi menjamin minimal salah satu opsi terealisasi.",
+        "b": "Salah. Membawa opsi luar yang melanggar premis.",
+        "c": "Benar. Mengeliminasi salah satu disjungsi memastikan disjungsi lainnya berlaku (p).",
+        "d": "Salah. Komputer pribadi bukan infrastruktur hosting publik resmi.",
+        "e": "Salah. Spekulasi penolakan tanpa dasar premis."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-024",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "penalaran-analitis-perbandingan-nilai",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hasil simulasi tryout menunjukkan:\n- Nilai TWK Budi lebih tinggi daripada nilai TWK Candra.\n- Nilai TWK Anton lebih rendah daripada nilai TWK Candra.\n- Nilai TWK Dedi lebih tinggi daripada nilai TWK Budi.\n\nSiapakah peserta yang memperoleh nilai TWK tertinggi dan terendah secara berturut-turut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Budi dan Anton"
+      },
+      {
+        "option_id": "b",
+        "text": "Dedi dan Candra"
+      },
+      {
+        "option_id": "c",
+        "text": "Candra dan Anton"
+      },
+      {
+        "option_id": "d",
+        "text": "Dedi dan Anton"
+      },
+      {
+        "option_id": "e",
+        "text": "Budi dan Candra"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Urutan pemeringkatan nilai dari tertinggi ke terendah: Dedi > Budi > Candra > Anton. Nilai tertinggi adalah Dedi, dan nilai terendah adalah Anton.",
+      "per_option": {
+        "a": "Budi berada di posisi kedua di bawah Dedi.",
+        "b": "Candra berada di posisi ketiga, bukan terendah.",
+        "c": "Candra bukan peraih nilai tertinggi.",
+        "d": "Benar. Dedi tertinggi dan Anton terendah sesuai urutan D > B > C > A.",
+        "e": "Budi bukan peraih nilai tertinggi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-025",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "kesalahan-logika-fallacy",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang peserta berargumen: \"Program aplikasi sistem kepegawaian ini pasti sangat buruk dan penuh celah keamanan karena programmer yang membuatnya masih berusia muda dan baru lulus kuliah tahun ini.\"\n\nArgumen di atas mengandung cacat logika (logical fallacy) jenis...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Strawman Fallacy (memanipulasi argumen lawan menjadi karikatur lemah)"
+      },
+      {
+        "option_id": "b",
+        "text": "False Dilemma (mempersempit pilihan seolah hanya ada dua kubu ekstrem)"
+      },
+      {
+        "option_id": "c",
+        "text": "Appeal to Authority (membenarkan argumen hanya karena perkataan tokoh terkenal)"
+      },
+      {
+        "option_id": "d",
+        "text": "Post Hoc Ergo Propter Hoc (menganggap urutan waktu kejadian sebagai hubungan sebab-akibat)"
+      },
+      {
+        "option_id": "e",
+        "text": "Argumentum ad Hominem (menyerang karakteristik pribadi pembuat, bukan menilai kualitas kode dan arsitektur aplikasinya)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Ad Hominem adalah sesat pikir yang menyerang pribadi, usia, atau latar belakang individu pembuat, bukan menguji validitas karya atau klaim teknisnya.",
+      "per_option": {
+        "a": "Salah. Strawman menyerang argumen yang didistorsi.",
+        "b": "Salah. False dilemma memaksakan dikotomi hitam-putih.",
+        "c": "Salah. Appeal to authority mengandalkan ketenaran tokoh.",
+        "d": "Salah. Post hoc mengasumsikan korelasi waktu sebagai sebab-akibat.",
+        "e": "Benar. Penolakan aplikasi didasarkan semata pada usia/status pembuatnya (ad hominem personal attack)."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

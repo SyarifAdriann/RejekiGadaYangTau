@@ -23,7 +23,7 @@
     "blind:import": "tsx scripts/blind/import.ts",
     "spotcheck:pick": "tsx scripts/spotcheck.ts",
     "bank:check": "tsx scripts/bank-check.ts",
-    "trace:check": "tsx scripts/trace-check.ts",
+    "trace:check": "tsx scripts/trace-check.ts --strict",
     "size": "tsx scripts/check-size.ts",
     "ci": "npm run lint && npm run typecheck && npm run test && npm run content:validate && npm run content:verify && npm run build && npm run size && npm run trace:check && npm run test:e2e"
   },

@@ -1530,5 +1530,546 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-01-transformasi-010",
+    "topic_id": "tiu-figural-01-transformasi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "rotasi-90-berlawanan-jarum-jam",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perhatikan gambar bentuk geometris stimulus. Manakah gambar pilihan yang merupakan hasil rotasi tepat 90 derajat berlawanan arah jarum jam?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-09-010.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-01-transformasi-010"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk persegi berputar 90 derajat berlawanan jarum jam dengan letak titik sudut yang konsisten"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk persegi yang berputar 90 derajat searah jarum jam"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk persegi yang mengalami pencerminan vertikal"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk persegi yang mengecil tanpa rotasi"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk segitiga dengan ukuran berbeda"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Rotasi 90 derajat counter-clockwise memindahkan elemen kuadran ke arah berlawanan jarum jam secara presisi.",
+      "per_option": {
+        "a": "Pilihan A menunjukkan posisi rotasi 90 derajat counter-clockwise yang tepat.",
+        "b": "Pilihan B adalah rotasi searah jarum jam.",
+        "c": "Pilihan C adalah pencerminan bukan rotasi.",
+        "d": "Pilihan D adalah distorsi skala.",
+        "e": "Pilihan E mengubah jenis bentuk bangun dasar."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-01-transformasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "rotasi_ccw",
+      "transformations": [
+        "rotasi 90 derajat counter-clockwise"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 270,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 313,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-01-transformasi-011",
+    "topic_id": "tiu-figural-01-transformasi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "pencerminan-horizontal",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Manakah bentuk pilihan yang merupakan hasil pencerminan terhadap sumbu cermin horizontal (garis datar) dari gambar stimulus?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-09-011.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-01-transformasi-011"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk segitiga yang puncaknya tetap mengarah ke atas tanpa perubahan posisi"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk segitiga terbalik dengan puncak mengarah ke bawah secara simetris cermin"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk segitiga yang bergeser ke kanan tanpa pencerminan"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk lingkaran solid dengan garis vertikal"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk segitiga yang berputar 45 derajat miring"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pencerminan sumbu horizontal membalikkan posisi atas menjadi bawah dan bawah menjadi atas.",
+      "per_option": {
+        "a": "Pilihan A tidak mengalami pembalikan sumbu.",
+        "b": "Pilihan B membalikkan posisi vertikal atas-bawah secara tepat dan simetris.",
+        "c": "Pilihan C adalah translasi tanpa refleksi.",
+        "d": "Pilihan D mengubah bentuk dasar poligon.",
+        "e": "Pilihan E menerapkan rotasi sudut 45 derajat."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-01-transformasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "pencerminan_horizontal",
+      "transformations": [
+        "pencerminan sumbu horizontal"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": null,
+      "reflection_axis": "horizontal",
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 314,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-01-transformasi-012",
+    "topic_id": "tiu-figural-01-transformasi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "rotasi-135-derajat",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jika bentuk bintang stimulus diputar sebesar 135 derajat searah jarum jam, bentuk manakah pada pilihan jawaban yang tepat?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-09-012.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-01-transformasi-012"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk bintang yang hanya berputar 45 derajat"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk bintang yang berputar 180 derajat terbalik penuh"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk bintang yang puncaknya berputar 135 derajat searah jarum jam dengan orientasi elemen akurat"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk bintang yang berputar berlawanan jarum jam"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk bintang yang terdistorsi jumlah sudutnya"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Rotasi 135 derajat (90 + 45 derajat) memindahkan posisi sumbu utama ke diagonal kuadran kedua.",
+      "per_option": {
+        "a": "Pilihan A sudut putarannya kurang 90 derajat.",
+        "b": "Pilihan B mengalami rotasi 180 derajat penuh.",
+        "c": "Pilihan C menunjukkan orientasi rotasi 135 derajat yang tepat.",
+        "d": "Pilihan D berputar ke arah yang berlawanan.",
+        "e": "Pilihan E mengalami deformasi jumlah sudut poligon."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-01-transformasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "rotasi_diagonal",
+      "transformations": [
+        "rotasi 135 derajat searah jarum jam"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 135,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 315,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-01-transformasi-013",
+    "topic_id": "tiu-figural-01-transformasi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "transformasi-komposit-refleksi-rotasi",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bentuk stimulus dikenai dua aturan transformasi berurutan: dicerminkan terhadap sumbu vertikal, kemudian diputar 90 derajat searah jarum jam. Manakah pilihan yang merepresentasikan bentuk akhir?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-09-013.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-01-transformasi-013"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk palang yang hanya dicerminkan tanpa mengalami rotasi"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk palang yang hanya diputar tanpa mengalami pencerminan"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk lingkaran yang tidak memiliki lengan palang"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk palang dengan posisi titik elemen yang telah dicerminkan vertikal lalu diputar 90 derajat searah jarum jam"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk palang dengan pengurangan jumlah elemen aksen"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Transformasi komposit (rule_count = 2) memadukan refleksi sumbu vertikal dan rotasi 90 derajat.",
+      "per_option": {
+        "a": "Pilihan A mengabaikan aturan kedua (rotasi).",
+        "b": "Pilihan B mengabaikan aturan pertama (refleksi).",
+        "c": "Pilihan C mengubah jenis bentuk bangun dasar.",
+        "d": "Pilihan D menerapkan kedua aturan komposit secara runtut dan tepat.",
+        "e": "Pilihan E kehilangan elemen aksen titik acuan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-01-transformasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "refleksi_dan_rotasi",
+      "transformations": [
+        "refleksi sumbu vertikal",
+        "rotasi 90 derajat searah jarum jam"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 90,
+      "reflection_axis": "vertikal",
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 316,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-01-transformasi-014",
+    "topic_id": "tiu-figural-01-transformasi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "pencerminan-diagonal",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bentuk stimulus dicerminkan terhadap garis cermin diagonal miring (garis y = x). Manakah pilihan yang menunjukkan hasil pencerminan diagonal tersebut?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-09-014.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-01-transformasi-014"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk bangun yang posisinya tetap tidak berubah sama sekali"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk bangun yang hanya dibalik atas-bawah secara horizontal murni"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk bangun yang diputar 180 derajat"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk bangun yang bergeser ke pojok kanan bawah tanpa refleksi"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk bangun yang elemen koordinat horizontal dan vertikalnya bertukar posisi secara simetris diagonal"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pencerminan diagonal garis y = x memetakan setiap titik (x, y) menjadi (y, x).",
+      "per_option": {
+        "a": "Pilihan A tidak mengalami transformasi pencerminan.",
+        "b": "Pilihan B adalah pencerminan sumbu horizontal murni.",
+        "c": "Pilihan C adalah rotasi 180 derajat.",
+        "d": "Pilihan D adalah translasi koordinat.",
+        "e": "Pilihan E merepresentasikan hasil pertukaran koordinat diagonal (x,y) -> (y,x) secara tepat."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-01-transformasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "pencerminan_diagonal",
+      "transformations": [
+        "pencerminan garis diagonal"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 45,
+      "reflection_axis": "diagonal",
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 317,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-01-transformasi-015",
+    "topic_id": "tiu-figural-01-transformasi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "rotasi-270-derajat",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Manakah gambar pilihan yang identik dengan memutar stimulus sebesar 270 derajat searah jarum jam?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-09-015.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-01-transformasi-015"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk geometris yang berputar 270 derajat searah jarum jam (ekuivalen 90 derajat berlawanan jarum jam)"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk geometris yang berputar 90 derajat searah jarum jam"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk geometris yang tidak berputar"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk geometris yang berputar 180 derajat"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk geometris yang membesar 2 kali lipat"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Rotasi 270 derajat searah jarum jam menghasilkan orientasi geometris yang ekuivalen dengan rotasi 90 derajat counter-clockwise.",
+      "per_option": {
+        "a": "Pilihan A menunjukkan posisi rotasi 270 derajat searah jarum jam yang tepat.",
+        "b": "Pilihan B adalah rotasi 90 derajat.",
+        "c": "Pilihan C tidak mengalami rotasi.",
+        "d": "Pilihan D adalah rotasi 180 derajat.",
+        "e": "Pilihan E mengalami distorsi perbesaran skala."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-01-transformasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "rotasi_270",
+      "transformations": [
+        "rotasi 270 derajat searah jarum jam"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 270,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 318,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

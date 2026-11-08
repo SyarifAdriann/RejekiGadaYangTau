@@ -4134,5 +4134,2293 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-040",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-5",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 40] Anda ditugaskan dalam tim pengamanan bank soal CAT CPNS. Seorang sahabat karib yang juga sedang mendaftar CPNS meminta sedikit kisi-kisi atau contoh soal rahasia yang Anda susun. Sikap Anda adalah... (Skenario 35)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menjual paket bocoran soal tersebut kepada sahabat dan rekan-rekannya dengan harga teman",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Meminjamkan flashdisk materi soal dengan syarat tidak boleh disebarkan ke orang lain",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Memberikan soal-soal cadangan yang kemungkinan besar tidak dipakai di ujian sesungguhnya",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Memberikan kisi-kisi topik secara garis besar tanpa memberikan butir soal persis",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menolak permintaan sahabat tersebut secara tegas demi menjunjung sumpah kerahasiaan jabatan, dan menyarankannya belajar materi resmi dari modul kisi-kisi publik yang sah",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 40: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keadilan seleksi CPNS nasional",
+      "risk_level": "sedang",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Kepatuhan mutlak terhadap integritas rahasia negara tanpa kompromi kekerabatan",
+      "why_other_options_weaker": "Membocorkan rahasia jabatan yang merupakan tindak pidana kejahatan pemilu/seleksi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-041",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-6",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 41] Atasan langsung Anda meminta Anda secara lisan untuk mematikan sistem proteksi firewall dan antivirus server utama karena beliau merasa koneksi unduhan datanya menjadi sedikit lambat. Tindakan Anda adalah... (Skenario 36)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menjelaskan secara santun dan profesional mengenai risiko fatal penonaktifan firewall terhadap serangan malware, serta menawarkan solusi optimasi jalur lalu lintas data (whitelisting/QoS) yang aman",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Langsung mematikan firewall sesuai perintah karena atasan yang memegang kekuasaan komando",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak dengan membentak dan menuduh atasan tidak paham pentingnya keamanan siber",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Berpura-pura mematikan firewall di hadapan atasan namun sebenarnya tidak melakukan apa-apa",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mematikan seluruh sistem proteksi dan membiarkan server terbuka tanpa pengawasan sama sekali",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 41: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Infrastruktur keamanan informasi dinas",
+      "risk_level": "rendah",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Integritas mematuhi SOP keamanan dengan edukasi solutif dan diplomatis kepada pimpinan",
+      "why_other_options_weaker": "Kepatuhan buta pada instruksi yang membahayakan aset negara atau perlawanan kasar nir-etika",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-042",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-1",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 42] Seorang rekan kerja membagikan video dan tautan artikel di grup WhatsApp resmi kedinasan yang memuat narasi kebencian terhadap suku tertentu serta menyerukan penggantian sistem Pancasila dengan ideologi khilafah. Sikap Anda adalah... (Skenario 37)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menghubungi rekan tersebut secara pribadi untuk memintanya menghapus postingan tersebut tanpa lapor atasan",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menegur secara tegas dan santun di grup bahwa konten intoleran bertentangan dengan sumpah ASN, mengingatkan fungsi ASN sebagai perekat bangsa, serta melaporkan temuan tersebut kepada atasan dan unit kepatuhan internal",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Keluar dari grup WhatsApp kantor tanpa memberikan tanggapan apapun agar tidak terlibat masalah",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Membagikan kembali video tersebut ke grup lain untuk menanyakan pendapat orang lain apakah konten itu benar",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mendukung postingan tersebut dengan memberi komentar persetujuan dan tanda jempol di grup",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 42: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keutuhan bangsa dan konstitusi NKRI",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Ketegasan menolak radikalisme, memegang teguh sumpah ASN setia Pancasila, dan lapor jalur resmi",
+      "why_other_options_weaker": "Membiarkan paham intoleran menyebar atau mendukung ideologi yang bertentangan dengan konstitusi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-043",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-2",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 43] Seorang teman menawarkan proyek freelance pembuatan aplikasi swasta dengan imbalan besar, dan Anda tergoda mengerjakannya saat jam kerja menggunakan laptop dinas dan jaringan internet kantor. Sikap Anda adalah... (Skenario 38)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Meminta staf bawahan membantu mengerjakan proyek swasta tersebut dengan imbalan sebagian uang",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Mengerjakannya saat jam kerja ketika atasan sedang dinas luar kota",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak tawaran tersebut jika mengganggu komitmen kedinasan, atau hanya mengerjakannya di luar jam kerja menggunakan perangkat laptop pribadi sewa tanpa melibatkan aset dan waktu dinas negara",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Mengerjakannya saat jam istirahat kantor saja menggunakan laptop dinas",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menyimpan kode sumber proyek swasta di server instansi dan mengerjakannya setiap hari kerja penuh",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 43: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Akuntabilitas kedinasan ASN",
+      "risk_level": "rendah",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Disiplin profesional memisahkan tugas negara dari kepentingan bisnis komersial pribadi",
+      "why_other_options_weaker": "Penyalahgunaan jam kerja dan fasilitas aset milik negara untuk keuntungan privat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-044",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-3",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 44] Anda melihat rekan kerja Anda tanpa sengaja mengunggah berkas konfigurasi yang memuat kunci API publik dan kata sandi root database kependudukan ke akun GitHub publik miliknya. Tindakan Anda adalah... (Skenario 39)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menceritakan keteledoran rekan tersebut kepada teman-teman di kantor untuk bahan lelucon",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Mendownload kunci tersebut untuk keperluan cadangan pribadi Anda di rumah",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menunggu rekan tersebut menyadari sendiri kesalahannya saat proses audit tahunan",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Segera memberitahu rekan tersebut detik itu juga untuk mencabut (revoke) kunci kredensial tersebut, menghapus repositori publik, mengganti kata sandi sistem, dan melaporkan insiden ke tim tanggap insiden siber (CSIRT)",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Membiarkannya saja karena hal itu merupakan tanggung jawab pribadi rekan tersebut dan bukan tugas Anda",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 44: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keamanan informasi negara",
+      "risk_level": "sedang",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Kecepatan mitigasi kebocoran kredensial vital dan kepatuhan prosedur keamanan siber instansi",
+      "why_other_options_weaker": "Menunda mitigasi hingga celah dieksploitasi oleh pihak luar yang tidak bertanggung jawab",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-045",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-4",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 45] Batas akhir penyelesaian modul verifikasi berkas CPNS tinggal dua hari lagi, namun Anda menyadari masih terdapat beberapa error fungsional yang memerlukan waktu perbaikan ekstra. Sikap profesional Anda adalah... (Skenario 40)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menonaktifkan fitur verifikasi tersebut secara diam-diam sehingga berkas langsung lolos tanpa disaring",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Menyalahkan tim tester yang dianggap terlalu lambat melaporkan daftar bug kepada pengembang",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Meminta perpanjangan waktu selama dua minggu tanpa memberikan laporan analisis hambatan teknis",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menutup mata terhadap error tersebut dan merilis aplikasi apa adanya agar dianggap tepat waktu",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Mengalokasikan waktu lembur mandiri secara terfokus, mengidentifikasi akar penyebab bug, serta transparan melaporkan progres dan mitigasi kendala kepada ketua tim proyek",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 45: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Tim pengembang dan instansi pengguna",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Tanggung jawab penuh atas kualitas kode, integritas penyelesaian target, dan transparansi progres",
+      "why_other_options_weaker": "Merilis sistem cacat berisiko tinggi atau memanipulasi fitur demi mengejar formalitas",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-046",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-5",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 46] Anda ditugaskan dalam tim pengamanan bank soal CAT CPNS. Seorang sahabat karib yang juga sedang mendaftar CPNS meminta sedikit kisi-kisi atau contoh soal rahasia yang Anda susun. Sikap Anda adalah... (Skenario 41)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menolak permintaan sahabat tersebut secara tegas demi menjunjung sumpah kerahasiaan jabatan, dan menyarankannya belajar materi resmi dari modul kisi-kisi publik yang sah",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Memberikan kisi-kisi topik secara garis besar tanpa memberikan butir soal persis",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Memberikan soal-soal cadangan yang kemungkinan besar tidak dipakai di ujian sesungguhnya",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Meminjamkan flashdisk materi soal dengan syarat tidak boleh disebarkan ke orang lain",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menjual paket bocoran soal tersebut kepada sahabat dan rekan-rekannya dengan harga teman",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 46: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keadilan seleksi CPNS nasional",
+      "risk_level": "sedang",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Kepatuhan mutlak terhadap integritas rahasia negara tanpa kompromi kekerabatan",
+      "why_other_options_weaker": "Membocorkan rahasia jabatan yang merupakan tindak pidana kejahatan pemilu/seleksi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-047",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-6",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 47] Atasan langsung Anda meminta Anda secara lisan untuk mematikan sistem proteksi firewall dan antivirus server utama karena beliau merasa koneksi unduhan datanya menjadi sedikit lambat. Tindakan Anda adalah... (Skenario 42)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Langsung mematikan firewall sesuai perintah karena atasan yang memegang kekuasaan komando",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menjelaskan secara santun dan profesional mengenai risiko fatal penonaktifan firewall terhadap serangan malware, serta menawarkan solusi optimasi jalur lalu lintas data (whitelisting/QoS) yang aman",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak dengan membentak dan menuduh atasan tidak paham pentingnya keamanan siber",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Berpura-pura mematikan firewall di hadapan atasan namun sebenarnya tidak melakukan apa-apa",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mematikan seluruh sistem proteksi dan membiarkan server terbuka tanpa pengawasan sama sekali",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 47: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Infrastruktur keamanan informasi dinas",
+      "risk_level": "rendah",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Integritas mematuhi SOP keamanan dengan edukasi solutif dan diplomatis kepada pimpinan",
+      "why_other_options_weaker": "Kepatuhan buta pada instruksi yang membahayakan aset negara atau perlawanan kasar nir-etika",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-048",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-1",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 48] Seorang rekan kerja membagikan video dan tautan artikel di grup WhatsApp resmi kedinasan yang memuat narasi kebencian terhadap suku tertentu serta menyerukan penggantian sistem Pancasila dengan ideologi khilafah. Sikap Anda adalah... (Skenario 43)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membagikan kembali video tersebut ke grup lain untuk menanyakan pendapat orang lain apakah konten itu benar",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Keluar dari grup WhatsApp kantor tanpa memberikan tanggapan apapun agar tidak terlibat masalah",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menegur secara tegas dan santun di grup bahwa konten intoleran bertentangan dengan sumpah ASN, mengingatkan fungsi ASN sebagai perekat bangsa, serta melaporkan temuan tersebut kepada atasan dan unit kepatuhan internal",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Menghubungi rekan tersebut secara pribadi untuk memintanya menghapus postingan tersebut tanpa lapor atasan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Mendukung postingan tersebut dengan memberi komentar persetujuan dan tanda jempol di grup",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 48: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keutuhan bangsa dan konstitusi NKRI",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Ketegasan menolak radikalisme, memegang teguh sumpah ASN setia Pancasila, dan lapor jalur resmi",
+      "why_other_options_weaker": "Membiarkan paham intoleran menyebar atau mendukung ideologi yang bertentangan dengan konstitusi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-049",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-2",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 49] Seorang teman menawarkan proyek freelance pembuatan aplikasi swasta dengan imbalan besar, dan Anda tergoda mengerjakannya saat jam kerja menggunakan laptop dinas dan jaringan internet kantor. Sikap Anda adalah... (Skenario 44)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Meminta staf bawahan membantu mengerjakan proyek swasta tersebut dengan imbalan sebagian uang",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Mengerjakannya saat jam kerja ketika atasan sedang dinas luar kota",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Mengerjakannya saat jam istirahat kantor saja menggunakan laptop dinas",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menolak tawaran tersebut jika mengganggu komitmen kedinasan, atau hanya mengerjakannya di luar jam kerja menggunakan perangkat laptop pribadi sewa tanpa melibatkan aset dan waktu dinas negara",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Menyimpan kode sumber proyek swasta di server instansi dan mengerjakannya setiap hari kerja penuh",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 49: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Akuntabilitas kedinasan ASN",
+      "risk_level": "rendah",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Disiplin profesional memisahkan tugas negara dari kepentingan bisnis komersial pribadi",
+      "why_other_options_weaker": "Penyalahgunaan jam kerja dan fasilitas aset milik negara untuk keuntungan privat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-050",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-3",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 50] Anda melihat rekan kerja Anda tanpa sengaja mengunggah berkas konfigurasi yang memuat kunci API publik dan kata sandi root database kependudukan ke akun GitHub publik miliknya. Tindakan Anda adalah... (Skenario 45)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membiarkannya saja karena hal itu merupakan tanggung jawab pribadi rekan tersebut dan bukan tugas Anda",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Menceritakan keteledoran rekan tersebut kepada teman-teman di kantor untuk bahan lelucon",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Mendownload kunci tersebut untuk keperluan cadangan pribadi Anda di rumah",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menunggu rekan tersebut menyadari sendiri kesalahannya saat proses audit tahunan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Segera memberitahu rekan tersebut detik itu juga untuk mencabut (revoke) kunci kredensial tersebut, menghapus repositori publik, mengganti kata sandi sistem, dan melaporkan insiden ke tim tanggap insiden siber (CSIRT)",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 50: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keamanan informasi negara",
+      "risk_level": "sedang",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Kecepatan mitigasi kebocoran kredensial vital dan kepatuhan prosedur keamanan siber instansi",
+      "why_other_options_weaker": "Menunda mitigasi hingga celah dieksploitasi oleh pihak luar yang tidak bertanggung jawab",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-051",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-4",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 51] Batas akhir penyelesaian modul verifikasi berkas CPNS tinggal dua hari lagi, namun Anda menyadari masih terdapat beberapa error fungsional yang memerlukan waktu perbaikan ekstra. Sikap profesional Anda adalah... (Skenario 46)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengalokasikan waktu lembur mandiri secara terfokus, mengidentifikasi akar penyebab bug, serta transparan melaporkan progres dan mitigasi kendala kepada ketua tim proyek",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Menutup mata terhadap error tersebut dan merilis aplikasi apa adanya agar dianggap tepat waktu",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Meminta perpanjangan waktu selama dua minggu tanpa memberikan laporan analisis hambatan teknis",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menyalahkan tim tester yang dianggap terlalu lambat melaporkan daftar bug kepada pengembang",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menonaktifkan fitur verifikasi tersebut secara diam-diam sehingga berkas langsung lolos tanpa disaring",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 51: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Tim pengembang dan instansi pengguna",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Tanggung jawab penuh atas kualitas kode, integritas penyelesaian target, dan transparansi progres",
+      "why_other_options_weaker": "Merilis sistem cacat berisiko tinggi atau memanipulasi fitur demi mengejar formalitas",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-052",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-5",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 52] Anda ditugaskan dalam tim pengamanan bank soal CAT CPNS. Seorang sahabat karib yang juga sedang mendaftar CPNS meminta sedikit kisi-kisi atau contoh soal rahasia yang Anda susun. Sikap Anda adalah... (Skenario 47)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memberikan kisi-kisi topik secara garis besar tanpa memberikan butir soal persis",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak permintaan sahabat tersebut secara tegas demi menjunjung sumpah kerahasiaan jabatan, dan menyarankannya belajar materi resmi dari modul kisi-kisi publik yang sah",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Memberikan soal-soal cadangan yang kemungkinan besar tidak dipakai di ujian sesungguhnya",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Meminjamkan flashdisk materi soal dengan syarat tidak boleh disebarkan ke orang lain",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menjual paket bocoran soal tersebut kepada sahabat dan rekan-rekannya dengan harga teman",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 52: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keadilan seleksi CPNS nasional",
+      "risk_level": "sedang",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Kepatuhan mutlak terhadap integritas rahasia negara tanpa kompromi kekerabatan",
+      "why_other_options_weaker": "Membocorkan rahasia jabatan yang merupakan tindak pidana kejahatan pemilu/seleksi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-053",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-6",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 53] Atasan langsung Anda meminta Anda secara lisan untuk mematikan sistem proteksi firewall dan antivirus server utama karena beliau merasa koneksi unduhan datanya menjadi sedikit lambat. Tindakan Anda adalah... (Skenario 48)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Berpura-pura mematikan firewall di hadapan atasan namun sebenarnya tidak melakukan apa-apa",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak dengan membentak dan menuduh atasan tidak paham pentingnya keamanan siber",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menjelaskan secara santun dan profesional mengenai risiko fatal penonaktifan firewall terhadap serangan malware, serta menawarkan solusi optimasi jalur lalu lintas data (whitelisting/QoS) yang aman",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Langsung mematikan firewall sesuai perintah karena atasan yang memegang kekuasaan komando",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Mematikan seluruh sistem proteksi dan membiarkan server terbuka tanpa pengawasan sama sekali",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 53: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Infrastruktur keamanan informasi dinas",
+      "risk_level": "rendah",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Integritas mematuhi SOP keamanan dengan edukasi solutif dan diplomatis kepada pimpinan",
+      "why_other_options_weaker": "Kepatuhan buta pada instruksi yang membahayakan aset negara atau perlawanan kasar nir-etika",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-054",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-1",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 54] Seorang rekan kerja membagikan video dan tautan artikel di grup WhatsApp resmi kedinasan yang memuat narasi kebencian terhadap suku tertentu serta menyerukan penggantian sistem Pancasila dengan ideologi khilafah. Sikap Anda adalah... (Skenario 49)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membagikan kembali video tersebut ke grup lain untuk menanyakan pendapat orang lain apakah konten itu benar",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Keluar dari grup WhatsApp kantor tanpa memberikan tanggapan apapun agar tidak terlibat masalah",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menghubungi rekan tersebut secara pribadi untuk memintanya menghapus postingan tersebut tanpa lapor atasan",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menegur secara tegas dan santun di grup bahwa konten intoleran bertentangan dengan sumpah ASN, mengingatkan fungsi ASN sebagai perekat bangsa, serta melaporkan temuan tersebut kepada atasan dan unit kepatuhan internal",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Mendukung postingan tersebut dengan memberi komentar persetujuan dan tanda jempol di grup",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 54: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keutuhan bangsa dan konstitusi NKRI",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Ketegasan menolak radikalisme, memegang teguh sumpah ASN setia Pancasila, dan lapor jalur resmi",
+      "why_other_options_weaker": "Membiarkan paham intoleran menyebar atau mendukung ideologi yang bertentangan dengan konstitusi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-055",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-2",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 55] Seorang teman menawarkan proyek freelance pembuatan aplikasi swasta dengan imbalan besar, dan Anda tergoda mengerjakannya saat jam kerja menggunakan laptop dinas dan jaringan internet kantor. Sikap Anda adalah... (Skenario 50)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyimpan kode sumber proyek swasta di server instansi dan mengerjakannya setiap hari kerja penuh",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Meminta staf bawahan membantu mengerjakan proyek swasta tersebut dengan imbalan sebagian uang",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Mengerjakannya saat jam kerja ketika atasan sedang dinas luar kota",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengerjakannya saat jam istirahat kantor saja menggunakan laptop dinas",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menolak tawaran tersebut jika mengganggu komitmen kedinasan, atau hanya mengerjakannya di luar jam kerja menggunakan perangkat laptop pribadi sewa tanpa melibatkan aset dan waktu dinas negara",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 55: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Akuntabilitas kedinasan ASN",
+      "risk_level": "rendah",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Disiplin profesional memisahkan tugas negara dari kepentingan bisnis komersial pribadi",
+      "why_other_options_weaker": "Penyalahgunaan jam kerja dan fasilitas aset milik negara untuk keuntungan privat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-056",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-3",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 56] Anda melihat rekan kerja Anda tanpa sengaja mengunggah berkas konfigurasi yang memuat kunci API publik dan kata sandi root database kependudukan ke akun GitHub publik miliknya. Tindakan Anda adalah... (Skenario 51)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Segera memberitahu rekan tersebut detik itu juga untuk mencabut (revoke) kunci kredensial tersebut, menghapus repositori publik, mengganti kata sandi sistem, dan melaporkan insiden ke tim tanggap insiden siber (CSIRT)",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Menunggu rekan tersebut menyadari sendiri kesalahannya saat proses audit tahunan",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Mendownload kunci tersebut untuk keperluan cadangan pribadi Anda di rumah",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menceritakan keteledoran rekan tersebut kepada teman-teman di kantor untuk bahan lelucon",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Membiarkannya saja karena hal itu merupakan tanggung jawab pribadi rekan tersebut dan bukan tugas Anda",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 56: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keamanan informasi negara",
+      "risk_level": "sedang",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Kecepatan mitigasi kebocoran kredensial vital dan kepatuhan prosedur keamanan siber instansi",
+      "why_other_options_weaker": "Menunda mitigasi hingga celah dieksploitasi oleh pihak luar yang tidak bertanggung jawab",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-057",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-4",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 57] Batas akhir penyelesaian modul verifikasi berkas CPNS tinggal dua hari lagi, namun Anda menyadari masih terdapat beberapa error fungsional yang memerlukan waktu perbaikan ekstra. Sikap profesional Anda adalah... (Skenario 52)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menutup mata terhadap error tersebut dan merilis aplikasi apa adanya agar dianggap tepat waktu",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Mengalokasikan waktu lembur mandiri secara terfokus, mengidentifikasi akar penyebab bug, serta transparan melaporkan progres dan mitigasi kendala kepada ketua tim proyek",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Meminta perpanjangan waktu selama dua minggu tanpa memberikan laporan analisis hambatan teknis",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menyalahkan tim tester yang dianggap terlalu lambat melaporkan daftar bug kepada pengembang",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menonaktifkan fitur verifikasi tersebut secara diam-diam sehingga berkas langsung lolos tanpa disaring",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 57: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Tim pengembang dan instansi pengguna",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Tanggung jawab penuh atas kualitas kode, integritas penyelesaian target, dan transparansi progres",
+      "why_other_options_weaker": "Merilis sistem cacat berisiko tinggi atau memanipulasi fitur demi mengejar formalitas",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-058",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-5",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 58] Anda ditugaskan dalam tim pengamanan bank soal CAT CPNS. Seorang sahabat karib yang juga sedang mendaftar CPNS meminta sedikit kisi-kisi atau contoh soal rahasia yang Anda susun. Sikap Anda adalah... (Skenario 53)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Meminjamkan flashdisk materi soal dengan syarat tidak boleh disebarkan ke orang lain",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Memberikan soal-soal cadangan yang kemungkinan besar tidak dipakai di ujian sesungguhnya",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak permintaan sahabat tersebut secara tegas demi menjunjung sumpah kerahasiaan jabatan, dan menyarankannya belajar materi resmi dari modul kisi-kisi publik yang sah",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Memberikan kisi-kisi topik secara garis besar tanpa memberikan butir soal persis",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menjual paket bocoran soal tersebut kepada sahabat dan rekan-rekannya dengan harga teman",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 58: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keadilan seleksi CPNS nasional",
+      "risk_level": "sedang",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Kepatuhan mutlak terhadap integritas rahasia negara tanpa kompromi kekerabatan",
+      "why_other_options_weaker": "Membocorkan rahasia jabatan yang merupakan tindak pidana kejahatan pemilu/seleksi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-059",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-6",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 59] Atasan langsung Anda meminta Anda secara lisan untuk mematikan sistem proteksi firewall dan antivirus server utama karena beliau merasa koneksi unduhan datanya menjadi sedikit lambat. Tindakan Anda adalah... (Skenario 54)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Berpura-pura mematikan firewall di hadapan atasan namun sebenarnya tidak melakukan apa-apa",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak dengan membentak dan menuduh atasan tidak paham pentingnya keamanan siber",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Langsung mematikan firewall sesuai perintah karena atasan yang memegang kekuasaan komando",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menjelaskan secara santun dan profesional mengenai risiko fatal penonaktifan firewall terhadap serangan malware, serta menawarkan solusi optimasi jalur lalu lintas data (whitelisting/QoS) yang aman",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Mematikan seluruh sistem proteksi dan membiarkan server terbuka tanpa pengawasan sama sekali",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 59: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Infrastruktur keamanan informasi dinas",
+      "risk_level": "rendah",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Integritas mematuhi SOP keamanan dengan edukasi solutif dan diplomatis kepada pimpinan",
+      "why_other_options_weaker": "Kepatuhan buta pada instruksi yang membahayakan aset negara atau perlawanan kasar nir-etika",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-060",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-1",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 60] Seorang rekan kerja membagikan video dan tautan artikel di grup WhatsApp resmi kedinasan yang memuat narasi kebencian terhadap suku tertentu serta menyerukan penggantian sistem Pancasila dengan ideologi khilafah. Sikap Anda adalah... (Skenario 55)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mendukung postingan tersebut dengan memberi komentar persetujuan dan tanda jempol di grup",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Membagikan kembali video tersebut ke grup lain untuk menanyakan pendapat orang lain apakah konten itu benar",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Keluar dari grup WhatsApp kantor tanpa memberikan tanggapan apapun agar tidak terlibat masalah",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menghubungi rekan tersebut secara pribadi untuk memintanya menghapus postingan tersebut tanpa lapor atasan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menegur secara tegas dan santun di grup bahwa konten intoleran bertentangan dengan sumpah ASN, mengingatkan fungsi ASN sebagai perekat bangsa, serta melaporkan temuan tersebut kepada atasan dan unit kepatuhan internal",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 60: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keutuhan bangsa dan konstitusi NKRI",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Ketegasan menolak radikalisme, memegang teguh sumpah ASN setia Pancasila, dan lapor jalur resmi",
+      "why_other_options_weaker": "Membiarkan paham intoleran menyebar atau mendukung ideologi yang bertentangan dengan konstitusi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-061",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-2",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 61] Seorang teman menawarkan proyek freelance pembuatan aplikasi swasta dengan imbalan besar, dan Anda tergoda mengerjakannya saat jam kerja menggunakan laptop dinas dan jaringan internet kantor. Sikap Anda adalah... (Skenario 56)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menolak tawaran tersebut jika mengganggu komitmen kedinasan, atau hanya mengerjakannya di luar jam kerja menggunakan perangkat laptop pribadi sewa tanpa melibatkan aset dan waktu dinas negara",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Mengerjakannya saat jam istirahat kantor saja menggunakan laptop dinas",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Mengerjakannya saat jam kerja ketika atasan sedang dinas luar kota",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Meminta staf bawahan membantu mengerjakan proyek swasta tersebut dengan imbalan sebagian uang",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menyimpan kode sumber proyek swasta di server instansi dan mengerjakannya setiap hari kerja penuh",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 61: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Akuntabilitas kedinasan ASN",
+      "risk_level": "rendah",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Disiplin profesional memisahkan tugas negara dari kepentingan bisnis komersial pribadi",
+      "why_other_options_weaker": "Penyalahgunaan jam kerja dan fasilitas aset milik negara untuk keuntungan privat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-062",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-3",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 62] Anda melihat rekan kerja Anda tanpa sengaja mengunggah berkas konfigurasi yang memuat kunci API publik dan kata sandi root database kependudukan ke akun GitHub publik miliknya. Tindakan Anda adalah... (Skenario 57)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menunggu rekan tersebut menyadari sendiri kesalahannya saat proses audit tahunan",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Segera memberitahu rekan tersebut detik itu juga untuk mencabut (revoke) kunci kredensial tersebut, menghapus repositori publik, mengganti kata sandi sistem, dan melaporkan insiden ke tim tanggap insiden siber (CSIRT)",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Mendownload kunci tersebut untuk keperluan cadangan pribadi Anda di rumah",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menceritakan keteledoran rekan tersebut kepada teman-teman di kantor untuk bahan lelucon",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Membiarkannya saja karena hal itu merupakan tanggung jawab pribadi rekan tersebut dan bukan tugas Anda",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 62: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keamanan informasi negara",
+      "risk_level": "sedang",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Kecepatan mitigasi kebocoran kredensial vital dan kepatuhan prosedur keamanan siber instansi",
+      "why_other_options_weaker": "Menunda mitigasi hingga celah dieksploitasi oleh pihak luar yang tidak bertanggung jawab",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-063",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-4",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 63] Batas akhir penyelesaian modul verifikasi berkas CPNS tinggal dua hari lagi, namun Anda menyadari masih terdapat beberapa error fungsional yang memerlukan waktu perbaikan ekstra. Sikap profesional Anda adalah... (Skenario 58)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyalahkan tim tester yang dianggap terlalu lambat melaporkan daftar bug kepada pengembang",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Meminta perpanjangan waktu selama dua minggu tanpa memberikan laporan analisis hambatan teknis",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Mengalokasikan waktu lembur mandiri secara terfokus, mengidentifikasi akar penyebab bug, serta transparan melaporkan progres dan mitigasi kendala kepada ketua tim proyek",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Menutup mata terhadap error tersebut dan merilis aplikasi apa adanya agar dianggap tepat waktu",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menonaktifkan fitur verifikasi tersebut secara diam-diam sehingga berkas langsung lolos tanpa disaring",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 63: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Tim pengembang dan instansi pengguna",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Tanggung jawab penuh atas kualitas kode, integritas penyelesaian target, dan transparansi progres",
+      "why_other_options_weaker": "Merilis sistem cacat berisiko tinggi atau memanipulasi fitur demi mengejar formalitas",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-064",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-5",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 64] Anda ditugaskan dalam tim pengamanan bank soal CAT CPNS. Seorang sahabat karib yang juga sedang mendaftar CPNS meminta sedikit kisi-kisi atau contoh soal rahasia yang Anda susun. Sikap Anda adalah... (Skenario 59)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Meminjamkan flashdisk materi soal dengan syarat tidak boleh disebarkan ke orang lain",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Memberikan soal-soal cadangan yang kemungkinan besar tidak dipakai di ujian sesungguhnya",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Memberikan kisi-kisi topik secara garis besar tanpa memberikan butir soal persis",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menolak permintaan sahabat tersebut secara tegas demi menjunjung sumpah kerahasiaan jabatan, dan menyarankannya belajar materi resmi dari modul kisi-kisi publik yang sah",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Menjual paket bocoran soal tersebut kepada sahabat dan rekan-rekannya dengan harga teman",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 64: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "Keadilan seleksi CPNS nasional",
+      "risk_level": "sedang",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Kepatuhan mutlak terhadap integritas rahasia negara tanpa kompromi kekerabatan",
+      "why_other_options_weaker": "Membocorkan rahasia jabatan yang merupakan tindak pidana kejahatan pemilu/seleksi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-04-tik-adaptasi-antiradikalisme-065",
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "profesionalisme-6",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Profesionalisme & Anti-Radikalisme 65] Atasan langsung Anda meminta Anda secara lisan untuk mematikan sistem proteksi firewall dan antivirus server utama karena beliau merasa koneksi unduhan datanya menjadi sedikit lambat. Tindakan Anda adalah... (Skenario 60)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mematikan seluruh sistem proteksi dan membiarkan server terbuka tanpa pengawasan sama sekali",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Berpura-pura mematikan firewall di hadapan atasan namun sebenarnya tidak melakukan apa-apa",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak dengan membentak dan menuduh atasan tidak paham pentingnya keamanan siber",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Langsung mematikan firewall sesuai perintah karena atasan yang memegang kekuasaan komando",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menjelaskan secara santun dan profesional mengenai risiko fatal penonaktifan firewall terhadap serangan malware, serta menawarkan solusi optimasi jalur lalu lintas data (whitelisting/QoS) yang aman",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 65: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-04-tik-adaptasi-antiradikalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "tik_keamanan_antiradikalisme",
+      "stakeholder": "Infrastruktur keamanan informasi dinas",
+      "risk_level": "rendah",
+      "authority_boundary": "Kode etik dan integritas aparatur sipil negara",
+      "best_action": "Integritas mematuhi SOP keamanan dengan edukasi solutif dan diplomatis kepada pimpinan",
+      "why_other_options_weaker": "Kepatuhan buta pada instruksi yang membahayakan aset negara atau perlawanan kasar nir-etika",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

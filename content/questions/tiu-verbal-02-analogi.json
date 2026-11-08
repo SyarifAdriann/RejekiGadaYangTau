@@ -1733,5 +1733,765 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-016",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "alat-fungsi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "ANEMOMETER : ANGIN = HIGROMETER : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kelembapan udara"
+      },
+      {
+        "option_id": "b",
+        "text": "Curah hujan"
+      },
+      {
+        "option_id": "c",
+        "text": "Tinggi gelombang"
+      },
+      {
+        "option_id": "d",
+        "text": "Suhu udara"
+      },
+      {
+        "option_id": "e",
+        "text": "Tekanan udara"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Anemometer adalah alat pengukur kecepatan angin, sebagaimana Higrometer adalah alat pengukur kelembapan udara.",
+      "per_option": {
+        "a": "Benar. Higrometer berfungsi mengukur kelembapan udara.",
+        "b": "Salah. Curah hujan diukur dengan penakar hujan (ombrometer).",
+        "c": "Salah. Gelombang laut diukur dengan alat pemantau gelombang (wave gauge).",
+        "d": "Salah. Suhu udara diukur dengan termometer.",
+        "e": "Salah. Tekanan udara diukur dengan barometer."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-017",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "sebab-akibat",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "KEMARAU : KEKERINGAN = HUJAN LEBAT : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tanah longsor"
+      },
+      {
+        "option_id": "b",
+        "text": "Banjir"
+      },
+      {
+        "option_id": "c",
+        "text": "Pelangi"
+      },
+      {
+        "option_id": "d",
+        "text": "Mendung"
+      },
+      {
+        "option_id": "e",
+        "text": "Panen"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Hubungan sebab-akibat langsung: Kemarau panjang menyebabkan kekeringan, sebagaimana hujan lebat terus-menerus menyebabkan banjir.",
+      "per_option": {
+        "a": "Salah. Tanah longsor membutuhkan kontur miring dan erosi, bukan akibat tunggal air tergenang.",
+        "b": "Benar. Hujan lebat berlebih berakibat langsung pada banjir.",
+        "c": "Salah. Pelangi adalah fenomena optik pembiasan.",
+        "d": "Salah. Mendung adalah tanda sebelum hujan.",
+        "e": "Salah. Panen adalah hasil pertanian."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-018",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "tempat-kegiatan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "BENGKEL : MEKANIK = RUMAH SAKIT : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pasien"
+      },
+      {
+        "option_id": "b",
+        "text": "Obat"
+      },
+      {
+        "option_id": "c",
+        "text": "Dokter"
+      },
+      {
+        "option_id": "d",
+        "text": "Ambulans"
+      },
+      {
+        "option_id": "e",
+        "text": "Stetoskop"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Hubungan tempat kerja dan profesi utama yang menjalankan keahlian di sana: Bengkel adalah tempat kerja Mekanik, sebagaimana Rumah Sakit adalah tempat kerja Dokter.",
+      "per_option": {
+        "a": "Salah. Pasien adalah pihak yang dilayani, bukan profesi pekerja.",
+        "b": "Salah. Obat adalah sarana medis.",
+        "c": "Benar. Dokter adalah tenaga profesional yang berpraktik di rumah sakit.",
+        "d": "Salah. Ambulans adalah kendaraan operasional.",
+        "e": "Salah. Stetoskop adalah alat pemeriksaan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-019",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "bagian-keseluruhan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "BAB : BUKU = BAIT : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Lagu"
+      },
+      {
+        "option_id": "b",
+        "text": "Prosa"
+      },
+      {
+        "option_id": "c",
+        "text": "Kamus"
+      },
+      {
+        "option_id": "d",
+        "text": "Puisi"
+      },
+      {
+        "option_id": "e",
+        "text": "Pena"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Hubungan bagian dari keseluruhan: Bab adalah kesatuan bagian dari Buku, sebagaimana Bait adalah kesatuan bagian dari Puisi.",
+      "per_option": {
+        "a": "Salah. Lagu lazimnya tersusun atas bait dan lirik nada, namun puisi secara spesifik terdiri dari bait secara literer.",
+        "b": "Salah. Prosa tersusun atas paragraf.",
+        "c": "Salah. Kamus tersusun atas lema/entri.",
+        "d": "Benar. Bait merupakan bagian struktural dari sebuah puisi.",
+        "e": "Salah. Pena adalah alat tulis."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-020",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "tingkat-intensitas",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "SEJUK : DINGIN = HANGAT : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mendidih"
+      },
+      {
+        "option_id": "b",
+        "text": "Terbakar"
+      },
+      {
+        "option_id": "c",
+        "text": "Beku"
+      },
+      {
+        "option_id": "d",
+        "text": "Redup"
+      },
+      {
+        "option_id": "e",
+        "text": "Panas"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Hubungan peningkatan gradasi suhu: Sejuk meningkat intensitasnya menjadi Dingin, sebagaimana Hangat meningkat intensitasnya menjadi Panas.",
+      "per_option": {
+        "a": "Salah. Mendidih adalah fase perubahan zat cair ekstrem.",
+        "b": "Salah. Terbakar adalah reaksi kimia pembakaran.",
+        "c": "Salah. Beku adalah kebalikan dari panas.",
+        "d": "Salah. Redup berkaitan dengan intensitas cahaya.",
+        "e": "Benar. Hangat menuju ke tingkatan suhu yang lebih tinggi menjadi Panas."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-021",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "bahan-produk",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "KAYU : MEJA = GANDUM : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Roti"
+      },
+      {
+        "option_id": "b",
+        "text": "Padi"
+      },
+      {
+        "option_id": "c",
+        "text": "Sawah"
+      },
+      {
+        "option_id": "d",
+        "text": "Tepung"
+      },
+      {
+        "option_id": "e",
+        "text": "Oven"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Hubungan bahan baku utama dan produk jadi: Kayu diolah menjadi Meja, sebagaimana Gandum diolah menjadi Roti.",
+      "per_option": {
+        "a": "Benar. Gandum adalah bahan baku pembuatan roti.",
+        "b": "Salah. Padi adalah tanaman pangan lain.",
+        "c": "Salah. Tepung adalah produk antara (setengah jadi), bukan produk konsumsi akhir.",
+        "d": "Salah. Sawah adalah lahan pertanian.",
+        "e": "Salah. Oven adalah alat pemanggang."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-022",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "profesi-objek-kerja",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "NAKHODA : KAPAL = MASINIS : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pesawat terbang"
+      },
+      {
+        "option_id": "b",
+        "text": "Kereta api"
+      },
+      {
+        "option_id": "c",
+        "text": "Bus kota"
+      },
+      {
+        "option_id": "d",
+        "text": "Sepeda motor"
+      },
+      {
+        "option_id": "e",
+        "text": "Pelabuhan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Hubungan profesi pengemudi dan kendaraan yang dikemudikan: Nakhoda mengemudikan Kapal, sebagaimana Masinis mengemudikan Kereta api.",
+      "per_option": {
+        "a": "Salah. Pesawat diterbangkan oleh pilot.",
+        "b": "Benar. Masinis adalah profesi pengemudi kereta api.",
+        "c": "Salah. Bus dikemudikan oleh sopir.",
+        "d": "Salah. Sepeda motor dikendarai pengendara.",
+        "e": "Salah. Pelabuhan adalah simpul transportasi laut."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-023",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "ilmu-objek-studi",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "ORNITOLOGI : BURUNG = ENTOMOLOGI : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Ikan"
+      },
+      {
+        "option_id": "b",
+        "text": "Tanaman"
+      },
+      {
+        "option_id": "c",
+        "text": "Serangga"
+      },
+      {
+        "option_id": "d",
+        "text": "Reptil"
+      },
+      {
+        "option_id": "e",
+        "text": "Bakteri"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Hubungan cabang ilmu biologi dan objek kajiannya: Ornitologi mempelajari Burung, sebagaimana Entomologi mempelajari Serangga.",
+      "per_option": {
+        "a": "Salah. Ikan dipelajari dalam iktiologi.",
+        "b": "Salah. Tanaman dipelajari dalam botani.",
+        "c": "Benar. Entomologi adalah cabang ilmu yang mempelajari serangga.",
+        "d": "Salah. Reptil dipelajari dalam herpetologi.",
+        "e": "Salah. Bakteri dipelajari dalam bakteriologi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-024",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "tindakan-hasil",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "BELAJAR : PANDAI = MENABUNG : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bekerja"
+      },
+      {
+        "option_id": "b",
+        "text": "Belanja"
+      },
+      {
+        "option_id": "c",
+        "text": "Hutang"
+      },
+      {
+        "option_id": "d",
+        "text": "Kaya / Sejahtera"
+      },
+      {
+        "option_id": "e",
+        "text": "Rugi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Hubungan usaha yang konsisten dengan hasil yang dicapai: Belajar membawa kepandaian, sebagaimana Menabung membawa kekayaan/kesejahteraan.",
+      "per_option": {
+        "a": "Salah. Bekerja adalah aktivitas usaha lain.",
+        "b": "Salah. Belanja adalah konsumsi.",
+        "c": "Salah. Hutang adalah kewajiban pinjaman.",
+        "d": "Benar. Menabung menghasilkan akumulasi kekayaan finansial.",
+        "e": "Salah. Rugi adalah kegagalan usaha bisnis."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-025",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "asosiasi-karakteristik",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "SINGA : KEBERANIAN = MERPATI : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kecepatan"
+      },
+      {
+        "option_id": "b",
+        "text": "Kelicikan"
+      },
+      {
+        "option_id": "c",
+        "text": "Ketakutan"
+      },
+      {
+        "option_id": "d",
+        "text": "Kekuatan"
+      },
+      {
+        "option_id": "e",
+        "text": "Perdamaian"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Hubungan simbolik lambang fauna: Singa melambangkan keberanian, sedangkan Merpati putih secara universal melambangkan perdamaian.",
+      "per_option": {
+        "a": "Salah. Kecepatan lazim disimbolkan oleh citah atau rajawali.",
+        "b": "Salah. Kelicikan lazim disimbolkan oleh kancil atau serigala.",
+        "c": "Salah. Merpati tidak melambangkan ketakutan.",
+        "d": "Salah. Kekuatan disimbolkan oleh banteng atau gajah.",
+        "e": "Benar. Burung merpati adalah simbol universal perdamaian."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

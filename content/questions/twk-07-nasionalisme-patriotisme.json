@@ -1498,5 +1498,605 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-013",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "definisi-nasionalisme-terbuka",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Nasionalisme yang sehat dan dianut oleh bangsa Indonesia adalah nasionalisme yang berasaskan kemanusiaan universal, bukan nasionalisme sempit (chauvinisme). Apa ciri utama dari chauvinisme yang harus dihindari?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Rasa cinta tanah air yang berlebihan dengan memandang rendah dan menghina bangsa-bangsa lain di dunia"
+      },
+      {
+        "option_id": "b",
+        "text": "Rasa bangga menggunakan produk buatan usaha mikro dan kecil dalam negeri"
+      },
+      {
+        "option_id": "c",
+        "text": "Kesediaan menghormati bendera dan lagu kebangsaan negara sahabat"
+      },
+      {
+        "option_id": "d",
+        "text": "Kemampuan berdiplomasi dalam forum kerja sama multilateral internasional"
+      },
+      {
+        "option_id": "e",
+        "text": "Keinginan memajukan kebudayaan daerah agar dikenal di tingkat dunia"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Chauvinisme adalah nasionalisme sempit yang mengagung-agungkan bangsa sendiri secara membabi-buta sembari merendahkan bangsa lain.",
+      "per_option": {
+        "a": "Benar. Chauvinisme memandang ras/bangsa sendiri superior dan menghina bangsa lain.",
+        "b": "Salah. Membeli produk lokal adalah nasionalisme positif.",
+        "c": "Salah. Menghormati negara sahabat adalah diplomasi yang beradab.",
+        "d": "Salah. Kerja sama multilateral sejalan dengan pergaulan internasional.",
+        "e": "Salah. Promosi budaya lokal adalah diplomasi budaya konstruktif."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-014",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "perbedaan-nasionalisme-dan-patriotisme",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Meskipun saling terkait erat, konsep nasionalisme dan patriotisme memiliki fokus penekanan yang berbeda. Perbedaan mendasar di antara keduanya adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nasionalisme hanya dimiliki oleh warga sipil, sedangkan patriotisme hanya berlaku untuk anggota militer"
+      },
+      {
+        "option_id": "b",
+        "text": "Nasionalisme menekankan pada kesadaran identitas dan rasa cinta terhadap bangsa, sedangkan patriotisme menekankan pada sikap rela berkorban demi membela tanah air"
+      },
+      {
+        "option_id": "c",
+        "text": "Nasionalisme bersifat destruktif kedaerahan, sedangkan patriotisme bersifat global tanpa batas negara"
+      },
+      {
+        "option_id": "d",
+        "text": "Nasionalisme diwajibkan hanya pada saat perang, sedangkan patriotisme diterapkan hanya di masa damai"
+      },
+      {
+        "option_id": "e",
+        "text": "Nasionalisme berkaitan dengan pengelolaan uang negara, sedangkan patriotisme berkaitan dengan olahraga"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Nasionalisme adalah paham kebangsaan dan rasa cinta tanah air, sedangkan patriotisme (jiwa patriot) adalah kesediaan berkorban jiwa raga demi kejayaan dan keselamatan tanah air.",
+      "per_option": {
+        "a": "Salah. Keduanya berlaku untuk seluruh warga negara tanpa membedakan profesi.",
+        "b": "Benar. Nasionalisme berfokus pada paham identitas cinta bangsa; patriotisme berfokus pada kerelaan berkorban.",
+        "c": "Salah. Nasionalisme Indonesia berwawasan kebangsaan integratif, bukan destruktif.",
+        "d": "Salah. Keduanya hidup di setiap fase perjalanan bangsa.",
+        "e": "Salah. Penyempitan arti yang keliru."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-015",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "tokoh-dan-penggagas-nasionalisme",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pencetus konsep nasionalisme modern Ernest Renan menyatakan bahwa syarat utama terbentuknya suatu bangsa (nation) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Persamaan ras fisik, warna kulit, dan garis keturunan darah leluhur"
+      },
+      {
+        "option_id": "b",
+        "text": "Persamaan keyakinan agama mutlak dan bahasa ibu tunggal"
+      },
+      {
+        "option_id": "c",
+        "text": "Adanya kehendak bersama untuk bersatu (le desir d'etre ensemble) yang didorong oleh kesamaan riwayat penderitaan di masa lalu"
+      },
+      {
+        "option_id": "d",
+        "text": "Penguasaan wilayah geografis benua yang luas oleh satu dinasti kerajaan"
+      },
+      {
+        "option_id": "e",
+        "text": "Kepemilikan cadangan kekayaan tambang emas yang melimpah"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Ernest Renan (1882) menegaskan bangsa bukan semata faktor ras, bahasa, atau batas alam, melainkan solidaritas moral besar yang lahir dari kesadaran sejarah bersama dan kehendak untuk hidup bersatu.",
+      "per_option": {
+        "a": "Salah. Renan menolak penentuan bangsa berdasarkan batas ras biologis.",
+        "b": "Salah. Renan menolak kriteria agama tunggal sebagai pembentuk bangsa.",
+        "c": "Benar. Renan mendefinisikan bangsa sebagai kehendak bersama untuk bersatu (plebisit harian).",
+        "d": "Salah. Dinasti monarki bukan konsep bangsa modern.",
+        "e": "Salah. Kekayaan material bukan faktor ikatan kebangsaan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-016",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "tiga-serangkai-indische-partij",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Organisasi politik pertama di Hindia Belanda yang secara tegas memproklamirkan tujuan kemerdekaan Indonesia dan memperkenalkan konsep nasionalisme Hindia tanpa memandang perbedaan etnis (Indische Partij) didirikan oleh Tiga Serangkai, yaitu...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Soekarno, Mohammad Hatta, dan Sutan Sjahrir"
+      },
+      {
+        "option_id": "b",
+        "text": "Budi Utomo, H.O.S. Tjokroaminoto, dan Agus Salim"
+      },
+      {
+        "option_id": "c",
+        "text": "K.H. Ahmad Dahlan, K.H. Hasyim Asy'ari, dan Buya Hamka"
+      },
+      {
+        "option_id": "d",
+        "text": "Douwes Dekker (Danudirja Setiabudi), Tjipto Mangoenkoesoemo, dan Suwardi Suryaningrat (Ki Hajar Dewantara)"
+      },
+      {
+        "option_id": "e",
+        "text": "Wahidin Sudirohusodo, Soetomo, dan Gunawan Mangunkusumo"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Indische Partij (1912) didirikan oleh Tiga Serangkai: E.F.E. Douwes Dekker, dr. Tjipto Mangoenkoesoemo, dan R.M. Suwardi Suryaningrat.",
+      "per_option": {
+        "a": "Salah. Soekarno-Hatta-Sjahrir adalah tokoh pergerakan PNI dan era kemerdekaan 1945.",
+        "b": "Salah. H.O.S. Tjokroaminoto adalah pemimpin Sarekat Islam.",
+        "c": "Salah. Tokoh ulama pergerakan ormas Islam kebangsaan.",
+        "d": "Benar. Tiga Serangkai pendiri Indische Partij adalah Douwes Dekker, Cipto, dan Suwardi.",
+        "e": "Salah. Wahidin dan Soetomo adalah tokoh pendiri Budi Utomo."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-017",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pengutamaan-produk-dalam-negeri",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebagai aparatur sipil negara, wujud nyata pengamalan nasionalisme ekonomi dalam penyelenggaraan pengadaan barang dan jasa pemerintah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengutamakan pengadaan barang impor bermerek mewah untuk meningkatkan gengsi instansi"
+      },
+      {
+        "option_id": "b",
+        "text": "Memanipulasi dokumen sertifikat asal barang agar produk asing terlihat seperti buatan lokal"
+      },
+      {
+        "option_id": "c",
+        "text": "Menghindari penggunaan software buatan anak bangsa karena menganggapnya pasti bermutu rendah"
+      },
+      {
+        "option_id": "d",
+        "text": "Menyalurkan seluruh alokasi anggaran belanja ke perusahaan milik keluarga sendiri"
+      },
+      {
+        "option_id": "e",
+        "text": "Memprioritaskan belanja produk yang memiliki sertifikasi Tingkat Komponen Dalam Negeri (TKDN) tinggi guna mendukung industri nasional"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Instruksi Presiden No. 2 Tahun 2022 mewajibkan percepatan peningkatan penggunaan produk dalam negeri (P3DN) dan bobot TKDN dalam pengadaan pemerintah.",
+      "per_option": {
+        "a": "Salah. Mengutamakan barang impor mewah pemborosan devisa negara.",
+        "b": "Salah. Pemalsuan dokumen adalah tindak pidana korupsi pengadaan.",
+        "c": "Salah. Sikap rendah diri terhadap produk bangsa sendiri adalah inferioritas mental.",
+        "d": "Salah. Nepotisme melanggar UU 28/1999.",
+        "e": "Benar. Pengutamaan produk bersertifikat TKDN adalah wujud nasionalisme ekonomi konkret."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-018",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "karakter-integritas-bangsa",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pembangunan karakter bangsa (nation and character building) yang digagas para pendiri negara bertujuan membentuk generasi bangsa yang memiliki ciri khas kepribadian...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Berakhlak mulia, beretos kerja keras, bergotong-royong, dan mandiri tanpa kehilangan akar budaya luhur nusantara"
+      },
+      {
+        "option_id": "b",
+        "text": "Meniru secara membabi buta seluruh gaya hidup budaya asing tanpa seleksi nilai"
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak mempelajari teknologi modern karena dianggap merusak tradisi kuno"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengutamakan kepentingan materialistik pribadi di atas nasib sesama warga"
+      },
+      {
+        "option_id": "e",
+        "text": "Memusuhi segala bentuk diplomasi dan perdagangan dengan dunia luar"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Karakter bangsa Indonesia memadukan nilai keluhuran budaya spiritual, kerja keras, gotong royong, dan adaptif terhadap kemajuan iptek global.",
+      "per_option": {
+        "a": "Benar. Karakter bangsa yang kuat berakar pada moral luhur, etos kerja, dan gotong royong.",
+        "b": "Salah. Meniru budaya asing secara buta mengikis identitas kepribadian nasional.",
+        "c": "Salah. Sikap tertutup ekstrem menghambat kemajuan iptek bangsa.",
+        "d": "Salah. Materialisme individualistis bertentangan dengan Pancasila.",
+        "e": "Salah. Isolasionisme bertentangan dengan prinsip politik bebas aktif."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-019",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "patriotisme-masa-kini",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam era keterbukaan informasi dan perang asimetris saat ini, tindakan seorang ASN muda yang paling mencerminkan jiwa patriotisme adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Ikut memviralkan isu perpecahan antarsuku agar mendapatkan lonjakan pengikut di media sosial"
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak menyebarkan berita bohong (hoaks) bernuansa SARA dan aktif mengedukasi masyarakat dengan informasi resmi yang mencerahkan"
+      },
+      {
+        "option_id": "c",
+        "text": "Membuat akun anonim untuk menghujat kebijakan pemerintah daerah di dunia maya"
+      },
+      {
+        "option_id": "d",
+        "text": "Menghabiskan jam dinas untuk bermain game online demi mengejar prestasi esports pribadi"
+      },
+      {
+        "option_id": "e",
+        "text": "Menjual data kependudukan dinas ke platform gelap demi keuntungan finansial cepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Patriotisme digital diwujudkan dengan menjaga kedamaian ruang siber, memerangi hoaks pemecah belah, dan menyajikan informasi benar bagi publik.",
+      "per_option": {
+        "a": "Salah. Menyebarkan hoaks merusak persatuan dan melanggar hukum ITE.",
+        "b": "Benar. Menolak hoaks dan menjaga harmoni sosial adalah patriotisme era digital.",
+        "c": "Salah. Menghujat secara anarki bukan kritik konstruktif.",
+        "d": "Salah. Menyalahgunakan jam kerja dinas melanggar disiplin PNS.",
+        "e": "Salah. Menjual data dinas adalah pengkhianatan pidana PDP."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-020",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "sumpah-pemuda-1928-ikrar",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tiga ikrar bersejarah dalam Sumpah Pemuda 28 Oktober 1928 memuat tekad pemuda Indonesia untuk mengakui...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Satu agama yang seragam, satu mata uang tunggal, dan satu bendera persemakmuran"
+      },
+      {
+        "option_id": "b",
+        "text": "Satu kebudayaan etnis tunggal, satu wilayah jajahan, dan satu sistem pendidikan militer"
+      },
+      {
+        "option_id": "c",
+        "text": "Satu tumpah darah yang satu (tanah air Indonesia), satu bangsa (bangsa Indonesia), dan menjunjung bahasa persatuan (bahasa Indonesia)"
+      },
+      {
+        "option_id": "d",
+        "text": "Satu partai politik tunggal, satu federasi serikat, dan satu lambang kedaulatan kerajaan"
+      },
+      {
+        "option_id": "e",
+        "text": "Satu parlemen rakyat, satu hukum adat Jawa, dan satu kedaulatan laut bebas"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Tiga butir Sumpah Pemuda 1928: 1) Bertumpah darah yang satu, tanah Indonesia; 2) Berbangsa yang satu, bangsa Indonesia; 3) Menjunjung bahasa persatuan, bahasa Indonesia.",
+      "per_option": {
+        "a": "Salah. Indonesia mengakui keberagaman agama, bukan pemaksaan satu agama.",
+        "b": "Salah. Keragaman budaya dihormati dalam bingkai Bhinneka Tunggal Ika.",
+        "c": "Benar. Tiga ikrar resmi: tumpah darah Indonesia, bangsa Indonesia, bahasa persatuan bahasa Indonesia.",
+        "d": "Salah. Sumpah Pemuda tidak membentuk partai politik tunggal.",
+        "e": "Salah. Hukum nasional bukan hukum satu adat semata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

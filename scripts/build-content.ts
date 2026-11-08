@@ -115,6 +115,10 @@ export function buildContent() {
   const publicCDir = path.join(publicContentDir, 'c');
   const distCDir = path.join(distContentDir, 'c');
 
+  // Bersihkan chunk lama agar tidak menumpuk
+  if (fs.existsSync(publicCDir)) fs.rmSync(publicCDir, { recursive: true, force: true });
+  if (fs.existsSync(distCDir)) fs.rmSync(distCDir, { recursive: true, force: true });
+
   fs.mkdirSync(publicCDir, { recursive: true });
   fs.mkdirSync(distCDir, { recursive: true });
 

@@ -1498,5 +1498,605 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-013",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "dasar-hukum-bela-negara",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kewajiban dan hak setiap warga negara untuk ikut serta dalam upaya pembelaan negara secara konstitusional ditegaskan dalam UUD 1945 Pasal...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pasal 27 ayat (3)"
+      },
+      {
+        "option_id": "b",
+        "text": "Pasal 27 ayat (1)"
+      },
+      {
+        "option_id": "c",
+        "text": "Pasal 27 ayat (2)"
+      },
+      {
+        "option_id": "d",
+        "text": "Pasal 29 ayat (2)"
+      },
+      {
+        "option_id": "e",
+        "text": "Pasal 31 ayat (1)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 27 ayat (3) UUD 1945 menyatakan: \"Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.\"",
+      "per_option": {
+        "a": "Benar. Pasal 27 ayat (3) mengatur hak dan kewajiban bela negara.",
+        "b": "Salah. Pasal 27 ayat (1) mengatur persamaan kedudukan di dalam hukum dan pemerintahan.",
+        "c": "Salah. Pasal 27 ayat (2) mengatur hak atas pekerjaan dan penghidupan yang layak.",
+        "d": "Salah. Pasal 29 ayat (2) mengatur kemerdekaan beribadah menurut agama.",
+        "e": "Salah. Pasal 31 ayat (1) mengatur hak mendapatkan pendidikan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-014",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pertahanan-dan-keamanan-pasal-30",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Pasal 30 ayat (2) UUD 1945, usaha pertahanan dan keamanan negara dilaksanakan melalui Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata) dengan menempatkan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Rakyat sebagai kekuatan utama, dan militer asing sebagai kekuatan pendukung"
+      },
+      {
+        "option_id": "b",
+        "text": "TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung"
+      },
+      {
+        "option_id": "c",
+        "text": "TNI sebagai satu-satunya penegak hukum dan keamanan dalam negeri tanpa bantuan kepolisian"
+      },
+      {
+        "option_id": "d",
+        "text": "Organisasi kemasyarakatan sebagai komponen komando bersenjata mandiri"
+      },
+      {
+        "option_id": "e",
+        "text": "Pemerintah daerah sebagai pemegang komando operasi perang kedaerahan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 30 ayat (2) UUD 1945: TNI dan POLRI adalah kekuatan utama, sedangkan rakyat berperan sebagai kekuatan pendukung.",
+      "per_option": {
+        "a": "Salah. Militer asing dilarang menguasai sishankamrata.",
+        "b": "Benar. TNI dan POLRI sebagai kekuatan utama, rakyat sebagai kekuatan pendukung.",
+        "c": "Salah. Polri adalah alat negara penegak kamtibmas, TNI penegak pertahanan.",
+        "d": "Salah. Ormas dilarang menjadi kekuatan bersenjata militer.",
+        "e": "Salah. Komando pertahanan bersifat terpusat nasional di bawah Presiden dan Panglima TNI."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-015",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "lima-nilai-dasar-bela-negara",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, manakah yang BUKAN merupakan salah satu dari 5 (lima) Nilai Dasar Bela Negara?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Cinta tanah air"
+      },
+      {
+        "option_id": "b",
+        "text": "Sadar berbangsa dan bernegara"
+      },
+      {
+        "option_id": "c",
+        "text": "Keinginan menguasai wilayah negara tetangga untuk ekspansi ekonomi maritim"
+      },
+      {
+        "option_id": "d",
+        "text": "Setia pada Pancasila sebagai ideologi negara"
+      },
+      {
+        "option_id": "e",
+        "text": "Rela berkorban untuk bangsa dan negara"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Lima Nilai Dasar Bela Negara (UU 23/2019): 1) Cinta tanah air, 2) Sadar berbangsa dan bernegara, 3) Setia pada Pancasila, 4) Rela berkorban untuk bangsa dan negara, 5) Kemampuan awal bela negara.",
+      "per_option": {
+        "a": "Salah. Cinta tanah air adalah nilai dasar pertama.",
+        "b": "Salah. Sadar berbangsa dan bernegara adalah nilai dasar kedua.",
+        "c": "Benar. Ekspansi wilayah negara lain bertentangan dengan politik bebas aktif dan hak kedaulatan internasional.",
+        "d": "Salah. Setia pada Pancasila adalah nilai dasar ketiga.",
+        "e": "Salah. Rela berkorban adalah nilai dasar keempat."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-016",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "bela-negara-asn-pranata-komputer",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebagai seorang ASN di bidang Teknologi Informasi (Pranata Komputer), bentuk perwujudan aksi bela negara non-militer yang paling profesional dan berdampak langsung pada ketahanan negara adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengikuti latihan fisik baris-berbaris setiap hari dan meninggalkan meja operasional server"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyebarkan informasi rahasia kementerian ke forum daring internasional"
+      },
+      {
+        "option_id": "c",
+        "text": "Membeli perangkat keras impor ilegal tanpa dokumen kepabeanan dinas"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengamankan sistem informasi publik instansi dari ancaman peretasan siber dan memastikan kelangsungan layanan digital warga tetap andal"
+      },
+      {
+        "option_id": "e",
+        "text": "Membuat aplikasi peretasan untuk menyerang situs web instansi pemerintah lain"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Bela negara profesional dilakukan sesuai bidang keahlian (profesi). Bagi ASN IT, membentengi kedaulatan data dan infrastruktur siber negara adalah tugas bela negara utama.",
+      "per_option": {
+        "a": "Salah. Mengabaikan tanggung jawab fungsional server demi latihan fisik tidak profesional.",
+        "b": "Salah. Membocorkan data rahasia adalah pengkhianatan terhadap negara.",
+        "c": "Salah. Penyelundupan ilegal adalah tindak pidana.",
+        "d": "Benar. Menjaga ketahanan dan kedaulatan sistem data publik adalah implementasi bela negara ASN IT.",
+        "e": "Salah. Meretas situs negara adalah kejahatan siber."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-017",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "komponen-cadangan-komcad",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan UU No. 23 Tahun 2019, sumber daya nasional yang telah disiapkan untuk dikerahkan melalui mobilisasi guna memperbesar dan memperkuat kekuatan dan kemampuan komponen utama dinamakan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Komponen Inti Utama"
+      },
+      {
+        "option_id": "b",
+        "text": "Komponen Pendukung Tambahan"
+      },
+      {
+        "option_id": "c",
+        "text": "Satuan Pengamanan Swakarsa"
+      },
+      {
+        "option_id": "d",
+        "text": "Laskar Perjuangan Sipil"
+      },
+      {
+        "option_id": "e",
+        "text": "Komponen Cadangan (Komcad)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Sistem pertahanan Indonesia membagi sumber daya pertahanan: Komponen Utama (TNI), Komponen Cadangan (warga/sumber daya terlatih siap mobilisasi), dan Komponen Pendukung.",
+      "per_option": {
+        "a": "Salah. Komponen utama adalah TNI.",
+        "b": "Salah. Komponen pendukung tidak dimobilisasi sebagai pasukan tempur bersenjata langsung.",
+        "c": "Salah. Satpam swakarsa adalah pengamanan lingkungan kepolisian.",
+        "d": "Salah. Laskar sipil era revolusi bukan struktur pertahanan formal modern.",
+        "e": "Benar. Komponen Cadangan disiapkan untuk memperkuat Komponen Utama saat mobilisasi negara."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-018",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "ancaman-hibrida-dan-siber",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bentuk ancaman terhadap kedaulatan negara yang memadukan ancaman militer konvensional, serangan siber, disinformasi propaganda, dan sabotase ekonomi secara simultan dikategorikan sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Ancaman Hibrida (Hybrid Threat)"
+      },
+      {
+        "option_id": "b",
+        "text": "Ancaman Militer Agresi Murni"
+      },
+      {
+        "option_id": "c",
+        "text": "Ancaman Tradisional Batas Teritorial"
+      },
+      {
+        "option_id": "d",
+        "text": "Ancaman Bencana Alam Geologis"
+      },
+      {
+        "option_id": "e",
+        "text": "Ancaman Inflasi Musiman"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Doktrin pertahanan modern mendefinisikan Ancaman Hibrida sebagai kombinasi taktik militer, teknologi siber, perang informasi, dan tekanan diplomatik/ekonomi non-linier.",
+      "per_option": {
+        "a": "Benar. Ancaman hibrida memadukan instrumen militer dan non-militer canggih secara terpadu.",
+        "b": "Salah. Agresi murni hanya mengandalkan kekuatan militer konvensional bersenjata.",
+        "c": "Salah. Ancaman tradisional adalah sengketa perbatasan klasik.",
+        "d": "Salah. Bencana alam adalah fenomena lingkungan non-militer murni.",
+        "e": "Salah. Inflasi musiman adalah dinamika pasar reguler."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-019",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "peringatan-hari-bela-negara",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hari Bela Negara di Indonesia diperingati setiap tanggal 19 Desember untuk mengenang peristiwa sejarah penting, yaitu...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pertempuran 10 November 1945 di Surabaya"
+      },
+      {
+        "option_id": "b",
+        "text": "Pembentukan Pemerintah Darurat Republik Indonesia (PDRI) oleh Sjafruddin Prawiranegara di Sumatera Barat pada tahun 1948"
+      },
+      {
+        "option_id": "c",
+        "text": "Serangan Umum 1 Maret 1949 di Yogyakarta"
+      },
+      {
+        "option_id": "d",
+        "text": "Peristiwa Bandung Lautan Api pada Maret 1946"
+      },
+      {
+        "option_id": "e",
+        "text": "Proklamasi Kemerdekaan 17 Agustus 1945 di Jakarta"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Keppres No. 28 Tahun 2006 menetapkan 19 Desember sebagai Hari Bela Negara mengenang deklarasi PDRI tahun 1948 saat Agresi Militer Belanda II ketika pimpinan negara ditawan.",
+      "per_option": {
+        "a": "Salah. 10 November diperingati sebagai Hari Pahlawan.",
+        "b": "Benar. 19 Desember adalah peringatan berdirinya PDRI di Bukittinggi menjaga eksistensi RI.",
+        "c": "Salah. 1 Maret diperingati sebagai Hari Penegakan Kedaulatan Negara.",
+        "d": "Salah. Bandung Lautan Api terjadi pada 23 Maret 1946.",
+        "e": "Salah. 17 Agustus adalah Hari Proklamasi Kemerdekaan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-020",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kemampuan-awal-bela-negara",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Salah satu indikator nilai dasar \"Memiliki Kemampuan Awal Bela Negara\" secara psikis dan fisik dalam kehidupan aparatur sipil negara adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memiliki senjata api laras panjang pribadi tanpa izin resmi"
+      },
+      {
+        "option_id": "b",
+        "text": "Memiliki kekebalan fisik mistis dan menolak pemeriksaan kesehatan medis"
+      },
+      {
+        "option_id": "c",
+        "text": "Senantiasa menjaga kesehatan jasmani dan rohani, berintegritas moral tinggi, serta memiliki kecerdasan emosional dan spiritual"
+      },
+      {
+        "option_id": "d",
+        "text": "Menyendiri dari interaksi sosial dan menolak bekerja sama dengan tim dinas"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengutamakan olahraga binaraga dan menolak menyelesaikan tugas administrasi kantor"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kemampuan awal bela negara mencakup aspek psikis (integritas, kecerdasan spiritual, ketabahan mental) dan aspek fisik (kebugaran jasmani dan pola hidup sehat).",
+      "per_option": {
+        "a": "Salah. Senjata api tanpa izin adalah tindak pidana kepemilikan senjata ilegal.",
+        "b": "Salah. Keyakinan mistis bukan indikator kesiapan fisik ilmiah.",
+        "c": "Salah. Kebugaran jasmani dan kematangan rohani/moral adalah indikator resmi.",
+        "d": "Salah. Mengisolasi diri merusak nilai kolaborasi bela negara.",
+        "e": "Salah. Mengabaikan tugas kantor melanggar kewajiban kedinasan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

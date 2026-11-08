@@ -1961,5 +1961,230 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-014",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "scrum-artefak-peran",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam kerangka kerja Scrum (Agile), siapakah peran yang memiliki akuntabilitas tertinggi untuk memaksimalkan nilai produk hasil kerja tim pengembang dan mengelola Product Backlog secara tunggal?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Scrum Master"
+      },
+      {
+        "option_id": "b",
+        "text": "Product Owner"
+      },
+      {
+        "option_id": "c",
+        "text": "Developers / Tim Teknis"
+      },
+      {
+        "option_id": "d",
+        "text": "Project Sponsor"
+      },
+      {
+        "option_id": "e",
+        "text": "Quality Assurance Lead"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Product Owner bertanggung jawab memaksimalkan nilai bisnis produk dan menjadi pemilik tunggal yang memprioritaskan item pada Product Backlog.",
+      "per_option": {
+        "a": "Salah. Scrum Master memfasilitasi proses Scrum dan menghilangkan hambatan (impediments).",
+        "b": "Benar. Product Owner bertanggung jawab atas nilai produk dan prioritas backlog.",
+        "c": "Salah. Tim pengembang bertanggung jawab atas pengerjaan teknis sprint backlog.",
+        "d": "Salah. Sponsor adalah pemangku kepentingan eksternal pemberi dana.",
+        "e": "Salah. Scrum tidak mengenal hierarki QA lead terpisah dalam tim Scrum."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-08-manajemen-proyek-ti"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "The Scrum Guide (Schwaber & Sutherland)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-015",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "jalur-kritis-cpm",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam manajemen proyek menggunakan metode Critical Path Method (CPM), apa konsekuensi langsung jika salah satu aktivitas yang berada pada jalur kritis (critical path) mengalami keterlambatan durasi pelaksanaan?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Total durasi penyelesaian proyek secara keseluruhan akan ikut mengalami keterlambatan secara langsung"
+      },
+      {
+        "option_id": "b",
+        "text": "Aktivitas tersebut dapat ditunda menggunakan nilai float (slack) positif tanpa mengubah jadwal akhir"
+      },
+      {
+        "option_id": "c",
+        "text": "Anggaran proyek otomatis bertambah dua kali lipat tanpa perlu persetujuan perubahan"
+      },
+      {
+        "option_id": "d",
+        "text": "Seluruh aktivitas lain yang tidak di jalur kritis otomatis dibatalkan"
+      },
+      {
+        "option_id": "e",
+        "text": "Tidak ada pengaruh apa pun terhadap tanggal serah terima proyek"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Jalur kritis adalah rangkaian aktivitas terpanjang dengan total float bernilai nol (zero slack). Keterlambatan apa pun pada aktivitas jalur kritis akan menunda tanggal penyelesaian akhir proyek.",
+      "per_option": {
+        "a": "Benar. Karena float = 0, keterlambatan pada jalur kritis langsung menggeser jadwal akhir proyek.",
+        "b": "Salah. Aktivitas jalur kritis memiliki zero float, tidak memiliki float positif.",
+        "c": "Salah. Perubahan biaya memerlukan prosedur change request.",
+        "d": "Salah. Aktivitas non-kritis tetap berjalan sesuai rencana.",
+        "e": "Salah. Tanggal serah terima pasti terdampak mundur."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-08-manajemen-proyek-ti"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "PMBOK Guide 7th Edition (PMI)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-08-016",
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "tata-kelola-cobit-itil",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan kerangka kerja tata kelola TI COBIT 2019, domain Governance utama yang menjadi ranah dewan pengarah (governing body) untuk mengevaluasi opsi strategis, mengarahkan pimpinan, dan memantau kinerja adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "EDM (Evaluate, Direct and Monitor)"
+      },
+      {
+        "option_id": "b",
+        "text": "APO (Align, Plan and Organize)"
+      },
+      {
+        "option_id": "c",
+        "text": "BAI (Build, Acquire and Implement)"
+      },
+      {
+        "option_id": "d",
+        "text": "DSS (Deliver, Service and Support)"
+      },
+      {
+        "option_id": "e",
+        "text": "MEA (Monitor, Evaluate and Assess)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "COBIT 2019 membedakan Tata Kelola (Governance) yang memuat domain EDM (Evaluate, Direct, Monitor) dengan Manajemen yang terdiri dari APO, BAI, DSS, dan MEA.",
+      "per_option": {
+        "a": "Benar. EDM adalah satu-satunya domain Governance murni dalam COBIT 2019.",
+        "b": "Salah. APO adalah domain manajemen perancangan strategi.",
+        "c": "Salah. BAI adalah domain manajemen pembangunan solusi.",
+        "d": "Salah. DSS adalah domain manajemen operasional layanan.",
+        "e": "Salah. MEA adalah domain manajemen pemantauan internal operasional."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-08-manajemen-proyek-ti"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "COBIT 2019 Framework: Governance and Management Objectives (ISACA)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

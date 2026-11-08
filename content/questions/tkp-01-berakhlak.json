@@ -4134,5 +4134,2293 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-040",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-5",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 40] Koneksi internet penyedia layanan (ISP) utama di kantor pelayanan terputus mendadak sehingga antrean pemohon di ruang tunggu mulai mengular dan gaduh. Tindakan Anda sebagai penanggung jawab TI adalah... (Skenario 35)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Meninggalkan ruangan loket untuk menghindari komplain langsung dari para pemohon yang marah",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Menunggu teknisi ISP datang ke kantor tanpa melakukan upaya pengalihan jaringan mandiri",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Menyampaikan kepada petugas loket bahwa internet mati dan meminta loket ditutup sementara",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Segera menghubungi pihak customer service ISP untuk meminta perbaikan prioritas sembari memantau modem",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Segera mengalihkan koneksi jaringan ke jalur cadangan seluler (failover), mengumumkan estimasi perbaikan secara terbuka kepada antrean warga, dan mendistribusikan nomor antrean darurat",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 40: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat umum pengguna layanan",
+      "risk_level": "sedang",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Solutif teknis dengan failover jaringan cadangan dan komunikasi publik yang tenang",
+      "why_other_options_weaker": "Pasif menunggu pihak ketiga sementara pelayanan masyarakat lumpuh",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-041",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-6",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 41] Sebuah perwakilan LSM meminta salinan dataset agregat anggaran publik yang seharusnya terbuka, namun mereka belum membawa surat rekomendasi pendaftaran ormas. Tindakan Anda adalah... (Skenario 36)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menjelaskan mekanisme permohonan informasi publik sesuai UU KIP secara santun, memandu mereka mengakses data terbuka yang telah tersedia di portal open data resmi, dan mencatat permohonan tambahannya",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Menyerahkan data yang diminta langsung melalui flashdisk pribadi demi efisiensi tanpa tanda terima",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak mentah-mentah kedatangan mereka dan meminta satpam mengawal mereka keluar gedung",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menjanjikan data akan dikirim lewat email pribadi asalkan mereka tidak membuat berita negatif tentang kantor",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Meminta uang pengganti fotokopi dan penggandaan data tanpa kwitansi resmi dinas",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 41: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Lembaga Swadaya Masyarakat",
+      "risk_level": "rendah",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Transparansi informasi publik berbasis portal resmi dan edukasi tata cara permohonan sah",
+      "why_other_options_weaker": "Menolak arogan atau menyerahkan data secara serampangan di luar prosedur",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-042",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 42] Server aplikasi pendaftaran bantuan sosial publik mengalami kelumpuhan (crash) dua jam sebelum batas waktu penutupan pendaftaran online karena lonjakan akses ribuan warga. Banyak warga panik dan melapor ke meja helpdesk. Sikap Anda sebagai pranata komputer yang bertugas adalah... (Skenario 37)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Fokus melakukan restart server dan optimasi database secara intensif sembari meminta bagian humas menenangkan pemohon",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Segera mengoordinasikan tim teknis untuk meningkatkan kapasitas server cloud sementara (auto-scaling), membuat pengumuman resmi transparansi kendala, dan merekomendasikan perpanjangan batas waktu penutupan kepada pimpinan",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Menjawab pengaduan warga satu per satu di media sosial sembari menunggu server pulih secara mandiri",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Meminta warga bersabar dan mencoba kembali secara berkala tanpa memberikan kejelasan waktu estimasi perbaikan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mematikan telepon helpdesk dan meninggalkan meja kerja karena lonjakan beban sistem berada di luar kendali pribadi",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 42: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat pemohon bantuan",
+      "risk_level": "tinggi",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Tindakan cepat teknis terpadu, komunikasi transparan, dan solusi perpanjangan waktu bagi pemohon",
+      "why_other_options_weaker": "Kurang komprehensif atau mengabaikan hak warga pemohon layanan publik",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-043",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-2",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 43] Seorang warga lanjut usia datang ke kantor dinas kebingungan karena tidak dapat mengoperasikan ponsel pintarnya untuk mengunggah dokumen persyaratan secara daring. Loket sedang cukup ramai. Tindakan Anda adalah... (Skenario 38)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyarankan warga tersebut pulang dan meminta bantuan tetangga atau keluarganya yang paham gawai",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Memberikan lembar panduan tertulis bergambar dan memintanya membaca sendiri di ruang tunggu",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menyapa dengan ramah, memandu dan mendampingi warga tersebut langkah demi langkah di bilik bantuan asistensi hingga pendaftaran tuntas dengan sabar",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Meminta staf magang untuk membantu warga tersebut mengisikan data sampai selesai",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menolak melayani karena aturan kantor mewajibkan seluruh permohonan diajukan mandiri secara online",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 43: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat rentan / lansia",
+      "risk_level": "rendah",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Pelayanan prima berempati dengan pendampingan langsung bagi kelompok rentan",
+      "why_other_options_weaker": "Kurang empati atau melempar warga tanpa kepastian bantuan tuntas",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-044",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-3",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 44] Seorang pemohon perizinan mendatangi meja kerja Anda dan menawarkan sejumlah uang tip agar permohonan verifikasi sistem datanya disetujui mendahului antrean resmi. Sikap Anda adalah... (Skenario 39)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Meminta pemohon menyimpan uangnya sambil mengisyaratkan bahwa berkasnya mungkin bisa dibantu jika kantor sedang sepi",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menerima uang tersebut namun memasukkannya ke kotak sumbangan sosial kantor tanpa mempercepat berkasnya",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak uang tersebut dan tetap memproses berkasnya sesuai nomor urut antrean yang berlaku",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menolak pemberian uang tersebut secara sopan namun tegas, menjelaskan bahwa seluruh proses bebas biaya dan diproses adil sesuai antrean sistem, serta mengingatkan larangan gratifikasi",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Menerima uang tersebut dan segera mengubah status verifikasi pemohon menjadi disetujui",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 44: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Pemohon perizinan",
+      "risk_level": "sedang",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Integritas menolak gratifikasi dengan edukasi sopan dan pelayanan adil",
+      "why_other_options_weaker": "Kompromi dengan praktik suap atau melanggar prinsip anti-gratifikasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-045",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-4",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 45] Seorang warga mengeluhkan adanya kesalahan pengetikan nama pada database sistem layanan yang mengakibatkan ia tidak dapat mencairkan beasiswa anaknya. Prosedur perbaikan biasanya memakan waktu 3 hari kerja. Tindakan Anda adalah... (Skenario 40)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyuruh warga mengurus surat keterangan baru ke kelurahan dan menolak memeriksa berkasnya",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Menyalahkan staf entry data sebelumnya dan meminta warga memaklumi beban kerja dinas",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Meminta warga mengisi formulir koreksi dan menunggu sesuai batas waktu standar 3 hari kerja",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menerima laporan kesalahan dan menjanjikan akan mengawal prosesnya agar selesai lebih cepat dalam 1 hari",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Mengecek berkas pendukung fisik asli seketika, melakukan verifikasi cepat sesuai SOP perbaikan mendesak, dan berkoordinasi dengan atasan agar koreksi data disahkan hari itu juga",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 45: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat penerima beasiswa",
+      "risk_level": "tinggi",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Responsif terhadap situasi mendesak warga dengan tetap mematuhi validitas dokumen",
+      "why_other_options_weaker": "Birokrasi lambat tanpa empati pada dampak genting yang dialami masyarakat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-046",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-5",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 46] Koneksi internet penyedia layanan (ISP) utama di kantor pelayanan terputus mendadak sehingga antrean pemohon di ruang tunggu mulai mengular dan gaduh. Tindakan Anda sebagai penanggung jawab TI adalah... (Skenario 41)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Segera mengalihkan koneksi jaringan ke jalur cadangan seluler (failover), mengumumkan estimasi perbaikan secara terbuka kepada antrean warga, dan mendistribusikan nomor antrean darurat",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Segera menghubungi pihak customer service ISP untuk meminta perbaikan prioritas sembari memantau modem",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Menyampaikan kepada petugas loket bahwa internet mati dan meminta loket ditutup sementara",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menunggu teknisi ISP datang ke kantor tanpa melakukan upaya pengalihan jaringan mandiri",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Meninggalkan ruangan loket untuk menghindari komplain langsung dari para pemohon yang marah",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 46: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat umum pengguna layanan",
+      "risk_level": "sedang",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Solutif teknis dengan failover jaringan cadangan dan komunikasi publik yang tenang",
+      "why_other_options_weaker": "Pasif menunggu pihak ketiga sementara pelayanan masyarakat lumpuh",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-047",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-6",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 47] Sebuah perwakilan LSM meminta salinan dataset agregat anggaran publik yang seharusnya terbuka, namun mereka belum membawa surat rekomendasi pendaftaran ormas. Tindakan Anda adalah... (Skenario 42)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyerahkan data yang diminta langsung melalui flashdisk pribadi demi efisiensi tanpa tanda terima",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menjelaskan mekanisme permohonan informasi publik sesuai UU KIP secara santun, memandu mereka mengakses data terbuka yang telah tersedia di portal open data resmi, dan mencatat permohonan tambahannya",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak mentah-mentah kedatangan mereka dan meminta satpam mengawal mereka keluar gedung",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menjanjikan data akan dikirim lewat email pribadi asalkan mereka tidak membuat berita negatif tentang kantor",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Meminta uang pengganti fotokopi dan penggandaan data tanpa kwitansi resmi dinas",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 47: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Lembaga Swadaya Masyarakat",
+      "risk_level": "rendah",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Transparansi informasi publik berbasis portal resmi dan edukasi tata cara permohonan sah",
+      "why_other_options_weaker": "Menolak arogan atau menyerahkan data secara serampangan di luar prosedur",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-048",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 48] Server aplikasi pendaftaran bantuan sosial publik mengalami kelumpuhan (crash) dua jam sebelum batas waktu penutupan pendaftaran online karena lonjakan akses ribuan warga. Banyak warga panik dan melapor ke meja helpdesk. Sikap Anda sebagai pranata komputer yang bertugas adalah... (Skenario 43)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Meminta warga bersabar dan mencoba kembali secara berkala tanpa memberikan kejelasan waktu estimasi perbaikan",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menjawab pengaduan warga satu per satu di media sosial sembari menunggu server pulih secara mandiri",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Segera mengoordinasikan tim teknis untuk meningkatkan kapasitas server cloud sementara (auto-scaling), membuat pengumuman resmi transparansi kendala, dan merekomendasikan perpanjangan batas waktu penutupan kepada pimpinan",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Fokus melakukan restart server dan optimasi database secara intensif sembari meminta bagian humas menenangkan pemohon",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Mematikan telepon helpdesk dan meninggalkan meja kerja karena lonjakan beban sistem berada di luar kendali pribadi",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 48: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat pemohon bantuan",
+      "risk_level": "tinggi",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Tindakan cepat teknis terpadu, komunikasi transparan, dan solusi perpanjangan waktu bagi pemohon",
+      "why_other_options_weaker": "Kurang komprehensif atau mengabaikan hak warga pemohon layanan publik",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-049",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-2",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 49] Seorang warga lanjut usia datang ke kantor dinas kebingungan karena tidak dapat mengoperasikan ponsel pintarnya untuk mengunggah dokumen persyaratan secara daring. Loket sedang cukup ramai. Tindakan Anda adalah... (Skenario 44)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyarankan warga tersebut pulang dan meminta bantuan tetangga atau keluarganya yang paham gawai",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Memberikan lembar panduan tertulis bergambar dan memintanya membaca sendiri di ruang tunggu",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Meminta staf magang untuk membantu warga tersebut mengisikan data sampai selesai",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menyapa dengan ramah, memandu dan mendampingi warga tersebut langkah demi langkah di bilik bantuan asistensi hingga pendaftaran tuntas dengan sabar",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Menolak melayani karena aturan kantor mewajibkan seluruh permohonan diajukan mandiri secara online",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 49: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat rentan / lansia",
+      "risk_level": "rendah",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Pelayanan prima berempati dengan pendampingan langsung bagi kelompok rentan",
+      "why_other_options_weaker": "Kurang empati atau melempar warga tanpa kepastian bantuan tuntas",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-050",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-3",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 50] Seorang pemohon perizinan mendatangi meja kerja Anda dan menawarkan sejumlah uang tip agar permohonan verifikasi sistem datanya disetujui mendahului antrean resmi. Sikap Anda adalah... (Skenario 45)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menerima uang tersebut dan segera mengubah status verifikasi pemohon menjadi disetujui",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Meminta pemohon menyimpan uangnya sambil mengisyaratkan bahwa berkasnya mungkin bisa dibantu jika kantor sedang sepi",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Menerima uang tersebut namun memasukkannya ke kotak sumbangan sosial kantor tanpa mempercepat berkasnya",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menolak uang tersebut dan tetap memproses berkasnya sesuai nomor urut antrean yang berlaku",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menolak pemberian uang tersebut secara sopan namun tegas, menjelaskan bahwa seluruh proses bebas biaya dan diproses adil sesuai antrean sistem, serta mengingatkan larangan gratifikasi",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 50: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Pemohon perizinan",
+      "risk_level": "sedang",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Integritas menolak gratifikasi dengan edukasi sopan dan pelayanan adil",
+      "why_other_options_weaker": "Kompromi dengan praktik suap atau melanggar prinsip anti-gratifikasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-051",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-4",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 51] Seorang warga mengeluhkan adanya kesalahan pengetikan nama pada database sistem layanan yang mengakibatkan ia tidak dapat mencairkan beasiswa anaknya. Prosedur perbaikan biasanya memakan waktu 3 hari kerja. Tindakan Anda adalah... (Skenario 46)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengecek berkas pendukung fisik asli seketika, melakukan verifikasi cepat sesuai SOP perbaikan mendesak, dan berkoordinasi dengan atasan agar koreksi data disahkan hari itu juga",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Menerima laporan kesalahan dan menjanjikan akan mengawal prosesnya agar selesai lebih cepat dalam 1 hari",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Meminta warga mengisi formulir koreksi dan menunggu sesuai batas waktu standar 3 hari kerja",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menyalahkan staf entry data sebelumnya dan meminta warga memaklumi beban kerja dinas",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menyuruh warga mengurus surat keterangan baru ke kelurahan dan menolak memeriksa berkasnya",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 51: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat penerima beasiswa",
+      "risk_level": "tinggi",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Responsif terhadap situasi mendesak warga dengan tetap mematuhi validitas dokumen",
+      "why_other_options_weaker": "Birokrasi lambat tanpa empati pada dampak genting yang dialami masyarakat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-052",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-5",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 52] Koneksi internet penyedia layanan (ISP) utama di kantor pelayanan terputus mendadak sehingga antrean pemohon di ruang tunggu mulai mengular dan gaduh. Tindakan Anda sebagai penanggung jawab TI adalah... (Skenario 47)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Segera menghubungi pihak customer service ISP untuk meminta perbaikan prioritas sembari memantau modem",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Segera mengalihkan koneksi jaringan ke jalur cadangan seluler (failover), mengumumkan estimasi perbaikan secara terbuka kepada antrean warga, dan mendistribusikan nomor antrean darurat",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Menyampaikan kepada petugas loket bahwa internet mati dan meminta loket ditutup sementara",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menunggu teknisi ISP datang ke kantor tanpa melakukan upaya pengalihan jaringan mandiri",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Meninggalkan ruangan loket untuk menghindari komplain langsung dari para pemohon yang marah",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 52: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat umum pengguna layanan",
+      "risk_level": "sedang",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Solutif teknis dengan failover jaringan cadangan dan komunikasi publik yang tenang",
+      "why_other_options_weaker": "Pasif menunggu pihak ketiga sementara pelayanan masyarakat lumpuh",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-053",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-6",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 53] Sebuah perwakilan LSM meminta salinan dataset agregat anggaran publik yang seharusnya terbuka, namun mereka belum membawa surat rekomendasi pendaftaran ormas. Tindakan Anda adalah... (Skenario 48)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menjanjikan data akan dikirim lewat email pribadi asalkan mereka tidak membuat berita negatif tentang kantor",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak mentah-mentah kedatangan mereka dan meminta satpam mengawal mereka keluar gedung",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menjelaskan mekanisme permohonan informasi publik sesuai UU KIP secara santun, memandu mereka mengakses data terbuka yang telah tersedia di portal open data resmi, dan mencatat permohonan tambahannya",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Menyerahkan data yang diminta langsung melalui flashdisk pribadi demi efisiensi tanpa tanda terima",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Meminta uang pengganti fotokopi dan penggandaan data tanpa kwitansi resmi dinas",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 53: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Lembaga Swadaya Masyarakat",
+      "risk_level": "rendah",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Transparansi informasi publik berbasis portal resmi dan edukasi tata cara permohonan sah",
+      "why_other_options_weaker": "Menolak arogan atau menyerahkan data secara serampangan di luar prosedur",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-054",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 54] Server aplikasi pendaftaran bantuan sosial publik mengalami kelumpuhan (crash) dua jam sebelum batas waktu penutupan pendaftaran online karena lonjakan akses ribuan warga. Banyak warga panik dan melapor ke meja helpdesk. Sikap Anda sebagai pranata komputer yang bertugas adalah... (Skenario 49)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Meminta warga bersabar dan mencoba kembali secara berkala tanpa memberikan kejelasan waktu estimasi perbaikan",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menjawab pengaduan warga satu per satu di media sosial sembari menunggu server pulih secara mandiri",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Fokus melakukan restart server dan optimasi database secara intensif sembari meminta bagian humas menenangkan pemohon",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Segera mengoordinasikan tim teknis untuk meningkatkan kapasitas server cloud sementara (auto-scaling), membuat pengumuman resmi transparansi kendala, dan merekomendasikan perpanjangan batas waktu penutupan kepada pimpinan",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Mematikan telepon helpdesk dan meninggalkan meja kerja karena lonjakan beban sistem berada di luar kendali pribadi",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 54: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat pemohon bantuan",
+      "risk_level": "tinggi",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Tindakan cepat teknis terpadu, komunikasi transparan, dan solusi perpanjangan waktu bagi pemohon",
+      "why_other_options_weaker": "Kurang komprehensif atau mengabaikan hak warga pemohon layanan publik",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-055",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-2",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 55] Seorang warga lanjut usia datang ke kantor dinas kebingungan karena tidak dapat mengoperasikan ponsel pintarnya untuk mengunggah dokumen persyaratan secara daring. Loket sedang cukup ramai. Tindakan Anda adalah... (Skenario 50)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menolak melayani karena aturan kantor mewajibkan seluruh permohonan diajukan mandiri secara online",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Menyarankan warga tersebut pulang dan meminta bantuan tetangga atau keluarganya yang paham gawai",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Memberikan lembar panduan tertulis bergambar dan memintanya membaca sendiri di ruang tunggu",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Meminta staf magang untuk membantu warga tersebut mengisikan data sampai selesai",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menyapa dengan ramah, memandu dan mendampingi warga tersebut langkah demi langkah di bilik bantuan asistensi hingga pendaftaran tuntas dengan sabar",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 55: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat rentan / lansia",
+      "risk_level": "rendah",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Pelayanan prima berempati dengan pendampingan langsung bagi kelompok rentan",
+      "why_other_options_weaker": "Kurang empati atau melempar warga tanpa kepastian bantuan tuntas",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-056",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-3",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 56] Seorang pemohon perizinan mendatangi meja kerja Anda dan menawarkan sejumlah uang tip agar permohonan verifikasi sistem datanya disetujui mendahului antrean resmi. Sikap Anda adalah... (Skenario 51)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menolak pemberian uang tersebut secara sopan namun tegas, menjelaskan bahwa seluruh proses bebas biaya dan diproses adil sesuai antrean sistem, serta mengingatkan larangan gratifikasi",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak uang tersebut dan tetap memproses berkasnya sesuai nomor urut antrean yang berlaku",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Menerima uang tersebut namun memasukkannya ke kotak sumbangan sosial kantor tanpa mempercepat berkasnya",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Meminta pemohon menyimpan uangnya sambil mengisyaratkan bahwa berkasnya mungkin bisa dibantu jika kantor sedang sepi",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menerima uang tersebut dan segera mengubah status verifikasi pemohon menjadi disetujui",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 56: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Pemohon perizinan",
+      "risk_level": "sedang",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Integritas menolak gratifikasi dengan edukasi sopan dan pelayanan adil",
+      "why_other_options_weaker": "Kompromi dengan praktik suap atau melanggar prinsip anti-gratifikasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-057",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-4",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 57] Seorang warga mengeluhkan adanya kesalahan pengetikan nama pada database sistem layanan yang mengakibatkan ia tidak dapat mencairkan beasiswa anaknya. Prosedur perbaikan biasanya memakan waktu 3 hari kerja. Tindakan Anda adalah... (Skenario 52)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menerima laporan kesalahan dan menjanjikan akan mengawal prosesnya agar selesai lebih cepat dalam 1 hari",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Mengecek berkas pendukung fisik asli seketika, melakukan verifikasi cepat sesuai SOP perbaikan mendesak, dan berkoordinasi dengan atasan agar koreksi data disahkan hari itu juga",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Meminta warga mengisi formulir koreksi dan menunggu sesuai batas waktu standar 3 hari kerja",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menyalahkan staf entry data sebelumnya dan meminta warga memaklumi beban kerja dinas",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menyuruh warga mengurus surat keterangan baru ke kelurahan dan menolak memeriksa berkasnya",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 57: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat penerima beasiswa",
+      "risk_level": "tinggi",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Responsif terhadap situasi mendesak warga dengan tetap mematuhi validitas dokumen",
+      "why_other_options_weaker": "Birokrasi lambat tanpa empati pada dampak genting yang dialami masyarakat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-058",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-5",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 58] Koneksi internet penyedia layanan (ISP) utama di kantor pelayanan terputus mendadak sehingga antrean pemohon di ruang tunggu mulai mengular dan gaduh. Tindakan Anda sebagai penanggung jawab TI adalah... (Skenario 53)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menunggu teknisi ISP datang ke kantor tanpa melakukan upaya pengalihan jaringan mandiri",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menyampaikan kepada petugas loket bahwa internet mati dan meminta loket ditutup sementara",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Segera mengalihkan koneksi jaringan ke jalur cadangan seluler (failover), mengumumkan estimasi perbaikan secara terbuka kepada antrean warga, dan mendistribusikan nomor antrean darurat",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Segera menghubungi pihak customer service ISP untuk meminta perbaikan prioritas sembari memantau modem",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Meninggalkan ruangan loket untuk menghindari komplain langsung dari para pemohon yang marah",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 58: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat umum pengguna layanan",
+      "risk_level": "sedang",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Solutif teknis dengan failover jaringan cadangan dan komunikasi publik yang tenang",
+      "why_other_options_weaker": "Pasif menunggu pihak ketiga sementara pelayanan masyarakat lumpuh",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-059",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-6",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 59] Sebuah perwakilan LSM meminta salinan dataset agregat anggaran publik yang seharusnya terbuka, namun mereka belum membawa surat rekomendasi pendaftaran ormas. Tindakan Anda adalah... (Skenario 54)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menjanjikan data akan dikirim lewat email pribadi asalkan mereka tidak membuat berita negatif tentang kantor",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak mentah-mentah kedatangan mereka dan meminta satpam mengawal mereka keluar gedung",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menyerahkan data yang diminta langsung melalui flashdisk pribadi demi efisiensi tanpa tanda terima",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menjelaskan mekanisme permohonan informasi publik sesuai UU KIP secara santun, memandu mereka mengakses data terbuka yang telah tersedia di portal open data resmi, dan mencatat permohonan tambahannya",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Meminta uang pengganti fotokopi dan penggandaan data tanpa kwitansi resmi dinas",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 59: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Lembaga Swadaya Masyarakat",
+      "risk_level": "rendah",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Transparansi informasi publik berbasis portal resmi dan edukasi tata cara permohonan sah",
+      "why_other_options_weaker": "Menolak arogan atau menyerahkan data secara serampangan di luar prosedur",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-060",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 60] Server aplikasi pendaftaran bantuan sosial publik mengalami kelumpuhan (crash) dua jam sebelum batas waktu penutupan pendaftaran online karena lonjakan akses ribuan warga. Banyak warga panik dan melapor ke meja helpdesk. Sikap Anda sebagai pranata komputer yang bertugas adalah... (Skenario 55)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mematikan telepon helpdesk dan meninggalkan meja kerja karena lonjakan beban sistem berada di luar kendali pribadi",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Meminta warga bersabar dan mencoba kembali secara berkala tanpa memberikan kejelasan waktu estimasi perbaikan",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Menjawab pengaduan warga satu per satu di media sosial sembari menunggu server pulih secara mandiri",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Fokus melakukan restart server dan optimasi database secara intensif sembari meminta bagian humas menenangkan pemohon",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Segera mengoordinasikan tim teknis untuk meningkatkan kapasitas server cloud sementara (auto-scaling), membuat pengumuman resmi transparansi kendala, dan merekomendasikan perpanjangan batas waktu penutupan kepada pimpinan",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 60: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat pemohon bantuan",
+      "risk_level": "tinggi",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Tindakan cepat teknis terpadu, komunikasi transparan, dan solusi perpanjangan waktu bagi pemohon",
+      "why_other_options_weaker": "Kurang komprehensif atau mengabaikan hak warga pemohon layanan publik",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-061",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-2",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 61] Seorang warga lanjut usia datang ke kantor dinas kebingungan karena tidak dapat mengoperasikan ponsel pintarnya untuk mengunggah dokumen persyaratan secara daring. Loket sedang cukup ramai. Tindakan Anda adalah... (Skenario 56)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyapa dengan ramah, memandu dan mendampingi warga tersebut langkah demi langkah di bilik bantuan asistensi hingga pendaftaran tuntas dengan sabar",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Meminta staf magang untuk membantu warga tersebut mengisikan data sampai selesai",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Memberikan lembar panduan tertulis bergambar dan memintanya membaca sendiri di ruang tunggu",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menyarankan warga tersebut pulang dan meminta bantuan tetangga atau keluarganya yang paham gawai",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menolak melayani karena aturan kantor mewajibkan seluruh permohonan diajukan mandiri secara online",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 61: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat rentan / lansia",
+      "risk_level": "rendah",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Pelayanan prima berempati dengan pendampingan langsung bagi kelompok rentan",
+      "why_other_options_weaker": "Kurang empati atau melempar warga tanpa kepastian bantuan tuntas",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-062",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-3",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 62] Seorang pemohon perizinan mendatangi meja kerja Anda dan menawarkan sejumlah uang tip agar permohonan verifikasi sistem datanya disetujui mendahului antrean resmi. Sikap Anda adalah... (Skenario 57)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menolak uang tersebut dan tetap memproses berkasnya sesuai nomor urut antrean yang berlaku",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak pemberian uang tersebut secara sopan namun tegas, menjelaskan bahwa seluruh proses bebas biaya dan diproses adil sesuai antrean sistem, serta mengingatkan larangan gratifikasi",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Menerima uang tersebut namun memasukkannya ke kotak sumbangan sosial kantor tanpa mempercepat berkasnya",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Meminta pemohon menyimpan uangnya sambil mengisyaratkan bahwa berkasnya mungkin bisa dibantu jika kantor sedang sepi",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menerima uang tersebut dan segera mengubah status verifikasi pemohon menjadi disetujui",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 62: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Pemohon perizinan",
+      "risk_level": "sedang",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Integritas menolak gratifikasi dengan edukasi sopan dan pelayanan adil",
+      "why_other_options_weaker": "Kompromi dengan praktik suap atau melanggar prinsip anti-gratifikasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-063",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-4",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 63] Seorang warga mengeluhkan adanya kesalahan pengetikan nama pada database sistem layanan yang mengakibatkan ia tidak dapat mencairkan beasiswa anaknya. Prosedur perbaikan biasanya memakan waktu 3 hari kerja. Tindakan Anda adalah... (Skenario 58)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyalahkan staf entry data sebelumnya dan meminta warga memaklumi beban kerja dinas",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Meminta warga mengisi formulir koreksi dan menunggu sesuai batas waktu standar 3 hari kerja",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Mengecek berkas pendukung fisik asli seketika, melakukan verifikasi cepat sesuai SOP perbaikan mendesak, dan berkoordinasi dengan atasan agar koreksi data disahkan hari itu juga",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Menerima laporan kesalahan dan menjanjikan akan mengawal prosesnya agar selesai lebih cepat dalam 1 hari",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menyuruh warga mengurus surat keterangan baru ke kelurahan dan menolak memeriksa berkasnya",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 63: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat penerima beasiswa",
+      "risk_level": "tinggi",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Responsif terhadap situasi mendesak warga dengan tetap mematuhi validitas dokumen",
+      "why_other_options_weaker": "Birokrasi lambat tanpa empati pada dampak genting yang dialami masyarakat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-064",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-5",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 64] Koneksi internet penyedia layanan (ISP) utama di kantor pelayanan terputus mendadak sehingga antrean pemohon di ruang tunggu mulai mengular dan gaduh. Tindakan Anda sebagai penanggung jawab TI adalah... (Skenario 59)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menunggu teknisi ISP datang ke kantor tanpa melakukan upaya pengalihan jaringan mandiri",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menyampaikan kepada petugas loket bahwa internet mati dan meminta loket ditutup sementara",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Segera menghubungi pihak customer service ISP untuk meminta perbaikan prioritas sembari memantau modem",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Segera mengalihkan koneksi jaringan ke jalur cadangan seluler (failover), mengumumkan estimasi perbaikan secara terbuka kepada antrean warga, dan mendistribusikan nomor antrean darurat",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Meninggalkan ruangan loket untuk menghindari komplain langsung dari para pemohon yang marah",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 64: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Masyarakat umum pengguna layanan",
+      "risk_level": "sedang",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Solutif teknis dengan failover jaringan cadangan dan komunikasi publik yang tenang",
+      "why_other_options_weaker": "Pasif menunggu pihak ketiga sementara pelayanan masyarakat lumpuh",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-01-berakhlak-065",
+    "topic_id": "tkp-01-berakhlak",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pelayanan-publik-6",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Pelayanan Publik 65] Sebuah perwakilan LSM meminta salinan dataset agregat anggaran publik yang seharusnya terbuka, namun mereka belum membawa surat rekomendasi pendaftaran ormas. Tindakan Anda adalah... (Skenario 60)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Meminta uang pengganti fotokopi dan penggandaan data tanpa kwitansi resmi dinas",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Menjanjikan data akan dikirim lewat email pribadi asalkan mereka tidak membuat berita negatif tentang kantor",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak mentah-mentah kedatangan mereka dan meminta satpam mengawal mereka keluar gedung",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menyerahkan data yang diminta langsung melalui flashdisk pribadi demi efisiensi tanpa tanda terima",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menjelaskan mekanisme permohonan informasi publik sesuai UU KIP secara santun, memandu mereka mengakses data terbuka yang telah tersedia di portal open data resmi, dan mencatat permohonan tambahannya",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 65: Orientasi pada kepuasan masyarakat, responsivitas, dan integritas tanpa pungli/gratifikasi adalah pilar utama pelayanan prima ASN.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-01-berakhlak"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "Lembaga Swadaya Masyarakat",
+      "risk_level": "rendah",
+      "authority_boundary": "Tugas pelayanan publik kedinasan",
+      "best_action": "Transparansi informasi publik berbasis portal resmi dan edukasi tata cara permohonan sah",
+      "why_other_options_weaker": "Menolak arogan atau menyerahkan data secara serampangan di luar prosedur",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

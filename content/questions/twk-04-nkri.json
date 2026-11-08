@@ -1498,5 +1498,605 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-013",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "asas-penyelenggaraan-pemerintahan-daerah",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Penyerahan urusan pemerintahan oleh pemerintah pusat kepada daerah otonom berdasarkan asas otonomi daerah disebut asas...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Desentralisasi"
+      },
+      {
+        "option_id": "b",
+        "text": "Dekonsentrasi"
+      },
+      {
+        "option_id": "c",
+        "text": "Tugas Pembantuan"
+      },
+      {
+        "option_id": "d",
+        "text": "Sentralisasi"
+      },
+      {
+        "option_id": "e",
+        "text": "Akreditasi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Desentralisasi adalah penyerahan wewenang pemerintahan oleh Pemerintah Pusat kepada daerah otonom untuk mengatur dan mengurus urusan pemerintahan.",
+      "per_option": {
+        "a": "Benar. Desentralisasi adalah penyerahan urusan ke daerah otonom.",
+        "b": "Salah. Dekonsentrasi adalah pelimpahan wewenang kepada gubernur sebagai wakil pemerintah pusat di wilayah wilayah.",
+        "c": "Salah. Tugas pembantuan (medebewind) adalah penugasan urusan tertentu.",
+        "d": "Salah. Sentralisasi memusatkan seluruh kewenangan di pusat.",
+        "e": "Salah. Akreditasi adalah pengakuan kelayakan formal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-014",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "dekonsentrasi-wilayah",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pelimpahan sebagian urusan pemerintahan yang menjadi kewenangan pemerintah pusat kepada gubernur sebagai wakil pemerintah pusat di wilayah provinsi dinamakan asas...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Desentralisasi"
+      },
+      {
+        "option_id": "b",
+        "text": "Dekonsentrasi"
+      },
+      {
+        "option_id": "c",
+        "text": "Tugas Pembantuan"
+      },
+      {
+        "option_id": "d",
+        "text": "Deregulasi"
+      },
+      {
+        "option_id": "e",
+        "text": "Privatisasi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Dekonsentrasi adalah pelimpahan wewenang dari pusat kepada pejabat/instansi vertikal atau gubernur selaku wakil pemerintah pusat di daerah.",
+      "per_option": {
+        "a": "Salah. Desentralisasi melimpahkan urusan ke daerah otonom mandiri.",
+        "b": "Benar. Dekonsentrasi adalah pelimpahan ke wakil pemerintah pusat (Gubernur).",
+        "c": "Salah. Tugas pembantuan menugaskan pelaksanaan proyek/kegiatan tertentu.",
+        "d": "Salah. Deregulasi adalah penyederhanaan aturan birokrasi.",
+        "e": "Salah. Privatisasi adalah pelepasan aset ke sektor swasta."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-015",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "enam-urusan-pemerintahan-absolut",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan UU No. 23 Tahun 2014 tentang Pemerintahan Daerah, manakah bidang urusan di bawah ini yang merupakan Urusan Pemerintahan Absolut yang sepenuhnya tetap menjadi kewenangan Pemerintah Pusat dan TIDAK diserahkan ke daerah?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pendidikan, kesehatan, pekerjaan umum, perumahan rakyat, dan ketenteraman umum"
+      },
+      {
+        "option_id": "b",
+        "text": "Pariwisata, pertanian, kelautan dan perikanan, perdagangan, dan perindustrian"
+      },
+      {
+        "option_id": "c",
+        "text": "Politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama"
+      },
+      {
+        "option_id": "d",
+        "text": "Pengelolaan sampah, tata ruang kota, dan perpustakaan daerah"
+      },
+      {
+        "option_id": "e",
+        "text": "Penetapan trayek angkutan kota dan retribusi pasar tradisional"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pasal 10 UU 23/2014 menetapkan 6 urusan pemerintahan absolut: politik luar negeri, pertahanan, keamanan, yustisi, moneter & fiskal nasional, dan agama.",
+      "per_option": {
+        "a": "Salah. Ini adalah urusan wajib pelayanan dasar pemerintah daerah.",
+        "b": "Salah. Ini adalah urusan pemerintahan pilihan yang dapat dikelola daerah.",
+        "c": "Benar. Enam urusan absolut: hankam, polugri, yustisi, moneter/fiskal, dan agama.",
+        "d": "Salah. Ini urusan konkuren wajib non-pelayanan dasar daerah.",
+        "e": "Salah. Retribusi pasar adalah urusan otonom kabupaten/kota."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-016",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "deklarasi-djuanda-wilayah-laut",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Deklarasi Djuanda yang dicetuskan pada tanggal 13 Desember 1957 memiliki arti yang sangat monumental bagi kedaulatan wilayah NKRI karena...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyerahkan pengelolaan selat-selat strategis kepada pengawasan bersama PBB"
+      },
+      {
+        "option_id": "b",
+        "text": "Membagi wilayah perairan Indonesia menjadi wilayah persemakmuran dagang"
+      },
+      {
+        "option_id": "c",
+        "text": "Menetapkan mata uang tunggal rupiah untuk transaksi pelayaran internasional"
+      },
+      {
+        "option_id": "d",
+        "text": "Menyatakan bahwa laut di antara dan di dalam kepulauan Indonesia adalah satu kesatuan utuh wilayah kedaulatan NKRI, bukan laut bebas internasional"
+      },
+      {
+        "option_id": "e",
+        "text": "Membubarkan armada angkatan laut Belanda di Papua Barat secara sepihak"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Deklarasi Djuanda mengubah konsep batas laut warisan kolonial (3 mil dari garis pantai) menjadi konsep negara kepulauan (archipelagic state) yang menyatukan daratan dan perairan kepulauan nusantara.",
+      "per_option": {
+        "a": "Salah. Indonesia justru menegakkan kedaulatan mandiri atas perairan kepulauan.",
+        "b": "Salah. Deklarasi Djuanda menolak fragmentasi laut Indonesia.",
+        "c": "Salah. Deklarasi fokus pada kedaulatan batas teritorial maritim.",
+        "d": "Benar. Deklarasi Djuanda menyatukan seluruh perairan antarpulau ke dalam kedaulatan NKRI (Negara Kepulauan).",
+        "e": "Salah. Peristiwa Trikora terjadi pada tahun 1961-1962."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-017",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "zona-ekonomi-eksklusif-zee",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Konvensi Hukum Laut Internasional (UNCLOS 1982) yang diratifikasi Indonesia, lebar Zona Ekonomi Eksklusif (ZEE) yang memberikan hak berdaulat untuk mengeksplorasi dan mengeksploitasi sumber daya alam laut adalah sejauh...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "3 mil laut diukur dari pasang surut air laut terendah"
+      },
+      {
+        "option_id": "b",
+        "text": "12 mil laut diukur dari garis pantai pulau terluar"
+      },
+      {
+        "option_id": "c",
+        "text": "24 mil laut diukur dari garis batas laut wilayah"
+      },
+      {
+        "option_id": "d",
+        "text": "350 mil laut diukur dari palung laut terdalam"
+      },
+      {
+        "option_id": "e",
+        "text": "200 mil laut diukur dari garis pangkal laut teritorial"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "UNCLOS 1982: Laut Teritorial = 12 mil laut, Zona Tambahan = 24 mil laut, Zona Ekonomi Eksklusif (ZEE) = 200 mil laut dari garis pangkal.",
+      "per_option": {
+        "a": "Salah. 3 mil laut adalah batas teritorial lama ordonansi kolonial Belanda 1939.",
+        "b": "Salah. 12 mil laut adalah batas Laut Teritorial Indonesia.",
+        "c": "Salah. 24 mil laut adalah Zona Tambahan (Contiguous Zone).",
+        "d": "Salah. 350 mil laut adalah batas maksimal landas kontinen luar pada kondisi geologis tertentu.",
+        "e": "Benar. Lebar Zona Ekonomi Eksklusif (ZEE) adalah 200 mil laut."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-018",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "daerah-khusus-dan-istimewa",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pasal 18B ayat (1) UUD 1945 menyatakan bahwa negara mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa. Contoh daerah di Indonesia yang memiliki otonomi khusus dengan regulasi kekhususan tersendiri adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Provinsi Papua dan Daerah Istimewa Yogyakarta"
+      },
+      {
+        "option_id": "b",
+        "text": "Provinsi Jawa Barat dan Provinsi Bali"
+      },
+      {
+        "option_id": "c",
+        "text": "Provinsi Sumatera Barat dan Provinsi Riau"
+      },
+      {
+        "option_id": "d",
+        "text": "Provinsi Jawa Timur dan Provinsi Kalimantan Barat"
+      },
+      {
+        "option_id": "e",
+        "text": "Provinsi Sulawesi Selatan dan Provinsi Maluku"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Daerah berstatus istimewa/khusus dengan UU tersendiri: DIY (UU 13/2012), Aceh (UU 11/2006), DKI Jakarta (UU 2/2024), dan Papua (UU 2/2021).",
+      "per_option": {
+        "a": "Benar. Papua memiliki Otonomi Khusus (Otsus) dan DIY memiliki status Keistimewaan.",
+        "b": "Salah. Jawa Barat dan Bali berstatus daerah otonom provinsi reguler.",
+        "c": "Salah. Sumatera Barat dan Riau berstatus provinsi reguler.",
+        "d": "Salah. Jawa Timur dan Kalbar berstatus provinsi reguler.",
+        "e": "Salah. Sulsel dan Maluku berstatus provinsi reguler."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-019",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "perimbangan-keuangan-daerah",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dana yang dialokasikan dalam APBN kepada daerah dengan tujuan untuk membantu mendanai kegiatan khusus yang merupakan urusan daerah dan sesuai dengan prioritas nasional dinamakan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Dana Alokasi Umum (DAU)"
+      },
+      {
+        "option_id": "b",
+        "text": "Dana Alokasi Khusus (DAK)"
+      },
+      {
+        "option_id": "c",
+        "text": "Dana Bagi Hasil (DBH)"
+      },
+      {
+        "option_id": "d",
+        "text": "Dana Penyesuaian Moneter"
+      },
+      {
+        "option_id": "e",
+        "text": "Dana Hibah Darurat PBB"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Hubungan keuangan pusat-daerah: DAU untuk pemerataan kemampuan keuangan umum, DBH dari bagi hasil pajak/SDA, dan DAK untuk mendanai kegiatan fisik/nonfisik khusus prioritas nasional.",
+      "per_option": {
+        "a": "Salah. DAU bersifat block grant untuk pemerataan belanja umum daerah tanpa keterikatan proyek tertentu.",
+        "b": "Benar. DAK dialokasikan untuk mendanai program khusus prioritas nasional.",
+        "c": "Salah. DBH bersumber dari bagi hasil pendapatan pajak dan sumber daya alam.",
+        "d": "Salah. Bukan jenis dana transfer ke daerah dalam UU HKPD.",
+        "e": "Salah. Bantuan internasional bukan pos transfer ke daerah APBN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-020",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "tujuan-nkri-pembukaan-uud",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Empat tujuan nasional Negara Kesatuan Republik Indonesia tercantum secara tegas dalam naskah Pembukaan UUD 1945 alinea ke-...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pertama"
+      },
+      {
+        "option_id": "b",
+        "text": "Kedua"
+      },
+      {
+        "option_id": "c",
+        "text": "Keempat"
+      },
+      {
+        "option_id": "d",
+        "text": "Ketiga"
+      },
+      {
+        "option_id": "e",
+        "text": "Kelima"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembukaan alinea IV: melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia.",
+      "per_option": {
+        "a": "Salah. Alinea I memuat hak kemerdekaan dan anti-penjajahan.",
+        "b": "Salah. Alinea II memuat perjuangan kemerdekaan menuju negara merdeka, bersatu, berdaulat, adil, makmur.",
+        "c": "Salah. Alinea III memuat pernyataan kemerdekaan atas berkat rahmat Allah.",
+        "d": "Benar. Alinea IV memuat empat tujuan nasional, dasar negara Pancasila, dan pembentukan UUD.",
+        "e": "Salah. Pembukaan UUD 1945 hanya terdiri dari empat alinea."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

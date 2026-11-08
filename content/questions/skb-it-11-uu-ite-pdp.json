@@ -1961,5 +1961,230 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-014",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "dasar-pemrosesan-data-pribadi",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Undang-Undang No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP), dasar pemrosesan data pribadi yang paling lazim digunakan dalam penyelenggaraan pelayanan publik oleh instansi pemerintah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Persetujuan komersial yang dibeli dari pihak ketiga"
+      },
+      {
+        "option_id": "b",
+        "text": "Pemenuhan kewajiban hukum dari Pengendali Data Pribadi sesuai dengan ketentuan peraturan perundang-undangan"
+      },
+      {
+        "option_id": "c",
+        "text": "Kepentingan pribadi pimpinan instansi tanpa dasar peraturan formal"
+      },
+      {
+        "option_id": "d",
+        "text": "Pemuatan otomatis di media sosial untuk transparansi mutlak"
+      },
+      {
+        "option_id": "e",
+        "text": "Asas praduga bersalah dalam penyelidikan administratif"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 20 UU PDP menyatakan pemrosesan data pribadi didasarkan pada: persetujuan yang sah, pemenuhan kewajiban perjanjian, pemenuhan kewajiban hukum pengendali data, pelindungan kepentingan vital, atau pelaksanaan tugas kewenangan berdasarkan UU.",
+      "per_option": {
+        "a": "Salah. Jual beli persetujuan pihak ketiga dilarang keras.",
+        "b": "Benar. Instansi pemerintah memproses data warga atas dasar pemenuhan kewajiban hukum dan wewenang undang-undang.",
+        "c": "Salah. Pemrosesan tanpa dasar hukum sah adalah pelanggaran pidana privasi.",
+        "d": "Salah. Mempublikasikan data pribadi warga ke medsos melanggar asas kerahasiaan PDP.",
+        "e": "Salah. Bukan dasar hukum pemrosesan data."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-11-uu-ite-pdp"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-015",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "hak-subjek-data-pribadi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Manakah di bawah ini yang merupakan hak konstitusional Subjek Data Pribadi sebagaimana diatur secara tegas dalam Bab IV UU Pelindungan Data Pribadi (UU PDP)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Hak untuk meminta ganti rugi materiil tanpa batas atas setiap jenis kueri data"
+      },
+      {
+        "option_id": "b",
+        "text": "Hak untuk mendapatkan informasi mengenai kejelasan identitas pengendali, dasar kepentingan hukum, dan tujuan permintaan data pribadi"
+      },
+      {
+        "option_id": "c",
+        "text": "Hak untuk menghapus data rekam jejak vonis pidana di database pengadilan secara sepihak"
+      },
+      {
+        "option_id": "d",
+        "text": "Hak untuk mematikan jaringan telekomunikasi nasional jika datanya dicatat dinas kependudukan"
+      },
+      {
+        "option_id": "e",
+        "text": "Hak untuk menjual data pribadi rekan kerja kepada biro riset asing"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 5 UU PDP menjamin hak subjek data untuk mendapatkan informasi mengenai tujuan pemrosesan, akuntabilitas pengendali data, dan kejelasan dasar hukum.",
+      "per_option": {
+        "a": "Salah. Ganti rugi diatur sesuai mekanisme gugatan hukum yang proporsional.",
+        "b": "Benar. Hak mendapatkan transparansi informasi pemrosesan dijamin dalam Pasal 5 UU PDP.",
+        "c": "Salah. Hak penghapusan dikecualikan untuk kepentingan penegakan hukum dan arsip negara.",
+        "d": "Salah. Bukan hak subjek data.",
+        "e": "Salah. Menjual data orang lain adalah tindak pidana PDP."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-11-uu-ite-pdp"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-11-016",
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "cybercrime-uu-ite",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tindakan dengan sengaja dan tanpa hak melakukan intersepsi atau penyadapan atas transmisi informasi elektronik atau dokumen elektronik dalam suatu sistem elektronik publik melanggar ketentuan UU ITE...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pasal 27 ayat (3)"
+      },
+      {
+        "option_id": "b",
+        "text": "Pasal 30 ayat (1)"
+      },
+      {
+        "option_id": "c",
+        "text": "Pasal 31 ayat (1)"
+      },
+      {
+        "option_id": "d",
+        "text": "Pasal 33"
+      },
+      {
+        "option_id": "e",
+        "text": "Pasal 35"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pasal 31 UU ITE mengatur larangan intersepsi/penyadapan tanpa hak terhadap informasi atau dokumen elektronik. Pasal 30 mengatur illegal access, Pasal 33 perusakan sistem, dan Pasal 35 manipulasi data.",
+      "per_option": {
+        "a": "Salah. Pasal 27 mengatur muatan penghinaan/pencemaran nama baik dan kesusilaan.",
+        "b": "Salah. Pasal 30 mengatur akses ilegal (illegal access) ke komputer orang lain.",
+        "c": "Benar. Pasal 31 ayat (1) mengatur larangan intersepsi atau penyadapan tanpa hak.",
+        "d": "Salah. Pasal 33 mengatur tindakan perusakan atau gangguan kinerja sistem (DDoS/defacement).",
+        "e": "Salah. Pasal 35 mengatur pemalsuan/manipulasi dokumen elektronik agar dianggap otentik."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-11-uu-ite-pdp"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "UU No. 1 Tahun 2024 tentang Perubahan Kedua UU ITE",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

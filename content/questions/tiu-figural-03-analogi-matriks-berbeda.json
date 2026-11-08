@@ -1529,5 +1529,546 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-010",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "analogi-proporsi-luar-dalam",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Analogi: Persegi besar berisi 4 titik dihubungkan dengan Persegi besar berisi 2 titik. Maka Segitiga besar berisi 6 titik dihubungkan dengan...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-11-010.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-03-analogi-matriks-berbeda-010"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Segitiga besar yang di dalamnya berisi tepat 3 titik (rasio pembagian dua)"
+      },
+      {
+        "option_id": "b",
+        "text": "Segitiga besar yang berisi 5 titik"
+      },
+      {
+        "option_id": "c",
+        "text": "Segitiga besar yang berisi 6 titik"
+      },
+      {
+        "option_id": "d",
+        "text": "Persegi besar yang berisi 3 titik"
+      },
+      {
+        "option_id": "e",
+        "text": "Segitiga besar tanpa titik sama sekali"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Aturan analogi rasio pembagian dua (k / 2): 4 titik menjadi 2 titik, sehingga 6 titik menjadi 3 titik dengan mempertahankan bentuk wadah luar.",
+      "per_option": {
+        "a": "Pilihan A membagi dua jumlah titik (6 / 2 = 3) dan mempertahankan bentuk segitiga luar.",
+        "b": "Pilihan B hanya mengurangi satu titik (bukan rasio bagi 2).",
+        "c": "Pilihan C tidak mengubah jumlah titik.",
+        "d": "Pilihan D salah bentuk wadah luar (persegi).",
+        "e": "Pilihan E menghilangkan seluruh titik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "analogi_rasio",
+      "transformations": [
+        "rasio pembagian dua jumlah elemen dalam"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 325,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-011",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "ketidaksamaan-simetri-lipat",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Di antara lima gambar bentuk bangun datar berikut, manakah bentuk yang BUKAN merupakan bangun yang memiliki simetri lipat (asimetris)?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-11-011.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-03-analogi-matriks-berbeda-011"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk persegi yang memiliki 4 sumbu simetri lipat"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk trapesium sembarang yang tidak memiliki sumbu simetri lipat"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk lingkaran yang memiliki tak terhingga sumbu simetri lipat"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk segitiga sama sisi yang memiliki 3 sumbu simetri lipat"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk bintang beraturan yang memiliki 5 sumbu simetri lipat"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Uji ketidaksamaan (odd one out): trapesium sembarang adalah satu-satunya bentuk asimetris tanpa sumbu simetri lipat.",
+      "per_option": {
+        "a": "Persegi memiliki 4 sumbu simetri lipat sempurna.",
+        "b": "Pilihan B adalah bangun asimetris tanpa simetri lipat (jawaban benar untuk kelompok ketidaksamaan).",
+        "c": "Lingkaran memiliki simetri lipat tak terhingga.",
+        "d": "Segitiga sama sisi memiliki 3 sumbu simetri lipat.",
+        "e": "Bintang beraturan memiliki 5 sumbu simetri lipat."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "ketidaksamaan_asimetri",
+      "transformations": [
+        "identifikasi ketiadaan sumbu simetri lipat"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 45,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 326,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-012",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "matriks-penjumlahan-elemen-baris",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pada matriks 3x3 baris ketiga: Sel (3,1) memiliki 1 titik, Sel (3,2) memiliki 3 titik. Berdasarkan aturan penjumlahan linear mendatar (kolom 1 + kolom 2 = kolom 3), sel (3,3) harus berisi...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-11-012.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-03-analogi-matriks-berbeda-012"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk geometris yang memiliki 2 titik"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk geometris yang memiliki 3 titik"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk geometris yang memiliki tepat 4 titik"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk geometris yang memiliki 5 titik"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk geometris yang memiliki 0 titik"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Aturan logika matriks penjumlahan horizontal: 1 + 3 = 4 titik elemen.",
+      "per_option": {
+        "a": "Pilihan A adalah hasil pengurangan bukan penjumlahan.",
+        "b": "Pilihan B sama dengan sel kedua.",
+        "c": "Pilihan C adalah hasil penjumlahan linear kolom 1 dan kolom 2 (1 + 3 = 4 titik).",
+        "d": "Pilihan D melompati jumlah hasil tambah.",
+        "e": "Pilihan E mengabaikan aturan penjumlahan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "matriks_penjumlahan",
+      "transformations": [
+        "penjumlahan horizontal sel baris (1 + 3 = 4)"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 327,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-013",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "matriks-operasi-logika-xor",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pada matriks gambar 3x3, garis elemen sel kolom 3 merupakan hasil operasi Exclusive-OR (XOR) antara kolom 1 dan kolom 2 (garis yang sama di kedua sel saling menghilangkan, garis yang hanya ada di salah satu sel dipertahankan). Jika sel (2,1) memiliki garis horizontal dan vertikal, serta sel (2,2) memiliki garis vertikal saja, maka sel (2,3) adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-11-013.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-03-analogi-matriks-berbeda-013"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk yang tetap memiliki garis horizontal dan vertikal"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk yang hanya memiliki garis vertikal saja"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk yang kosong tanpa garis sama sekali"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk yang hanya memiliki garis horizontal murni (garis vertikal terhapus karena kembar)"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk yang memiliki dua garis diagonal silang"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Operasi logika visual XOR: garis yang sama pada kedua sel saling meniadakan, garis yang berbeda dipertahankan.",
+      "per_option": {
+        "a": "Pilihan A tidak menerapkan operasi peniadaan garis kembar.",
+        "b": "Pilihan B salah mempertahankan garis yang bertabrakan.",
+        "c": "Pilihan C menghapus seluruh garis tanpa sisa.",
+        "d": "Pilihan D adalah hasil operasi XOR yang benar: garis vertikal hilang, garis horizontal tersisa.",
+        "e": "Pilihan E memunculkan elemen baru yang tidak ada dalam stimulus."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "matriks_xor",
+      "transformations": [
+        "operasi visual Exclusive-OR baris"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 328,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-014",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "ketidaksamaan-jumlah-sudut-ganjil-genap",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dari lima bentuk poligon berikut: Segitiga (3 sudut), Persegi (4 sudut), Segi lima (5 sudut), Segi tujuh (7 sudut), dan Bintang 5-titik (5 sudut). Manakah bentuk yang merupakan perkecualian dari kelompok poligon bersudut ganjil?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-11-014.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-03-analogi-matriks-berbeda-014"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Segitiga (3 sudut)"
+      },
+      {
+        "option_id": "b",
+        "text": "Segi lima (5 sudut)"
+      },
+      {
+        "option_id": "c",
+        "text": "Segi tujuh (7 sudut)"
+      },
+      {
+        "option_id": "d",
+        "text": "Bintang (5 sudut)"
+      },
+      {
+        "option_id": "e",
+        "text": "Persegi (memiliki 4 sudut, merupakan satu-satunya poligon bersudut genap)"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Klasifikasi ketidaksamaan paritas: persegi memiliki 4 sudut (genap), sedangkan seluruh bentuk lainnya bersudut ganjil (3, 5, 7).",
+      "per_option": {
+        "a": "Segitiga bersudut ganjil (3).",
+        "b": "Segi lima bersudut ganjil (5).",
+        "c": "Segi tujuh bersudut ganjil (7).",
+        "d": "Bintang bersudut ganjil (5).",
+        "e": "Persegi adalah satu-satunya poligon bersudut genap (4), membedakannya dari kelompok ganjil."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "ketidaksamaan_paritas_sudut",
+      "transformations": [
+        "analisis paritas jumlah sudut poligon"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 329,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-015",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "analogi-inversi-rotasi-ganda",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Analogi: Poligon A solid menghadap atas dihubungkan dengan Poligon A transparan berputar 180 derajat (terbalik ke bawah). Jika Poligon B adalah Bintang solid menghadap atas, maka bentuk pasangannya adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-11-015.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-03-analogi-matriks-berbeda-015"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bintang transparan (none fill) yang posisinya berputar 180 derajat terbalik ke bawah"
+      },
+      {
+        "option_id": "b",
+        "text": "Bintang solid yang tetap menghadap ke atas"
+      },
+      {
+        "option_id": "c",
+        "text": "Bintang transparan yang tetap menghadap ke atas tanpa rotasi"
+      },
+      {
+        "option_id": "d",
+        "text": "Bintang solid yang berputar 90 derajat ke kanan"
+      },
+      {
+        "option_id": "e",
+        "text": "Persegi transparan yang menghadap ke bawah"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Dua aturan analogi simultan: pembalikan arah rotasi 180 derajat dan inversi arsiran dari solid menjadi transparan.",
+      "per_option": {
+        "a": "Pilihan A memenuhi kedua aturan transformasi analogi: inversi arsiran (solid -> none) dan rotasi 180 derajat.",
+        "b": "Pilihan B tidak melakukan inversi maupun rotasi.",
+        "c": "Pilihan C hanya melakukan inversi warna tanpa rotasi.",
+        "d": "Pilihan D salah sudut rotasi dan tidak melakukan inversi warna.",
+        "e": "Pilihan E mengubah jenis poligon dasar."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "analogi_inversi_dan_rotasi",
+      "transformations": [
+        "inversi warna isi solid ke none",
+        "rotasi 180 derajat"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 180,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 330,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

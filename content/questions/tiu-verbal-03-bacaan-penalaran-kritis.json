@@ -1733,5 +1733,765 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-016",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "ide-pokok-paragraf",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah teks berikut:\n\"Transformasi digital pada sektor layanan publik di Indonesia terus diakselerasi melalui implementasi Sistem Pemerintahan Berbasis Elektronik (SPBE). Digitalisasi ini tidak hanya memangkas birokrasi yang berbelit-belit, tetapi juga meningkatkan transparansi anggaran dan mempercepat penyelesaian urusan perizinan masyarakat secara daring.\"\n\nIde pokok paragraf di atas adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Akselerasi transformasi digital melalui SPBE meningkatkan efisiensi dan transparansi layanan publik"
+      },
+      {
+        "option_id": "b",
+        "text": "Birokrasi di Indonesia selama ini selalu berbelit-belit tanpa solusi"
+      },
+      {
+        "option_id": "c",
+        "text": "Anggaran pemerintah banyak terbuang pada pengadaan server aplikasi"
+      },
+      {
+        "option_id": "d",
+        "text": "Masyarakat enggan mengurus perizinan jika tidak dilakukan secara tatap muka langsung"
+      },
+      {
+        "option_id": "e",
+        "text": "Sistem pemerintahan elektronik hanya diterapkan pada bidang perpajakan nasional"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Ide pokok mencakup gagasan sentral paragraf: integrasi SPBE untuk memangkas birokrasi, menaikkan transparansi, dan mempercepat izin.",
+      "per_option": {
+        "a": "Benar. Pernyataan ini merangkum gagasan utama seluruh kalimat teks.",
+        "b": "Salah. Terlalu generalisir negatif dan bukan ide sentral akselerasi SPBE.",
+        "c": "Salah. Bertentangan dengan teks.",
+        "d": "Salah. Teks menyatakan urusan perizinan daring diterima masyarakat.",
+        "e": "Salah. SPBE tidak dibatasi hanya perpajakan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-017",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "kesimpulan-tersirat",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah teks berikut:\n\"Pemerintah kota mewajibkan seluruh pengelola gedung bertingkat memasang instalasi pemanen air hujan (rainwater harvesting). Kebijakan ini diambil setelah data dinas lingkungan hidup mencatat penurunan muka air tanah yang mengkhawatirkan akibat eksploitasi sumur bor dalam selama lima tahun terakhir.\"\n\nKesimpulan tersirat dari kutipan teks tersebut adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pengelola gedung bertingkat dilarang sama sekali menggunakan air bersih untuk operasional toilet"
+      },
+      {
+        "option_id": "b",
+        "text": "Pemanenan air hujan bertujuan mengurangi ketergantungan pada air tanah demi menjaga kestabilan lingkungan perkotaan"
+      },
+      {
+        "option_id": "c",
+        "text": "Penurunan muka air tanah disebabkan oleh tingginya curah hujan tahunan di kota tersebut"
+      },
+      {
+        "option_id": "d",
+        "text": "Instalasi pemanen air hujan akan menghapuskan seluruh sistem drainase kota yang ada"
+      },
+      {
+        "option_id": "e",
+        "text": "Dinas lingkungan hidup menyita seluruh sumur bor yang beroperasi tanpa kompromi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kausalitas tersirat: instalasi pemanen air hujan adalah intervensi mitigasi untuk mengurangi eksploitasi air tanah yang memicu penurunan muka tanah.",
+      "per_option": {
+        "a": "Salah. Gedung tidak dilarang memakai air bersih, melainkan diwajibkan konservasi.",
+        "b": "Benar. Solusi pemanenan air hujan menyasar akar masalah penurunan muka tanah.",
+        "c": "Salah. Air tanah turun akibat eksploitasi sumur bor, bukan curah hujan tinggi.",
+        "d": "Salah. Drainase kota tetap diperlukan untuk aliran limpasan hujan.",
+        "e": "Salah. Teks tidak menyatakan tindakan penyitaan sepihak."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-018",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "fakta-dan-opini",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kalimat manakah di bawah ini yang merupakan kalimat FAKTA, bukan opini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Ujian CAT CPNS tahun ini dirasakan jauh lebih sulit dibandingkan tahun-tahun sebelumnya"
+      },
+      {
+        "option_id": "b",
+        "text": "Soal Tes Karakteristik Pribadi adalah materi yang paling membingungkan bagi pelamar umum"
+      },
+      {
+        "option_id": "c",
+        "text": "Berdasarkan KepmenPANRB No. 321 Tahun 2024, durasi pengerjaan tes SKD CPNS formasi umum adalah 100 menit"
+      },
+      {
+        "option_id": "d",
+        "text": "Belajar materi CPNS sebaiknya dilakukan pada malam hari agar suasana tenang dan fokus"
+      },
+      {
+        "option_id": "e",
+        "text": "Formasi Pranata Komputer diperkirakan akan menjadi formasi paling populer di instansi pusat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Fakta adalah pernyataan objektif yang dapat diverifikasi kebenarannya melalui dokumen regulasi resmi yang sah, bukan estimasi atau perasaan subjektif.",
+      "per_option": {
+        "a": "Salah. Kata \"dirasakan jauh lebih sulit\" adalah impresi opini subjektif.",
+        "b": "Salah. Kata \"paling membingungkan\" adalah opini subjektif peserta.",
+        "c": "Benar. Regulasi resmi KepmenPANRB 321/2024 menetapkan durasi 100 menit secara faktual.",
+        "d": "Salah. Anjuran belajar malam hari adalah opini saran preferensi.",
+        "e": "Salah. \"Diperkirakan akan menjadi populer\" adalah opini prediksi spekulatif."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-019",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "tujuan-penulis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah teks berikut:\n\"Meningkatnya serangan ransomware pada institusi pemerintah daerah menuntut penguatan protokol pencadangan data mandiri. Setiap dinas wajib menerapkan aturan 3-2-1 backup: tiga salinan data, disimpan pada dua jenis media berbeda, dengan salah satu salinan berada di lokasi terpisah (offsite). Langkah preventif ini terbukti mampu memulihkan layanan dinas dalam hitungan jam tanpa harus membayar tebusan pemeras.\"\n\nTujuan utama penulis dalam teks di atas adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mempromosikan penyedia layanan cloud komersial tertentu kepada dinas pemerintah"
+      },
+      {
+        "option_id": "b",
+        "text": "Mengumumkan bahwa seluruh sistem pemerintah daerah telah lumpuh total secara permanen"
+      },
+      {
+        "option_id": "c",
+        "text": "Menyalahkan aparat penegak hukum atas merebaknya kejahatan siber internasional"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengedukasi instansi tentang pentingnya penerapan strategi backup 3-2-1 untuk memitigasi serangan ransomware"
+      },
+      {
+        "option_id": "e",
+        "text": "Menjelaskan cara kerja teknis bahasa pemrograman malware ransomware secara mendalam"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Tujuan teks adalah memberikan edukasi dan dorongan preventif kepada dinas mengenai metode pencadangan data 3-2-1.",
+      "per_option": {
+        "a": "Salah. Teks tidak menyebut merek komersial tertentu.",
+        "b": "Salah. Teks tidak menyatakan kelumpuhan permanen, melainkan langkah mitigasi.",
+        "c": "Salah. Penulis tidak mencari kambing hitam penegak hukum.",
+        "d": "Benar. Penulis mengedukasi dan membagikan formula praktis backup 3-2-1 bagi ketahanan sistem.",
+        "e": "Salah. Teks tidak membedah kode sumber malware."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-020",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "melemahkan-argumen",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah dinas menyatakan: \"Penerapan absensi presensi berbasis pengenalan wajah (facial recognition) berhasil menurunkan tingkat keterlambatan pegawai dinas hingga 85% dalam satu bulan, membuktikan bahwa teknologi ini meningkatkan dedikasi dan produktivitas kerja pegawai secara signifikan.\"\n\nPernyataan manakah yang paling MELEMAHKAN kesimpulan dinas tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Aplikasi facial recognition dibeli dengan anggaran belanja dinas tahun sebelumnya"
+      },
+      {
+        "option_id": "b",
+        "text": "Kamera pemindai wajah memerlukan penerangan lampu yang cukup saat pagi hari mendung"
+      },
+      {
+        "option_id": "c",
+        "text": "Beberapa pegawai memakai kacamata saat proses pemindaian wajah berlangsung"
+      },
+      {
+        "option_id": "d",
+        "text": "Pegawai merasa antrean mesin presensi bergerak lebih cepat dibanding menggunakan sidik jari"
+      },
+      {
+        "option_id": "e",
+        "text": "Meskipun hadir tepat waktu untuk pemindaian wajah di gerbang kantor, sebagian besar pegawai kemudian meninggalkan meja kerja untuk urusan pribadi tanpa menyelesaikan tugas dinas"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Memperlemah argumen: membuktikan bahwa penurunan keterlambatan presensi fisik tidak berkorelasi dengan peningkatan produktivitas kerja sesungguhnya (tugas tidak diselesaikan).",
+      "per_option": {
+        "a": "Salah. Asal anggaran tidak relevan dengan validitas korelasi produktivitas.",
+        "b": "Salah. Masalah teknis pencahayaan minor tidak membantah argumen esensi produktivitas.",
+        "c": "Salah. Kacamata adalah detail operasional sensor.",
+        "d": "Salah. Kecepatan antrean justru mendukung efisiensi alat, bukan memperlemah.",
+        "e": "Benar. Pernyataan ini meruntuhkan klaim bahwa tepat waktu absensi sama dengan peningkatan dedikasi dan produktivitas nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-021",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "makna-kontekstual-istilah",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam kalimat \"Pemerintah berupaya memangkas mata rantai distribusi pangan yang panjang guna menekan laju inflasi\", frasa MATA RANTAI DISTRIBUSI bermakna...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Rangkaian tahapan perantara perpindahan barang dari produsen hingga sampai ke konsumen akhir"
+      },
+      {
+        "option_id": "b",
+        "text": "Rantai besi yang digunakan untuk mengikat barang logistik di atas truk angkutan"
+      },
+      {
+        "option_id": "c",
+        "text": "Perjanjian rahasia kartel pasar gelap yang melanggar hukum persaingan usaha"
+      },
+      {
+        "option_id": "d",
+        "text": "Daftar harga komoditas pokok yang dicatat harian oleh pengelola pasar induk"
+      },
+      {
+        "option_id": "e",
+        "text": "Stasiun pengisian bahan bakar umum yang berada di sepanjang jalan pantura"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Mata rantai distribusi adalah metafora ekonomi yang merujuk pada urutan saluran dan perantara perdagangan.",
+      "per_option": {
+        "a": "Benar. Makna istilah adalah rangkaian saluran perantara logistik dagang.",
+        "b": "Salah. Ini arti harfiah benda fisik rantai besi.",
+        "c": "Salah. Kartel adalah istilah persengkokolan monopoli.",
+        "d": "Salah. Ini catatan indeks harga.",
+        "e": "Salah. SPBU adalah infrastruktur energi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-022",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "kalimat-tidak-efektif",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kalimat manakah di bawah ini yang merupakan kalimat TIDAK EFEKTIF karena pemborosan kata (pleonasme)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Peserta ujian CPNS saling membantu saat proses verifikasi berkas berlangsung"
+      },
+      {
+        "option_id": "b",
+        "text": "Para peserta-peserta ujian CPNS saling tolong-menolong satu sama lain saat proses verifikasi berkas"
+      },
+      {
+        "option_id": "c",
+        "text": "Para peserta ujian CPNS tolong-menolong saat proses verifikasi berkas berlangsung"
+      },
+      {
+        "option_id": "d",
+        "text": "Seluruh peserta ujian hadir tepat waktu di ruang tunggu seleksi"
+      },
+      {
+        "option_id": "e",
+        "text": "Panitia memverifikasi dokumen persyaratan pelamar dengan cermat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kalimat b pleonasme ganda: \"para\" sudah jamak lalu diulang \"peserta-peserta\", dan \"saling\" diikuti bentuk ulang \"tolong-menolong\" serta \"satu sama lain\".",
+      "per_option": {
+        "a": "Kalimat efektif dan lugas.",
+        "b": "Benar. Pilihan B tidak efektif karena pleonasme jamak (\"para peserta-peserta\") dan reduplikasi resiprokal berlebih (\"saling tolong-menolong satu sama lain\").",
+        "c": "Kalimat efektif.",
+        "d": "Kalimat efektif dengan struktur S-P-O-K baku.",
+        "e": "Kalimat efektif."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-023",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "pertanyaan-penalaran-kritis-asumsi",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang analis kebijakan menyatakan: \"Untuk mengurangi polusi udara perkotaan secara drastis, pemerintah harus memberlakukan tarif pajak kendaraan bermotor konvensional sebesar 50% sehingga warga beralih menggunakan transportasi umum massal.\"\n\nAsumsi tersembunyi yang MENDASARI argumen analis di atas adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Seluruh warga kota memiliki anggaran cadangan untuk membeli kendaraan listrik impor"
+      },
+      {
+        "option_id": "b",
+        "text": "Polusi udara di perkotaan 100% hanya disebabkan oleh kendaraan roda dua bermesin 2-tak"
+      },
+      {
+        "option_id": "c",
+        "text": "Kapasitas, jangkauan rute, dan keandalan armada transportasi umum massal sudah memadai untuk menampung lonjakan perpindahan penumpang"
+      },
+      {
+        "option_id": "d",
+        "text": "Pemerintah berencana menghapuskan seluruh jalan protokol di pusat perkotaan"
+      },
+      {
+        "option_id": "e",
+        "text": "Warga perkotaan lebih memilih berjalan kaki puluhan kilometer dibanding membayar tiket bus"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Asumsi yang mendasari kebijakan peralihan paksa: sarana transportasi massal alternatif diasumsikan telah tersedia dan andal menampung masyarakat.",
+      "per_option": {
+        "a": "Salah. Analis menyarankan peralihan ke transportasi umum, bukan membeli kendaraan listrik pribadi.",
+        "b": "Salah. Bukan asumsi yang diperlukan untuk efektivitas peralihan moda.",
+        "c": "Benar. Kebijakan memaksa warga beralih mengasumsikan moda transportasi umum alternatif sudah siap dan memadai.",
+        "d": "Salah. Ekstrem dan tidak rasional.",
+        "e": "Salah. Asumsi tidak masuk akal dalam mobilitas modern."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-024",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "hubungan-antar-paragraf",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jika Paragraf 1 memaparkan bahaya kebocoran data pribadi akibat phishing, dan Paragraf 2 memaparkan langkah-langkah teknis penggunaan autentikasi dua faktor (2FA) dan kebiasaan memverifikasi tautan surel, hubungan isi antar-paragraf tersebut adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Paragraf 2 membantah seluruh temuan data yang disampaikan pada Paragraf 1"
+      },
+      {
+        "option_id": "b",
+        "text": "Paragraf 2 mengulang kembali contoh-contoh kasus phishing tanpa memberikan hal baru"
+      },
+      {
+        "option_id": "c",
+        "text": "Paragraf 2 memaparkan dampak kerugian ekonomi makro dari kasus peretasan perbankan"
+      },
+      {
+        "option_id": "d",
+        "text": "Paragraf 2 menyajikan solusi preventif atas permasalahan ancaman siber yang dipaparkan pada Paragraf 1"
+      },
+      {
+        "option_id": "e",
+        "text": "Paragraf 2 menyajikan analisis historis asal-usul ditemukannya teknologi internet"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Hubungan problem-solution: Paragraf 1 mengangkat permasalahan ancaman phishing, Paragraf 2 menghadirkan solusi mitigasi 2FA.",
+      "per_option": {
+        "a": "Salah. Paragraf 2 tidak membantah bahaya phishing.",
+        "b": "Salah. 2FA adalah solusi aktif, bukan sekadar pengulangan contoh.",
+        "c": "Salah. Kerugian perbankan bukan topik Paragraf 2.",
+        "d": "Benar. Pola hubungan teks adalah masalah (phishing) diikuti solusi penanganan (2FA dan kebiasaan verifikasi).",
+        "e": "Salah. Tidak ada pembahasan sejarah awal internet."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-025",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "kesimpulan-paragraf-induktif",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah teks berikut:\n\"Padi di sawah mengering karena saluran irigasi tertutup lumpur. Tanaman jagung di ladang layu sebelum mengeluarkan tongkol buah. Sumur-sumur warga di pedesaan mulai mengeluarkan air keruh berpasir. Oleh karena itu, pasokan air untuk pertanian dan rumah tangga di desa tersebut berada dalam kondisi kritis.\"\n\nPenalaran paragraf di atas berpola...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Deduktif (kesimpulan umum di awal kalimat diikuti perincian khusus)"
+      },
+      {
+        "option_id": "b",
+        "text": "Campuran (kesimpulan di awal dan diulang di akhir paragraf)"
+      },
+      {
+        "option_id": "c",
+        "text": "Deskriptif murni tanpa simpulan logis"
+      },
+      {
+        "option_id": "d",
+        "text": "Naratif kronologis fiksi dongeng"
+      },
+      {
+        "option_id": "e",
+        "text": "Induktif (dari penjelasan bukti-bukti khusus menuju kesimpulan umum di akhir kalimat)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Paragraf induktif meletakkan premis-premis khusus berupa fakta-fakta lapangan terlebih dahulu, lalu diakhiri oleh kalimat konklusi umum yang ditandai kata penghubung \"Oleh karena itu\".",
+      "per_option": {
+        "a": "Salah. Deduktif menaruh kalimat utama di awal paragraf.",
+        "b": "Salah. Campuran memiliki gagasan utama di awal dan ditegaskan kembali di akhir.",
+        "c": "Salah. Teks memiliki kesimpulan logis yang jelas.",
+        "d": "Salah. Teks bertema fakta lingkungan faktual, bukan fiksi.",
+        "e": "Benar. Bukti-bukti spesifik dipaparkan terlebih dahulu sebelum ditarik kesimpulan umum di akhir (induktif)."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

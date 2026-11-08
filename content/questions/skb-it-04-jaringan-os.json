@@ -1968,5 +1968,230 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-014",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "protokol-transport-tcp-udp",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Proses jabat tangan tiga arah (Three-Way Handshake) pada pembentukan koneksi TCP melibatkan pertukaran paket kendali dengan urutan flag...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "SYN -> SYN-ACK -> ACK"
+      },
+      {
+        "option_id": "b",
+        "text": "ACK -> SYN -> FIN"
+      },
+      {
+        "option_id": "c",
+        "text": "RST -> SYN -> ACK"
+      },
+      {
+        "option_id": "d",
+        "text": "SYN -> ACK -> FIN"
+      },
+      {
+        "option_id": "e",
+        "text": "SYN -> PSH -> URG"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Klien mengirim SYN, server membalas dengan SYN-ACK, dan klien mengonfirmasi dengan ACK sebelum data aplikasi dapat dikirimkan.",
+      "per_option": {
+        "a": "Benar. Urutan 3-way handshake TCP adalah SYN, SYN-ACK, lalu ACK.",
+        "b": "Salah. ACK tidak dikirim pertama kali.",
+        "c": "Salah. RST dipakai untuk memutus/mereset paksa koneksi abnormal.",
+        "d": "Salah. FIN digunakan saat terminasi penutupan koneksi.",
+        "e": "Salah. PSH dan URG adalah flag prioritas transmisi payload data."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-04-jaringan-os"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Computer Networks (Tanenbaum)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-015",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "manajemen-memori-os",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Fenomena dalam sistem operasi di mana sistem menghabiskan sebagian besar waktu CPU untuk melakukan swapping page bolak-balik antara RAM dan media disk sekunder daripada mengeksekusi instruksi aplikasi disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Deadlock"
+      },
+      {
+        "option_id": "b",
+        "text": "Thrashing"
+      },
+      {
+        "option_id": "c",
+        "text": "Starvation"
+      },
+      {
+        "option_id": "d",
+        "text": "Race Condition"
+      },
+      {
+        "option_id": "e",
+        "text": "Spooling"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Thrashing terjadi saat memori fisik tidak cukup menampung working set dari proses yang aktif, sehingga OS terus-menerus mengalami page fault dan paging.",
+      "per_option": {
+        "a": "Salah. Deadlock adalah kondisi saling tunggu sumber daya tanpa ada kemajuan.",
+        "b": "Benar. Thrashing adalah kondisi sibuk swap/paging akibat overcommitment RAM.",
+        "c": "Salah. Starvation terjadi ketika proses tidak pernah mendapat giliran alokasi sumber daya.",
+        "d": "Salah. Race condition adalah bug akibat eksekusi konkuren tanpa sinkronisasi.",
+        "e": "Salah. Spooling adalah antrean penyimpanan sementara tugas I/O (seperti print spooler)."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-04-jaringan-os"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Operating System Concepts (Silberschatz)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-04-016",
+    "topic_id": "skb-it-04-jaringan-os",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "routing-protokol",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Protokol routing dinamis manakah yang menggunakan algoritma Dijkstra (Shortest Path First) dan mengelompokkan router ke dalam area hirarkis seperti Area 0 (Backbone Area)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Routing Information Protocol (RIPv2)"
+      },
+      {
+        "option_id": "b",
+        "text": "Border Gateway Protocol (BGP)"
+      },
+      {
+        "option_id": "c",
+        "text": "Open Shortest Path First (OSPF)"
+      },
+      {
+        "option_id": "d",
+        "text": "Enhanced Interior Gateway Routing Protocol (EIGRP)"
+      },
+      {
+        "option_id": "e",
+        "text": "Interior Gateway Routing Protocol (IGRP)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "OSPF adalah link-state routing protocol yang menjalankan algoritma Dijkstra SPF dan mendesain topologi jaringan berskala besar ke dalam hierarki area dengan Area 0 sebagai inti backbone.",
+      "per_option": {
+        "a": "Salah. RIPv2 adalah distance-vector protocol berbasis hop count (maksimum 15 hop).",
+        "b": "Salah. BGP adalah path-vector protocol yang digunakan untuk routing antar Autonomous System (inter-domain).",
+        "c": "Benar. OSPF adalah protokol link-state berbasis algoritma Dijkstra dan hierarki Area 0.",
+        "d": "Salah. EIGRP adalah hybrid distance-vector yang menggunakan algoritma DUAL.",
+        "e": "Salah. IGRP adalah protokol lawas Cisco berpemilik yang sudah usang."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-04-jaringan-os"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Routing TCP/IP (Jeff Doyle)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

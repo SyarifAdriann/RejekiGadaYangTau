@@ -1961,5 +1961,230 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-014",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "kriptografi-asimetris",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam skema Tanda Tangan Digital (Digital Signature), pengirim menandatangani dokumen hash menggunakan kunci mana untuk menjamin autentisitas dan nirsangkal (non-repudiation)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kunci privat (private key) milik pengirim"
+      },
+      {
+        "option_id": "b",
+        "text": "Kunci publik (public key) milik pengirim"
+      },
+      {
+        "option_id": "c",
+        "text": "Kunci publik (public key) milik penerima"
+      },
+      {
+        "option_id": "d",
+        "text": "Kunci sesi simetris (session key) yang disepakati bersama"
+      },
+      {
+        "option_id": "e",
+        "text": "Kunci root Certificate Authority (CA)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pengirim mengenkripsi hash dokumen dengan private key miliknya sendiri. Penerima memverifikasi keabsahan tanda tangan menggunakan public key pengirim.",
+      "per_option": {
+        "a": "Benar. Digital signature dibuat menggunakan private key pengirim sehingga hanya pengirim sah yang bisa menghasilkannya.",
+        "b": "Salah. Public key pengirim digunakan penerima untuk memverifikasi signature.",
+        "c": "Salah. Public key penerima digunakan untuk enkripsi kerahasiaan pesan, bukan tanda tangan digital pengirim.",
+        "d": "Salah. Kunci simetris tidak memberikan sifat nirsangkal (non-repudiation).",
+        "e": "Salah. Kunci CA menandatangani sertifikat digital X.509, bukan dokumen transaksi pengguna."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Cryptography and Network Security (Stallings)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-015",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "owasp-top-10",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Serangan siber di mana penyerang menyisipkan skrip berbahaya (seperti JavaScript) ke dalam situs web terpercaya sehingga dieksekusi di peramban pengguna lain yang melihat halaman tersebut diklasifikasikan sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "SQL Injection (SQLi)"
+      },
+      {
+        "option_id": "b",
+        "text": "Cross-Site Scripting (XSS)"
+      },
+      {
+        "option_id": "c",
+        "text": "Cross-Site Request Forgery (CSRF)"
+      },
+      {
+        "option_id": "d",
+        "text": "Server-Side Request Forgery (SSRF)"
+      },
+      {
+        "option_id": "e",
+        "text": "Insecure Direct Object References (IDOR)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Cross-Site Scripting (XSS) terjadi ketika input pengguna yang tidak disanitasi dirender langsung ke halaman web, memungkinkan injeksi skrip berbahaya pada browser korban.",
+      "per_option": {
+        "a": "Salah. SQL Injection menargetkan basis data di server melalui sintaks SQL.",
+        "b": "Benar. XSS mengeksekusi skrip berbahaya di peramban pengguna lain.",
+        "c": "Salah. CSRF memaksa pengguna terautentikasi mengirimkan aksi yang tidak diinginkan ke server aplikasi.",
+        "d": "Salah. SSRF mengeksploitasi server untuk mengirim permintaan HTTP ke sistem internal.",
+        "e": "Salah. IDOR terjadi ketika aplikasi mengekspos referensi objek internal tanpa otorisasi yang memadai."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "OWASP Top 10 Security Risks",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-05-016",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "manajemen-insiden-csirt",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan standar manajemen insiden keamanan informasi NIST SP 800-61 Rev. 2, apa tahapan yang harus segera dilakukan setelah insiden keamanan berhasil dideteksi dan dianalisis tingkat keparahannya?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Penetapan Lingkup & Penahanan (Containment), Eradikasi, dan Pemulihan (Recovery)"
+      },
+      {
+        "option_id": "b",
+        "text": "Evaluasi Pasca Insiden (Post-Incident Activity) dan penulisan laporan penutupan"
+      },
+      {
+        "option_id": "c",
+        "text": "Penyusunan Kebijakan Kemanan Baru dan pengadaan alat monitoring"
+      },
+      {
+        "option_id": "d",
+        "text": "Menghapus seluruh rekaman log server untuk menghilangkan jejak penyerang"
+      },
+      {
+        "option_id": "e",
+        "text": "Menyerahkan penanganan insiden sepenuhnya kepada penyedia cloud pihak ketiga tanpa dokumentasi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Siklus hidup insiden NIST SP 800-61 terdiri dari: 1) Preparation, 2) Detection & Analysis, 3) Containment, Eradication & Recovery, 4) Post-Incident Activity.",
+      "per_option": {
+        "a": "Benar. Tahap Containment, Eradication, dan Recovery adalah langkah operasional langsung pasca deteksi.",
+        "b": "Salah. Post-incident activity dilakukan setelah sistem berhasil dipulihkan secara penuh.",
+        "c": "Salah. Penyusunan kebijakan termasuk tahap preparation atau revisi berkelanjutan.",
+        "d": "Salah. Menghapus log menghancurkan bukti forensik digital.",
+        "e": "Salah. Prosedur CSIRT melarang pengabaian dokumentasi dan pelimpahan tanpa kendali."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

@@ -1970,5 +1970,230 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-014",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "model-layanan-cloud",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam model Shared Responsibility Model pada layanan Infrastructure as a Service (IaaS), tanggung jawab manakah yang menjadi kewajiban mutlak pengguna (konsumen cloud), bukan penyedia cloud?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pengelolaan keamanan fisik pusat data (data center physical security)"
+      },
+      {
+        "option_id": "b",
+        "text": "Patching keamanan sistem operasi tamu (guest OS), aplikasi, dan konfigurasi firewall virtual"
+      },
+      {
+        "option_id": "c",
+        "text": "Pemeliharaan perangkat keras server fisik dan kabel jaringan data center"
+      },
+      {
+        "option_id": "d",
+        "text": "Pembaruan firmware hypervisor fisik infrastruktur"
+      },
+      {
+        "option_id": "e",
+        "text": "Pengelolaan pasokan daya cadangan genset dan pendingin ruangan gedung"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pada IaaS, penyedia bertanggung jawab atas keamanan fisik data center, server, dan hypervisor (\"security of the cloud\"), sedangkan pengguna bertanggung jawab atas guest OS, konfigurasi jaringan virtual, dan data (\"security in the cloud\").",
+      "per_option": {
+        "a": "Salah. Keamanan fisik fasilitas data center adalah tanggung jawab mutlak cloud provider.",
+        "b": "Benar. Patching OS tamu, aplikasi, dan firewall virtual adalah tanggung jawab pengguna pada model IaaS.",
+        "c": "Salah. Pemeliharaan perangkat keras fisik adalah kewajiban provider.",
+        "d": "Salah. Hypervisor fisik dikelola oleh cloud provider.",
+        "e": "Salah. Infrastruktur kelistrikan dan pendinginan adalah kewajiban provider."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-06-cloud-virtualisasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Cloud Security Alliance (CSA) Security Guidance v4.0",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-015",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "arsitektur-kontainer",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Apa perbedaan arsitektural utama antara kontainerisasi (seperti Docker) dibandingkan mesin virtual tradisional (Virtual Machine berbasis Hypervisor)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kontainer berbagi kernel sistem operasi host yang sama dan mengisolasi ruang pengguna (user space)"
+      },
+      {
+        "option_id": "b",
+        "text": "Kontainer memerlukan sistem operasi tamu (guest OS) lengkap berukuran gigabyte di setiap instansi"
+      },
+      {
+        "option_id": "c",
+        "text": "Mesin virtual memiliki waktu booting yang jauh lebih cepat dalam hitungan milidetik"
+      },
+      {
+        "option_id": "d",
+        "text": "Kontainer hanya dapat dijalankan di atas perangkat keras bare-metal tanpa sistem operasi"
+      },
+      {
+        "option_id": "e",
+        "text": "Mesin virtual tidak menggunakan hypervisor untuk alokasi memori dan CPU"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kontainer berbagi host OS kernel dan memanfaatkan fitur kernel Linux seperti cgroups dan namespaces untuk isolasi proses, sehingga sangat ringan dan cepat dibandingkan VM yang membawa OS tamu mandiri.",
+      "per_option": {
+        "a": "Benar. Kontainer berbagi kernel host OS sehingga ringan dan efisien.",
+        "b": "Salah. VM yang memerlukan guest OS lengkap, bukan kontainer.",
+        "c": "Salah. Kontainer-lah yang memiliki waktu boot hitungan milidetik/detik.",
+        "d": "Salah. Kontainer berjalan di atas OS host apa pun yang mendukung container engine.",
+        "e": "Salah. VM mutlak membutuhkan hypervisor (Type-1 atau Type-2)."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-06-cloud-virtualisasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Docker Deep Dive (Nigel Poulton)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-06-016",
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "ketersediaan-tinggi-cloud",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam perancangan sistem cloud tangguh (disaster recovery), istilah Recovery Time Objective (RTO) mengacu pada...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Jumlah toleransi kehilangan data maksimum yang dapat diterima dalam hitungan satuan waktu"
+      },
+      {
+        "option_id": "b",
+        "text": "Target durasi waktu maksimum yang diizinkan untuk memulihkan layanan kembali operasional setelah insiden bencana"
+      },
+      {
+        "option_id": "c",
+        "text": "Biaya operasional bulanan yang dikeluarkan untuk menyewa server replikasi data"
+      },
+      {
+        "option_id": "d",
+        "text": "Frekuensi penjadwalan pencadangan data otomatis per 24 jam"
+      },
+      {
+        "option_id": "e",
+        "text": "Tingkat utilisasi CPU rata-rata pada kluster sebelum autoscaling dipicu"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "RTO adalah target durasi waktu pemulihan sistem sejak insiden terjadi hingga layanan kembali online. RPO (Recovery Point Objective) adalah toleransi batas kehilangan data.",
+      "per_option": {
+        "a": "Salah. Ini adalah definisi Recovery Point Objective (RPO).",
+        "b": "Benar. RTO adalah durasi waktu maksimal sistem harus pulih dan berjalan kembali.",
+        "c": "Salah. Ini adalah estimasi biaya finansial.",
+        "d": "Salah. Ini adalah backup interval.",
+        "e": "Salah. Ini adalah metrik auto-scaling threshold."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-06-cloud-virtualisasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "AWS Well-Architected Framework - Reliability Pillar",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

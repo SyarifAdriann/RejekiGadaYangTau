@@ -1961,5 +1961,230 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-014",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "prinsip-satu-data",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Peraturan Presiden No. 39 Tahun 2019 tentang Satu Data Indonesia, manakah yang BUKAN merupakan salah satu dari 4 (empat) Prinsip Satu Data Indonesia?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Data yang dihasilkan harus memenuhi Standar Data"
+      },
+      {
+        "option_id": "b",
+        "text": "Data yang dihasilkan harus memiliki Metadata"
+      },
+      {
+        "option_id": "c",
+        "text": "Data yang dihasilkan harus memenuhi kaidah Interoperabilitas Data"
+      },
+      {
+        "option_id": "d",
+        "text": "Data yang dihasilkan harus menggunakan Kode Referensi dan/atau Data Induk"
+      },
+      {
+        "option_id": "e",
+        "text": "Data yang dihasilkan harus dimonitisasi untuk menghasilkan Penerimaan Negara Bukan Pajak (PNBP)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Empat prinsip Satu Data Indonesia (Pasal 5 Perpres 39/2019) adalah: 1) Standar Data, 2) Metadata, 3) Interoperabilitas Data, dan 4) Kode Referensi dan/atau Data Induk.",
+      "per_option": {
+        "a": "Salah. Standar data adalah prinsip sah SDI.",
+        "b": "Salah. Metadata adalah prinsip sah SDI.",
+        "c": "Salah. Interoperabilitas adalah prinsip sah SDI.",
+        "d": "Salah. Kode referensi/data induk adalah prinsip sah SDI.",
+        "e": "Benar. SDI ditujukan untuk keterpaduan perencanaan pembangunan negara, bukan monetisasi komersial PNBP."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-10-satu-data-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Perpres No. 39 Tahun 2019 tentang Satu Data Indonesia",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-015",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "peran-kelembagaan-sdi",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam tata kelola kelembagaan Satu Data Indonesia, instansi pemerintah yang menghasilkan data berdasarkan kewenangan sesuai dengan ketentuan peraturan perundang-undangan disebut sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Walidata"
+      },
+      {
+        "option_id": "b",
+        "text": "Produsen Data"
+      },
+      {
+        "option_id": "c",
+        "text": "Pembina Data"
+      },
+      {
+        "option_id": "d",
+        "text": "Sekretariat Forum Data"
+      },
+      {
+        "option_id": "e",
+        "text": "Konsumen Data Publik"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Produsen Data adalah unit kerja/instansi yang menghasilkan data. Walidata bertugas mengumpulkan, memeriksa kepatuhan standar, dan mengelola data yang dihasilkan oleh Produsen Data.",
+      "per_option": {
+        "a": "Salah. Walidata memeriksa dan mengelola data dari produsen (misal Diskominfo di daerah).",
+        "b": "Benar. Produsen Data adalah instansi pembuat/penghasil data.",
+        "c": "Salah. Pembina data membina standar data (BPS untuk statistik, BIG untuk spasial).",
+        "d": "Salah. Sekretariat forum mengoordinasikan administrasi forum komunikasi.",
+        "e": "Salah. Konsumen data publik adalah pengguna data hilir."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-10-satu-data-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Perpres No. 39 Tahun 2019 tentang Satu Data Indonesia",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-10-016",
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "interoperabilitas-data",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Untuk memenuhi prinsip Interoperabilitas Data dalam SPBE dan Satu Data Indonesia, pertukaran data antar-layanan elektronik pemerintah diwajibkan menggunakan standar antarmuka...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "File dokumen terenkripsi biner proprietary yang dibuka manual oleh operator"
+      },
+      {
+        "option_id": "b",
+        "text": "Application Programming Interface (API) terbuka dengan format data standar yang dapat dibaca mesin (machine-readable) seperti JSON atau XML"
+      },
+      {
+        "option_id": "c",
+        "text": "Pencetakan berkas fisik kertas yang dipindai (scan) menjadi PDF gambar statis"
+      },
+      {
+        "option_id": "d",
+        "text": "Pengiriman hard disk eksternal fisik melalui kurir resmi dinas"
+      },
+      {
+        "option_id": "e",
+        "text": "Penyalinan tabel manual antar monitor operator loket"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Interoperabilitas mensyaratkan data dapat dibagi pakaikan secara otomatis antar sistem melalui API dengan format standar terbaca mesin (machine-readable data exchange).",
+      "per_option": {
+        "a": "Salah. Format tertutup/proprietary menghambat keterpaduan sistem.",
+        "b": "Benar. API terbuka dengan format JSON/XML machine-readable adalah standar interoperabilitas SPBE.",
+        "c": "Salah. Dokumen pindaian statis tidak terbaca mesin oleh sistem elektronik lain.",
+        "d": "Salah. Pengiriman fisik bukan interoperabilitas elektronik real-time.",
+        "e": "Salah. Entry manual melanggar otomasi pertukaran data sistemik."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-10-satu-data-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Perpres No. 95 Tahun 2018 & Perpres No. 39 Tahun 2019",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

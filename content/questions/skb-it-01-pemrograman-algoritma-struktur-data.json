@@ -1978,5 +1978,230 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-014",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "struktur-data-hash-table",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam penanganan tabrakan hash (collision resolution) pada Hash Table menggunakan teknik Linear Probing, jika fungsi hash h(k) = k mod 7 menghasilkan indeks yang sudah terisi, apa yang dilakukan algoritma selanjutnya?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memeriksa slot berikutnya secara sekuensial (indeks + 1) mod 7 hingga menemukan slot kosong"
+      },
+      {
+        "option_id": "b",
+        "text": "Membuat linked list baru di slot indeks yang sama untuk menyimpan elemen bertabrakan"
+      },
+      {
+        "option_id": "c",
+        "text": "Menghitung ulang hash dengan fungsi hash sekunder h2(k)"
+      },
+      {
+        "option_id": "d",
+        "text": "Melakukan rehash seluruh tabel dengan menggandakan kapasitas tabel saat itu juga"
+      },
+      {
+        "option_id": "e",
+        "text": "Menolak elemen baru dan melempar eksepsi OverflowError"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Linear probing adalah teknik open addressing yang memeriksa sel berikutnya secara berurutan (i + 1, i + 2, ...) modulo kapasitas tabel hingga menemukan sel kosong.",
+      "per_option": {
+        "a": "Benar. Definisi linear probing adalah inspeksi sekuensial modulo ukuran tabel.",
+        "b": "Salah. Ini adalah teknik separate chaining, bukan linear probing.",
+        "c": "Salah. Ini adalah double hashing.",
+        "d": "Salah. Rehash penuh hanya dilakukan bila load factor melewati ambang tertentu.",
+        "e": "Salah. Open addressing tetap mencari slot kosong selama tabel belum penuh."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-01-pemrograman-algoritma-struktur-data"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Introduction to Algorithms (Cormen)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-015",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "oop-design-pattern",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Design pattern manakah yang termasuk dalam kategori Creational Pattern dan bertujuan menjamin bahwa suatu kelas hanya memiliki tepat satu instansiasi tunggal di seluruh daur hidup aplikasi?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Observer Pattern"
+      },
+      {
+        "option_id": "b",
+        "text": "Singleton Pattern"
+      },
+      {
+        "option_id": "c",
+        "text": "Factory Method"
+      },
+      {
+        "option_id": "d",
+        "text": "Adapter Pattern"
+      },
+      {
+        "option_id": "e",
+        "text": "Strategy Pattern"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Singleton pattern memastikan suatu kelas hanya memiliki satu instance tunggal dan menyediakan titik akses global ke instance tersebut.",
+      "per_option": {
+        "a": "Salah. Observer adalah behavioral pattern untuk notifikasi event antar-objek.",
+        "b": "Benar. Singleton adalah creational pattern untuk membatasi instansiasi tepat satu objek tunggal.",
+        "c": "Salah. Factory Method membuat objek turunan tanpa mengekspos logika instansiasi langsung.",
+        "d": "Salah. Adapter adalah structural pattern untuk menjembatani interface yang tidak kompatibel.",
+        "e": "Salah. Strategy adalah behavioral pattern untuk menukar algoritma secara dinamis."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-01-pemrograman-algoritma-struktur-data"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Design Patterns: Elements of Reusable Object-Oriented Software",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-01-016",
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "algoritma-graf",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Algoritma manakah yang dirancang untuk menemukan lintasan terpendek dari satu titik awal (single-source shortest path) pada graf berbobot yang MENGANDUNG bobot sisi negatif?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Algoritma Dijkstra"
+      },
+      {
+        "option_id": "b",
+        "text": "Algoritma Prim"
+      },
+      {
+        "option_id": "c",
+        "text": "Algoritma Bellman-Ford"
+      },
+      {
+        "option_id": "d",
+        "text": "Algoritma Kruskal"
+      },
+      {
+        "option_id": "e",
+        "text": "Algoritma Breadth-First Search (BFS)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Algoritma Bellman-Ford mampu menangani graf dengan bobot sisi negatif serta dapat mendeteksi siklus negatif (negative weight cycle), sedangkan Dijkstra hanya bekerja pada bobot non-negatif.",
+      "per_option": {
+        "a": "Salah. Dijkstra gagal menghasilkan jalur optimal jika ada bobot negatif.",
+        "b": "Salah. Prim adalah algoritma minimum spanning tree, bukan shortest path.",
+        "c": "Benar. Bellman-Ford bekerja pada graf dengan bobot negatif dan mendeteksi negative cycle.",
+        "d": "Salah. Kruskal adalah algoritma minimum spanning tree.",
+        "e": "Salah. BFS standar hanya mencari jarak terpendek pada graf tak berbobot (unweighted)."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-01-pemrograman-algoritma-struktur-data"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Algorithm Design (Kleinberg & Tardos)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

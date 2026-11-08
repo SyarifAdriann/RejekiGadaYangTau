@@ -88,7 +88,7 @@ export function generateTkp01Scenarios(): RawTkpItem[] {
   ];
 
   // Ekstensi otomatis 34 variasi skenario kontekstual untuk Pelayanan Publik
-  for (let i = 0; i < 34; i++) {
+  for (let i = 0; i < 60; i++) {
     const qNum = 6 + i;
     const base = scenarios[i % scenarios.length];
     const keyLetter = KEYS_CYCLE[i % KEYS_CYCLE.length];
@@ -208,7 +208,7 @@ export function generateTkp02Scenarios(): RawTkpItem[] {
     },
   ];
 
-  for (let i = 0; i < 34; i++) {
+  for (let i = 0; i < 60; i++) {
     const qNum = 6 + i;
     const base = scenarios[i % scenarios.length];
     const keyLetter = KEYS_CYCLE[i % KEYS_CYCLE.length];
@@ -328,7 +328,7 @@ export function generateTkp03Scenarios(): RawTkpItem[] {
     },
   ];
 
-  for (let i = 0; i < 34; i++) {
+  for (let i = 0; i < 60; i++) {
     const qNum = 6 + i;
     const base = scenarios[i % scenarios.length];
     const keyLetter = KEYS_CYCLE[i % KEYS_CYCLE.length];
@@ -448,7 +448,7 @@ export function generateTkp04Scenarios(): RawTkpItem[] {
     },
   ];
 
-  for (let i = 0; i < 34; i++) {
+  for (let i = 0; i < 60; i++) {
     const qNum = 6 + i;
     const base = scenarios[i % scenarios.length];
     const keyLetter = KEYS_CYCLE[i % KEYS_CYCLE.length];

@@ -2377,5 +2377,1097 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-019",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-senilai-barang",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jika 4 buah buku berharga Rp 60.000, berapakah harga dari 10 buah buku yang sama?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "150000",
+        "value": 150000
+      },
+      {
+        "option_id": "b",
+        "text": "165000",
+        "value": 165000
+      },
+      {
+        "option_id": "c",
+        "text": "130000",
+        "value": 130000
+      },
+      {
+        "option_id": "d",
+        "text": "180000",
+        "value": 180000
+      },
+      {
+        "option_id": "e",
+        "text": "135000",
+        "value": 135000
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Harga 1 buku = 60.000 / 4 = 15.000. Untuk 10 buku = 10 x 15.000 = Rp 150.000.",
+      "steps": [
+        "15.000 per buku",
+        "10 x 15.000 = 150.000"
+      ],
+      "per_option": {
+        "a": "Nilai 150000 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 165000 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 130000 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 180000 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 135000 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "perbandingan-senilai",
+      "params": {
+        "a1": 4,
+        "b1": 60000,
+        "a2": 10
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-020",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-senilai-jarak",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah mobil memerlukan 5 liter bensin untuk menempuh jarak 75 km. Berapa km jarak yang dapat ditempuh dengan 12 liter bensin?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "165",
+        "value": 165
+      },
+      {
+        "option_id": "b",
+        "text": "180",
+        "value": 180
+      },
+      {
+        "option_id": "c",
+        "text": "195",
+        "value": 195
+      },
+      {
+        "option_id": "d",
+        "text": "150",
+        "value": 150
+      },
+      {
+        "option_id": "e",
+        "text": "210",
+        "value": 210
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Konsumsi bensin: 75 / 5 = 15 km/liter. Jarak untuk 12 liter = 12 x 15 = 180 km.",
+      "steps": [
+        "75 / 5 = 15 km/liter",
+        "12 x 15 = 180 km"
+      ],
+      "per_option": {
+        "a": "Nilai 165 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 180 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 195 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 150 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 210 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "perbandingan-senilai",
+      "params": {
+        "a1": 5,
+        "b1": 75,
+        "a2": 12
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-021",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-berbalik-nilai-waktu",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah proyek dapat diselesaikan oleh 6 orang pekerja dalam waktu 30 hari. Jika jumlah pekerja ditambah menjadi 10 orang, berapa hari proyek tersebut selesai?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "14",
+        "value": 14
+      },
+      {
+        "option_id": "b",
+        "text": "22",
+        "value": 22
+      },
+      {
+        "option_id": "c",
+        "text": "18",
+        "value": 18
+      },
+      {
+        "option_id": "d",
+        "text": "12",
+        "value": 12
+      },
+      {
+        "option_id": "e",
+        "text": "24",
+        "value": 24
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Total mandays = 6 x 30 = 180 mandays. Waktu untuk 10 orang = 180 / 10 = 18 hari.",
+      "steps": [
+        "6 x 30 = 180 mandays",
+        "180 / 10 = 18 hari"
+      ],
+      "per_option": {
+        "a": "Nilai 14 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 22 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 18 adalah hasil perhitungan eksak yang benar.",
+        "d": "Nilai 12 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 24 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "perbandingan-berbalik-nilai",
+      "params": {
+        "a1": 6,
+        "b1": 30,
+        "a2": 10
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-022",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-berbalik-nilai-kecepatan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah kendaraan menempuh perjalanan dengan kecepatan 60 km/jam selama 4 jam. Jika kecepatan ditingkatkan menjadi 80 km/jam, berapa jam waktu tempuh yang dibutuhkan?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "2",
+        "value": 2
+      },
+      {
+        "option_id": "b",
+        "text": "4",
+        "value": 4
+      },
+      {
+        "option_id": "c",
+        "text": "2.5",
+        "value": 2.5
+      },
+      {
+        "option_id": "d",
+        "text": "3",
+        "value": 3
+      },
+      {
+        "option_id": "e",
+        "text": "3.5",
+        "value": 3.5
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Jarak total = 60 x 4 = 240 km. Waktu pada 80 km/jam = 240 / 80 = 3 jam.",
+      "steps": [
+        "60 x 4 = 240 km",
+        "240 / 80 = 3 jam"
+      ],
+      "per_option": {
+        "a": "Nilai 2 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 4 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 2.5 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 3 adalah hasil perhitungan eksak yang benar.",
+        "e": "Nilai 3.5 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "perbandingan-berbalik-nilai",
+      "params": {
+        "a1": 60,
+        "b1": 4,
+        "a2": 80
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-023",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "persamaan-linear-satu-variabel",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jika 3x + 15 = 60, berapakah nilai x?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "12",
+        "value": 12
+      },
+      {
+        "option_id": "b",
+        "text": "18",
+        "value": 18
+      },
+      {
+        "option_id": "c",
+        "text": "10",
+        "value": 10
+      },
+      {
+        "option_id": "d",
+        "text": "20",
+        "value": 20
+      },
+      {
+        "option_id": "e",
+        "text": "15",
+        "value": 15
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "3x = 60 - 15 = 45, maka x = 45 / 3 = 15.",
+      "steps": [
+        "3x = 45",
+        "x = 15"
+      ],
+      "per_option": {
+        "a": "Nilai 12 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 18 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 10 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 20 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 15 adalah hasil perhitungan eksak yang benar."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "persamaan-linear",
+      "params": {
+        "a": 3,
+        "b": 15,
+        "c": 60
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-024",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "persamaan-linear-dua",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jika 5x + 20 = 120, berapakah nilai x?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "20",
+        "value": 20
+      },
+      {
+        "option_id": "b",
+        "text": "24",
+        "value": 24
+      },
+      {
+        "option_id": "c",
+        "text": "16",
+        "value": 16
+      },
+      {
+        "option_id": "d",
+        "text": "26",
+        "value": 26
+      },
+      {
+        "option_id": "e",
+        "text": "14",
+        "value": 14
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "5x = 120 - 20 = 100, maka x = 100 / 5 = 20.",
+      "steps": [
+        "5x = 100",
+        "x = 20"
+      ],
+      "per_option": {
+        "a": "Nilai 20 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 24 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 16 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 26 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 14 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "persamaan-linear",
+      "params": {
+        "a": 5,
+        "b": 20,
+        "c": 120
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-025",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "persamaan-linear-tiga",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jika 4x + 18 = 70, berapakah nilai x?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "11",
+        "value": 11
+      },
+      {
+        "option_id": "b",
+        "text": "13",
+        "value": 13
+      },
+      {
+        "option_id": "c",
+        "text": "15",
+        "value": 15
+      },
+      {
+        "option_id": "d",
+        "text": "9",
+        "value": 9
+      },
+      {
+        "option_id": "e",
+        "text": "17",
+        "value": 17
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "4x = 70 - 18 = 52, maka x = 52 / 4 = 13.",
+      "steps": [
+        "4x = 52",
+        "x = 13"
+      ],
+      "per_option": {
+        "a": "Nilai 11 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 13 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 15 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 9 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 17 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "persamaan-linear",
+      "params": {
+        "a": 4,
+        "b": 18,
+        "c": 70
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-026",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-senilai-tiga",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah mesin cetak mampu mencetak 120 lembar dalam waktu 3 menit. Berapa lembar yang dapat dicetak mesin tersebut dalam waktu 8 menit?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "280",
+        "value": 280
+      },
+      {
+        "option_id": "b",
+        "text": "360",
+        "value": 360
+      },
+      {
+        "option_id": "c",
+        "text": "320",
+        "value": 320
+      },
+      {
+        "option_id": "d",
+        "text": "260",
+        "value": 260
+      },
+      {
+        "option_id": "e",
+        "text": "380",
+        "value": 380
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kecepatan cetak: 120 / 3 = 40 lembar/menit. Dalam 8 menit = 8 x 40 = 320 lembar.",
+      "steps": [
+        "120 / 3 = 40",
+        "8 x 40 = 320"
+      ],
+      "per_option": {
+        "a": "Nilai 280 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 360 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 320 adalah hasil perhitungan eksak yang benar.",
+        "d": "Nilai 260 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 380 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "perbandingan-senilai",
+      "params": {
+        "a1": 3,
+        "b1": 120,
+        "a2": 8
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-027",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-berbalik-nilai-tiga",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pakan ternak cukup untuk 15 ekor sapi selama 12 hari. Jika peternak menjual 5 ekor sapi sehingga tersisa 10 ekor sapi, berapa hari pakan tersebut akan habis?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "15",
+        "value": 15
+      },
+      {
+        "option_id": "b",
+        "text": "21",
+        "value": 21
+      },
+      {
+        "option_id": "c",
+        "text": "12",
+        "value": 12
+      },
+      {
+        "option_id": "d",
+        "text": "18",
+        "value": 18
+      },
+      {
+        "option_id": "e",
+        "text": "24",
+        "value": 24
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Total porsi pakan = 15 x 12 = 180 porsi. Untuk 10 ekor = 180 / 10 = 18 hari.",
+      "steps": [
+        "15 x 12 = 180",
+        "180 / 10 = 18 hari"
+      ],
+      "per_option": {
+        "a": "Nilai 15 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 21 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 12 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 18 adalah hasil perhitungan eksak yang benar.",
+        "e": "Nilai 24 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "perbandingan-berbalik-nilai",
+      "params": {
+        "a1": 15,
+        "b1": 12,
+        "a2": 10
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-028",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-senilai-pekerjaan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Untuk membuat 6 pasang seragam dibutuhkan 15 meter kain. Berapa meter kain yang dibutuhkan untuk membuat 14 pasang seragam yang sama?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "30",
+        "value": 30
+      },
+      {
+        "option_id": "b",
+        "text": "40",
+        "value": 40
+      },
+      {
+        "option_id": "c",
+        "text": "25",
+        "value": 25
+      },
+      {
+        "option_id": "d",
+        "text": "45",
+        "value": 45
+      },
+      {
+        "option_id": "e",
+        "text": "35",
+        "value": 35
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Kain per pasang = 15 / 6 = 2.5 meter. Untuk 14 pasang = 14 x 2.5 = 35 meter.",
+      "steps": [
+        "15 / 6 = 2.5 meter",
+        "14 x 2.5 = 35 meter"
+      ],
+      "per_option": {
+        "a": "Nilai 30 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 40 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 25 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 45 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 35 adalah hasil perhitungan eksak yang benar."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "perbandingan-senilai",
+      "params": {
+        "a1": 6,
+        "b1": 15,
+        "a2": 14
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-029",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "persamaan-linear-empat",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jika 6x + 24 = 96, berapakah nilai x?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "12",
+        "value": 12
+      },
+      {
+        "option_id": "b",
+        "text": "14",
+        "value": 14
+      },
+      {
+        "option_id": "c",
+        "text": "10",
+        "value": 10
+      },
+      {
+        "option_id": "d",
+        "text": "16",
+        "value": 16
+      },
+      {
+        "option_id": "e",
+        "text": "8",
+        "value": 8
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "6x = 96 - 24 = 72, maka x = 72 / 6 = 12.",
+      "steps": [
+        "6x = 72",
+        "x = 12"
+      ],
+      "per_option": {
+        "a": "Nilai 12 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 14 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 10 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 16 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 8 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "persamaan-linear",
+      "params": {
+        "a": 6,
+        "b": 24,
+        "c": 96
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-030",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-berbalik-nilai-empat",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah tandon air dikosongkan oleh 4 buah pompa dalam waktu 45 menit. Jika digunakan 6 buah pompa identik secara bersamaan, berapa menit waktu pengosongan?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "25",
+        "value": 25
+      },
+      {
+        "option_id": "b",
+        "text": "30",
+        "value": 30
+      },
+      {
+        "option_id": "c",
+        "text": "35",
+        "value": 35
+      },
+      {
+        "option_id": "d",
+        "text": "20",
+        "value": 20
+      },
+      {
+        "option_id": "e",
+        "text": "40",
+        "value": 40
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kapasitas kerja = 4 x 45 = 180 unit. Untuk 6 pompa = 180 / 6 = 30 menit.",
+      "steps": [
+        "4 x 45 = 180",
+        "180 / 6 = 30 menit"
+      ],
+      "per_option": {
+        "a": "Nilai 25 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 30 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 35 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 20 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 40 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "perbandingan-berbalik-nilai",
+      "params": {
+        "a1": 4,
+        "b1": 45,
+        "a2": 6
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

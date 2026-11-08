@@ -1498,5 +1498,605 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-013",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "wewenang-mahkamah-konstitusi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Pasal 24C ayat (1) UUD 1945, manakah di bawah ini yang BUKAN merupakan wewenang Mahkamah Konstitusi (MK)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang"
+      },
+      {
+        "option_id": "b",
+        "text": "Menguji undang-undang terhadap Undang-Undang Dasar"
+      },
+      {
+        "option_id": "c",
+        "text": "Memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh UUD"
+      },
+      {
+        "option_id": "d",
+        "text": "Memutus pembubaran partai politik"
+      },
+      {
+        "option_id": "e",
+        "text": "Memutus perselisihan tentang hasil pemilihan umum"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Menguji peraturan di bawah UU terhadap UU adalah wewenang Mahkamah Agung (Pasal 24A). Empat wewenang MK (Pasal 24C) adalah uji UU thd UUD, sengketa kewenangan lembaga negara, pembubaran parpol, dan perselisihan hasil pemilu.",
+      "per_option": {
+        "a": "Benar. Pengujian peraturan di bawah UU terhadap UU adalah ranah Mahkamah Agung (MA).",
+        "b": "Salah. Uji UU terhadap UUD adalah wewenang MK.",
+        "c": "Salah. Sengketa kewenangan lembaga negara adalah wewenang MK.",
+        "d": "Salah. Pembubaran partai politik adalah wewenang MK.",
+        "e": "Salah. Perselisihan hasil pemilu adalah wewenang MK."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-014",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "fungsi-dewan-perwakilan-daerah",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sesuai dengan ketentuan Pasal 22D UUD 1945, bidang legislasi yang menjadi kewenangan Dewan Perwakilan Daerah (DPD) untuk ikut membahas rancangan undang-undang adalah hal-hal yang berkaitan dengan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Hubungan luar negeri, pertahanan negara, dan pengesahan perjanjian internasional militer"
+      },
+      {
+        "option_id": "b",
+        "text": "Otonomi daerah, hubungan pusat dan daerah, pembentukan dan pemekaran serta penggabungan daerah, dan pengelolaan sumber daya alam"
+      },
+      {
+        "option_id": "c",
+        "text": "Pengangkatan duta besar, konsul, dan pemberian grasi serta rehabilitasi"
+      },
+      {
+        "option_id": "d",
+        "text": "Pengangkatan hakim agung dan penetapan ketua Mahkamah Konstitusi"
+      },
+      {
+        "option_id": "e",
+        "text": "Penyusunan kurikulum pendidikan nasional dan penetapan upah minimum regional"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 22D UUD 1945 membatasi kewenangan legislasi DPD pada isu kedaerahan: otonomi, pemekaran, perimbangan keuangan pusat-daerah, dan sumber daya ekonomi daerah.",
+      "per_option": {
+        "a": "Salah. Hubungan luar negeri dan pertahanan adalah urusan mutlak pemerintah pusat dan DPR.",
+        "b": "Benar. DPD berwenang pada isu otonomi daerah dan perimbangan pusat-daerah sesuai Pasal 22D.",
+        "c": "Salah. Duta besar dan grasi adalah prerogatif Presiden dengan pertimbangan DPR/MA.",
+        "d": "Salah. Hakim agung disetujui oleh DPR atas usulan KY.",
+        "e": "Salah. Upah minimum bukan mandat konstitusional DPD."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-015",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "wewenang-badan-pemeriksa-keuangan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Badan Pemeriksa Keuangan (BPK) merupakan lembaga negara yang bebas dan mandiri. Hasil pemeriksaan keuangan negara yang dilakukan oleh BPK diserahkan kepada...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Presiden dan Wakil Presiden untuk disahkan menjadi peraturan"
+      },
+      {
+        "option_id": "b",
+        "text": "Kepolisian dan Kejaksaan Agung secara langsung untuk ditahan"
+      },
+      {
+        "option_id": "c",
+        "text": "DPR, DPD, dan DPRD sesuai dengan kewenangannya"
+      },
+      {
+        "option_id": "d",
+        "text": "Kementerian Keuangan untuk dilakukan audit ulang"
+      },
+      {
+        "option_id": "e",
+        "text": "Lembaga swadaya masyarakat pemerhati anti korupsi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pasal 23E ayat (2) UUD 1945 menyatakan hasil pemeriksaan BPK diserahkan kepada DPR, DPD, dan DPRD sesuai kewenangannya untuk ditindaklanjuti.",
+      "per_option": {
+        "a": "Salah. BPK tidak menyerahkan hasil pemeriksaan utama kepada Presiden untuk disahkan.",
+        "b": "Salah. Penyerahan ke APH dilakukan jika ditemukan unsur pidana investigatif, bukan laporan umum tahunan.",
+        "c": "Benar. Pasal 23E ayat (2) mewajibkan penyerahan kepada DPR, DPD, dan DPRD.",
+        "d": "Salah. Kemenkeu adalah auditee (objek yang diperiksa), bukan penerima laporan pengawasan legislatif.",
+        "e": "Salah. LSM dapat mengakses informasi publik setelah laporan resmi diserahkan ke parlemen."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-016",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "tugas-komisi-yudisial",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Pasal 24B ayat (1) UUD 1945, wewenang utama Komisi Yudisial (KY) adalah mengusulkan pengangkatan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Hakim Konstitusi dan menetapkan vonis hukuman mati perkara korupsi"
+      },
+      {
+        "option_id": "b",
+        "text": "Jaksa Agung dan memimpin penyidikan tindak pidana khusus"
+      },
+      {
+        "option_id": "c",
+        "text": "Kapolri dan mengoordinasikan operasi keamanan dalam negeri"
+      },
+      {
+        "option_id": "d",
+        "text": "Hakim Agung dan menjaga serta menegakkan kehormatan, keluhuran martabat, serta perilaku hakim"
+      },
+      {
+        "option_id": "e",
+        "text": "Menteri Hukum dan HAM serta memantau lapas terpadu"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pasal 24B ayat (1) UUD 1945 menetapkan Komisi Yudisial berwenang mengusulkan pengangkatan hakim agung serta menjaga keluhuran martabat hakim.",
+      "per_option": {
+        "a": "Salah. Hakim Konstitusi diusulkan masing-masing 3 orang oleh MA, DPR, dan Presiden.",
+        "b": "Salah. Jaksa Agung diangkat oleh Presiden.",
+        "c": "Salah. Kapolri diangkat oleh Presiden dengan persetujuan DPR.",
+        "d": "Benar. KY berwenang mengusulkan Hakim Agung dan menjaga kode etik perilaku hakim.",
+        "e": "Salah. Menkumham adalah anggota kabinet menteri pembantu Presiden."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-017",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "sistem-presidensiil-indonesia",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Salah satu ciri utama sistem pemerintahan presidensial yang dianut oleh Republik Indonesia pasca-amendemen UUD 1945 adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Presiden dapat membekukan dan/atau membubarkan Dewan Perwakilan Rakyat setiap saat"
+      },
+      {
+        "option_id": "b",
+        "text": "Perdana Menteri memimpin jalannya kabinet dan dapat dijatuhkan oleh mosi tidak percaya parlemen"
+      },
+      {
+        "option_id": "c",
+        "text": "Masa jabatan Presiden tidak terbatas selama didukung oleh koalisi mayoritas legislatif"
+      },
+      {
+        "option_id": "d",
+        "text": "Menteri kabinet diangkat dan diberhentikan oleh Ketua Mahkamah Agung"
+      },
+      {
+        "option_id": "e",
+        "text": "Presiden berkedudukan sebagai kepala negara sekaligus kepala pemerintahan, dan menteri-menteri bertanggung jawab langsung kepada Presiden bukan kepada parlemen"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Sistem presidensial memadukan kepala negara dan kepala pemerintahan pada Presiden, menteri diangkat dan bertanggung jawab kepada Presiden (Pasal 17), serta Presiden tidak dapat membubarkan DPR (Pasal 7C).",
+      "per_option": {
+        "a": "Salah. Pasal 7C menegaskan Presiden tidak dapat membekukan dan/atau membubarkan DPR.",
+        "b": "Salah. Sistem parlementer yang menggunakan perdana menteri dan mosi tidak percaya.",
+        "c": "Salah. Pasal 7 membatasi masa jabatan presiden maksimal dua periode berturut-turut.",
+        "d": "Salah. Menteri diangkat dan diberhentikan oleh Presiden.",
+        "e": "Benar. Ciri presidensial murni: menteri bertanggung jawab kepada Presiden selaku kepala eksekutif."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-018",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kewenangan-prerogatif-presiden",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam memberikan amnesti dan abolisi, Presiden Republik Indonesia wajib memperhatikan pertimbangan dari lembaga negara...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Dewan Perwakilan Rakyat (DPR)"
+      },
+      {
+        "option_id": "b",
+        "text": "Mahkamah Agung (MA)"
+      },
+      {
+        "option_id": "c",
+        "text": "Mahkamah Konstitusi (MK)"
+      },
+      {
+        "option_id": "d",
+        "text": "Komisi Yudisial (KY)"
+      },
+      {
+        "option_id": "e",
+        "text": "Kejaksaan Agung"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 14 ayat (1) UUD 1945: Grasi dan rehabilitasi memerlukan pertimbangan MA. Pasal 14 ayat (2): Amnesti dan abolisi memerlukan pertimbangan DPR.",
+      "per_option": {
+        "a": "Benar. Pasal 14 ayat (2) menyatakan Presiden memberi amnesti dan abolisi dengan memperhatikan pertimbangan DPR.",
+        "b": "Salah. MA memberikan pertimbangan untuk Grasi dan Rehabilitasi (Pasal 14 ayat 1).",
+        "c": "Salah. MK tidak memberikan pertimbangan amnesti.",
+        "d": "Salah. KY bertugas pada seleksi hakim agung dan kode etik.",
+        "e": "Salah. Kejaksaan bukan lembaga pemberi pertimbangan konstitusional Pasal 14."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-019",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "tiga-fungsi-dpr",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Pasal 20A ayat (1) UUD 1945, Dewan Perwakilan Rakyat memiliki tiga fungsi utama, yaitu fungsi...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Yudikatif, eksekutif, dan legislatif"
+      },
+      {
+        "option_id": "b",
+        "text": "Legislasi, anggaran, dan pengawasan"
+      },
+      {
+        "option_id": "c",
+        "text": "Penyidikan, penuntutan, dan peradilan"
+      },
+      {
+        "option_id": "d",
+        "text": "Perencanaan, pelaksanaan, dan pelaporan"
+      },
+      {
+        "option_id": "e",
+        "text": "Regulasi, sertifikasi, dan standardisasi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Tiga fungsi konstitusional DPR (Pasal 20A ayat 1): fungsi legislasi (membentuk UU), fungsi anggaran (membahas APBN), dan fungsi pengawasan (mengawasi eksekutif).",
+      "per_option": {
+        "a": "Salah. Ini adalah pemisahan trias politica cabang kekuasaan negara.",
+        "b": "Benar. Tiga fungsi DPR adalah legislasi, anggaran, dan pengawasan.",
+        "c": "Salah. Ini tahapan penegakan hukum pidana.",
+        "d": "Salah. Ini siklus manajemen proyek operasional.",
+        "e": "Salah. Ini fungsi teknis kelembagaan standardisasi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-020",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "hak-angket-dpr",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hak DPR untuk melakukan penyelidikan terhadap pelaksanaan suatu undang-undang dan/atau kebijakan pemerintah yang berkaitan dengan hal penting, strategis, dan berdampak luas yang diduga bertentangan dengan peraturan perundang-undangan disebut hak...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Interpelasi"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyatakan pendapat"
+      },
+      {
+        "option_id": "c",
+        "text": "Angket"
+      },
+      {
+        "option_id": "d",
+        "text": "Imunitas"
+      },
+      {
+        "option_id": "e",
+        "text": "Protokoler"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Hak DPR: 1) Hak Interpelasi (meminta keterangan), 2) Hak Angket (penyelidikan pelaksanaan UU/kebijakan), 3) Hak Menyatakan Pendapat.",
+      "per_option": {
+        "a": "Salah. Interpelasi adalah hak meminta keterangan kepada pemerintah.",
+        "b": "Salah. Menyatakan pendapat adalah hak lanjutan atas kebijakan atau dugaan pelanggaran.",
+        "c": "Benar. Hak penyelidikan resmi DPR adalah hak angket.",
+        "d": "Salah. Hak imunitas adalah kekebalan hukum atas pernyataan dalam rapat dinas.",
+        "e": "Salah. Hak protokoler berkaitan dengan tata tempat dan penghormatan kedinasan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

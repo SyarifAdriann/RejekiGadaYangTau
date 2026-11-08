@@ -188,7 +188,10 @@ export const NUMERIC_SOLVERS: Record<string, SolverFn> = {
   },
 
   'kecepatan-jarak-waktu': (p) => {
-    // Jarak = kecepatan * waktu (dalam jam)
+    // Jarak = kecepatan * waktu (dalam jam) atau waktu = jarak / kecepatan
+    if (p.distance !== undefined && p.speed !== undefined) {
+      return Number(p.distance) / Number(p.speed);
+    }
     const v = Number(p.v ?? 60);
     const tMenit = Number(p.t_menit ?? 60);
     return v * (tMenit / 60);
@@ -290,6 +293,96 @@ export const NUMERIC_SOLVERS: Record<string, SolverFn> = {
 
   'sql-run': (p) => {
     return String(p.expected_result ?? '');
+  },
+
+  // Solvers Tambahan Tier Full
+  'selisih-kuadrat': (p) => {
+    const a = Number(p.a ?? 0);
+    const b = Number(p.b ?? 0);
+    return (a + b) * (a - b);
+  },
+
+  'aritmetika-tingkat-1': (p) => {
+    const start = Number(p.start ?? p.a ?? 0);
+    const diff = Number(p.diff ?? p.b ?? 1);
+    const n = Number(p.n ?? 1);
+    return start + (n - 1) * diff;
+  },
+
+  'geometri': (p) => {
+    const start = Number(p.start ?? p.a ?? 1);
+    const ratio = Number(p.ratio ?? p.r ?? 2);
+    const n = Number(p.n ?? 1);
+    return start * Math.pow(ratio, n - 1);
+  },
+
+  'fibonacci': (p) => {
+    const n = Number(p.n ?? 1);
+    let a = Number(p.f1 ?? 1);
+    let b = Number(p.f2 ?? 1);
+    if (n === 1) return a;
+    if (n === 2) return b;
+    let c = a + b;
+    for (let i = 3; i <= n; i++) {
+      c = a + b;
+      a = b;
+      b = c;
+    }
+    return c;
+  },
+
+  'larik-dua-tingkat': (p) => {
+    const start = Number(p.start ?? 0);
+    const diffAcc = Number(p.diff_acc ?? 2);
+    let diff = Number(p.diff_start ?? 1);
+    let val = start;
+    const n = Number(p.n ?? 1);
+    for (let i = 1; i < n; i++) {
+      val += diff;
+      diff += diffAcc;
+    }
+    return val;
+  },
+
+  'deret-alfabet': (p) => {
+    const startCode = Number(p.start_code ?? 1);
+    const step = Number(p.step ?? 1);
+    const n = Number(p.n ?? 1);
+    return startCode + (n - 1) * step;
+  },
+
+  'perbandingan-senilai': (p) => {
+    const a1 = Number(p.a1 ?? 1);
+    const b1 = Number(p.b1 ?? 1);
+    const a2 = Number(p.a2 ?? 1);
+    return (b1 * a2) / a1;
+  },
+
+  'perbandingan-berbalik-nilai': (p) => {
+    const a1 = Number(p.a1 ?? 1);
+    const b1 = Number(p.b1 ?? 1);
+    const a2 = Number(p.a2 ?? 1);
+    return (a1 * b1) / a2;
+  },
+
+  'persamaan-linear': (p) => {
+    const a = Number(p.a ?? 1);
+    const b = Number(p.b ?? 0);
+    const c = Number(p.c ?? 0);
+    return (c - b) / a;
+  },
+
+  'aritmetika-sosial': (p) => {
+    const modal = Number(p.modal ?? 0);
+    const persen = Number(p.persen_untung ?? 0);
+    return modal + (modal * persen) / 100;
+  },
+
+  'pekerja-waktu': (p) => {
+    const w1 = Number(p.workers1 ?? 1);
+    const d1 = Number(p.days1 ?? 1);
+    const w2 = Number(p.workers2 ?? 1);
+    return (w1 * d1) / w2;
   },
 };
 

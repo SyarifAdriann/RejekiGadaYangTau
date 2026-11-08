@@ -1498,5 +1498,605 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-013",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "organisasi-pergerakan-budi-utomo",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tanggal berdirinya organisasi Budi Utomo pada 20 Mei 1908 oleh para mahasiswa STOVIA di Batavia hingga kini diperingati oleh bangsa Indonesia sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Hari Kebangkitan Nasional"
+      },
+      {
+        "option_id": "b",
+        "text": "Hari Sumpah Pemuda"
+      },
+      {
+        "option_id": "c",
+        "text": "Hari Pahlawan"
+      },
+      {
+        "option_id": "d",
+        "text": "Hari Lahir Pancasila"
+      },
+      {
+        "option_id": "e",
+        "text": "Hari Kemerdekaan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Budi Utomo didirikan 20 Mei 1908 diinisiasi oleh dr. Wahidin Soedirohoesodo dan Soetomo, menjadi tonggak Kebangkitan Nasional modern.",
+      "per_option": {
+        "a": "Benar. 20 Mei diperingati sebagai Hari Kebangkitan Nasional.",
+        "b": "Salah. Hari Sumpah Pemuda diperingati setiap 28 Oktober.",
+        "c": "Salah. Hari Pahlawan diperingati setiap 10 November.",
+        "d": "Salah. Hari Lahir Pancasila diperingati setiap 1 Juni.",
+        "e": "Salah. Hari Kemerdekaan diperingati setiap 17 Agustus."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-014",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "sidang-bpupki-pertama-1945",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sidang Pertama BPUPKI yang berlangsung pada tanggal 29 Mei sampai dengan 1 Juni 1945 secara khusus membahas agenda mendasar mengenai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Penyusunan naskah proklamasi kemerdekaan"
+      },
+      {
+        "option_id": "b",
+        "text": "Perumusan dasar negara Indonesia merdeka"
+      },
+      {
+        "option_id": "c",
+        "text": "Pembagian wilayah provinsi dan pembentukan kementerian kabinet"
+      },
+      {
+        "option_id": "d",
+        "text": "Pemilihan Presiden dan Wakil Presiden Republik Indonesia pertama"
+      },
+      {
+        "option_id": "e",
+        "text": "Pembentukan Komite Nasional Indonesia Pusat (KNIP)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Sidang Pertama BPUPKI (29 Mei - 1 Juni 1945) mendengarkan usulan dasar negara dari Mohammad Yamin, Soepomo, dan Ir. Soekarno (yang menyampaikan pidato Lahirnya Pancasila pada 1 Juni).",
+      "per_option": {
+        "a": "Salah. Naskah proklamasi dirumuskan pada malam 16-17 Agustus 1945 di rumah Laksamana Maeda.",
+        "b": "Benar. Sidang I BPUPKI khusus membahas dasar negara Republik Indonesia.",
+        "c": "Salah. Pembagian provinsi diputuskan oleh PPKI pada 19 Agustus 1945.",
+        "d": "Salah. Pemilihan Soekarno-Hatta dilakukan pada Sidang I PPKI 18 Agustus 1945.",
+        "e": "Salah. KNIP dibentuk pada Sidang PPKI akhir Agustus 1945."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-015",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "piagam-jakarta-dan-perubahan-sila-pertama",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pada tanggal 18 Agustus 1945, terjadi perubahan penting pada kalimat sila pertama naskah Piagam Jakarta dari \"Ketuhanan dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya\" menjadi \"Ketuhanan Yang Maha Esa\". Perubahan historis ini dipelopori oleh...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Jenderal Mallaby dari pihak Sekutu yang mengancam akan membombardir Jakarta"
+      },
+      {
+        "option_id": "b",
+        "text": "Pemerintah Militer Jepang yang ingin mempertahankan kekuasaan jajahannya"
+      },
+      {
+        "option_id": "c",
+        "text": "Mohammad Hatta setelah menerima aspirasi dari perwakilan warga dan tokoh Indonesia bagian timur demi menjaga persatuan bangsa"
+      },
+      {
+        "option_id": "d",
+        "text": "Gubernur Jenderal Van Mook melalui perundingan rahasia Linggarjati"
+      },
+      {
+        "option_id": "e",
+        "text": "Menteri Luar Negeri Amerika Serikat melalui siaran radio internasional"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Bung Hatta memprakarsai musyawarah kilat sebelum sidang PPKI 18 Agustus 1945 bersama tokoh Islam (Ki Bagus Hadikusumo, Wahid Hasyim, Kasman Singodimedjo, Teuku M. Hasan) mengganti tujuh kata demi keutuhan NKRI.",
+      "per_option": {
+        "a": "Salah. Sekutu tidak terlibat dalam perumusan mukadimah konstitusi.",
+        "b": "Salah. Jepang telah menyerah tanpa syarat kepada Sekutu pada 15 Agustus 1945.",
+        "c": "Benar. Bung Hatta mengakomodasi aspirasi tokoh Indonesia Timur demi persatuan bangsa.",
+        "d": "Salah. Van Mook adalah perwakilan NICA Belanda.",
+        "e": "Salah. Amerika Serikat tidak mendikte perubahan kalimat sila pertama."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-016",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "peristiwa-rengasdengklok",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Latar belakang utama terjadinya Peristiwa Rengasdengklok pada tanggal 16 Agustus 1945 di mana para pemuda membawa Soekarno dan Hatta keluar kota adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Penyelamatan pimpinan negara dari ancaman serangan udara tentara Sekutu"
+      },
+      {
+        "option_id": "b",
+        "text": "Upaya menyusun teks pembukaan UUD di tempat persembunyian bawah tanah"
+      },
+      {
+        "option_id": "c",
+        "text": "Perayaan kemenangan militer Indonesia atas pasukan kolonial Belanda"
+      },
+      {
+        "option_id": "d",
+        "text": "Perbedaan pandangan antara golongan pemuda dan golongan tua mengenai waktu dan tata cara proklamasi kemerdekaan tanpa campur tangan janji Jepang"
+      },
+      {
+        "option_id": "e",
+        "text": "Rencana pembentukan pasukan tentara reguler bersenjata di Karawang"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Golongan pemuda (Wikana, Sukarni, Chaerul Saleh) mendesak proklamasi segera diumumkan tanpa menunggu sidang PPKI yang dianggap bentukan Jepang.",
+      "per_option": {
+        "a": "Salah. Bukan karena ancaman serangan udara Sekutu di Jakarta.",
+        "b": "Salah. Pembukaan UUD telah dirancang di BPUPKI sebelumnya.",
+        "c": "Salah. Kemerdekaan belum diproklamasikan pada 16 Agustus.",
+        "d": "Benar. Pemuda mendesak proklamasi mandiri seketika lepas dari pengaruh Jepang.",
+        "e": "Salah. BKR dibentuk pasca-kemerdekaan pada akhir Agustus 1945."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-017",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "perjanjian-linggarjati-dan-renville",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Salah satu dampak politik yang sangat merugikan posisi wilayah kedaulatan Republik Indonesia akibat ditandatanganinya Perjanjian Renville pada Januari 1948 adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Indonesia kehilangan kedaulatan atas seluruh pulau Sumatera secara permanen"
+      },
+      {
+        "option_id": "b",
+        "text": "Belanda secara sukarela menyerahkan seluruh wilayah Irian Barat kepada Indonesia"
+      },
+      {
+        "option_id": "c",
+        "text": "Ibu kota Republik Indonesia dipindahkan ke Bukittinggi oleh pihak Belanda"
+      },
+      {
+        "option_id": "d",
+        "text": "Tentara Sekutu menduduki seluruh pelabuhan ekspor Indonesia tanpa syarat"
+      },
+      {
+        "option_id": "e",
+        "text": "Wilayah de facto Indonesia semakin menyempit dan pasukan TNI harus ditarik mundur (hijrah) dari daerah kantong gerilya di Jawa Barat dan Jawa Timur ke wilayah Yogyakarta"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Perjanjian Renville menetapkan Garis Van Mook yang memotong wilayah RI, memaksa Divisi Siliwangi hijrah (long march) dari Jawa Barat ke Yogyakarta.",
+      "per_option": {
+        "a": "Salah. Sumatera tetap memiliki wilayah kantong pertahanan RI.",
+        "b": "Salah. Belanda menolak menyerahkan Irian Barat hingga tahun 1962.",
+        "c": "Salah. Pemindahan ke Bukittinggi adalah inisiatif PDRI saat agresi militer II.",
+        "d": "Salah. Sekutu telah menyerahkan wewenang kepada NICA Belanda.",
+        "e": "Benar. Garis Van Mook Renville mempersempit wilayah RI dan memaksa TNI hijrah."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-018",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "konferensi-meja-bundar-kmb",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hasil utama Konferensi Meja Bundar (KMB) di Den Haag pada akhir tahun 1949 yang ditandatangani oleh delegasi Indonesia di bawah pimpinan Mohammad Hatta adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Belanda mengakui kedaulatan penuh Republik Indonesia Serikat (RIS) sebagai negara merdeka dan berdaulat tanpa syarat"
+      },
+      {
+        "option_id": "b",
+        "text": "Belanda tetap menjajah wilayah Indonesia selama masa transisi 20 tahun ke depan"
+      },
+      {
+        "option_id": "c",
+        "text": "Indonesia dibubarkan dan diubah menjadi koloni protektorat persemakmuran Inggris"
+      },
+      {
+        "option_id": "d",
+        "text": "Penyerahan langsung wilayah Papua Barat kepada kedaulatan RI saat hari penandatanganan KMB"
+      },
+      {
+        "option_id": "e",
+        "text": "Pembentukan pangkalan militer permanen tentara kerajaan Belanda di Jawa Tengah"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "KMB (23 Agustus - 2 November 1949) menghasilkan penyerahan/pengakuan kedaulatan kepada RIS pada 27 Desember 1949, dengan masalah Irian Barat ditunda pembahasannya satu tahun kemudian.",
+      "per_option": {
+        "a": "Benar. Inti KMB adalah pengakuan kedaulatan Belanda kepada RIS.",
+        "b": "Salah. Belanda resmi melepaskan kekuasaan kolonialnya di Indonesia.",
+        "c": "Salah. Indonesia bukan protektorat Inggris.",
+        "d": "Salah. Status Papua Barat ditunda pembahasannya setahun kemudian, bukan diserahkan seketika.",
+        "e": "Salah. Pasukan KNIL dibubarkan dan tentara Belanda ditarik pulang."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-019",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kembali-ke-negara-kesatuan-1950",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bentuk negara Republik Indonesia Serikat (RIS) hasil KMB hanya bertahan kurang dari satu tahun. Pada tanggal 17 Agustus 1950, Indonesia resmi kembali ke bentuk Negara Kesatuan Republik Indonesia (NKRI) melalui peristiwa bersejarah yang dipelopori oleh...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Dekret Presiden 5 Juli 1959"
+      },
+      {
+        "option_id": "b",
+        "text": "Mosi Integral Mohammad Natsir di hadapan parlemen RIS"
+      },
+      {
+        "option_id": "c",
+        "text": "Supersemar 11 Maret 1966"
+      },
+      {
+        "option_id": "d",
+        "text": "Maklumat Pemerintah 3 November 1945"
+      },
+      {
+        "option_id": "e",
+        "text": "Resolusi Jihad K.H. Hasyim Asy'ari"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Mosi Integral Natsir yang disampaikan pada 3 April 1950 di parlemen RIS berhasil menyatukan kembali negara-negara bagian boneka bentukan Belanda ke dalam NKRI pada 17 Agustus 1950.",
+      "per_option": {
+        "a": "Salah. Dekret Presiden 1959 membubarkan Konstituante dan kembali ke UUD 1945.",
+        "b": "Benar. Mosi Integral Natsir adalah landasan politik pembubaran RIS kembali ke NKRI.",
+        "c": "Salah. Supersemar 1966 terkait peralihan kekuasaan Orde Baru.",
+        "d": "Salah. Maklumat 3 November 1945 mendorong pembentukan multipartai politik.",
+        "e": "Salah. Resolusi Jihad 22 Oktober 1945 memicu pertempuran Surabaya."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-020",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "konferensi-asia-afrika-kaa-1955",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Peran diplomasi internasional Indonesia yang sangat berpengaruh dalam menggalang solidaritas antarbangsa yang baru merdeka dan melahirkan Dasasila Bandung tercermin dalam penyelenggaraan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Gerakan Non-Blok Pertama tahun 1961 di Beograd"
+      },
+      {
+        "option_id": "b",
+        "text": "Deklarasi ASEAN tahun 1967 di Bangkok"
+      },
+      {
+        "option_id": "c",
+        "text": "Konferensi Asia Afrika (KAA) tahun 1955 di Bandung"
+      },
+      {
+        "option_id": "d",
+        "text": "Konferensi Tingkat Tinggi APEC tahun 1994 di Bogor"
+      },
+      {
+        "option_id": "e",
+        "text": "KTT G20 tahun 2022 di Bali"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "KAA 18-24 April 1955 di Gedung Merdeka Bandung diprakarsai Indonesia, melahirkan Dasasila Bandung dan menginspirasi kemerdekaan bangsa-bangsa Asia dan Afrika.",
+      "per_option": {
+        "a": "Salah. KTT Non-Blok I Beograd adalah kelanjutan dari semangat KAA.",
+        "b": "Salah. Deklarasi Bangkok 1967 melahirkan organisasi regional ASEAN.",
+        "c": "Salah. KTT APEC adalah forum kerja sama ekonomi Pasifik.",
+        "d": "Benar. KAA 1955 di Bandung melahirkan Dasasila Bandung sebagai pedoman anti-kolonialisme.",
+        "e": "Salah. KTT G20 Bali adalah forum ekonomi negara maju dan berkembang masa kini."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

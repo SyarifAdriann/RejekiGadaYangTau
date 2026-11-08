@@ -2382,5 +2382,1093 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-019",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "operasi-campuran-tambah-kali",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berapakah nilai dari (24 x 5) + 80 ?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "200",
+        "value": 200
+      },
+      {
+        "option_id": "b",
+        "text": "210",
+        "value": 210
+      },
+      {
+        "option_id": "c",
+        "text": "180",
+        "value": 180
+      },
+      {
+        "option_id": "d",
+        "text": "220",
+        "value": 220
+      },
+      {
+        "option_id": "e",
+        "text": "190",
+        "value": 190
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "24 x 5 = 120, kemudian 120 + 80 = 200.",
+      "steps": [
+        "24 x 5 = 120",
+        "120 + 80 = 200"
+      ],
+      "per_option": {
+        "a": "Nilai 200 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 210 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 180 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 220 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 190 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 24,
+        "b": 5,
+        "c": 80,
+        "op": "mul_add"
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-020",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "operasi-campuran-kali-kurang",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berapakah nilai dari (35 x 4) - 40 ?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "90",
+        "value": 90
+      },
+      {
+        "option_id": "b",
+        "text": "100",
+        "value": 100
+      },
+      {
+        "option_id": "c",
+        "text": "110",
+        "value": 110
+      },
+      {
+        "option_id": "d",
+        "text": "80",
+        "value": 80
+      },
+      {
+        "option_id": "e",
+        "text": "120",
+        "value": 120
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "35 x 4 = 140, kemudian 140 - 40 = 100.",
+      "steps": [
+        "35 x 4 = 140",
+        "140 - 40 = 100"
+      ],
+      "per_option": {
+        "a": "Nilai 90 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 100 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 110 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 80 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 120 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 35,
+        "b": 4,
+        "c": 40,
+        "op": "mul_sub"
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-021",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "persen-dari-bilangan",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berapakah 25% dari 480 ?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "100",
+        "value": 100
+      },
+      {
+        "option_id": "b",
+        "text": "130",
+        "value": 130
+      },
+      {
+        "option_id": "c",
+        "text": "120",
+        "value": 120
+      },
+      {
+        "option_id": "d",
+        "text": "110",
+        "value": 110
+      },
+      {
+        "option_id": "e",
+        "text": "140",
+        "value": 140
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "25% dari 480 = 0.25 x 480 = 120.",
+      "steps": [
+        "25 / 100 = 0.25",
+        "0.25 x 480 = 120"
+      ],
+      "per_option": {
+        "a": "Nilai 100 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 130 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 120 adalah hasil perhitungan eksak yang benar.",
+        "d": "Nilai 110 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 140 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "persen",
+      "params": {
+        "percent": 25,
+        "total": 480
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-022",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "persen-potongan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berapakah 15% dari 600 ?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "75",
+        "value": 75
+      },
+      {
+        "option_id": "b",
+        "text": "100",
+        "value": 100
+      },
+      {
+        "option_id": "c",
+        "text": "85",
+        "value": 85
+      },
+      {
+        "option_id": "d",
+        "text": "90",
+        "value": 90
+      },
+      {
+        "option_id": "e",
+        "text": "105",
+        "value": 105
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "15% dari 600 = (15 / 100) x 600 = 90.",
+      "steps": [
+        "15 x 6 = 90"
+      ],
+      "per_option": {
+        "a": "Nilai 75 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 100 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 85 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 90 adalah hasil perhitungan eksak yang benar.",
+        "e": "Nilai 105 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "persen",
+      "params": {
+        "percent": 15,
+        "total": 600
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-023",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perkalian-desimal",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berapakah hasil dari 1.5 x 1.2 ?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "1.5",
+        "value": 1.5
+      },
+      {
+        "option_id": "b",
+        "text": "2",
+        "value": 2
+      },
+      {
+        "option_id": "c",
+        "text": "1.7",
+        "value": 1.7
+      },
+      {
+        "option_id": "d",
+        "text": "2.2",
+        "value": 2.2
+      },
+      {
+        "option_id": "e",
+        "text": "1.8",
+        "value": 1.8
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "1.5 x 1.2 = 1.8.",
+      "steps": [
+        "15 x 12 = 180",
+        "Geser 2 tempat desimal: 1.8"
+      ],
+      "per_option": {
+        "a": "Nilai 1.5 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 2 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 1.7 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 2.2 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 1.8 adalah hasil perhitungan eksak yang benar."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "desimal",
+      "params": {
+        "a": 1.5,
+        "b": 1.2
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-024",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "desimal-kuadrat-ringan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berapakah hasil dari 2.5 x 2.4 ?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "6",
+        "value": 6
+      },
+      {
+        "option_id": "b",
+        "text": "6.5",
+        "value": 6.5
+      },
+      {
+        "option_id": "c",
+        "text": "5.6",
+        "value": 5.6
+      },
+      {
+        "option_id": "d",
+        "text": "6.6",
+        "value": 6.6
+      },
+      {
+        "option_id": "e",
+        "text": "5.8",
+        "value": 5.8
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "2.5 x 2.4 = 6.0.",
+      "steps": [
+        "25 x 24 = 600",
+        "Dua desimal: 6.0"
+      ],
+      "per_option": {
+        "a": "Nilai 6 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 6.5 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 5.6 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 6.6 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 5.8 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "desimal",
+      "params": {
+        "a": 2.5,
+        "b": 2.4
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-025",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "selisih-kuadrat-aljabar",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hitunglah nilai dari (65^2 - 35^2) !",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "2500",
+        "value": 2500
+      },
+      {
+        "option_id": "b",
+        "text": "3000",
+        "value": 3000
+      },
+      {
+        "option_id": "c",
+        "text": "3300",
+        "value": 3300
+      },
+      {
+        "option_id": "d",
+        "text": "2800",
+        "value": 2800
+      },
+      {
+        "option_id": "e",
+        "text": "3500",
+        "value": 3500
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "a^2 - b^2 = (a + b)(a - b) = (65 + 35)(65 - 35) = 100 x 30 = 3000.",
+      "steps": [
+        "(65 + 35) = 100",
+        "(65 - 35) = 30",
+        "100 x 30 = 3000"
+      ],
+      "per_option": {
+        "a": "Nilai 2500 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 3000 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 3300 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 2800 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 3500 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "selisih-kuadrat",
+      "params": {
+        "a": 65,
+        "b": 35
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-026",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "selisih-kuadrat-dua",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hitunglah nilai dari (75^2 - 25^2) !",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "4000",
+        "value": 4000
+      },
+      {
+        "option_id": "b",
+        "text": "5500",
+        "value": 5500
+      },
+      {
+        "option_id": "c",
+        "text": "5000",
+        "value": 5000
+      },
+      {
+        "option_id": "d",
+        "text": "4500",
+        "value": 4500
+      },
+      {
+        "option_id": "e",
+        "text": "6000",
+        "value": 6000
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "a^2 - b^2 = (75 + 25)(75 - 25) = 100 x 50 = 5000.",
+      "steps": [
+        "(75 + 25) = 100",
+        "(75 - 25) = 50",
+        "100 x 50 = 5000"
+      ],
+      "per_option": {
+        "a": "Nilai 4000 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 5500 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 5000 adalah hasil perhitungan eksak yang benar.",
+        "d": "Nilai 4500 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 6000 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "selisih-kuadrat",
+      "params": {
+        "a": 75,
+        "b": 25
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-027",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "bilangan-negatif-tiga-suku",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berapakah hasil dari 45 - 80 + 60 ?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "10",
+        "value": 10
+      },
+      {
+        "option_id": "b",
+        "text": "35",
+        "value": 35
+      },
+      {
+        "option_id": "c",
+        "text": "20",
+        "value": 20
+      },
+      {
+        "option_id": "d",
+        "text": "25",
+        "value": 25
+      },
+      {
+        "option_id": "e",
+        "text": "40",
+        "value": 40
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "45 - 80 = -35, lalu -35 + 60 = 25.",
+      "steps": [
+        "45 - 80 = -35",
+        "-35 + 60 = 25"
+      ],
+      "per_option": {
+        "a": "Nilai 10 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 35 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 20 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 25 adalah hasil perhitungan eksak yang benar.",
+        "e": "Nilai 40 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "bilangan-negatif",
+      "params": {
+        "a": 45,
+        "b": 80,
+        "c": 60
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-028",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "bilangan-negatif-dua",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berapakah hasil dari 70 - 120 + 90 ?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "20",
+        "value": 20
+      },
+      {
+        "option_id": "b",
+        "text": "50",
+        "value": 50
+      },
+      {
+        "option_id": "c",
+        "text": "30",
+        "value": 30
+      },
+      {
+        "option_id": "d",
+        "text": "60",
+        "value": 60
+      },
+      {
+        "option_id": "e",
+        "text": "40",
+        "value": 40
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "70 - 120 = -50, lalu -50 + 90 = 40.",
+      "steps": [
+        "70 - 120 = -50",
+        "-50 + 90 = 40"
+      ],
+      "per_option": {
+        "a": "Nilai 20 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 50 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 30 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 60 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 40 adalah hasil perhitungan eksak yang benar."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "bilangan-negatif",
+      "params": {
+        "a": 70,
+        "b": 120,
+        "c": 90
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-029",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "penjumlahan-tiga-suku",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berapakah nilai dari 125 + 275 + 150 ?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "550",
+        "value": 550
+      },
+      {
+        "option_id": "b",
+        "text": "600",
+        "value": 600
+      },
+      {
+        "option_id": "c",
+        "text": "500",
+        "value": 500
+      },
+      {
+        "option_id": "d",
+        "text": "650",
+        "value": 650
+      },
+      {
+        "option_id": "e",
+        "text": "450",
+        "value": 450
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "(125 + 275) + 150 = 400 + 150 = 550.",
+      "steps": [
+        "125 + 275 = 400",
+        "400 + 150 = 550"
+      ],
+      "per_option": {
+        "a": "Nilai 550 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 600 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 500 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 650 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 450 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 125,
+        "b": 275,
+        "c": 150,
+        "op": "add"
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-030",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "persen-tiga",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berapakah 45% dari 500 ?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "200",
+        "value": 200
+      },
+      {
+        "option_id": "b",
+        "text": "225",
+        "value": 225
+      },
+      {
+        "option_id": "c",
+        "text": "250",
+        "value": 250
+      },
+      {
+        "option_id": "d",
+        "text": "175",
+        "value": 175
+      },
+      {
+        "option_id": "e",
+        "text": "275",
+        "value": 275
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "45% dari 500 = 0.45 x 500 = 225.",
+      "steps": [
+        "45 x 5 = 225"
+      ],
+      "per_option": {
+        "a": "Nilai 200 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 225 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 250 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 175 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 275 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "persen",
+      "params": {
+        "percent": 45,
+        "total": 500
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.1"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

@@ -1961,5 +1961,230 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-014",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "wawancara-star-method",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam wawancara kompetensi teknis ASN, metode STAR sering digunakan untuk menstrukturkan jawaban kandidat atas pertanyaan berbasis perilaku masa lalu (behavioral questions). Apa kepanjangan dari akronim STAR?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Situation, Task, Action, Result"
+      },
+      {
+        "option_id": "b",
+        "text": "Strategy, Target, Assessment, Review"
+      },
+      {
+        "option_id": "c",
+        "text": "Standard, Technology, Architecture, Reliability"
+      },
+      {
+        "option_id": "d",
+        "text": "System, Timing, Approval, Release"
+      },
+      {
+        "option_id": "e",
+        "text": "Scrum, Testing, Automation, Regression"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Metode STAR adalah teknik wawancara terstruktur yang terdiri dari Situation (konteks masalah), Task (tanggung jawab kandidat), Action (langkah nyata yang diambil), dan Result (hasil terukur yang dicapai).",
+      "per_option": {
+        "a": "Benar. STAR = Situation, Task, Action, Result.",
+        "b": "Salah. Bukan kepanjangan dari metode behavioral STAR.",
+        "c": "Salah. Ini terminologi teknis acak.",
+        "d": "Salah. Ini istilah deployment rilis software.",
+        "e": "Salah. Ini istilah pengujian perangkat lunak."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-12-tata-kelola-wawancara-praktik"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Behavioral Interviewing Guidelines (OPM / BKN)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-015",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "portofolio-kode-git",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Ketika mempresentasikan proyek sistem informasi pada uji portofolio praktik kerja, praktik terbaik manakah yang menunjukkan profesionalisme dan pemahaman tata kelola rekayasa perangkat lunak modern?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Hanya menunjukkan antarmuka visual tanpa dapat menjelaskan arsitektur database, diagram alur, dan riwayat commit version control"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyertakan dokumentasi arsitektur sistem, skema database, instruksi instalasi (README), unit test otomatis, serta penjelasan keputusan teknologi yang diambil"
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak memperlihatkan source code karena mengklaim seluruh baris kode adalah hak cipta mutlak pribadi yang rahasia"
+      },
+      {
+        "option_id": "d",
+        "text": "Menjelaskan bahwa aplikasi dibuat tanpa pengujian bug karena keterbatasan waktu pembuatan"
+      },
+      {
+        "option_id": "e",
+        "text": "Menyalin kode utuh dari internet tanpa mencantumkan referensi dan atribusi lisensi terbuka"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Portofolio IT yang unggul mencakup penjelasan end-to-end: arsitektur, basis data, dokumentasi penggelaran, testing, dan pertimbangan trade-off teknis.",
+      "per_option": {
+        "a": "Salah. Portofolio tanpa pemahaman arsitektur dinilai dangkal oleh asesor teknis.",
+        "b": "Benar. Dokumentasi arsitektur, testing, dan transparansi keputusan teknis adalah standar profesionalisme.",
+        "c": "Salah. Wawancara portofolio memerlukan verifikasi orisinalitas kode.",
+        "d": "Salah. Mengabaikan pengujian menunjukkan kelemahan disiplin rekayasa.",
+        "e": "Salah. Plagiarisme kode melanggar etika dan integritas seleksi ASN."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-12-tata-kelola-wawancara-praktik"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Pedoman Penilaian Uji Praktik Kerja BKN",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-12-016",
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "etika-profesi-it-asn",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang Pranata Komputer menemukan celah kerentanan keamanan kritis pada aplikasi sistem penggajian instansi saat melakukan uji penetrasi mandiri. Berdasarkan kode etik ASN BerAKHLAK dan standar tata kelola TI, tindakan yang paling tepat adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mempublikasikan celah tersebut di media sosial pribadi agar pimpinan instansi cepat merespons"
+      },
+      {
+        "option_id": "b",
+        "text": "Mengeksploitasi celah tersebut untuk mengubah data gaji pribadi sebagai bukti kelayakan temuan"
+      },
+      {
+        "option_id": "c",
+        "text": "Menyusun laporan teknis kerentanan (vulnerability report) secara rahasia dan komprehensif lengkap dengan bukti konsep dan rekomendasi perbaikan, lalu menyerahkannya langsung kepada ketua tim keamanan informasi instansi"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengabaikan temuan tersebut karena tugas pengujian aplikasi penggajian bukan merupakan tupoksi divisi kerjanya"
+      },
+      {
+        "option_id": "e",
+        "text": "Menjual informasi celah tersebut kepada pihak ketiga untuk memperoleh kompensasi bug bounty komersial"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Etika responsible disclosure mewajibkan pelaporan celah keamanan secara internal, rahasia, dan bertanggung jawab disertai analisis mitigasi tanpa mengeksploitasi data dinas.",
+      "per_option": {
+        "a": "Salah. Menyingkap celah ke publik sebelum ada perbaikan membahayakan keamanan data negara (zero-day risk).",
+        "b": "Salah. Mengubah data dinas tanpa izin merupakan tindak pidana kejahatan siber.",
+        "c": "Benar. Menyusun laporan kerentanan resmi dan mitigasi perbaikan kepada penanggung jawab keamanan adalah sikap ASN profesional dan akuntabel.",
+        "d": "Salah. Mengabaikan bahaya fatal melanggar nilai Loyal dan Kolaboratif.",
+        "e": "Salah. Menjual kerentanan data dinas adalah pelanggaran sumpah jabatan dan kejahatan siber."
+      }
+    },
+    "target_seconds": 60,
+    "tags": [
+      "skb",
+      "skb-it",
+      "skb-it-12-tata-kelola-wawancara-praktik"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Kode Etik Jabatan Fungsional Pranata Komputer (BPS & BKN)",
+        "url": null,
+        "accessed_at": "2026-11-08"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

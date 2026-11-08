@@ -2395,5 +2395,1100 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-019",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "deret-aritmetika-beda-tetap",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tentukan suku ke-7 dari deret: 5, 9, 13, 17, ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "29",
+        "value": 29
+      },
+      {
+        "option_id": "b",
+        "text": "33",
+        "value": 33
+      },
+      {
+        "option_id": "c",
+        "text": "25",
+        "value": 25
+      },
+      {
+        "option_id": "d",
+        "text": "37",
+        "value": 37
+      },
+      {
+        "option_id": "e",
+        "text": "21",
+        "value": 21
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Deret aritmetika dengan a = 5, beda b = 4. Suku ke-7 = 5 + (7 - 1) x 4 = 5 + 24 = 29.",
+      "steps": [
+        "a = 5, b = 4",
+        "U7 = 5 + 6 x 4 = 29"
+      ],
+      "per_option": {
+        "a": "Nilai 29 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 33 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 25 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 37 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 21 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-02-deret-angka"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "aritmetika-tingkat-1",
+      "params": {
+        "start": 5,
+        "diff": 4,
+        "n": 7
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-020",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "deret-aritmetika-beda-enam",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tentukan suku ke-6 dari deret: 8, 14, 20, 26, ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "32",
+        "value": 32
+      },
+      {
+        "option_id": "b",
+        "text": "38",
+        "value": 38
+      },
+      {
+        "option_id": "c",
+        "text": "44",
+        "value": 44
+      },
+      {
+        "option_id": "d",
+        "text": "26",
+        "value": 26
+      },
+      {
+        "option_id": "e",
+        "text": "50",
+        "value": 50
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Deret aritmetika dengan a = 8, b = 6. Suku ke-6 = 8 + 5 x 6 = 38.",
+      "steps": [
+        "a = 8, b = 6",
+        "U6 = 8 + 30 = 38"
+      ],
+      "per_option": {
+        "a": "Nilai 32 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 38 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 44 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 26 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 50 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-02-deret-angka"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "aritmetika-tingkat-1",
+      "params": {
+        "start": 8,
+        "diff": 6,
+        "n": 6
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-021",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "deret-geometri-rasio-dua",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tentukan suku ke-6 dari deret: 3, 6, 12, 24, ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "84",
+        "value": 84
+      },
+      {
+        "option_id": "b",
+        "text": "112",
+        "value": 112
+      },
+      {
+        "option_id": "c",
+        "text": "96",
+        "value": 96
+      },
+      {
+        "option_id": "d",
+        "text": "72",
+        "value": 72
+      },
+      {
+        "option_id": "e",
+        "text": "128",
+        "value": 128
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Deret geometri rasio r = 2. Suku ke-6 = 3 x 2^5 = 3 x 32 = 96.",
+      "steps": [
+        "r = 2",
+        "U6 = 3 x 32 = 96"
+      ],
+      "per_option": {
+        "a": "Nilai 84 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 112 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 96 adalah hasil perhitungan eksak yang benar.",
+        "d": "Nilai 72 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 128 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-02-deret-angka"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "geometri",
+      "params": {
+        "start": 3,
+        "ratio": 2,
+        "n": 6
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-022",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "deret-geometri-rasio-tiga",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tentukan suku ke-5 dari deret: 2, 6, 18, 54, ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "132",
+        "value": 132
+      },
+      {
+        "option_id": "b",
+        "text": "186",
+        "value": 186
+      },
+      {
+        "option_id": "c",
+        "text": "144",
+        "value": 144
+      },
+      {
+        "option_id": "d",
+        "text": "162",
+        "value": 162
+      },
+      {
+        "option_id": "e",
+        "text": "216",
+        "value": 216
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Deret geometri dengan a = 2, r = 3. Suku ke-5 = 2 x 3^4 = 2 x 81 = 162.",
+      "steps": [
+        "r = 3",
+        "U5 = 2 x 81 = 162"
+      ],
+      "per_option": {
+        "a": "Nilai 132 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 186 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 144 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 162 adalah hasil perhitungan eksak yang benar.",
+        "e": "Nilai 216 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-02-deret-angka"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "geometri",
+      "params": {
+        "start": 2,
+        "ratio": 3,
+        "n": 5
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-023",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "deret-fibonacci-standar",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tentukan suku ke-7 dari barisan Fibonacci yang diawali: 3, 5, 8, 13, ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "50",
+        "value": 50
+      },
+      {
+        "option_id": "b",
+        "text": "63",
+        "value": 63
+      },
+      {
+        "option_id": "c",
+        "text": "47",
+        "value": 47
+      },
+      {
+        "option_id": "d",
+        "text": "68",
+        "value": 68
+      },
+      {
+        "option_id": "e",
+        "text": "55",
+        "value": 55
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Barisan: 3, 5, 8, 13, 21, 34, 55. Suku ke-7 adalah 55.",
+      "steps": [
+        "U5 = 8 + 13 = 21",
+        "U6 = 13 + 21 = 34",
+        "U7 = 21 + 34 = 55"
+      ],
+      "per_option": {
+        "a": "Nilai 50 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 63 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 47 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 68 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 55 adalah hasil perhitungan eksak yang benar."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-02-deret-angka"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "fibonacci",
+      "params": {
+        "f1": 3,
+        "f2": 5,
+        "n": 7
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-024",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "deret-fibonacci-dua",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tentukan suku ke-6 dari barisan Fibonacci: 4, 7, 11, 18, ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "47",
+        "value": 47
+      },
+      {
+        "option_id": "b",
+        "text": "52",
+        "value": 52
+      },
+      {
+        "option_id": "c",
+        "text": "43",
+        "value": 43
+      },
+      {
+        "option_id": "d",
+        "text": "55",
+        "value": 55
+      },
+      {
+        "option_id": "e",
+        "text": "40",
+        "value": 40
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Barisan: 4, 7, 11, 18, 29, 47. Suku ke-6 adalah 47.",
+      "steps": [
+        "U5 = 11 + 18 = 29",
+        "U6 = 18 + 29 = 47"
+      ],
+      "per_option": {
+        "a": "Nilai 47 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 52 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 43 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 55 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 40 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-02-deret-angka"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "fibonacci",
+      "params": {
+        "f1": 4,
+        "f2": 7,
+        "n": 6
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-025",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "deret-dua-tingkat-bertingkat",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tentukan suku ke-5 dari barisan bertingkat: 2, 5, 10, 17, ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "23",
+        "value": 23
+      },
+      {
+        "option_id": "b",
+        "text": "26",
+        "value": 26
+      },
+      {
+        "option_id": "c",
+        "text": "29",
+        "value": 29
+      },
+      {
+        "option_id": "d",
+        "text": "21",
+        "value": 21
+      },
+      {
+        "option_id": "e",
+        "text": "31",
+        "value": 31
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Beda antarsuku bertambah +2: +3, +5, +7, +9. Maka suku ke-5 = 17 + 9 = 26.",
+      "steps": [
+        "Selisih: +3, +5, +7, +9",
+        "2 + 3 = 5; 5 + 5 = 10; 10 + 7 = 17; 17 + 9 = 26"
+      ],
+      "per_option": {
+        "a": "Nilai 23 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 26 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 29 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 21 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 31 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-02-deret-angka"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "larik-dua-tingkat",
+      "params": {
+        "start": 2,
+        "diff_start": 3,
+        "diff_acc": 2,
+        "n": 5
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-026",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "deret-dua-tingkat-tiga",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tentukan suku ke-5 dari deret: 3, 7, 13, 21, ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "27",
+        "value": 27
+      },
+      {
+        "option_id": "b",
+        "text": "35",
+        "value": 35
+      },
+      {
+        "option_id": "c",
+        "text": "31",
+        "value": 31
+      },
+      {
+        "option_id": "d",
+        "text": "25",
+        "value": 25
+      },
+      {
+        "option_id": "e",
+        "text": "37",
+        "value": 37
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Beda: +4, +6, +8, +10. Maka suku ke-5 = 21 + 10 = 31.",
+      "steps": [
+        "Beda antarsuku: 4, 6, 8, 10",
+        "21 + 10 = 31"
+      ],
+      "per_option": {
+        "a": "Nilai 27 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 35 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 31 adalah hasil perhitungan eksak yang benar.",
+        "d": "Nilai 25 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 37 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-02-deret-angka"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "larik-dua-tingkat",
+      "params": {
+        "start": 3,
+        "diff_start": 4,
+        "diff_acc": 2,
+        "n": 5
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-027",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "deret-alfabet-lompat-dua",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tentukan huruf ke-6 dari deret: B, D, F, H, ... (A=1, B=2, ...)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "10",
+        "value": 10
+      },
+      {
+        "option_id": "b",
+        "text": "14",
+        "value": 14
+      },
+      {
+        "option_id": "c",
+        "text": "8",
+        "value": 8
+      },
+      {
+        "option_id": "d",
+        "text": "12",
+        "value": 12
+      },
+      {
+        "option_id": "e",
+        "text": "16",
+        "value": 16
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Huruf genap melangkah 2: B(2), D(4), F(6), H(8), J(10), L(12). Suku ke-6 bernilai 12 (huruf L).",
+      "steps": [
+        "start = 2 (B), step = 2",
+        "n = 6 -> kode = 2 + 5 x 2 = 12 (L)"
+      ],
+      "per_option": {
+        "a": "Nilai 10 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 14 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 8 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 12 adalah hasil perhitungan eksak yang benar.",
+        "e": "Nilai 16 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-02-deret-angka"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "deret-alfabet",
+      "params": {
+        "start_code": 2,
+        "step": 2,
+        "n": 6
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-028",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "deret-alfabet-lompat-tiga",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tentukan kode huruf ke-5 dari deret: A, D, G, J, ... (A=1, B=2, ...)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "10",
+        "value": 10
+      },
+      {
+        "option_id": "b",
+        "text": "16",
+        "value": 16
+      },
+      {
+        "option_id": "c",
+        "text": "7",
+        "value": 7
+      },
+      {
+        "option_id": "d",
+        "text": "19",
+        "value": 19
+      },
+      {
+        "option_id": "e",
+        "text": "13",
+        "value": 13
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Deret alfabet melangkah +3: A(1), D(4), G(7), J(10), M(13). Nilai kodenya adalah 13.",
+      "steps": [
+        "start = 1, step = 3",
+        "U5 = 1 + 4 x 3 = 13"
+      ],
+      "per_option": {
+        "a": "Nilai 10 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 16 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 7 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 19 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 13 adalah hasil perhitungan eksak yang benar."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-02-deret-angka"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "deret-alfabet",
+      "params": {
+        "start_code": 1,
+        "step": 3,
+        "n": 5
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-029",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "deret-aritmetika-beda-lima",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tentukan suku ke-7 dari deret: 10, 15, 20, 25, ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "40",
+        "value": 40
+      },
+      {
+        "option_id": "b",
+        "text": "45",
+        "value": 45
+      },
+      {
+        "option_id": "c",
+        "text": "35",
+        "value": 35
+      },
+      {
+        "option_id": "d",
+        "text": "50",
+        "value": 50
+      },
+      {
+        "option_id": "e",
+        "text": "30",
+        "value": 30
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "a = 10, b = 5. Suku ke-7 = 10 + 6 x 5 = 40.",
+      "steps": [
+        "a = 10, b = 5",
+        "U7 = 10 + 30 = 40"
+      ],
+      "per_option": {
+        "a": "Nilai 40 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 45 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 35 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 50 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 30 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-02-deret-angka"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "aritmetika-tingkat-1",
+      "params": {
+        "start": 10,
+        "diff": 5,
+        "n": 7
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-030",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "deret-geometri-bagi-dua",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tentukan suku ke-5 dari deret: 5, 10, 20, 40, ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "60",
+        "value": 60
+      },
+      {
+        "option_id": "b",
+        "text": "80",
+        "value": 80
+      },
+      {
+        "option_id": "c",
+        "text": "95",
+        "value": 95
+      },
+      {
+        "option_id": "d",
+        "text": "70",
+        "value": 70
+      },
+      {
+        "option_id": "e",
+        "text": "110",
+        "value": 110
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Deret geometri dengan a = 5, r = 2. Suku ke-5 = 5 x 2^4 = 5 x 16 = 80.",
+      "steps": [
+        "r = 2",
+        "U5 = 5 x 16 = 80"
+      ],
+      "per_option": {
+        "a": "Nilai 60 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 80 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 95 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 70 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 110 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-02-deret-angka"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "geometri",
+      "params": {
+        "start": 5,
+        "ratio": 2,
+        "n": 5
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

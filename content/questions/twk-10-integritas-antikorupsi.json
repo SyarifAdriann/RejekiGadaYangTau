@@ -1498,5 +1498,605 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-013",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "sembilan-nilai-integritas-kpk",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Komisi Pemberantasan Korupsi (KPK) merumuskan 9 (sembilan) Nilai Integritas yang dikelompokkan ke dalam tiga rumpun nilai (Jujur, Peduli, Mandiri, Disiplin, Tanggung Jawab, Kerja Keras, Sederhana, Berani, Adil). Tiga nilai yang termasuk dalam rumpun \"Etos Kerja\" adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mandiri, Kerja Keras, dan Sederhana"
+      },
+      {
+        "option_id": "b",
+        "text": "Jujur, Disiplin, dan Tanggung Jawab"
+      },
+      {
+        "option_id": "c",
+        "text": "Berani, Adil, dan Peduli"
+      },
+      {
+        "option_id": "d",
+        "text": "Jujur, Berani, dan Adil"
+      },
+      {
+        "option_id": "e",
+        "text": "Peduli, Ramah, dan Sabar"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Tiga rumpun 9 Nilai Integritas KPK: 1) Rumpun Inti (Jujur, Disiplin, Tanggung Jawab), 2) Rumpun Etos Kerja (Mandiri, Kerja Keras, Sederhana), 3) Rumpun Sikap (Berani, Peduli, Adil).",
+      "per_option": {
+        "a": "Benar. Rumpun Etos Kerja terdiri atas Mandiri, Kerja Keras, dan Sederhana.",
+        "b": "Salah. Rumpun Inti terdiri dari Jujur, Disiplin, dan Tanggung Jawab.",
+        "c": "Salah. Rumpun Sikap terdiri dari Berani, Peduli, dan Adil.",
+        "d": "Salah. Gabungan nilai inti dan sikap.",
+        "e": "Salah. Ramah dan sabar bukan bagian dari 9 nilai integritas resmi KPK."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-014",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "definisi-gratifikasi-pasal-12b",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Pasal 12B UU No. 20 Tahun 2001 tentang Pemberantasan Tindak Pidana Korupsi, apa yang dimaksud dengan Gratifikasi yang wajib dilaporkan oleh pegawai negeri atau penyelenggara negara?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Gaji pokok bulanan dan tunjangan kinerja resmi yang ditransfer oleh bendahara dinas"
+      },
+      {
+        "option_id": "b",
+        "text": "Pemberian dalam arti luas, meliputi pemberian uang, barang, rabat (diskon), komisi, pinjaman tanpa bunga, tiket perjalanan, fasilitas penginapan, dan fasilitas lainnya"
+      },
+      {
+        "option_id": "c",
+        "text": "Hadiah ulang tahun dari anak kandung yang dibeli menggunakan uang tabungan pribadinya"
+      },
+      {
+        "option_id": "d",
+        "text": "Ganti rugi uang perjalanan dinas resmi yang telah diverifikasi sesuai bukti riil kuitansi"
+      },
+      {
+        "option_id": "e",
+        "text": "Pemberian honor narasumber yang telah dipotong pajak sesuai pagu anggaran resmi DIPA"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 12B UU 20/2001 mendefinisikan gratifikasi dalam arti luas yang berhubungan dengan jabatan dan berlawanan dengan kewajiban atau tugas penerima.",
+      "per_option": {
+        "a": "Salah. Gaji dan tukin adalah hak kedinasan yang sah.",
+        "b": "Benar. Gratifikasi didefinisikan secara komprehensif dalam arti luas mencakup uang, fasilitas, dan komisi.",
+        "c": "Salah. Hadiah keluarga sedarah dalam lingkup privat wajar tidak berhubungan dengan jabatan kedinasan.",
+        "d": "Salah. Penggantian biaya riil dinas adalah hak operasional.",
+        "e": "Salah. Honor narasumber resmi sesuai standar biaya masukan sah."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-015",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "batas-waktu-lapor-gratifikasi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang ASN menerima bingkisan parsel berharga mewah dari rekanan proyek pemenang tender pengadaan server. Berapa batas waktu maksimal bagi ASN tersebut untuk melaporkan penerimaan gratifikasi tersebut kepada KPK agar tidak dianggap sebagai suap?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "7 hari kerja terhitung sejak tanggal penyerahan barang"
+      },
+      {
+        "option_id": "b",
+        "text": "14 hari kalender terhitung sejak barang diterima"
+      },
+      {
+        "option_id": "c",
+        "text": "30 hari kerja terhitung sejak tanggal gratifikasi tersebut diterima"
+      },
+      {
+        "option_id": "d",
+        "text": "60 hari kalender terhitung sejak akhir tahun anggaran"
+      },
+      {
+        "option_id": "e",
+        "text": "90 hari kerja setelah proyek selesai dikerjakan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pasal 12C UU 20/2001 menyatakan ketentuan pidana gratifikasi tidak berlaku jika penerima melaporkan gratifikasi kepada KPK paling lambat 30 hari kerja.",
+      "per_option": {
+        "a": "Salah. Batas 7 hari adalah batas pelaporan internal UPG instansi di beberapa kementerian.",
+        "b": "Salah. Batas undang-undang adalah 30 hari kerja, bukan 14 hari kalender.",
+        "c": "Benar. Pasal 12C menetapkan batas pelaporan resmi ke KPK adalah 30 hari kerja.",
+        "d": "Salah. Terlalu lama melewati batas aman hukum.",
+        "e": "Salah. Melebihi ketentuan perundang-undangan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-016",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "tujuh-tipologi-tipikor-uu-tipikor",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Undang-Undang Tindak Pidana Korupsi (UU No. 31/1999 jo UU No. 20/2001) mengelompokkan 30 bentuk perbuatan korupsi ke dalam 7 (tujuh) Tipologi Delik Utama. Manakah di bawah ini yang merupakan salah satu dari tujuh tipologi tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Keterlambatan masuk kantor pegawai negeri"
+      },
+      {
+        "option_id": "b",
+        "text": "Pelanggaran kode pakaian seragam kerja dinas"
+      },
+      {
+        "option_id": "c",
+        "text": "Penyalahgunaan kendaraan dinas untuk belanja akhir pekan"
+      },
+      {
+        "option_id": "d",
+        "text": "Perbuatan Curang (Fraudulent Act)"
+      },
+      {
+        "option_id": "e",
+        "text": "Kegagalan mencapai target kinerja tahunan organisasi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Tujuh tipologi korupsi: 1) Merugikan keuangan negara, 2) Suap-menyuap, 3) Penggelapan dalam jabatan, 4) Pemerasan, 5) Perbuatan curang, 6) Benturan kepentingan dalam pengadaan, 7) Gratifikasi.",
+      "per_option": {
+        "a": "Salah. Keterlambatan adalah pelanggaran disiplin kerja PNS (PP 94/2021).",
+        "b": "Salah. Seragam kerja adalah tata tertib kantor dinas.",
+        "c": "Salah. Ini pelanggaran etika aset dinas ringan.",
+        "d": "Benar. Perbuatan curang adalah satu dari 7 tipologi delik korupsi dalam UU Tipikor.",
+        "e": "Salah. Capaian target kinerja adalah evaluasi kompetensi manajerial."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-017",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "whistleblowing-system-wbs",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Mekanisme internal instansi yang dirancang untuk menerima, memproses, menindaklanjuti laporan dugaan korupsi, serta memberikan perlindungan kerahasiaan identitas bagi pelapor internal disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Sistem Pengendalian Intern Pemerintah (SPIP)"
+      },
+      {
+        "option_id": "b",
+        "text": "Laporan Harta Kekayaan Penyelenggara Negara (LHKPN)"
+      },
+      {
+        "option_id": "c",
+        "text": "Unit Pengendalian Gratifikasi (UPG)"
+      },
+      {
+        "option_id": "d",
+        "text": "Zona Integritas Wilayah Bebas dari Korupsi (WBK)"
+      },
+      {
+        "option_id": "e",
+        "text": "Whistleblowing System (WBS)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Whistleblowing System (WBS) adalah sarana pelaporan dugaan tindak pidana korupsi oleh pegawai internal dengan jaminan perlindungan identitas saksi pelapor.",
+      "per_option": {
+        "a": "Salah. SPIP adalah sistem manajemen pengendalian risiko operasional pemerintah.",
+        "b": "Salah. LHKPN adalah laporan kepemilikan aset pejabat publik.",
+        "c": "Salah. UPG adalah unit teknis penerima laporan pemberian gratifikasi.",
+        "d": "Salah. WBK adalah predikat akreditasi unit kerja reformasi birokrasi.",
+        "e": "Benar. WBS adalah sistem pelaporan pelanggaran dengan proteksi kerahasiaan pelapor."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-018",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "benturan-kepentingan-conflict-of-interest",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang pejabat pembuat komitmen (PPK) menunjuk perusahaan percetakan milik adik kandungnya sebagai pemenang langsung proyek buku pedoman dinas tanpa lelang transparan. Situasi pelanggaran etika ini dikategorikan sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Benturan Kepentingan (Conflict of Interest)"
+      },
+      {
+        "option_id": "b",
+        "text": "Kekhilafan administratif tanpa sengaja"
+      },
+      {
+        "option_id": "c",
+        "text": "Efisiensi birokrasi percepatan serapan anggaran"
+      },
+      {
+        "option_id": "d",
+        "text": "Pemberian subsidi keluarga kurang mampu"
+      },
+      {
+        "option_id": "e",
+        "text": "Solidaritas kekeluargaan yang dibenarkan adat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Benturan kepentingan terjadi ketika seorang pejabat publik memiliki kepentingan pribadi/keluarga yang mempengaruhi netralitas dan kualitas keputusannya.",
+      "per_option": {
+        "a": "Benar. Menunjuk usaha keluarga sendiri adalah bentuk benturan kepentingan dalam pengadaan.",
+        "b": "Salah. Penunjukan langsung keluarga bukan kekhilafan, melainkan kesengajaan nepotisme.",
+        "c": "Salah. Melanggar hukum tidak dapat dibenarkan atas nama efisiensi.",
+        "d": "Salah. Pengadaan dinas bukan program bansos keluarga.",
+        "e": "Salah. Hukum positif melarang nepotisme primordial dalam tata kelola uang negara."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-019",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kewajiban-lhkpn-asn",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Penyelenggara negara dan pejabat strategis wajib melaporkan harta kekayaannya secara berkala melalui instrumen e-LHKPN ke Komisi Pemberantasan Korupsi dengan tujuan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menentukan besaran pajak penghasilan yang akan disita langsung oleh KPK"
+      },
+      {
+        "option_id": "b",
+        "text": "Menjamin transparansi kepemilikan aset, mencegah perolehan kekayaan tidak sah (illicit enrichment), dan menegakkan akuntabilitas publik"
+      },
+      {
+        "option_id": "c",
+        "text": "Memamerkan prestasi kesuksesan finansial pejabat kepada khalayak umum"
+      },
+      {
+        "option_id": "d",
+        "text": "Menyeleksi pejabat yang berhak mendapatkan tambahan modal pinjaman bank pemerintah"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengurangi jumlah kepemilikan tabungan pribadi pejabat menjadi nol rupiah"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "LHKPN adalah instrumen transparansi untuk mengawasi kejujuran dan integritas perolehan kekayaan pejabat negara agar terhindar dari tindak pidana korupsi.",
+      "per_option": {
+        "a": "Salah. KPK bukan lembaga pemungut pajak negara (itu wewenang Ditjen Pajak).",
+        "b": "Benar. LHKPN bertujuan menegakkan transparansi dan mencegah penumpukan kekayaan haram.",
+        "c": "Salah. LHKPN bukan ajang pamer kekayaan (hedonisme).",
+        "d": "Salah. LHKPN bukan jaminan aplikasi kredit perbankan.",
+        "e": "Salah. LHKPN tidak melarang kepemilikan aset sah yang wajar."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-020",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "predikat-wbk-wbbm",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam pembangunan Zona Integritas (ZI) menuju Wilayah Bebas dari Korupsi (WBK) dan Wilayah Birokrasi Bersih dan Melayani (WBBM), unit kerja instansi pemerintah dinilai pada enam area perubahan, salah satunya adalah penguatan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kekuasaan pimpinan unit kerja agar tidak dapat diaudit"
+      },
+      {
+        "option_id": "b",
+        "text": "Anggaran belanja dinas tanpa pertanggungjawaban"
+      },
+      {
+        "option_id": "c",
+        "text": "Akuntabilitas Kinerja dan Pengawasan"
+      },
+      {
+        "option_id": "d",
+        "text": "Pemberian honorarium tambahan non-tata usaha"
+      },
+      {
+        "option_id": "e",
+        "text": "Pembatasan akses informasi publik bagi wartawan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Enam area perubahan Zona Integritas: 1) Manajemen Perubahan, 2) Penataan Tatalaksana, 3) Penataan Sistem Manajemen SDM, 4) Penguatan Akuntabilitas Kinerja, 5) Penguatan Pengawasan, 6) Peningkatan Kualitas Pelayanan Publik.",
+      "per_option": {
+        "a": "Salah. ZI justru membatasi kekuasaan absolut pimpinan dengan transparansi.",
+        "b": "Salah. Seluruh belanja wajib dipertanggungjawabkan.",
+        "c": "Benar. Penguatan Akuntabilitas Kinerja dan Pengawasan adalah dua dari enam pilar ZI.",
+        "d": "Salah. Honor siluman melanggar integritas.",
+        "e": "Salah. Menutup akses publik bertentangan dengan pilar pelayanan publik prima."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

@@ -217,6 +217,90 @@
     "status": "passed"
   },
   {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-019",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-020",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-021",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "persen",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-022",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "persen",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-023",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "desimal",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-024",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "desimal",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-025",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "selisih-kuadrat",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-026",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "selisih-kuadrat",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-027",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "bilangan-negatif",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-028",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "bilangan-negatif",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-029",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-030",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "persen",
+    "status": "passed"
+  },
+  {
     "question_id": "q-tiu-numerik-02-deret-angka-901",
     "topic_id": "tiu-numerik-02-deret-angka",
     "method": "script",
@@ -396,6 +480,90 @@
     "topic_id": "tiu-numerik-02-deret-angka",
     "method": "script",
     "solver_id": "deret-bergantian",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-019",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "aritmetika-tingkat-1",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-020",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "aritmetika-tingkat-1",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-021",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "geometri",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-022",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "geometri",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-023",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "fibonacci",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-024",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "fibonacci",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-025",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "larik-dua-tingkat",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-026",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "larik-dua-tingkat",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-027",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "deret-alfabet",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-028",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "deret-alfabet",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-029",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "aritmetika-tingkat-1",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-030",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "geometri",
     "status": "passed"
   },
   {
@@ -581,6 +749,90 @@
     "status": "passed"
   },
   {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-019",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "perbandingan-senilai",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-020",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "perbandingan-senilai",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-021",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "perbandingan-berbalik-nilai",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-022",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "perbandingan-berbalik-nilai",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-023",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "persamaan-linear",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-024",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "persamaan-linear",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-025",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "persamaan-linear",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-026",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "perbandingan-senilai",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-027",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "perbandingan-berbalik-nilai",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-028",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "perbandingan-senilai",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-029",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "persamaan-linear",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-030",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "perbandingan-berbalik-nilai",
+    "status": "passed"
+  },
+  {
     "question_id": "q-tiu-numerik-04-soal-cerita-901",
     "topic_id": "tiu-numerik-04-soal-cerita",
     "method": "script",
@@ -760,6 +1012,90 @@
     "topic_id": "tiu-numerik-04-soal-cerita",
     "method": "script",
     "solver_id": "pekerjaan-produktivitas",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-019",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "kecepatan-jarak-waktu",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-020",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "kecepatan-jarak-waktu",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-021",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "aritmetika-sosial",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-022",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "aritmetika-sosial",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-023",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "pekerja-waktu",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-024",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "pekerja-waktu",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-025",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "kecepatan-jarak-waktu",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-026",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "aritmetika-sosial",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-027",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "pekerja-waktu",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-028",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "kecepatan-jarak-waktu",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-029",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "aritmetika-sosial",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-030",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "pekerja-waktu",
     "status": "passed"
   }
 ]

@@ -1498,5 +1498,605 @@
     "last_verified": "2026-11-08",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-013",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "ejaan-eyd-v-huruf-kapital",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Pedoman Umum Ejaan Bahasa Indonesia (EYD Edisi V), penulisan huruf kapital yang BENAR terdapat pada kalimat...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Presiden Republik Indonesia Joko Widodo meresmikan proyek infrastruktur Pusat Data Nasional kemarin."
+      },
+      {
+        "option_id": "b",
+        "text": "Banyak turis asing yang berlibur ke Pulau Bali untuk menikmati Tari kecak."
+      },
+      {
+        "option_id": "c",
+        "text": "Kami membeli jeruk Bali dan pisang Ambon di pasar tradisional terdekat."
+      },
+      {
+        "option_id": "d",
+        "text": "Ayah membaca Surat Kabar Kompas sambil meminum secangkir Teh hangat."
+      },
+      {
+        "option_id": "e",
+        "text": "Semua peserta seleksi cpns wajib membawa kartu tanda peserta ujian."
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Nama jabatan yang diikuti nama orang resmi ditulis kapital: Presiden Republik Indonesia Joko Widodo. Nama jenis buah tidak dikapitalisasi (jeruk bali, pisang ambon). Nama tarian tradisional kata tari dan jenis tidak dikapitalisasi kecuali nama diri.",
+      "per_option": {
+        "a": "Benar. Jabatan yang melekat pada nama diri ditulis dengan huruf kapital.",
+        "b": "Salah. Tari kecak seharusnya tari kecak (bukan huruf kapital).",
+        "c": "Salah. Jeruk bali dan pisang ambon adalah nama jenis, huruf kecil.",
+        "d": "Salah. Surat kabar dan teh bukan nama diri.",
+        "e": "Salah. CPNS adalah singkatan resmi yang wajib kapital."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-014",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "penulisan-kata-gabung-terikat",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Penulisan bentuk terikat yang BENAR sesuai kaidah tata bahasa bahasa Indonesia baku adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "sub unsur, pasca sarjana, antar kota, dan tuna wisma"
+      },
+      {
+        "option_id": "b",
+        "text": "subunsur, pascasarjana, antarkota, dan tunawisma"
+      },
+      {
+        "option_id": "c",
+        "text": "sub-unsur, pasca-sarjana, antar-kota, dan tuna-wisma"
+      },
+      {
+        "option_id": "d",
+        "text": "subUnsur, pascaSarjana, antarKota, dan tunaWisma"
+      },
+      {
+        "option_id": "e",
+        "text": "sub_unsur, pasca_sarjana, antar_kota, dan tuna_wisma"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Bentuk terikat (sub-, pasca-, antar-, tuna-, pra-, multi-, dsb.) ditulis serangkai langsung dengan kata dasar yang mengikutinya tanpa spasi atau tanda hubung.",
+      "per_option": {
+        "a": "Salah. Dipisah dengan spasi melanggar kaidah bentuk terikat.",
+        "b": "Benar. Bentuk terikat wajib ditulis serangkai: pascasarjana, antarkota, subunsur.",
+        "c": "Salah. Tanda hubung hanya digunakan jika diikuti kata yang diawali huruf kapital (antar-ASEAN).",
+        "d": "Salah. CamelCase bukan konvensi ejaan bahasa Indonesia baku.",
+        "e": "Salah. Underscore bukan tanda baca baku bahasa Indonesia."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-015",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kalimat-efektif-kelogisan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kalimat berikut yang memenuhi syarat sebagai KALIMAT EFEKTIF adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bagi para peserta ujian yang membawa tas harap dititipkan di loker tempat penitipan barang."
+      },
+      {
+        "option_id": "b",
+        "text": "Untuk mempersingkat waktu, marilah kita segera memulai acara pembukaan ini."
+      },
+      {
+        "option_id": "c",
+        "text": "Panitia mengumumkan bahwa pelaksanaan ujian SKD CPNS akan dimulai tepat pukul 08.00 WIB."
+      },
+      {
+        "option_id": "d",
+        "text": "Dalam rapat itu membicarakan tentang peningkatan mutu pelayanan publik kantor dinas."
+      },
+      {
+        "option_id": "e",
+        "text": "Meskipun menghadapi kendala teknis jaringan, tetapi sistem aplikasi tetap berhasil dipulihkan."
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kalimat efektif harus memiliki subjek yang jelas, tidak ambigu, tidak mubazir kata (pleonasme), dan tidak menggunakan konjungsi ganda (meskipun... tetapi...).",
+      "per_option": {
+        "a": "Salah. Subjek tidak jelas karena diawali preposisi \"Bagi\", dan kata \"para peserta\" mubazir.",
+        "b": "Salah. \"Mempersingkat waktu\" tidak logis (waktu tidak dapat dipersingkat, melainkan menghemat waktu).",
+        "c": "Benar. Kalimat efektif dengan struktur S-P-O-K yang jelas dan logis.",
+        "d": "Salah. Preposisi \"Dalam\" mengaburkan subjek, dan kata \"tentang\" setelah predikat transitif tidak baku.",
+        "e": "Salah. Penggunaan konjungsi subordinatif ganda \"meskipun ... tetapi\" merusak struktur kalimat."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-016",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kata-baku-dan-tidak-baku",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Deretan kata di bawah ini yang SELURUHNYA merupakan kata baku menurut KBBI adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "kwitansi, jadual, kwalitas, karir, dan otentik"
+      },
+      {
+        "option_id": "b",
+        "text": "kuitansi, jadual, kualitas, karier, dan otentik"
+      },
+      {
+        "option_id": "c",
+        "text": "kwitansi, jadwal, kwalitas, karir, dan autentik"
+      },
+      {
+        "option_id": "d",
+        "text": "kuitansi, jadwal, kualitas, karier, dan autentik"
+      },
+      {
+        "option_id": "e",
+        "text": "kuitansi, jadwal, kualitas, karir, dan otentik"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Bentuk baku menurut KBBI: kuitansi (bukan kwitansi), jadwal (bukan jadual), kualitas (bukan kwalitas), karier (bukan karir), autentik (bukan otentik).",
+      "per_option": {
+        "a": "Salah. Kwitansi, jadual, kwalitas, karir, otentik adalah bentuk tidak baku.",
+        "b": "Salah. Jadual dan otentik tidak baku.",
+        "c": "Salah. Kwitansi dan karir tidak baku.",
+        "d": "Benar. Seluruh kata merupakan lema baku KBBI: kuitansi, jadwal, kualitas, karier, autentik.",
+        "e": "Salah. Karir dan otentik tidak baku."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-017",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "penggunaan-tanda-baca-titik-koma",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Penggunaan tanda titik koma (;) yang BENAR menurut kaidah EYD terdapat pada kalimat...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Ibu membeli perlengkapan dapur; seperti wajan, panci, dan spatula."
+      },
+      {
+        "option_id": "b",
+        "text": "Jika tugas ini selesai; kami akan segera menyerahkannya kepada atasan."
+      },
+      {
+        "option_id": "c",
+        "text": "Semua peserta ujian hadir; kecuali peserta nomor antrean sembilan."
+      },
+      {
+        "option_id": "d",
+        "text": "Rapat ditunda; karena pimpinan dinas mendadak ada tugas ke luar kota."
+      },
+      {
+        "option_id": "e",
+        "text": "Hari sudah larut malam; para staf teknologi informasi masih tekun memantau pemulihan server."
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Tanda titik koma (;) digunakan sebagai pengganti konjungsi untuk memisahkan bagian kalimat yang sejenis dan setara dalam kalimat majemuk setara.",
+      "per_option": {
+        "a": "Salah. Tidak boleh ditaruh sebelum kata perincian \"seperti\".",
+        "b": "Salah. Anak kalimat di awal dipisahkan tanda koma, bukan titik koma.",
+        "c": "Salah. Preposisi perkecualian tidak diawali titik koma.",
+        "d": "Salah. Sebelum konjungsi sebab \"karena\" tidak menggunakan titik koma.",
+        "e": "Benar. Memisahkan dua klausa majemuk setara yang tidak dihubungkan konjungsi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-018",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "penulisan-surat-dinas-resmi",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam tata naskah dinas resmi instansi pemerintah, penulisan alamat tujuan surat yang BENAR sesuai kaidah bahasa Indonesia adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Yth. Kepala Badan Kepegawaian Negara\nJalan Mayor Jenderal Sutoyo No. 12\nJakarta Timur"
+      },
+      {
+        "option_id": "b",
+        "text": "Kepada Yth. Bapak Kepala Badan Kepegawaian Negara\nJl. Mayjen Sutoyo No. 12\nJakarta Timur"
+      },
+      {
+        "option_id": "c",
+        "text": "Kepada Yth. Kepala BKN\nJln. Mayjen Sutoyo 12\nJakarta Timur."
+      },
+      {
+        "option_id": "d",
+        "text": "Yth: Kepala Badan Kepegawaian Negara\nJalan Mayjen. Sutoyo No 12\nJakarta Timur"
+      },
+      {
+        "option_id": "e",
+        "text": "Kepada: Yth. Kepala BKN Pusat\nDi Tempat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kaidah alamat surat dinas: 1) Tidak menggunakan kata \"Kepada\", 2) Tidak menggunakan kata sapaan \"Bapak/Ibu\" jika diikuti nama jabatan, 3) Kata \"Jalan\" tidak disingkat \"Jl./Jln.\", 4) Tanpa tanda titik dua (:) setelah Yth, 5) Di akhir baris tidak diberi tanda titik.",
+      "per_option": {
+        "a": "Benar. Sesuai seluruh kaidah tata naskah dinas baku.",
+        "b": "Salah. Pemborosan \"Kepada Yth\", singkatan \"Jl.\", dan penambahan sapaan \"Bapak\".",
+        "c": "Salah. Menggunakan \"Kepada\", singkatan \"Jln.\", dan tanda titik di akhir baris.",
+        "d": "Salah. Menggunakan titik dua setelah Yth.",
+        "e": "Salah. Penggunaan frasa \"Di Tempat\" tidak baku."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-019",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "makna-kata-konotasi-denotasi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kalimat manakah di bawah ini yang menggunakan kata bermakna DENOTASI (makna sebenarnya)?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pejabat korup itu akhirnya harus merasakan pahitnya meja hijau pengadilan tipikor."
+      },
+      {
+        "option_id": "b",
+        "text": "Petugas kebersihan memotong dahan pohon yang patah dan menutupi jalan masuk kantor dinas."
+      },
+      {
+        "option_id": "c",
+        "text": "Karyawan teladan tersebut menjadi anak emas pimpinan karena dedikasinya yang tinggi."
+      },
+      {
+        "option_id": "d",
+        "text": "Sikapnya yang tinggi hati membuat rekan kerjanya merasa enggan untuk berdiskusi."
+      },
+      {
+        "option_id": "e",
+        "text": "Kabar angin mengenai mutasi pejabat struktural itu meresahkan pegawai kantor."
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Denotasi adalah makna lugas sebenarnya sesuai arti leksikal tanpa kiasan. Memotong dahan pohon bermakna harfiah tindakan fisik.",
+      "per_option": {
+        "a": "Salah. \"Meja hijau\" adalah konotasi pengadilan peradilan.",
+        "b": "Benar. \"Memotong dahan pohon\" adalah makna fisik denotatif sebenarnya.",
+        "c": "Salah. \"Anak emas\" adalah konotasi orang yang paling disayangi/diistimewakan.",
+        "d": "Salah. \"Tinggi hati\" adalah konotasi sombong/angkuh.",
+        "e": "Salah. \"Kabar angin\" adalah konotasi desas-desus rumor."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-020",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "penulisan-unsur-serapan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Penulisan kata serapan asing ke dalam bahasa Indonesia baku yang TEPAT adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "standarisasi, efektifitas, sinkronisir, dan hirarki"
+      },
+      {
+        "option_id": "b",
+        "text": "standardisasi, efektifitas, sinkronisasi, dan hirarki"
+      },
+      {
+        "option_id": "c",
+        "text": "standardisasi, efektivitas, sinkronisasi, dan hierarki"
+      },
+      {
+        "option_id": "d",
+        "text": "standarisasi, efektivitas, sinkronisasi, dan hierarki"
+      },
+      {
+        "option_id": "e",
+        "text": "standarisasi, efektivitas, sinkronisir, dan hierarkis"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Penyerapan baku: standardization -> standardisasi (bukan standarisasi), effectiveness -> efektivitas (bukan efektifitas), synchronization -> sinkronisasi, hierarchy -> hierarki (bukan hirarki).",
+      "per_option": {
+        "a": "Salah. Standarisasi, efektifitas, hirarki adalah bentuk tidak baku.",
+        "b": "Salah. Efektifitas dan hirarki tidak baku.",
+        "c": "Benar. Seluruh penyerapan baku: standardisasi, efektivitas, sinkronisasi, hierarki.",
+        "d": "Salah. Standarisasi tidak baku.",
+        "e": "Salah. Standarisasi dan sinkronisir tidak baku."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]
