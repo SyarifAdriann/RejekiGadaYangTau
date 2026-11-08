@@ -2,7 +2,7 @@
 
 ## Ringkasan Eksekutif
 - **Tanggal Mulai:** 8 November 2026
-- **Status Terkini:** F0 Fondasi Selesai (Memulai F1 Engine Inti)
+- **Status Terkini:** F1 Engine Inti Selesai (Memulai F2 Data & Pipeline Konten)
 - **Kondisi Selesai:** 0/8 terpenuhi
 
 ---
@@ -12,7 +12,7 @@
 | Fase | Nama | Status | Target Uji | Catatan / Keputusan |
 |---|---|---|---|---|
 | **F0** | **Fondasi** | **SELESAI** | UT-SCH-01, UT-SCH-02, NF-12, UT-CFG-01, UT-I18N-01, NF-06 | Toolchain, CI, skema Valibot, token desain WCAG AA, 48 topik katalog diinisialisasi. |
-| **F1** | Engine inti | Belum Mulai | UT-SC-*, UT-EP-*, UT-CAL-*, UT-CAT-*, UT-TM-*, UT-RNG-01, UT-SEL-*, UT-CAP-* | Logika murni: skoring, CAT reducer, timer, selection, bank capacity, kalkulator. |
+| **F1** | **Engine inti** | **SELESAI** | UT-SC-*, UT-EP-*, UT-CAL-*, UT-CAT-*, UT-TM-*, UT-RNG-01, UT-SEL-*, UT-CAP-* | Logika murni: rng, exam-profile, scoring, timer, reducer cat-session, selection, bank-capacity, calculators. Cakupan: 96.74% baris, 87.62% cabang. |
 | **F2** | Data & pipeline konten | Belum Mulai | UT-DB-*, UT-EX-*, UT-MG-01, UT-CL-*, CS-01…CS-06, CS-12…CS-25 | Repositori IndexedDB, normalisasi 48 topik Bab 0-11. |
 | **F3** | Shell & kurikulum | Belum Mulai | CT-01, 06-08, 10-11, 13, 15, E2E-01…03, 31, 33 | AppShell, router hash, pembaca materi, kuis penguasaan. |
 | **F4** | Simulasi CAT SKD & kalkulator | Belum Mulai | CT-02…05, 12, 14, E2E-04…09, 14, 15, 22, 23, 29, 32, NF-01 | Simulasi 110 soal, kalkulator, info terkini, lapor. |

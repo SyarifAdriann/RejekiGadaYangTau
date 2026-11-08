@@ -1,7 +1,17 @@
-import type { OptionId, Subtest } from '../schema/enums';
-import type { QuestionCompiled, QuestionSource } from '../schema/content';
+import type { OptionId, ScoringModel, Subtest } from '../schema/enums';
 import type { Session, SessionResult } from '../schema/user-data';
 import { evaluateCategory } from './exam-profile';
+
+export interface ScorableQuestion {
+  scoring_model: ScoringModel;
+  answer_key: OptionId;
+  options: readonly {
+    option_id: OptionId;
+    score?: number;
+    text?: string;
+    text_html?: string;
+  }[];
+}
 
 export interface ItemScoreResult {
   score: number;
@@ -17,7 +27,7 @@ export interface ItemScoreResult {
  */
 export function scoreItem(
   selectedOptionId: OptionId | null,
-  question: Pick<QuestionSource | QuestionCompiled, 'scoring_model' | 'answer_key' | 'options'>,
+  question: ScorableQuestion,
   config?: { points_per_correct?: number; max_points_per_question?: number }
 ): ItemScoreResult {
   const pointsPerCorrect = config?.points_per_correct ?? 5;
@@ -79,7 +89,7 @@ export function scoreSession(
   >,
   questionsMap: Record<
     string,
-    Pick<QuestionSource | QuestionCompiled, 'scoring_model' | 'answer_key' | 'options' | 'subtest'>
+    ScorableQuestion & { subtest?: Subtest | null }
   >,
   clock: { now(): number }
 ): SessionResult {

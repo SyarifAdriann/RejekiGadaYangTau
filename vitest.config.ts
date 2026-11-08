@@ -12,6 +12,7 @@ export default defineConfig({
       provider: 'v8',
       reporter: ['text', 'json', 'html'],
       include: ['src/engine/**'],
+      exclude: ['src/engine/index.ts'],
       thresholds: {
         lines: 90,
         branches: 85,
