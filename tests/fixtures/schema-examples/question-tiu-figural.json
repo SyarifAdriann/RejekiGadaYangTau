@@ -1,0 +1,104 @@
+{
+  "question_id": "q-tiu-figural-01-transformasi-003",
+  "topic_id": "tiu-figural-01-transformasi",
+  "scope": "skd",
+  "subtest": "tiu",
+  "tiu_area": "figural",
+  "subtopic": "rotasi",
+  "difficulty": "mudah",
+  "usage": "bank",
+  "scoring_model": "benar_salah",
+  "origin": "original",
+  "stem": "Perhatikan pola gambar berikut. Gambar yang melengkapi pola adalah ...",
+  "stem_figure": {
+    "svg_path": "q-tiu-figural-01-transformasi-003-stem.svg",
+    "alt": "Tiga gambar segitiga yang berputar 90 derajat searah jarum jam pada setiap langkah; gambar keempat kosong."
+  },
+  "options": [
+    {
+      "option_id": "a",
+      "text": "",
+      "figure": {
+        "svg_path": "q-tiu-figural-01-transformasi-003-a.svg",
+        "alt": "Segitiga menghadap ke atas."
+      }
+    },
+    {
+      "option_id": "b",
+      "text": "",
+      "figure": {
+        "svg_path": "q-tiu-figural-01-transformasi-003-b.svg",
+        "alt": "Segitiga menghadap ke kanan."
+      }
+    },
+    {
+      "option_id": "c",
+      "text": "",
+      "figure": {
+        "svg_path": "q-tiu-figural-01-transformasi-003-c.svg",
+        "alt": "Segitiga menghadap ke bawah."
+      }
+    },
+    {
+      "option_id": "d",
+      "text": "",
+      "figure": {
+        "svg_path": "q-tiu-figural-01-transformasi-003-d.svg",
+        "alt": "Segitiga menghadap ke kiri."
+      }
+    },
+    {
+      "option_id": "e",
+      "text": "",
+      "figure": {
+        "svg_path": "q-tiu-figural-01-transformasi-003-e.svg",
+        "alt": "Dua segitiga berdampingan."
+      }
+    }
+  ],
+  "options_order": "shuffle",
+  "answer_key": "d",
+  "explanation": {
+    "summary": "Setiap langkah memutar segitiga 90° searah jarum jam; setelah menghadap bawah, langkah berikutnya menghadap kiri.",
+    "per_option": {
+      "a": "Posisi awal; tidak mengikuti urutan putaran.",
+      "b": "Itu posisi langkah kedua.",
+      "c": "Itu posisi langkah ketiga.",
+      "d": "Benar: langkah keempat menghadap kiri.",
+      "e": "Menambah objek; pola tidak menambah jumlah bentuk."
+    }
+  },
+  "target_seconds": 60,
+  "tags": ["rotasi"],
+  "regulation_dependent": false,
+  "figural_meta": {
+    "pattern_type": "rotasi-bertahap",
+    "transformations": ["rotasi"],
+    "shape_count": 1,
+    "rotation_degrees": 90,
+    "reflection_axis": null,
+    "generator_id": "figural-rotasi-v1",
+    "generator_seed": 90031,
+    "rule_count": 1
+  },
+  "verification": {
+    "method": "script",
+    "solver_id": "figural-rotasi-v1",
+    "params": { "seed": 90031 },
+    "verified_at": "2026-11-07",
+    "independent_resolve": "belum",
+    "spot_checked": false
+  },
+  "source_refs": [
+    {
+      "title": "Research Pack Bab 5 — spesifikasi figural",
+      "url": null,
+      "accessed_at": null,
+      "research_anchor": "Bab_5#5.7"
+    }
+  ],
+  "confidence": "verified",
+  "last_verified": "2026-11-07",
+  "revision": 1,
+  "key_revision": 1
+}

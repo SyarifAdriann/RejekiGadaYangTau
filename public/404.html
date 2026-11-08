@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mengarahkan... - Belajar CPNS</title>
+    <script>
+      // Pengalihan ke halaman utama jika terjadi 404 pada hosting statis
+      var path = window.location.pathname;
+      var repo = path.split('/')[1] || '';
+      if (repo && !path.endsWith('/')) {
+        window.location.replace('/' + repo + '/');
+      } else {
+        window.location.replace('./');
+      }
+    </script>
+  </head>
+  <body>
+    <p>Halaman tidak ditemukan. Mengarahkan kembali ke beranda...</p>
+  </body>
+</html>

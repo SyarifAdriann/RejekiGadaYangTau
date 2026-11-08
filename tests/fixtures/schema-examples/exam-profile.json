@@ -1,0 +1,143 @@
+{
+  "exam_profile_id": "skd-ta2024",
+  "kind": "skd",
+  "title": "SKD CPNS — baseline TA 2024",
+  "valid_year": 2024,
+  "origin": "baseline",
+  "duration_minutes": 100,
+  "subtests": [
+    {
+      "subtest": "twk",
+      "question_count": 30,
+      "scoring_model": "benar_salah",
+      "points_per_correct": 5,
+      "max_score": 150
+    },
+    {
+      "subtest": "tiu",
+      "question_count": 35,
+      "scoring_model": "benar_salah",
+      "points_per_correct": 5,
+      "max_score": 175
+    },
+    {
+      "subtest": "tkp",
+      "question_count": 45,
+      "scoring_model": "tkp_bobot",
+      "max_points_per_question": 5,
+      "max_score": 225
+    }
+  ],
+  "categories": [
+    {
+      "formation_category": "umum",
+      "label": "Umum",
+      "thresholds": { "twk": 65, "tiu": 80, "tkp": 166, "cumulative": null },
+      "note": "Seluruh ambang batas subtes harus terpenuhi.",
+      "special_warning": false
+    },
+    {
+      "formation_category": "kalimantan",
+      "label": "Putra/Putri Kalimantan",
+      "thresholds": { "twk": 65, "tiu": 80, "tkp": 166, "cumulative": null },
+      "note": "Seluruh ambang batas subtes harus terpenuhi.",
+      "special_warning": true
+    },
+    {
+      "formation_category": "cumlaude",
+      "label": "Lulusan terbaik/Cumlaude",
+      "thresholds": { "twk": null, "tiu": 85, "tkp": null, "cumulative": 311 },
+      "note": "Nilai kumulatif minimal 311.",
+      "special_warning": true
+    },
+    {
+      "formation_category": "diaspora",
+      "label": "Diaspora",
+      "thresholds": { "twk": null, "tiu": 85, "tkp": null, "cumulative": 311 },
+      "note": "Nilai kumulatif minimal 311.",
+      "special_warning": true
+    },
+    {
+      "formation_category": "disabilitas",
+      "label": "Penyandang disabilitas",
+      "thresholds": { "twk": null, "tiu": 60, "tkp": null, "cumulative": 286 },
+      "note": "Nilai kumulatif minimal 286.",
+      "special_warning": true
+    },
+    {
+      "formation_category": "papua",
+      "label": "Putra/Putri Papua",
+      "thresholds": { "twk": null, "tiu": 60, "tkp": null, "cumulative": 286 },
+      "note": "Nilai kumulatif minimal 286.",
+      "special_warning": true
+    },
+    {
+      "formation_category": "daerah_tertinggal",
+      "label": "Putra/Putri Daerah Tertinggal",
+      "thresholds": { "twk": null, "tiu": 60, "tkp": null, "cumulative": 286 },
+      "note": "Nilai kumulatif minimal 286.",
+      "special_warning": true
+    }
+  ],
+  "skb_selection": { "max_ratio_of_vacancy": 3, "tie_break_order": ["tkp", "tiu", "twk"] },
+  "final_score": {
+    "skd_weight": 0.4,
+    "skb_weight": 0.6,
+    "tie_break_order": ["skd_cumulative", "tkp", "tiu", "twk", "ipk", "usia_tertinggi"]
+  },
+  "simulation_modes": {
+    "mini_test": {
+      "question_count": { "twk": 6, "tiu": 7, "tkp": 9 },
+      "duration_minutes": 20,
+      "time_policy": "hard"
+    },
+    "diagnostik": { "per_topic_questions": 2, "duration_minutes": 45, "time_policy": "soft" }
+  },
+  "sampling": {
+    "difficulty_mix": {
+      "default": { "mudah": 0.3, "sedang": 0.5, "sulit": 0.2 },
+      "tkp": { "mudah": 0.25, "sedang": 0.55, "sulit": 0.2 }
+    },
+    "topic_weighting": "equal_per_topic",
+    "custom_topic_weights": null,
+    "avoid_repeat_window_sessions": 3
+  },
+  "ui": {
+    "allow_clear_answer": false,
+    "show_timer": true,
+    "confirm_before_submit": true,
+    "order": "by_subtest"
+  },
+  "confidence": "verified",
+  "last_verified": "2026-11-06",
+  "sources": [
+    {
+      "title": "Laporan Kinerja BKN — pelaksanaan seleksi 2024",
+      "url": "https://www.bkn.go.id/wp-content/uploads/2025/06/LKj_PPSS_2024.pdf",
+      "accessed_at": "2026-11-06",
+      "publisher": "BKN",
+      "research_anchor": "Bab_0#0.3.4"
+    },
+    {
+      "title": "Pengumuman Jadwal SKD CPNS BKN TA 2024",
+      "url": "https://www.bkn.go.id/wp-content/uploads/2024/10/00-Pengumuman-Jadwal-SKD-CPNS-BKN-T.A.-2024.pdf",
+      "accessed_at": "2026-11-06",
+      "publisher": "BKN",
+      "research_anchor": "Bab_0#0.3.6"
+    },
+    {
+      "title": "KepmenPANRB No. 321 Tahun 2024",
+      "url": "https://jdih.menpan.go.id/dokumen-hukum/keputusan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-321-tahun-2024-tentang-1851",
+      "accessed_at": "2026-11-06",
+      "publisher": "KemenPANRB",
+      "research_anchor": "Bab_0#0.3.6"
+    },
+    {
+      "title": "PermenPANRB No. 6 Tahun 2024",
+      "url": "https://www.bkn.go.id/wp-content/uploads/2024/08/2024permenpanrb-Pengadaan-CASN-.pdf",
+      "accessed_at": "2026-11-06",
+      "publisher": "KemenPANRB",
+      "research_anchor": "Bab_0#0.3.7"
+    }
+  ]
+}

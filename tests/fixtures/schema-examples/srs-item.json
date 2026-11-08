@@ -1,0 +1,16 @@
+{
+  "item_id": "question:q-tiu-numerik-01-berhitung-dasar-004",
+  "kind": "question",
+  "ref_id": "q-tiu-numerik-01-berhitung-dasar-004",
+  "topic_id": "tiu-numerik-01-berhitung-dasar",
+  "state": "belajar",
+  "ease_factor": 2.3,
+  "interval_days": 3,
+  "repetitions": 2,
+  "lapses": 1,
+  "due_date": "2026-11-12",
+  "last_reviewed_at": 1793000500000,
+  "last_grade": 2,
+  "created_at": 1792900000000,
+  "suspended": false
+}

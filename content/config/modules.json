@@ -1,0 +1,138 @@
+[
+  {
+    "module_id": "seleksi-regulasi",
+    "title": "Regulasi dan Format Resmi CPNS",
+    "description": "Dasar hukum, tahapan, format ujian, dan sistem seleksi CPNS nasional.",
+    "order": 1,
+    "scope": "panduan",
+    "subtests": [],
+    "source_chapter": "Bab_0",
+    "source_file": "Bab_0_Regulasi_Format_Resmi_CPNS.md"
+  },
+  {
+    "module_id": "administrasi-formasi",
+    "title": "Panduan Administrasi & Strategi Memilih Formasi",
+    "description": "Persyaratan dokumen, pendaftaran SSCASN, dan strategi memilih formasi jalur IT.",
+    "order": 2,
+    "scope": "panduan",
+    "subtests": [],
+    "source_chapter": "Bab_1",
+    "source_file": "Bab_1_Panduan_Administrasi_Strategi_Memilih_Formasi_CPNS.md"
+  },
+  {
+    "module_id": "twk",
+    "title": "Tes Wawasan Kebangsaan (TWK)",
+    "description": "Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika, Bela Negara, dan Integritas.",
+    "order": 3,
+    "scope": "skd",
+    "subtests": [
+      "twk"
+    ],
+    "source_chapter": "Bab_2",
+    "source_file": "Bab_2_TWK_Pancasila_UUD_Sejarah_Integritas_CPNS.md"
+  },
+  {
+    "module_id": "tiu-verbal",
+    "title": "TIU Verbal & Penalaran Logis",
+    "description": "Kosakata, analogi kata, pemahaman bacaan kritis, silogisme, dan analitis.",
+    "order": 4,
+    "scope": "skd",
+    "subtests": [
+      "tiu"
+    ],
+    "source_chapter": "Bab_3",
+    "source_file": "Bab_3_TIU_Verbal_Analitis_CPNS.md"
+  },
+  {
+    "module_id": "tiu-numerik",
+    "title": "TIU Numerik & Berhitung",
+    "description": "Operasi hitung dasar, deret angka, perbandingan kuantitatif, dan soal cerita matematis.",
+    "order": 5,
+    "scope": "skd",
+    "subtests": [
+      "tiu"
+    ],
+    "source_chapter": "Bab_4",
+    "source_file": "Bab_4_TIU_Numerik_CPNS.md"
+  },
+  {
+    "module_id": "tiu-figural",
+    "title": "TIU Penalaran Figural",
+    "description": "Pola spasial, rotasi, pencerminan, serial atribut, analogi, dan matriks 2D.",
+    "order": 6,
+    "scope": "skd",
+    "subtests": [
+      "tiu"
+    ],
+    "source_chapter": "Bab_5",
+    "source_file": "Bab_5_TIU_Figural_CPNS.md"
+  },
+  {
+    "module_id": "tkp",
+    "title": "Tes Karakteristik Pribadi (TKP)",
+    "description": "Core values BerAKHLAK, pelayanan publik, etika ASN, jejaring, dan antiradikalisme.",
+    "order": 7,
+    "scope": "skd",
+    "subtests": [
+      "tkp"
+    ],
+    "source_chapter": "Bab_6",
+    "source_file": "Bab_6_TKP_BerAKHLAK_ASN_Pelayanan_Publik_CPNS.md"
+  },
+  {
+    "module_id": "asn-pasca-lulus",
+    "title": "Kehidupan ASN & Pasca-Lulus",
+    "description": "Masa CPNS, Latsar, hak gaji dan tunjangan, penempatan, dan jabatan fungsional IT.",
+    "order": 8,
+    "scope": "panduan",
+    "subtests": [],
+    "source_chapter": "Bab_7",
+    "source_file": "Bab_7_Kehidupan_ASN_Pasca_Lulus_CPNS.md"
+  },
+  {
+    "module_id": "skb-it-1",
+    "title": "SKB IT 1: Pemrograman, Basis Data & RPL",
+    "description": "Algoritma pemrograman, struktur data, SQL basis data, dan rekayasa perangkat lunak.",
+    "order": 9,
+    "scope": "skb_it",
+    "subtests": [
+      "skb_it"
+    ],
+    "source_chapter": "Bab_8",
+    "source_file": "Bab_8_SKB_IT_Pemrograman_Struktur_Data_Basis_Data_RPL.md"
+  },
+  {
+    "module_id": "skb-it-2",
+    "title": "SKB IT 2: Jaringan, Keamanan, Cloud & Proyek",
+    "description": "Arsitektur jaringan, sistem operasi, keamanan siber, cloud computing, data/BI, dan tata kelola proyek.",
+    "order": 10,
+    "scope": "skb_it",
+    "subtests": [
+      "skb_it"
+    ],
+    "source_chapter": "Bab_9",
+    "source_file": "Bab_9_SKB_IT_Jaringan_Keamanan_OS_Cloud_Data_Manajemen_Proyek.md"
+  },
+  {
+    "module_id": "skb-it-regulasi",
+    "title": "SKB IT 3: Regulasi & Tata Kelola SPBE",
+    "description": "Arsitektur SPBE, Satu Data Indonesia, UU ITE, PDP, serta persiapan wawancara/praktik kerja.",
+    "order": 11,
+    "scope": "skb_it",
+    "subtests": [
+      "skb_it"
+    ],
+    "source_chapter": "Bab_10",
+    "source_file": "Bab_10_Regulasi_Tata_Kelola_TI_Pemerintah_SPBE_SDI_PDP_CPNS.md"
+  },
+  {
+    "module_id": "strategi-belajar",
+    "title": "Strategi Ujian & Manajemen Belajar",
+    "description": "Diagnosis kelemahan, template rencana 7/14/21/30 hari, manajemen stres hari-H, glosarium, dan FAQ.",
+    "order": 12,
+    "scope": "panduan",
+    "subtests": [],
+    "source_chapter": "Bab_11",
+    "source_file": "Bab_11_Strategi_Ujian_Rencana_Belajar_Manajemen_Stres_Glosarium_CPNS.md"
+  }
+]

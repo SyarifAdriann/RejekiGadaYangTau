@@ -1,0 +1,21 @@
+{
+  "card_id": "c-tiu-numerik-02-deret-angka-001",
+  "topic_id": "tiu-numerik-02-deret-angka",
+  "kind": "rumus",
+  "front": "Suku ke-n deret aritmetika",
+  "back": "`Un = a + (n − 1)b`, dengan `a` suku pertama dan `b` beda.",
+  "source_anchor": "key_facts",
+  "regulation_dependent": false,
+  "regulation_year": null,
+  "confidence": "verified",
+  "last_verified": "2026-11-07",
+  "source_refs": [
+    {
+      "title": "Research Pack Bab 4 — Topik 4.2",
+      "url": null,
+      "accessed_at": null,
+      "research_anchor": "Bab_4#4.2"
+    }
+  ],
+  "revision": 1
+}

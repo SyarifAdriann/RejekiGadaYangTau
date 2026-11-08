@@ -1,0 +1,63 @@
+{
+  "question_id": "q-tiu-numerik-01-berhitung-dasar-004",
+  "topic_id": "tiu-numerik-01-berhitung-dasar",
+  "scope": "skd",
+  "subtest": "tiu",
+  "tiu_area": "numerik",
+  "subtopic": "persentase-bertingkat",
+  "difficulty": "sulit",
+  "usage": "bank",
+  "scoring_model": "benar_salah",
+  "origin": "original",
+  "stem": "Harga barang Rp200.000 naik 10%, kemudian turun 10% dari harga baru. Harga akhirnya adalah ...",
+  "options": [
+    { "option_id": "a", "text": "Rp180.000", "value": 180000 },
+    { "option_id": "b", "text": "Rp198.000", "value": 198000 },
+    { "option_id": "c", "text": "Rp200.000", "value": 200000 },
+    { "option_id": "d", "text": "Rp202.000", "value": 202000 },
+    { "option_id": "e", "text": "Rp220.000", "value": 220000 }
+  ],
+  "options_order": "fixed",
+  "answer_key": "b",
+  "explanation": {
+    "summary": "Persentase bertingkat dihitung berurutan pada basis yang berubah.",
+    "steps": [
+      "Setelah naik 10%: 200.000 × 1,10 = 220.000.",
+      "Setelah turun 10% dari harga baru: 220.000 × 0,90 = 198.000."
+    ],
+    "per_option": {
+      "a": "Menganggap naik 10% lalu turun 10% menjadi turun 10% dari harga awal.",
+      "b": "Benar: 200.000 × 1,10 × 0,90 = 198.000.",
+      "c": "Menganggap kenaikan dan penurunan 10% saling menghapus; basisnya berbeda.",
+      "d": "Salah hitung: menambahkan 1% bukannya mengurangi 1% secara efektif.",
+      "e": "Hanya menghitung kenaikan 10%, mengabaikan penurunan."
+    },
+    "pitfall": "Persentase pada basis yang berubah tidak bisa dijumlahkan langsung."
+  },
+  "target_seconds": 75,
+  "tags": ["persen"],
+  "regulation_dependent": false,
+  "regulation_year": null,
+  "tkp_meta": null,
+  "figural_meta": null,
+  "verification": {
+    "method": "script",
+    "solver_id": "persen-bertingkat",
+    "params": { "basis": 200000, "perubahan": [10, -10] },
+    "verified_at": "2026-11-07",
+    "independent_resolve": "belum",
+    "spot_checked": false
+  },
+  "source_refs": [
+    {
+      "title": "Research Pack Bab 4 — Topik 4.1",
+      "url": null,
+      "accessed_at": null,
+      "research_anchor": "Bab_4#4.1"
+    }
+  ],
+  "confidence": "verified",
+  "last_verified": "2026-11-07",
+  "revision": 1,
+  "key_revision": 1
+}

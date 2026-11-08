@@ -1,0 +1,70 @@
+{
+  "question_id": "q-tkp-01-berakhlak-002",
+  "topic_id": "tkp-01-berakhlak",
+  "scope": "skd",
+  "subtest": "tkp",
+  "tiu_area": null,
+  "subtopic": "akuntabel",
+  "difficulty": "sedang",
+  "usage": "bank",
+  "scoring_model": "tkp_bobot",
+  "origin": "original",
+  "stem": "Kamu menemukan angka pada laporan unitmu yang salah input dan sudah terkirim ke atasan. Tindakanmu ...",
+  "options": [
+    { "option_id": "a", "text": "Diam saja agar tidak ada yang tahu.", "score": 1 },
+    { "option_id": "b", "text": "Memperbaiki diam-diam tanpa memberi tahu siapa pun.", "score": 2 },
+    { "option_id": "c", "text": "Menunggu ada yang menemukan kesalahan itu.", "score": 3 },
+    {
+      "option_id": "d",
+      "text": "Memberi tahu rekan kerja dan membiarkan mereka menangani.",
+      "score": 4
+    },
+    {
+      "option_id": "e",
+      "text": "Segera melaporkan kesalahan, menyampaikan koreksi sesuai prosedur, dan memeriksa penyebabnya agar tidak berulang.",
+      "score": 5
+    }
+  ],
+  "options_order": "shuffle",
+  "answer_key": "e",
+  "explanation": {
+    "summary": "Mengakui kesalahan, memperbaikinya lewat prosedur, dan mencegah pengulangan mencerminkan akuntabilitas.",
+    "per_option": {
+      "a": "Menutupi kesalahan; nilai terendah karena melanggar kejujuran dan akuntabilitas.",
+      "b": "Memperbaiki tetapi tanpa transparansi; atasan tidak tahu data sebelumnya keliru.",
+      "c": "Pasif dan berisiko membiarkan data salah dipakai.",
+      "d": "Ada niat baik, tetapi memindahkan tanggung jawab dari pemilik pekerjaan.",
+      "e": "Mengakui, menyampaikan koreksi sesuai prosedur, dan mencegah berulang: paling bertanggung jawab."
+    }
+  },
+  "tags": ["akuntabel", "laporan"],
+  "regulation_dependent": false,
+  "regulation_year": null,
+  "tkp_meta": {
+    "competency": "berakhlak",
+    "stakeholder": "atasan",
+    "risk_level": "sedang",
+    "authority_boundary": "pemilik laporan",
+    "best_action": "melaporkan dan mengoreksi sesuai prosedur",
+    "why_other_options_weaker": "Menutupi, menunda, atau mengalihkan tanggung jawab.",
+    "source_year": 2024
+  },
+  "verification": {
+    "method": "blind_resolve",
+    "verified_at": "2026-11-07",
+    "independent_resolve": "cocok",
+    "spot_checked": false
+  },
+  "source_refs": [
+    {
+      "title": "Research Pack Bab 6 — logika skor TKP",
+      "url": null,
+      "accessed_at": null,
+      "research_anchor": "Bab_6#6.8"
+    }
+  ],
+  "confidence": "verified",
+  "last_verified": "2026-11-07",
+  "revision": 1,
+  "key_revision": 1
+}

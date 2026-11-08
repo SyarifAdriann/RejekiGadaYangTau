@@ -1,0 +1,873 @@
+[
+  {
+    "topic_id": "seleksi-01-regulasi-format",
+    "module_id": "seleksi-regulasi",
+    "title": "Regulasi dan Format Resmi Seleksi CPNS",
+    "order": 1,
+    "scope": "panduan",
+    "subtest": null,
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 45,
+    "source_chapter": "Bab_0",
+    "source_section": "0.3",
+    "question_targets": {
+      "total": 10,
+      "min_mvp": 6
+    }
+  },
+  {
+    "topic_id": "admin-01-administrasi-strategi-formasi",
+    "module_id": "administrasi-formasi",
+    "title": "Panduan Administrasi dan Strategi Memilih Formasi IT",
+    "order": 1,
+    "scope": "panduan",
+    "subtest": null,
+    "tiu_area": null,
+    "prerequisites": [
+      "seleksi-01-regulasi-format"
+    ],
+    "est_minutes": 45,
+    "source_chapter": "Bab_1",
+    "source_section": "1.3",
+    "question_targets": {
+      "total": 10,
+      "min_mvp": 6
+    }
+  },
+  {
+    "topic_id": "twk-01-pancasila",
+    "module_id": "twk",
+    "title": "Pancasila: Falsafah, Sejarah & Nilai Pengamalan",
+    "order": 1,
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 45,
+    "source_chapter": "Bab_2",
+    "source_section": "2.4",
+    "question_targets": {
+      "total": 20,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "module_id": "twk",
+    "title": "UUD 1945 dan Sejarah Empat Kali Amendemen",
+    "order": 2,
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "prerequisites": [
+      "twk-01-pancasila"
+    ],
+    "est_minutes": 45,
+    "source_chapter": "Bab_2",
+    "source_section": "2.5",
+    "question_targets": {
+      "total": 20,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "twk-03-lembaga-negara",
+    "module_id": "twk",
+    "title": "Sistem Lembaga Negara & Hubungan Kewenangan Pasca-Amendemen",
+    "order": 3,
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "prerequisites": [
+      "twk-02-uud-1945-amendemen"
+    ],
+    "est_minutes": 40,
+    "source_chapter": "Bab_2",
+    "source_section": "2.6",
+    "question_targets": {
+      "total": 20,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "twk-04-nkri",
+    "module_id": "twk",
+    "title": "Bentuk Negara Kesatuan Republik Indonesia & Otonomi Daerah",
+    "order": 4,
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "prerequisites": [
+      "twk-02-uud-1945-amendemen"
+    ],
+    "est_minutes": 40,
+    "source_chapter": "Bab_2",
+    "source_section": "2.7",
+    "question_targets": {
+      "total": 20,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "module_id": "twk",
+    "title": "Bhinneka Tunggal Ika, Lambang Negara & Simbol Konsensus Kebangsaan",
+    "order": 5,
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 35,
+    "source_chapter": "Bab_2",
+    "source_section": "2.8",
+    "question_targets": {
+      "total": 20,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "twk-06-bela-negara",
+    "module_id": "twk",
+    "title": "Bela Negara: Konsep Dasar, Dasar Hukum & Implementasi ASN",
+    "order": 6,
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 40,
+    "source_chapter": "Bab_2",
+    "source_section": "2.9",
+    "question_targets": {
+      "total": 20,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "module_id": "twk",
+    "title": "Nasionalisme & Patriotisme dalam Konteks Global dan Pelayanan Publik",
+    "order": 7,
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 35,
+    "source_chapter": "Bab_2",
+    "source_section": "2.10",
+    "question_targets": {
+      "total": 20,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "module_id": "twk",
+    "title": "Sejarah Perjuangan Bangsa, Pergerakan Nasional & Diplomasi",
+    "order": 8,
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 45,
+    "source_chapter": "Bab_2",
+    "source_section": "2.11",
+    "question_targets": {
+      "total": 20,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "twk-09-bahasa-indonesia",
+    "module_id": "twk",
+    "title": "Bahasa Indonesia Baku, Tata Kalimat & Ejaan Dinas",
+    "order": 9,
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 40,
+    "source_chapter": "Bab_2",
+    "source_section": "2.12",
+    "question_targets": {
+      "total": 20,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "module_id": "twk",
+    "title": "Integritas, Etika Publik & Nilai Antikorupsi ASN",
+    "order": 10,
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "prerequisites": [
+      "twk-01-pancasila"
+    ],
+    "est_minutes": 40,
+    "source_chapter": "Bab_2",
+    "source_section": "2.13",
+    "question_targets": {
+      "total": 20,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "tiu-verbal-01-kosakata",
+    "module_id": "tiu-verbal",
+    "title": "Kosakata, Sinonim, Antonim & Medan Makna",
+    "order": 1,
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "prerequisites": [],
+    "est_minutes": 35,
+    "source_chapter": "Bab_3",
+    "source_section": "3.4",
+    "question_targets": {
+      "total": 25,
+      "min_mvp": 15
+    }
+  },
+  {
+    "topic_id": "tiu-verbal-02-analogi",
+    "module_id": "tiu-verbal",
+    "title": "Analogi Kata & Hubungan Logis Antar-Konsep",
+    "order": 2,
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "prerequisites": [
+      "tiu-verbal-01-kosakata"
+    ],
+    "est_minutes": 40,
+    "source_chapter": "Bab_3",
+    "source_section": "3.5",
+    "question_targets": {
+      "total": 25,
+      "min_mvp": 15
+    }
+  },
+  {
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "module_id": "tiu-verbal",
+    "title": "Pemahaman Wacana Panjang & Penalaran Kritis",
+    "order": 3,
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "prerequisites": [],
+    "est_minutes": 45,
+    "source_chapter": "Bab_3",
+    "source_section": "3.6",
+    "question_targets": {
+      "total": 25,
+      "min_mvp": 15
+    }
+  },
+  {
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "module_id": "tiu-verbal",
+    "title": "Silogisme Kategorial, Modus Ponens/Tollens & Penalaran Analitis",
+    "order": 4,
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "prerequisites": [],
+    "est_minutes": 50,
+    "source_chapter": "Bab_3",
+    "source_section": "3.7",
+    "question_targets": {
+      "total": 25,
+      "min_mvp": 15
+    }
+  },
+  {
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "module_id": "tiu-numerik",
+    "title": "Operasi Pecahan, Desimal, Persen & Aljabar Sederhana",
+    "order": 1,
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "prerequisites": [],
+    "est_minutes": 45,
+    "source_chapter": "Bab_4",
+    "source_section": "4.4",
+    "question_targets": {
+      "total": 30,
+      "min_mvp": 18
+    }
+  },
+  {
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "module_id": "tiu-numerik",
+    "title": "Pola Barisan Aritmetika, Geometri, Dua Tingkat & Fibonacci",
+    "order": 2,
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "prerequisites": [
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "est_minutes": 45,
+    "source_chapter": "Bab_4",
+    "source_section": "4.5",
+    "question_targets": {
+      "total": 30,
+      "min_mvp": 18
+    }
+  },
+  {
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "module_id": "tiu-numerik",
+    "title": "Perbandingan Senilai, Berbalik Nilai & Hubungan x vs y",
+    "order": 3,
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "prerequisites": [
+      "tiu-numerik-01-berhitung-dasar"
+    ],
+    "est_minutes": 45,
+    "source_chapter": "Bab_4",
+    "source_section": "4.6",
+    "question_targets": {
+      "total": 30,
+      "min_mvp": 18
+    }
+  },
+  {
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "module_id": "tiu-numerik",
+    "title": "Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi",
+    "order": 4,
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "prerequisites": [
+      "tiu-numerik-01-berhitung-dasar",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "est_minutes": 50,
+    "source_chapter": "Bab_4",
+    "source_section": "4.7",
+    "question_targets": {
+      "total": 30,
+      "min_mvp": 18
+    }
+  },
+  {
+    "topic_id": "tiu-figural-01-transformasi",
+    "module_id": "tiu-figural",
+    "title": "Rotasi Spasial, Pencerminan Sumbu & Transformasi Bentuk",
+    "order": 1,
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "prerequisites": [],
+    "est_minutes": 35,
+    "source_chapter": "Bab_5",
+    "source_section": "5.4",
+    "question_targets": {
+      "total": 15,
+      "min_mvp": 9
+    }
+  },
+  {
+    "topic_id": "tiu-figural-02-serial-atribut",
+    "module_id": "tiu-figural",
+    "title": "Serial Gambar: Perubahan Jumlah Sudut, Arsiran, Posisi & Gerak Elemen",
+    "order": 2,
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "prerequisites": [
+      "tiu-figural-01-transformasi"
+    ],
+    "est_minutes": 40,
+    "source_chapter": "Bab_5",
+    "source_section": "5.5",
+    "question_targets": {
+      "total": 15,
+      "min_mvp": 9
+    }
+  },
+  {
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "module_id": "tiu-figural",
+    "title": "Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda",
+    "order": 3,
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "prerequisites": [
+      "tiu-figural-01-transformasi"
+    ],
+    "est_minutes": 45,
+    "source_chapter": "Bab_5",
+    "source_section": "5.6",
+    "question_targets": {
+      "total": 15,
+      "min_mvp": 9
+    }
+  },
+  {
+    "topic_id": "tkp-01-berakhlak",
+    "module_id": "tkp",
+    "title": "Core Values ASN BerAKHLAK dalam Situasi Kerja Nyata",
+    "order": 1,
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 45,
+    "source_chapter": "Bab_6",
+    "source_section": "6.4",
+    "question_targets": {
+      "total": 65,
+      "min_mvp": 39
+    }
+  },
+  {
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "module_id": "tkp",
+    "title": "Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+    "order": 2,
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "prerequisites": [
+      "tkp-01-berakhlak"
+    ],
+    "est_minutes": 40,
+    "source_chapter": "Bab_6",
+    "source_section": "6.5",
+    "question_targets": {
+      "total": 65,
+      "min_mvp": 39
+    }
+  },
+  {
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "module_id": "tkp",
+    "title": "Pelayanan Publik Prima, Keberagaman Sosial Budaya & Jejaring Kerja",
+    "order": 3,
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "prerequisites": [
+      "tkp-01-berakhlak"
+    ],
+    "est_minutes": 45,
+    "source_chapter": "Bab_6",
+    "source_section": "6.6",
+    "question_targets": {
+      "total": 65,
+      "min_mvp": 39
+    }
+  },
+  {
+    "topic_id": "tkp-04-tik-adaptasi-antiradikalisme",
+    "module_id": "tkp",
+    "title": "Pemanfaatan TIK, Daya Adaptasi Perubahan & Pencegahan Radikalisme",
+    "order": 4,
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "prerequisites": [
+      "tkp-01-berakhlak"
+    ],
+    "est_minutes": 45,
+    "source_chapter": "Bab_6",
+    "source_section": "6.7",
+    "question_targets": {
+      "total": 65,
+      "min_mvp": 39
+    }
+  },
+  {
+    "topic_id": "asn-01-cpns-menjadi-pns",
+    "module_id": "asn-pasca-lulus",
+    "title": "Masa Percobaan 1 Tahun: Dari Penetapan NIP Hingga Pengangkatan PNS",
+    "order": 1,
+    "scope": "panduan",
+    "subtest": null,
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 30,
+    "source_chapter": "Bab_7",
+    "source_section": "7.3",
+    "question_targets": {
+      "total": 10,
+      "min_mvp": 6
+    }
+  },
+  {
+    "topic_id": "asn-02-latsar-aktualisasi",
+    "module_id": "asn-pasca-lulus",
+    "title": "Pelatihan Dasar (Latsar), Nilai BerAKHLAK & Seminar Aktualisasi",
+    "order": 2,
+    "scope": "panduan",
+    "subtest": null,
+    "tiu_area": null,
+    "prerequisites": [
+      "asn-01-cpns-menjadi-pns"
+    ],
+    "est_minutes": 35,
+    "source_chapter": "Bab_7",
+    "source_section": "7.4",
+    "question_targets": {
+      "total": 10,
+      "min_mvp": 6
+    }
+  },
+  {
+    "topic_id": "asn-03-gaji-tunjangan",
+    "module_id": "asn-pasca-lulus",
+    "title": "Struktur Gaji Pokok, Tunjangan Kinerja & Hak Keuangan ASN",
+    "order": 3,
+    "scope": "panduan",
+    "subtest": null,
+    "tiu_area": null,
+    "prerequisites": [
+      "asn-01-cpns-menjadi-pns"
+    ],
+    "est_minutes": 30,
+    "source_chapter": "Bab_7",
+    "source_section": "7.5",
+    "question_targets": {
+      "total": 10,
+      "min_mvp": 6
+    }
+  },
+  {
+    "topic_id": "asn-04-mutasi-penempatan-karier",
+    "module_id": "asn-pasca-lulus",
+    "title": "Komitmen Masa Pengabdian, Penempatan & Pola Mutasi ASN",
+    "order": 4,
+    "scope": "panduan",
+    "subtest": null,
+    "tiu_area": null,
+    "prerequisites": [
+      "asn-01-cpns-menjadi-pns"
+    ],
+    "est_minutes": 30,
+    "source_chapter": "Bab_7",
+    "source_section": "7.6",
+    "question_targets": {
+      "total": 10,
+      "min_mvp": 6
+    }
+  },
+  {
+    "topic_id": "asn-05-jabatan-fungsional-angka-kredit",
+    "module_id": "asn-pasca-lulus",
+    "title": "Jabatan Fungsional Bidang IT (Pranata Komputer dkk) & Jenjang Karier",
+    "order": 5,
+    "scope": "panduan",
+    "subtest": null,
+    "tiu_area": null,
+    "prerequisites": [
+      "asn-01-cpns-menjadi-pns"
+    ],
+    "est_minutes": 35,
+    "source_chapter": "Bab_7",
+    "source_section": "7.7",
+    "question_targets": {
+      "total": 10,
+      "min_mvp": 6
+    }
+  },
+  {
+    "topic_id": "skb-it-01-pemrograman-algoritma-struktur-data",
+    "module_id": "skb-it-1",
+    "title": "Logika Algoritma, Kompleksitas Waktu, Struktur Data & OOP",
+    "order": 1,
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 60,
+    "source_chapter": "Bab_8",
+    "source_section": "8.4",
+    "question_targets": {
+      "total": 21,
+      "min_mvp": 13
+    }
+  },
+  {
+    "topic_id": "skb-it-02-basis-data-sql",
+    "module_id": "skb-it-1",
+    "title": "Model Relasional, Normalisasi Basis Data, SQL Query & Optimasi Indeks",
+    "order": 2,
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "prerequisites": [
+      "skb-it-01-pemrograman-algoritma-struktur-data"
+    ],
+    "est_minutes": 60,
+    "source_chapter": "Bab_8",
+    "source_section": "8.5",
+    "question_targets": {
+      "total": 21,
+      "min_mvp": 13
+    }
+  },
+  {
+    "topic_id": "skb-it-03-rpl-analisis-desain",
+    "module_id": "skb-it-1",
+    "title": "SDLC, Agile/Scrum, Pemodelan UML, Desain API & Pengujian Perangkat Lunak",
+    "order": 3,
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "prerequisites": [
+      "skb-it-01-pemrograman-algoritma-struktur-data"
+    ],
+    "est_minutes": 50,
+    "source_chapter": "Bab_8",
+    "source_section": "8.6",
+    "question_targets": {
+      "total": 21,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "skb-it-04-jaringan-os",
+    "module_id": "skb-it-2",
+    "title": "Model OSI/TCP-IP, Subnetting IP, Protokol Routing & Administrasi OS Linux",
+    "order": 1,
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 55,
+    "source_chapter": "Bab_9",
+    "source_section": "9.4",
+    "question_targets": {
+      "total": 21,
+      "min_mvp": 13
+    }
+  },
+  {
+    "topic_id": "skb-it-05-keamanan-siber",
+    "module_id": "skb-it-2",
+    "title": "Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden",
+    "order": 2,
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "prerequisites": [
+      "skb-it-04-jaringan-os"
+    ],
+    "est_minutes": 55,
+    "source_chapter": "Bab_9",
+    "source_section": "9.5",
+    "question_targets": {
+      "total": 21,
+      "min_mvp": 13
+    }
+  },
+  {
+    "topic_id": "skb-it-06-cloud-virtualisasi",
+    "module_id": "skb-it-2",
+    "title": "Model Layanan Cloud (IaaS/PaaS/SaaS), Virtualisasi & Kontainer Docker",
+    "order": 3,
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "prerequisites": [
+      "skb-it-04-jaringan-os"
+    ],
+    "est_minutes": 45,
+    "source_chapter": "Bab_9",
+    "source_section": "9.6",
+    "question_targets": {
+      "total": 21,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "skb-it-07-data-bi-ml",
+    "module_id": "skb-it-2",
+    "title": "Arsitektur Data Warehouse, ETL/ELT, Business Intelligence & Dasar AI/ML",
+    "order": 4,
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "prerequisites": [
+      "skb-it-02-basis-data-sql"
+    ],
+    "est_minutes": 50,
+    "source_chapter": "Bab_9",
+    "source_section": "9.7",
+    "question_targets": {
+      "total": 21,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "skb-it-08-manajemen-proyek-ti",
+    "module_id": "skb-it-2",
+    "title": "Tata Kelola TI, Kerangka Kerja Proyek, SLA & Manajemen Layanan (ITIL)",
+    "order": 5,
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "prerequisites": [
+      "skb-it-03-rpl-analisis-desain"
+    ],
+    "est_minutes": 45,
+    "source_chapter": "Bab_9",
+    "source_section": "9.8",
+    "question_targets": {
+      "total": 21,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "skb-it-09-spbe",
+    "module_id": "skb-it-regulasi",
+    "title": "Sistem Pemerintahan Berbasis Elektronik (SPBE - Perpres 95/2018)",
+    "order": 1,
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 50,
+    "source_chapter": "Bab_10",
+    "source_section": "10.4",
+    "question_targets": {
+      "total": 21,
+      "min_mvp": 13
+    }
+  },
+  {
+    "topic_id": "skb-it-10-satu-data-indonesia",
+    "module_id": "skb-it-regulasi",
+    "title": "Satu Data Indonesia (SDI - Perpres 39/2019) & Interoperabilitas Data",
+    "order": 2,
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "prerequisites": [
+      "skb-it-09-spbe"
+    ],
+    "est_minutes": 45,
+    "source_chapter": "Bab_10",
+    "source_section": "10.5",
+    "question_targets": {
+      "total": 21,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "skb-it-11-uu-ite-pdp",
+    "module_id": "skb-it-regulasi",
+    "title": "Hukum Siber: UU ITE, Pelindungan Data Pribadi (UU 27/2022) & Keamanan Informasi",
+    "order": 3,
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 50,
+    "source_chapter": "Bab_10",
+    "source_section": "10.6",
+    "question_targets": {
+      "total": 21,
+      "min_mvp": 13
+    }
+  },
+  {
+    "topic_id": "skb-it-12-tata-kelola-wawancara-praktik",
+    "module_id": "skb-it-regulasi",
+    "title": "Persiapan Ujian Praktik Kerja, Studi Kasus TI & Wawancara Kompetensi",
+    "order": 4,
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "prerequisites": [
+      "skb-it-09-spbe"
+    ],
+    "est_minutes": 45,
+    "source_chapter": "Bab_10",
+    "source_section": "10.7",
+    "question_targets": {
+      "total": 21,
+      "min_mvp": 12
+    }
+  },
+  {
+    "topic_id": "strategi-01-belajar-berbasis-diagnosis",
+    "module_id": "strategi-belajar",
+    "title": "Strategi Belajar Berbasis Diagnosis & Analisis Kelemahan Subtes",
+    "order": 1,
+    "scope": "panduan",
+    "subtest": null,
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 30,
+    "source_chapter": "Bab_11",
+    "source_section": "11.2",
+    "question_targets": {
+      "total": 10,
+      "min_mvp": 6
+    }
+  },
+  {
+    "topic_id": "strategi-02-rencana-7-14-21-30-hari",
+    "module_id": "strategi-belajar",
+    "title": "Template Rencana Belajar Harian: Pilihan 7, 14, 21, dan 30 Hari",
+    "order": 2,
+    "scope": "panduan",
+    "subtest": null,
+    "tiu_area": null,
+    "prerequisites": [
+      "strategi-01-belajar-berbasis-diagnosis"
+    ],
+    "est_minutes": 35,
+    "source_chapter": "Bab_11",
+    "source_section": "11.3",
+    "question_targets": {
+      "total": 10,
+      "min_mvp": 6
+    }
+  },
+  {
+    "topic_id": "strategi-03-waktu-stres-hari-h",
+    "module_id": "strategi-belajar",
+    "title": "Manajemen Waktu Per Soal, Mitigasi Stres Ujian & Kesiapan Logistik Hari-H",
+    "order": 3,
+    "scope": "panduan",
+    "subtest": null,
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 30,
+    "source_chapter": "Bab_11",
+    "source_section": "11.4",
+    "question_targets": {
+      "total": 10,
+      "min_mvp": 6
+    }
+  },
+  {
+    "topic_id": "strategi-04-glosarium-faq",
+    "module_id": "strategi-belajar",
+    "title": "Glosarium Istilah Seleksi CPNS & Jawaban Pertanyaan Umum (FAQ)",
+    "order": 4,
+    "scope": "panduan",
+    "subtest": null,
+    "tiu_area": null,
+    "prerequisites": [],
+    "est_minutes": 30,
+    "source_chapter": "Bab_11",
+    "source_section": "11.5",
+    "question_targets": {
+      "total": 10,
+      "min_mvp": 6
+    }
+  }
+]

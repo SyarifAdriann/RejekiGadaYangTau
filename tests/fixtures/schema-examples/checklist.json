@@ -1,0 +1,33 @@
+{
+  "checklist_id": "cl-hari-h-skd",
+  "kind": "hari_h",
+  "title": "Checklist hari-H SKD",
+  "warning_text": "Ikuti kartu peserta, surat panggilan, dan pengumuman resmi panitia Anda; daftar ini hanya contoh umum.",
+  "items": [
+    {
+      "item_id": "kartu",
+      "text": "Baca ulang kartu peserta dan surat panggilan.",
+      "group": "Sebelum berangkat"
+    },
+    {
+      "item_id": "identitas",
+      "text": "Periksa identitas asli dan dokumen yang secara eksplisit diwajibkan.",
+      "group": "Sebelum berangkat"
+    },
+    {
+      "item_id": "waktu-hadir",
+      "text": "Datang sesuai waktu hadir, bukan hanya perkiraan waktu mulai ujian.",
+      "group": "Di lokasi"
+    }
+  ],
+  "confidence": "verified",
+  "last_verified": "2026-11-06",
+  "sources": [
+    {
+      "title": "Research Pack Bab 11 — Topik 11C",
+      "url": null,
+      "accessed_at": null,
+      "research_anchor": "Bab_11#11C"
+    }
+  ]
+}

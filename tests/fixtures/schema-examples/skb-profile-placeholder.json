@@ -1,0 +1,26 @@
+{
+  "skb_profile_id": "skb-it-latihan-placeholder",
+  "title": "Latihan CAT SKB IT (placeholder)",
+  "origin": "placeholder",
+  "skd_weight": 0.4,
+  "skb_weight": 0.6,
+  "components": [
+    {
+      "component_id": "cat",
+      "kind": "cat_skb",
+      "label": "CAT SKB IT",
+      "weight_in_skb": 1,
+      "cat": {
+        "question_count": 50,
+        "duration_minutes": 60,
+        "score_scale_max": 100,
+        "topic_filter": null
+      }
+    }
+  ],
+  "year_label": "placeholder — bukan format resmi",
+  "disclaimer": "Format SKB ditentukan instansi pembuka formasi. Angka pada profil ini hanya pengaturan latihan, bukan ketentuan resmi.",
+  "confidence": "uncertain",
+  "last_verified": "2026-11-07",
+  "sources": []
+}

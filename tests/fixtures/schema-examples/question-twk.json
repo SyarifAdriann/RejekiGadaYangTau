@@ -1,0 +1,61 @@
+{
+  "question_id": "q-twk-01-pancasila-001",
+  "topic_id": "twk-01-pancasila",
+  "scope": "skd",
+  "subtest": "twk",
+  "tiu_area": null,
+  "subtopic": "nilai-sila",
+  "difficulty": "sedang",
+  "usage": "bank",
+  "scoring_model": "benar_salah",
+  "origin": "original",
+  "stem": "Seorang ASN menolak memberikan layanan lebih cepat kepada kerabat karena antrean harus dihormati. Sikap ini paling mencerminkan nilai Pancasila sila ...",
+  "stem_figure": null,
+  "options": [
+    { "option_id": "a", "text": "Ketuhanan Yang Maha Esa" },
+    { "option_id": "b", "text": "Kemanusiaan yang adil dan beradab" },
+    { "option_id": "c", "text": "Persatuan Indonesia" },
+    { "option_id": "d", "text": "Keadilan sosial bagi seluruh rakyat Indonesia" },
+    {
+      "option_id": "e",
+      "text": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+    }
+  ],
+  "options_order": "shuffle",
+  "answer_key": "d",
+  "explanation": {
+    "summary": "Memperlakukan semua warga secara adil tanpa pilih kasih mencerminkan keadilan sosial.",
+    "per_option": {
+      "a": "Berkaitan dengan hubungan manusia dengan Tuhan, bukan konteks antrean layanan.",
+      "b": "Dekat tetapi menekankan harkat kemanusiaan; fokus kasus ini adalah keadilan perlakuan.",
+      "c": "Berkaitan dengan persatuan bangsa, bukan keadilan layanan.",
+      "d": "Benar: layanan yang adil tanpa pengistimewaan kerabat adalah penerapan keadilan sosial.",
+      "e": "Berkaitan dengan pengambilan keputusan bersama, bukan perlakuan layanan."
+    },
+    "pitfall": "Jangan memilih sila yang terdengar paling umum; cari nilai yang paling spesifik pada tindakan."
+  },
+  "target_seconds": 40,
+  "tags": ["sila-5", "pelayanan"],
+  "regulation_dependent": false,
+  "regulation_year": null,
+  "tkp_meta": null,
+  "figural_meta": null,
+  "verification": {
+    "method": "research_trace",
+    "verified_at": "2026-11-07",
+    "independent_resolve": "belum",
+    "spot_checked": false
+  },
+  "source_refs": [
+    {
+      "title": "Research Pack Bab 2 — Pancasila",
+      "url": null,
+      "accessed_at": null,
+      "research_anchor": "Bab_2#2.4"
+    }
+  ],
+  "confidence": "verified",
+  "last_verified": "2026-11-07",
+  "revision": 1,
+  "key_revision": 1
+}
