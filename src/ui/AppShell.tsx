@@ -2,6 +2,7 @@ import { JSX, ComponentChildren } from 'preact';
 import { useEffect, useState } from 'preact/hooks';
 import { useLocation } from 'wouter-preact';
 import { SkipLink } from './SkipLink';
+import { PwaUpdatePrompt } from './PwaUpdatePrompt';
 import { getSettings, saveSettings, DEFAULT_SETTINGS } from '../data/repositories';
 
 export interface AppShellProps {
@@ -58,6 +59,9 @@ export function AppShell({
     else if (location.startsWith('/profil')) title = 'Profil Ujian & Regulasi — Belajar CPNS IT';
     else if (location.startsWith('/belum-pasti')) title = 'Hal yang Belum Pasti — Belajar CPNS IT';
     else if (location.startsWith('/laporan')) title = 'Laporan Soal — Belajar CPNS IT';
+    else if (location.startsWith('/cadangan')) title = 'Cadangan & Pemulihan — Belajar CPNS IT';
+    else if (location.startsWith('/pengaturan')) title = 'Pengaturan — Belajar CPNS IT';
+    else if (location.startsWith('/tentang')) title = 'Tentang — Belajar CPNS IT';
     else if (location.startsWith('/panduan')) title = 'Panduan Seleksi & Administrasi — Belajar CPNS IT';
     else if (location.startsWith('/mulai')) title = 'Onboarding — Belajar CPNS IT';
     document.title = title;
@@ -136,6 +140,33 @@ export function AppShell({
               );
             })}
           </ul>
+
+          <div className="pt-4 mt-4 border-t border-border px-3">
+            <span className="text-[10px] font-bold uppercase tracking-wider text-muted block mb-2">
+              Pengaturan & Data
+            </span>
+            <ul className="sidebar-menu space-y-1">
+              {[
+                { href: '/pengaturan', label: 'Pengaturan', icon: '⚙️' },
+                { href: '/cadangan', label: 'Cadangan', icon: '💾' },
+                { href: '/tentang', label: 'Tentang', icon: 'ℹ️' },
+              ].map((item) => {
+                const isActive = location.startsWith(item.href);
+                return (
+                  <li key={item.href}>
+                    <a
+                      href={`#${item.href}`}
+                      className={`sidebar-link text-xs py-1.5 ${isActive ? 'is-active' : ''}`}
+                      aria-current={isActive ? 'page' : undefined}
+                    >
+                      <span className="nav-icon text-sm" aria-hidden="true">{item.icon}</span>
+                      <span className="nav-label">{item.label}</span>
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
         </nav>
 
         {/* Main Content Area */}
@@ -143,6 +174,9 @@ export function AppShell({
           {children}
         </main>
       </div>
+
+      {/* PWA Update Banner */}
+      <PwaUpdatePrompt />
 
       {/* Mobile Bottom Navigation Bar */}
       <nav className="bottom-nav" aria-label="Navigasi Bawah Seluler">
@@ -164,6 +198,14 @@ export function AppShell({
               </a>
             );
           })}
+          <a
+            href="#/pengaturan"
+            className={`bottom-nav-item ${location.startsWith('/pengaturan') ? 'is-active' : ''}`}
+            aria-current={location.startsWith('/pengaturan') ? 'page' : undefined}
+          >
+            <span className="bottom-nav-icon" aria-hidden="true">⚙️</span>
+            <span className="bottom-nav-label">Opsi</span>
+          </a>
         </div>
       </nav>
     </div>

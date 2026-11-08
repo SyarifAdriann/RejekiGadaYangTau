@@ -20,11 +20,13 @@ export default defineConfig({
     },
     alias: {
       '@': path.resolve(__dirname, './src'),
+      'virtual:pwa-register': path.resolve(__dirname, './tests/mocks/pwa-register.ts'),
     },
   },
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
+      'virtual:pwa-register': path.resolve(__dirname, './tests/mocks/pwa-register.ts'),
     },
   },
 });

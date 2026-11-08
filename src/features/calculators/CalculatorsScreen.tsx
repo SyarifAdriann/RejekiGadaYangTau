@@ -135,7 +135,12 @@ export function CalculatorsScreen(): JSX.Element {
 
       {/* TAB 1: PASSING GRADE SKD */}
       {activeTab === 'skd' && (
-        <div className="space-y-6 animate-fade-in">
+        <div
+          className="space-y-6 animate-fade-in"
+          id="tabpanel-skd"
+          role="tabpanel"
+          aria-labelledby="tab-btn-skd"
+        >
           <div className="card p-6 space-y-4">
             <h2 className="font-bold text-base text-text border-b pb-2">
               Masukkan Skor / Jumlah Benar Subtes SKD
@@ -262,7 +267,12 @@ export function CalculatorsScreen(): JSX.Element {
 
       {/* TAB 2: KUOTA & PEMERINGKATAN SKB */}
       {activeTab === 'skb_ranking' && (
-        <div className="space-y-6 animate-fade-in">
+        <div
+          className="space-y-6 animate-fade-in"
+          id="tabpanel-skb_ranking"
+          role="tabpanel"
+          aria-labelledby="tab-btn-skb_ranking"
+        >
           <div className="card p-6 space-y-4">
             <h2 className="font-bold text-base text-text border-b pb-2">
               Aturan Kuota SKB (3 &times; Kebutuhan Formasi)
@@ -373,7 +383,12 @@ export function CalculatorsScreen(): JSX.Element {
 
       {/* TAB 3: NILAI AKHIR (40% SKD + 60% SKB) */}
       {activeTab === 'final_score' && (
-        <div className="space-y-6 animate-fade-in">
+        <div
+          className="space-y-6 animate-fade-in"
+          id="tabpanel-final_score"
+          role="tabpanel"
+          aria-labelledby="tab-btn-final_score"
+        >
           <div className="card p-6 space-y-4">
             <h2 className="font-bold text-base text-text border-b pb-2">
               Kalkulator Integrasi Nilai Akhir (PermenPANRB No. 6/2024)
