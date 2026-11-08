@@ -26,6 +26,25 @@ npm run dev
 
 Buka peramban pada `http://localhost:5173/`.
 
+### Menjalankan Menggunakan Docker
+
+Aplikasi ini dapat langsung dijalankan dalam kontainer Docker:
+
+```bash
+# Menggunakan Docker Compose (Port 8080)
+docker compose up --build -d
+```
+Akses di browser melalui: `http://localhost:8080/`
+
+Atau menggunakan perintah Docker biasa:
+```bash
+# Bangun Docker image
+docker build -t belajar-cpns-it .
+
+# Jalankan kontainer
+docker run -d -p 8080:80 --name cpns-app belajar-cpns-it
+```
+
 ---
 
 ## 2. Perintah Kualitas & Pengujian

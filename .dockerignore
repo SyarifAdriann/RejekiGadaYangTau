@@ -1,0 +1,14 @@
+node_modules
+dist
+coverage
+test-results
+playwright-report
+tests
+research
+docs
+.git
+.github
+.vscode
+*.log
+.DS_Store
+Thumbs.db
