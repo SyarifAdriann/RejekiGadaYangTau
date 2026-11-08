@@ -60,6 +60,10 @@ export function AppShell({
     else if (location.startsWith('/formasi')) title = 'Pembanding Formasi — Belajar CPNS IT';
     else if (location.startsWith('/pencarian')) title = 'Pencarian & Tersimpan — Belajar CPNS IT';
     else if (location.startsWith('/glosarium')) title = 'Glosarium & FAQ — Belajar CPNS IT';
+    else if (location.startsWith('/analitik')) title = 'Dasbor Analitik — Belajar CPNS IT';
+    else if (location.startsWith('/flashcard')) title = 'Ulangan SRS — Belajar CPNS IT';
+    else if (location.startsWith('/rencana')) title = 'Rencana Belajar — Belajar CPNS IT';
+    else if (location.startsWith('/bank-kesalahan')) title = 'Bank Kesalahan — Belajar CPNS IT';
     else if (location.startsWith('/hitung')) title = 'Kalkulator Seleksi — Belajar CPNS IT';
     else if (location.startsWith('/profil')) title = 'Profil Ujian & Regulasi — Belajar CPNS IT';
     else if (location.startsWith('/belum-pasti')) title = 'Hal yang Belum Pasti — Belajar CPNS IT';
@@ -85,6 +89,8 @@ export function AppShell({
     { href: '/simulasi', label: 'SKD', icon: '⏱️' },
     { href: '/skb', label: 'SKB IT', icon: '💻' },
     { href: '/formasi', label: 'Formasi', icon: '🏢' },
+    { href: '/analitik', label: 'Analitik', icon: '📊' },
+    { href: '/rencana', label: 'Rencana', icon: '📅' },
     { href: '/pencarian', label: 'Cari', icon: '🔍' },
     { href: '/hitung', label: 'Kalkulator', icon: '🧮' },
     { href: '/panduan', label: 'Panduan', icon: '📋' },

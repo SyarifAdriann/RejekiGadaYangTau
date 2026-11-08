@@ -94,3 +94,4 @@ export function groupSearchResultsByModule(
 
   return result;
 }
+

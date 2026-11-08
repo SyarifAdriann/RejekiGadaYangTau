@@ -6,4 +6,12 @@ export * from './calculators';
 export * from './cat-session';
 export * from './selection';
 export * from './bank-capacity';
-
+export * from './formation-matcher';
+export * from './search-helper';
+export * from './analytics-config';
+export * from './analytics';
+export * from './estimator';
+export * from './time-coach';
+export * from './srs';
+export * from './streak';
+export * from './planner';

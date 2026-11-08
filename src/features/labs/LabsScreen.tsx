@@ -167,3 +167,4 @@ export function LabsScreen(): JSX.Element {
     </div>
   );
 }
+

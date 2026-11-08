@@ -33,6 +33,10 @@ import { LabDetailScreen } from '../features/labs/LabDetailScreen';
 import { FormationScreen } from '../features/formation/FormationScreen';
 import { SearchScreen } from '../features/search/SearchScreen';
 import { GlossaryScreen } from '../features/glossary/GlossaryScreen';
+import { AnalyticsDashboard } from '../features/analytics/AnalyticsDashboard';
+import { FlashcardScreen } from '../features/flashcards/FlashcardScreen';
+import { PlannerScreen } from '../features/planner/PlannerScreen';
+import { ErrorBankScreen } from '../features/error-bank/ErrorBankScreen';
 import { ErrorBoundary } from '../ui/ErrorBoundary';
 
 import '../styles/tokens.css';
@@ -128,6 +132,12 @@ export function App() {
             <Route path="/formasi" component={FormationScreen} />
             <Route path="/pencarian" component={SearchScreen} />
             <Route path="/glosarium" component={GlossaryScreen} />
+
+            {/* F8: Analitik, Flashcard SRS, Rencana Belajar, & Bank Kesalahan */}
+            <Route path="/analitik" component={AnalyticsDashboard} />
+            <Route path="/flashcard" component={FlashcardScreen} />
+            <Route path="/rencana" component={PlannerScreen} />
+            <Route path="/bank-kesalahan" component={ErrorBankScreen} />
 
             {/* Rute 404 */}
             <Route>

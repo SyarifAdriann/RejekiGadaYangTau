@@ -2,7 +2,7 @@
 
 ## Ringkasan Eksekutif
 - **Tanggal Mulai:** 8 November 2026
-- **Status Terkini:** F7 SKB IT, 10 Lab Praktik, Pembanding Formasi, Pencarian Offline & Glosarium Selesai (Milestone M4 R2 Tercapai, Memulai F8 Analitik & Belajar Adaptif)
+- **Status Terkini:** F8 Analitik & Belajar Adaptif Selesai (Milestone M5 R3 Tercapai, Memulai F9 Konten Penuh, Audit, & Hardening Akhir)
 - **Kondisi Selesai:** 0/8 terpenuhi
 
 ---
@@ -19,8 +19,8 @@
 | **F5** | **Offline, cadangan & a11y** | **SELESAI** | E2E-10…13, 24…28, UT-DB-04, NF-02…05, 08…11 | PWA Service Worker (offline precache, prompt pembaruan ditunda saat ujian), ErrorBoundary dengan pemulihan ramah pengguna & ekspor darurat, Layar Cadangan (status kuota penyimpanan, persistensi, banner pengingat ekspor >7 hari, ekspor/impor JSON merge & replace), Layar Pengaturan (tema, skala font, pengurangan gerak, opsi timer latihan, privasi tanpa telemetri), Layar Tentang (versi v1.0.0-r1-app, skema v1.0.0, pemulihan cache, reset data), Audit aksesibilitas axe-core WCAG 2.1 AA di seluruh layar utama tanpa pelanggaran kritis/serius. 8 unit tests + 12 E2E tests baru (total 117 unit tests, 40 E2E tests). CI kode 0. |
 | **F6** | **Konten SKD penuh & kesiapan bank** | **SELESAI** | CS-07…11, 21, 22, `bank:check --tier r1` | Bank soal SKD penuh diperluas menjadi 934 butir (550 bank ujian). Kapasitas simulasi CAT SKD: 3 sesi penuh (target 3), mini test 17 sesi, diagnostik 20 sesi. Lolos bank:check tier r1 (kode 0). 104 soal numerik solver deterministik terverifikasi (104 lolos). 12 SVG figural orisinal ditambahkan. Lembar spotcheck content/qa/spotcheck-20261108.md siap untuk verifikasi pemilik. CI kode 0. |
 | **F7** | **SKB IT & formasi** | **SELESAI** | E2E-16, 17, 21, UT-FM-*, UT-SRCH-*, UT-SEL-10, CS-19 | Modul SKB IT dengan 156 butir soal bank ujian terverifikasi lintas 12 topik teknis/regulasi (kapasitas 4 sesi CAT SKB). 10 Lab Praktik IT & Studi Kasus dengan rubrik asesmen mandiri berbobot (0, 3, 5 pt) dan safety notice (CS-19, V-31). Pembanding Formasi CPNS dengan normalisasi/pencocokan prodi otomatis, worksheet multi-kriteria, muat & hapus seed historis 2024. Pencarian Offline MiniSearch, tab Bookmark & Catatan, Glosarium Istilah & FAQ CPNS. 11 unit tests baru + 6 Playwright E2E tests baru (total 128 unit tests, 46 E2E tests). CI kode 0. |
-| **F8** | Analitik & belajar adaptif | Belum Mulai | UT-AN-*, UT-ES-*, UT-TC-*, UT-SRS-*, UT-PL-*, UT-ST-*, UT-PM-*, E2E-18…20 | SPEC-ANALYTICS, SRS, penaksir, pelatih waktu. |
-| **F9** | Konten penuh & hardening akhir | Belum Mulai | `bank:check --tier full --strict-freshness`, seluruh 8 gerbang | Target penuh bank soal, audit kejujuran, rilis final. |
+| **F8** | **Analitik & belajar adaptif** | **SELESAI** | UT-AN-*, UT-ES-*, UT-TC-*, UT-SRS-*, UT-PL-*, UT-ST-*, UT-PM-*, E2E-18…20 | Dasbor Analitik (F-09), Penaksir Kesiapan berbasis Abramowitz-Stegun erf 7.1.26 dengan label kejujuran wajib tanpa skor tunggal (F-10, AN-07, MQ-09), Pelatih Waktu & pacing milestone (F-11), Ulangan Harian SRS SM-2 kalender-aman (F-12), Rencana Belajar Adaptif deterministik AN-11 (F-13), Pelacak Streak & crash-course D-7 (F-14), Bank Kesalahan personal dengan catatan (F-15). 31 unit tests baru + 6 Playwright E2E tests (total 159 unit tests, 52 E2E tests). CI kode 0. |
+| **F9** | Konten penuh & hardening akhir | Berjalan | `bank:check --tier full --strict-freshness`, seluruh 8 gerbang | Target penuh bank soal, audit kejujuran, rilis final. |
 
 ---
 

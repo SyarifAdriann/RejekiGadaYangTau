@@ -1,63 +1,63 @@
-# CONTENT-PIPELINE — Produksi, Verifikasi, dan Kesiapan Konten
+  # CONTENT-PIPELINE — Produksi, Verifikasi, dan Kesiapan Konten
 
-| Atribut | Nilai |
-|---|---|
-| Dokumen | `docs/CONTENT-PIPELINE.md` (7 dari 10 dokumen blueprint) |
-| Versi | 1.0 |
-| Tanggal | 7 November 2026 |
-| Status | Draf untuk persetujuan pemilik produk |
-| Bergantung pada | `PRD.md` (§6, R-09, R-11, R-13, M-01…M-10), `ARCHITECTURE.md` (§5, §6), `DATA-SCHEMA.md` (§4, §9), `SPEC-CAT.md` (§3, SC-05) |
-| Skrip | `scripts/{validate-content,verify/*,gen-figural/*,build-content,bank-check,content-status,blind/*}.ts` |
+  | Atribut | Nilai |
+  |---|---|
+  | Dokumen | `docs/CONTENT-PIPELINE.md` (7 dari 10 dokumen blueprint) |
+  | Versi | 1.0 |
+  | Tanggal | 7 November 2026 |
+  | Status | Draf untuk persetujuan pemilik produk |
+  | Bergantung pada | `PRD.md` (§6, R-09, R-11, R-13, M-01…M-10), `ARCHITECTURE.md` (§5, §6), `DATA-SCHEMA.md` (§4, §9), `SPEC-CAT.md` (§3, SC-05) |
+  | Skrip | `scripts/{validate-content,verify/*,gen-figural/*,build-content,bank-check,content-status,blind/*}.ts` |
 
-**Cara membaca.** Dokumen ini adalah prosedur kerja agen untuk menghasilkan seluruh konten. §8 (**Pemeriksa Kesiapan Bank, `bank:check`**) adalah gerbang yang menentukan apakah bank soal cukup dan mutakhir untuk simulasi tryout yang nyata; bila tidak, agen **wajib** menambah soal sampai lolos. Aturan bernomor `CP-xx` dirujuk TEST-PLAN.
+  **Cara membaca.** Dokumen ini adalah prosedur kerja agen untuk menghasilkan seluruh konten. §8 (**Pemeriksa Kesiapan Bank, `bank:check`**) adalah gerbang yang menentukan apakah bank soal cukup dan mutakhir untuk simulasi tryout yang nyata; bila tidak, agen **wajib** menambah soal sampai lolos. Aturan bernomor `CP-xx` dirujuk TEST-PLAN.
 
----
+  ---
 
-## 1. Prinsip dan arti "mutakhir"
+  ## 1. Prinsip dan arti "mutakhir"
 
-| ID | Prinsip |
-|---|---|
-| CP-P1 | **Tidak mengarang fakta regulasi.** Fakta ujian/regulasi hanya dari Research Pack (`/research`) atau dari sumber resmi yang **diambil dan dicatat** (URL + tanggal akses). Bila tidak dapat dipastikan, tandai `uncertain` atau jangan masukkan. |
-| CP-P2 | **Orisinal.** Semua soal ditulis ulang oleh pipeline; dilarang menyalin soal ujian asli atau soal berhak cipta (R-13). |
-| CP-P3 | **Akurat sebelum banyak.** Soal ber-kunci ambigu dibuang; kunci diverifikasi berlapis (§7). |
-| CP-P4 | **Dapat ditelusuri.** Setiap soal/butir materi menunjuk bagian Research Pack asal (`research_anchor`). |
-| CP-P5 | **Jujur tentang label.** TKP berlabel "skor model latihan"; distribusi berlabel "rancangan latihan"; `null` formasi berlabel baku (PRD §12.6). |
-| CP-P6 | **Kecukupan terukur.** Kecukupan bank dibuktikan oleh `bank:check`, bukan dinyatakan. |
+  | ID | Prinsip |
+  |---|---|
+  | CP-P1 | **Tidak mengarang fakta regulasi.** Fakta ujian/regulasi hanya dari Research Pack (`/research`) atau dari sumber resmi yang **diambil dan dicatat** (URL + tanggal akses). Bila tidak dapat dipastikan, tandai `uncertain` atau jangan masukkan. |
+  | CP-P2 | **Orisinal.** Semua soal ditulis ulang oleh pipeline; dilarang menyalin soal ujian asli atau soal berhak cipta (R-13). |
+  | CP-P3 | **Akurat sebelum banyak.** Soal ber-kunci ambigu dibuang; kunci diverifikasi berlapis (§7). |
+  | CP-P4 | **Dapat ditelusuri.** Setiap soal/butir materi menunjuk bagian Research Pack asal (`research_anchor`). |
+  | CP-P5 | **Jujur tentang label.** TKP berlabel "skor model latihan"; distribusi berlabel "rancangan latihan"; `null` formasi berlabel baku (PRD §12.6). |
+  | CP-P6 | **Kecukupan terukur.** Kecukupan bank dibuktikan oleh `bank:check`, bukan dinyatakan. |
 
-### 1.1 Apa arti "mutakhir"
+  ### 1.1 Apa arti "mutakhir"
 
-Aplikasi ini **tidak dapat menjamin** kesesuaian dengan aturan yang belum terbit. Arti "mutakhir" yang dapat ditegakkan:
+  Aplikasi ini **tidak dapat menjamin** kesesuaian dengan aturan yang belum terbit. Arti "mutakhir" yang dapat ditegakkan:
 
-1. **Selaras dengan Research Pack** per 6 November 2026 (baseline TA 2024 untuk format dan ambang; status CPNS 2026 belum ada pengumuman resmi yang cukup).
-2. **Segar:** setiap butir yang bergantung regulasi memiliki `regulation_year`, `source_refs` bertanggal akses, dan `last_verified` yang tidak lebih tua dari jendela kesegaran (`FRESHNESS_DAYS`, default 180 hari).
-3. **Dicek ulang ke sumber resmi** pada waktu build menurut prosedur §8.6 (jika agen memiliki akses web); hasilnya dicatat di `content/qa/freshness-recheck.json`.
-4. **Perubahan resmi baru** (format, ambang, bobot, aturan) ditangani dengan profil baru + revisi/penghapusan soal terdampak (§8.6), bukan dengan menimpa baseline.
-5. Bila akses web tidak ada, hasil pengecekan berstatus `tidak_dapat_diperiksa`, dilaporkan terang-terangan, dan pemilik produk memverifikasi sendiri (aplikasi tetap menampilkan label baseline).
+  1. **Selaras dengan Research Pack** per 6 November 2026 (baseline TA 2024 untuk format dan ambang; status CPNS 2026 belum ada pengumuman resmi yang cukup).
+  2. **Segar:** setiap butir yang bergantung regulasi memiliki `regulation_year`, `source_refs` bertanggal akses, dan `last_verified` yang tidak lebih tua dari jendela kesegaran (`FRESHNESS_DAYS`, default 180 hari).
+  3. **Dicek ulang ke sumber resmi** pada waktu build menurut prosedur §8.6 (jika agen memiliki akses web); hasilnya dicatat di `content/qa/freshness-recheck.json`.
+  4. **Perubahan resmi baru** (format, ambang, bobot, aturan) ditangani dengan profil baru + revisi/penghapusan soal terdampak (§8.6), bukan dengan menimpa baseline.
+  5. Bila akses web tidak ada, hasil pengecekan berstatus `tidak_dapat_diperiksa`, dilaporkan terang-terangan, dan pemilik produk memverifikasi sendiri (aplikasi tetap menampilkan label baseline).
 
----
+  ---
 
-## 2. Sumber dan apa yang sudah ada
+  ## 2. Sumber dan apa yang sudah ada
 
-| Aset di Research Pack | Dipakai untuk | Tindak lanjut pipeline |
-|---|---|---|
-| 12 bab Markdown, ≈ 494 KB | Materi topik (`content/topics`), modul (`content/modules`) | Normalisasi struktur (§4); tidak mengubah fakta |
-| Blok **"Contoh soal berpembahasan"** per topik (3–5 soal) | Soal `usage = example` (ID 900–909) | Ubah ke skema soal; lengkapi `per_option` bila belum ada |
-| Blok **"SPEC bank soal"** per topik (tipe, distribusi, kesulitan, pola pengecoh, 5 soal contoh) | Panduan penulisan; 5 soal contoh menjadi soal `bank` awal | Dibaca sebagai spesifikasi, tidak ditampilkan (komponen 7) |
-| Blok **"Kuis penguasaan"** (5 butir/topik; sebagian berbentuk tanya-jawab bebas) | Soal `usage = mastery` (ID 910–919) | Ubah menjadi **pilihan ganda** (lihat §4.4) |
-| "Hal yang Belum Pasti" dan "Yang Perlu Diverifikasi Pengguna" | F-19 | Diekstrak otomatis (§9.8) |
-| Contoh dan templat (rencana 7/14/21/30 hari, evaluasi mingguan, checklist) | Template, checklist | Diformalkan menjadi JSON (§9) |
-| Mini-lab (Bab 9 §9.8, 6 butir) dan mini-case (Bab 10 §10.8, 4 butir) | Lab SKB IT | Rubrik dan contoh jawaban **disusun pipeline** (§9.6) |
+  | Aset di Research Pack | Dipakai untuk | Tindak lanjut pipeline |
+  |---|---|---|
+  | 12 bab Markdown, ≈ 494 KB | Materi topik (`content/topics`), modul (`content/modules`) | Normalisasi struktur (§4); tidak mengubah fakta |
+  | Blok **"Contoh soal berpembahasan"** per topik (3–5 soal) | Soal `usage = example` (ID 900–909) | Ubah ke skema soal; lengkapi `per_option` bila belum ada |
+  | Blok **"SPEC bank soal"** per topik (tipe, distribusi, kesulitan, pola pengecoh, 5 soal contoh) | Panduan penulisan; 5 soal contoh menjadi soal `bank` awal | Dibaca sebagai spesifikasi, tidak ditampilkan (komponen 7) |
+  | Blok **"Kuis penguasaan"** (5 butir/topik; sebagian berbentuk tanya-jawab bebas) | Soal `usage = mastery` (ID 910–919) | Ubah menjadi **pilihan ganda** (lihat §4.4) |
+  | "Hal yang Belum Pasti" dan "Yang Perlu Diverifikasi Pengguna" | F-19 | Diekstrak otomatis (§9.8) |
+  | Contoh dan templat (rencana 7/14/21/30 hari, evaluasi mingguan, checklist) | Template, checklist | Diformalkan menjadi JSON (§9) |
+  | Mini-lab (Bab 9 §9.8, 6 butir) dan mini-case (Bab 10 §10.8, 4 butir) | Lab SKB IT | Rubrik dan contoh jawaban **disusun pipeline** (§9.6) |
 
-**Yang harus ditulis pipeline (tidak ada di Research Pack):** sebagian besar bank soal (target PRD §6.3), flashcard, rubrik lab, rencana 21 hari harian, `position-topic-map.json`, ekspansi glosarium/FAQ bila perlu.
+  **Yang harus ditulis pipeline (tidak ada di Research Pack):** sebagian besar bank soal (target PRD §6.3), flashcard, rubrik lab, rencana 21 hari harian, `position-topic-map.json`, ekspansi glosarium/FAQ bila perlu.
 
----
+  ---
 
-## 3. Struktur `content/` dan tahap kerja
+  ## 3. Struktur `content/` dan tahap kerja
 
-```
-content/
-├─ config/        modules.json  topics.json  position-topic-map.json
-│                 exam-profiles/skd-ta2024.json   skb-profiles/*.json
+  ```
+  content/
+  ├─ config/        modules.json  topics.json  position-topic-map.json
+  │                 exam-profiles/skd-ta2024.json   skb-profiles/*.json
 ├─ modules/<module_id>.md                 # halaman modul (DATA-SCHEMA §4.3)
 ├─ topics/<module_id>/<topic_id>.md       # 9 komponen baku + extras
 ├─ questions/<topic_id>.json              # larik QuestionSource (bank + example + mastery)

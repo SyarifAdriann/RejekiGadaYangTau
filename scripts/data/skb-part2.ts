@@ -1426,3 +1426,4 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
     },
   ],
 };
+
