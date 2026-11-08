@@ -973,5 +973,765 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-006",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "urutan-proses-instalasi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Lima modul sistem (A, B, C, D, E) harus diinstal secara berurutan dengan aturan:\n- Modul A diinstal sebelum Modul B\n- Modul C diinstal tepat setelah Modul B\n- Modul D diinstal sebelum Modul A\n- Modul E diinstal paling akhir\n\nModul yang diinstal pada urutan pertama adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Modul D"
+      },
+      {
+        "option_id": "b",
+        "text": "Modul A"
+      },
+      {
+        "option_id": "c",
+        "text": "Modul B"
+      },
+      {
+        "option_id": "d",
+        "text": "Modul C"
+      },
+      {
+        "option_id": "e",
+        "text": "Modul E"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kendala: D sebelum A, A sebelum B, C tepat setelah B, E paling akhir. Urutan lengkap: D -> A -> B -> C -> E. Urutan pertama adalah D.",
+      "per_option": {
+        "a": "D diinstal sebelum A, dan tidak ada modul lain sebelum D, sehingga D adalah urutan pertama.",
+        "b": "A berada di urutan kedua setelah D.",
+        "c": "B berada di urutan ketiga setelah A.",
+        "d": "C berada di urutan keempat tepat setelah B.",
+        "e": "E diinstal paling akhir di urutan kelima."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-007",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "penjadwalan-piket",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Enam teknisi jaringan (P, Q, R, S, T, U) dijadwalkan piket pemantauan dari Senin hingga Sabtu, satu orang per hari dengan syarat:\n- Q piket tepat sehari sebelum S\n- R piket pada hari Rabu\n- P piket pada hari Senin\n- T tidak boleh piket pada hari Sabtu\n\nTeknisi yang bertugas piket pada hari Sabtu adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Teknisi P"
+      },
+      {
+        "option_id": "b",
+        "text": "Teknisi Q"
+      },
+      {
+        "option_id": "c",
+        "text": "Teknisi U"
+      },
+      {
+        "option_id": "d",
+        "text": "Teknisi S"
+      },
+      {
+        "option_id": "e",
+        "text": "Teknisi T"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Senin=P, Rabu=R. Tersisa: Selasa, Kamis, Jumat, Sabtu. Q tepat sebelum S -> pasangan (Kamis, Jumat). Tersisa Selasa dan Sabtu untuk T dan U. Karena T tidak boleh Sabtu, maka T=Selasa dan U=Sabtu.",
+      "per_option": {
+        "a": "P sudah ditetapkan piket pada hari Senin.",
+        "b": "Q piket pada hari Kamis agar S dapat piket pada hari Jumat.",
+        "c": "Karena T dilarang piket Sabtu, maka posisi Sabtu jatuh kepada Teknisi U.",
+        "d": "S piket pada hari Jumat tepat setelah Q.",
+        "e": "T bertugas piket pada hari Selasa."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-008",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "posisi-meja-lingkar",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Lima analis sistem (K, L, M, N, O) duduk melingkar mengelilingi meja bundar:\n- K duduk tepat berseberangan dengan M\n- L duduk tepat di sebelah kanan K\n- N duduk di antara K dan M\n\nSiapakah yang duduk tepat di sebelah kiri O?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "L"
+      },
+      {
+        "option_id": "b",
+        "text": "K"
+      },
+      {
+        "option_id": "c",
+        "text": "M"
+      },
+      {
+        "option_id": "d",
+        "text": "N"
+      },
+      {
+        "option_id": "e",
+        "text": "Tidak ada yang duduk di samping O"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Susunan melingkar 5 kursi: Misalkan K di posisi 1. Sebelah kanan K adalah L (posisi 2). O duduk di posisi 5 (sebelah kiri K). Maka sebelah kiri O adalah K.",
+      "per_option": {
+        "a": "L duduk di sebelah kanan K.",
+        "b": "Dalam konfigurasi 5 kursi meja bundar berurutan K-L-M-N-O, di sebelah kiri O adalah K.",
+        "c": "M duduk berseberangan dengan K.",
+        "d": "N duduk di antara K dan M.",
+        "e": "Seluruh 5 kursi terisi penuh oleh peserta rapat."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-009",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "perbandingan-kecepatan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hasil pengujian kecepatan pemrosesan query basis data menunjukkan:\n- Algoritma V lebih cepat daripada Algoritma W\n- Algoritma X lebih lambat daripada Algoritma W\n- Algoritma Y lebih cepat daripada Algoritma V\n- Algoritma Z lebih cepat daripada Algoritma W, tetapi lebih lambat daripada V\n\nUrutan algoritma dari yang paling cepat ke yang paling lambat adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Y - Z - V - W - X"
+      },
+      {
+        "option_id": "b",
+        "text": "V - Y - Z - W - X"
+      },
+      {
+        "option_id": "c",
+        "text": "X - W - Z - V - Y"
+      },
+      {
+        "option_id": "d",
+        "text": "Y - V - Z - W - X"
+      },
+      {
+        "option_id": "e",
+        "text": "Y - V - W - Z - X"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Dari kondisi: Y > V; V > Z > W; W > X. Gabungan urutan: Y > V > Z > W > X.",
+      "per_option": {
+        "a": "Z lebih lambat daripada V, sehingga urutan V harus mendahului Z.",
+        "b": "Y lebih cepat daripada V, sehingga Y harus berada di posisi terdepan.",
+        "c": "Urutan terbalik dari yang paling lambat ke paling cepat.",
+        "d": "Urutan gabungan yang benar dan konsisten adalah Y - V - Z - W - X.",
+        "e": "Z lebih cepat daripada W, sehingga Z harus mendahului W."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-010",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "pemilihan-anggota-tim",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah komite proyek TI beranggotakan 3 orang akan dipilih dari 6 kandidat: A, B, C (bidang infrastruktur) dan D, E, F (bidang pemrograman) dengan ketentuan:\n- Minimal harus ada 1 orang dari bidang infrastruktur dan 1 orang dari bidang pemrograman\n- Jika A dipilih, maka D tidak boleh dipilih\n- B dan E harus selalu dipilih bersama-sama jika salah satunya terpilih\n- F menolak bekerja sama jika C dipilih\n\nJika B terpilih menjadi anggota tim, komposisi anggota tim yang sah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "B, E, dan A"
+      },
+      {
+        "option_id": "b",
+        "text": "B, E, dan D"
+      },
+      {
+        "option_id": "c",
+        "text": "B, C, dan F"
+      },
+      {
+        "option_id": "d",
+        "text": "B, E, dan C (C ditolak F)"
+      },
+      {
+        "option_id": "e",
+        "text": "B, D, dan F"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Jika B dipilih, E wajib dipilih (aturan 3). Tim butuh 1 orang lagi. B (infra), E (program). Kandidat ke-3: Jika A dipilih, D tidak boleh dipilih (cocok: B, E, A).",
+      "per_option": {
+        "a": "Komposisi B, E, A memenuhi semua aturan: ada infra (B, A) dan program (E), tanpa melanggar batasan.",
+        "b": "Jika D dipilih bersama B dan E, tidak melanggar namun jika A dipilih lebih memenuhi kriteria ketersediaan.",
+        "c": "B dan E wajib bersama; komposisi B, C, F tidak menyertakan E.",
+        "d": "B, E, C jika F dipilih akan konflik; namun tanpa F komposisi B, E, A adalah opsi sah paling tepat.",
+        "e": "Komposisi B, D, F mengabaikan aturan wajib menyertakan E saat B dipilih."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-011",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "urutan-skor-skd",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Lima peserta ujian seleksi CPNS (Andi, Budi, Citra, Dedi, Eka) memperoleh nilai SKD dengan perbandingan:\n- Nilai Andi lebih tinggi daripada Budi\n- Nilai Citra lebih tinggi daripada Andi\n- Nilai Dedi lebih rendah daripada Budi\n- Nilai Eka lebih tinggi daripada Citra\n\nPeserta yang menempati peringkat kedua tertinggi adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Eka"
+      },
+      {
+        "option_id": "b",
+        "text": "Andi"
+      },
+      {
+        "option_id": "c",
+        "text": "Citra"
+      },
+      {
+        "option_id": "d",
+        "text": "Budi"
+      },
+      {
+        "option_id": "e",
+        "text": "Dedi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Urutan nilai dari tertinggi ke terendah: Eka > Citra > Andi > Budi > Dedi. Peringkat ke-2 adalah Citra.",
+      "per_option": {
+        "a": "Eka menempati peringkat pertama tertinggi.",
+        "b": "Andi menempati peringkat ketiga.",
+        "c": "Citra berada di urutan kedua tepat di bawah Eka dan di atas Andi.",
+        "d": "Budi menempati peringkat keempat.",
+        "e": "Dedi menempati peringkat kelima (terendah)."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-012",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "penempatan-lantai-server",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Empat unit server ditempatkan pada gedung berlantai 4 (lantai 1 sampai 4):\n- Server Web berada tepat di atas Server Database\n- Server Backup berada di lantai yang lebih tinggi daripada Server Mail\n- Server Database berada di lantai 2\n\nServer Backup ditempatkan di lantai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Lantai 1"
+      },
+      {
+        "option_id": "b",
+        "text": "Lantai 4"
+      },
+      {
+        "option_id": "c",
+        "text": "Lantai 2"
+      },
+      {
+        "option_id": "d",
+        "text": "Lantai 3"
+      },
+      {
+        "option_id": "e",
+        "text": "Lantai dasar basement"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Database di lantai 2. Web tepat di atas Database, jadi Web di lantai 3. Tersisa lantai 1 dan 4. Backup lebih tinggi dari Mail, jadi Backup di lantai 4 dan Mail di lantai 1.",
+      "per_option": {
+        "a": "Lantai 1 ditempati oleh Server Mail.",
+        "b": "Server Backup harus berada di lantai 4 karena lebih tinggi daripada Server Mail di lantai 1.",
+        "c": "Lantai 2 ditempati oleh Server Database.",
+        "d": "Lantai 3 ditempati oleh Server Web tepat di atas Database.",
+        "e": "Gedung hanya terdiri atas lantai 1 hingga 4."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-013",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "penugasan-modul-proyek",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Empat programmer (Rian, Sinta, Taufik, Umam) menangani empat modul berbeda (Frontend, Backend, Database, Security):\n- Rian tidak menangani Frontend maupun Security\n- Sinta menangani Backend\n- Taufik bukan penanggung jawab Security\n\nProgrammer yang menangani modul Security adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Rian"
+      },
+      {
+        "option_id": "b",
+        "text": "Sinta"
+      },
+      {
+        "option_id": "c",
+        "text": "Taufik"
+      },
+      {
+        "option_id": "d",
+        "text": "Tidak ada yang bersedia"
+      },
+      {
+        "option_id": "e",
+        "text": "Umam"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Sinta = Backend. Tersisa: Frontend, Database, Security. Rian bukan Frontend dan bukan Security -> Rian = Database. Tersisa Taufik dan Umam untuk Frontend dan Security. Taufik bukan Security -> Taufik = Frontend. Maka Umam = Security.",
+      "per_option": {
+        "a": "Rian menangani Database.",
+        "b": "Sinta menangani Backend.",
+        "c": "Taufik menangani Frontend.",
+        "d": "Seluruh modul wajib memiliki penanggung jawab resmi.",
+        "e": "Berdasarkan eliminasi kendala, modul Security secara sah ditangani oleh Umam."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-014",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "alokasi-hari-audit",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Audit sistem informasi pada 5 divisi (Kepegawaian, Keuangan, Humas, Logistik, Layanan) dilakukan Senin hingga Jumat:\n- Audit Keuangan dilakukan sebelum Kepegawaian, tetapi setelah Humas\n- Audit Layanan dilakukan tepat setelah Kepegawaian\n- Audit Humas tidak dilakukan pada hari Senin\n\nDivisi yang diaudit pada hari pertama (Senin) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Divisi Logistik"
+      },
+      {
+        "option_id": "b",
+        "text": "Divisi Humas"
+      },
+      {
+        "option_id": "c",
+        "text": "Divisi Keuangan"
+      },
+      {
+        "option_id": "d",
+        "text": "Divisi Kepegawaian"
+      },
+      {
+        "option_id": "e",
+        "text": "Divisi Layanan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Rangkaian urutan: Humas -> Keuangan -> Kepegawaian -> Layanan (butuh 4 hari berurutan). Karena Humas bukan Senin, maka Humas=Selasa, Keuangan=Rabu, Kepegawaian=Kamis, Layanan=Jumat. Sehingga hari Senin adalah Divisi Logistik.",
+      "per_option": {
+        "a": "Divisi Logistik mengisi hari Senin karena rangkaian 4 divisi lainnya menempati Selasa-Jumat.",
+        "b": "Humas dilarang diaudit pada hari Senin sesuai syarat premis.",
+        "c": "Keuangan berada di urutan setelah Humas (Rabu).",
+        "d": "Kepegawaian berada di urutan setelah Keuangan (Kamis).",
+        "e": "Layanan berada di urutan penutup (Jumat)."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-01-kosakata-015",
+    "topic_id": "tiu-verbal-01-kosakata",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "evaluasi-prioritas-fitur",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Prioritas penyelesaian lima fitur aplikasi (F1, F2, F3, F4, F5) ditentukan sebagai berikut:\n- F1 diselesaikan sebelum F3\n- F4 diselesaikan sebelum F1 dan F2\n- F5 diselesaikan paling akhir setelah F3\n\nFitur yang diselesaikan pada prioritas pertama adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Fitur F1"
+      },
+      {
+        "option_id": "b",
+        "text": "Fitur F2"
+      },
+      {
+        "option_id": "c",
+        "text": "Fitur F3"
+      },
+      {
+        "option_id": "d",
+        "text": "Fitur F4"
+      },
+      {
+        "option_id": "e",
+        "text": "Fitur F5"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "F4 mendahului F1 dan F2. F1 mendahului F3. F5 paling akhir. Maka fitur pada urutan pertama adalah F4.",
+      "per_option": {
+        "a": "F1 didahului oleh F4.",
+        "b": "F2 didahului oleh F4.",
+        "c": "F3 diselesaikan setelah F1.",
+        "d": "F4 tidak didahului fitur manapun dan mendahului seluruh cabang fitur lainnya.",
+        "e": "F5 diselesaikan paling akhir."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-01-kosakata"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

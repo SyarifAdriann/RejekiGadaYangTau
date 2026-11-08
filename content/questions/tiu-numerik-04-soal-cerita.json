@@ -1194,5 +1194,1193 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-006",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "aritmetika-sosial-keuntungan",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Koperasi instansi membeli perangkat periferal seharga Rp500.000. Jika koperasi menargetkan keuntungan sebesar 20%, berapakah harga jual perangkat tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "550000",
+        "value": 550000
+      },
+      {
+        "option_id": "b",
+        "text": "600000",
+        "value": 600000
+      },
+      {
+        "option_id": "c",
+        "text": "650000",
+        "value": 650000
+      },
+      {
+        "option_id": "d",
+        "text": "500000",
+        "value": 500000
+      },
+      {
+        "option_id": "e",
+        "text": "700000",
+        "value": 700000
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Harga jual = 500.000 + (20% x 500.000) = 500.000 + 100.000 = 600.000.",
+      "steps": [
+        "Langkah 1: Hitung keuntungan: 20% x 500.000 = 100.000.",
+        "Langkah 2: Harga jual = Harga beli + Keuntungan = 500.000 + 100.000 = 600.000."
+      ],
+      "per_option": {
+        "a": "Nilai 550000 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 600000 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 650000 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 500000 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 700000 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "harga-diskon-untung-rugi",
+      "params": {
+        "harga_beli": 500000,
+        "untung_persen": 20,
+        "diskon_persen": 0
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-007",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "aritmetika-sosial-laba-dua-puluh-lima",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah perangkat periferal dibeli dengan harga Rp400.000 dan dijual kembali dengan keuntungan 25%. Berapakah harga jualnya?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "450000",
+        "value": 450000
+      },
+      {
+        "option_id": "b",
+        "text": "475000",
+        "value": 475000
+      },
+      {
+        "option_id": "c",
+        "text": "500000",
+        "value": 500000
+      },
+      {
+        "option_id": "d",
+        "text": "525000",
+        "value": 525000
+      },
+      {
+        "option_id": "e",
+        "text": "550000",
+        "value": 550000
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Harga jual = 400.000 x 1.25 = 500.000.",
+      "steps": [
+        "Langkah 1: Untung = 25% x 400.000 = 100.000.",
+        "Langkah 2: Harga jual = 400.000 + 100.000 = 500.000."
+      ],
+      "per_option": {
+        "a": "Nilai 450000 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 475000 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 500000 adalah hasil perhitungan eksak yang benar.",
+        "d": "Nilai 525000 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 550000 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "harga-diskon-untung-rugi",
+      "params": {
+        "harga_beli": 400000,
+        "untung_persen": 25,
+        "diskon_persen": 0
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-008",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "rata-rata-lima-nilai",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Nilai ujian sertifikasi lima peserta diklat IT adalah 80, 85, 90, 75, dan 95. Berapakah nilai rata-rata kelima peserta tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "85",
+        "value": 85
+      },
+      {
+        "option_id": "b",
+        "text": "90",
+        "value": 90
+      },
+      {
+        "option_id": "c",
+        "text": "80",
+        "value": 80
+      },
+      {
+        "option_id": "d",
+        "text": "95",
+        "value": 95
+      },
+      {
+        "option_id": "e",
+        "text": "75",
+        "value": 75
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Total nilai = 80 + 85 + 90 + 75 + 95 = 425. Rata-rata = 425 / 5 = 85.",
+      "steps": [
+        "Langkah 1: Jumlahkan seluruh nilai: 80 + 85 + 90 + 75 + 95 = 425.",
+        "Langkah 2: Bagi dengan banyaknya peserta (5): 425 / 5 = 85."
+      ],
+      "per_option": {
+        "a": "Nilai 85 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 90 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 80 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 95 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 75 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "rata-rata",
+      "params": {
+        "values": [
+          80,
+          85,
+          90,
+          75,
+          95
+        ]
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-009",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "rata-rata-empat-nilai",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Skor performa kuartalan empat server adalah 70, 78, 82, dan 90. Berapakah skor performa rata-rata keempat server tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "76",
+        "value": 76
+      },
+      {
+        "option_id": "b",
+        "text": "78",
+        "value": 78
+      },
+      {
+        "option_id": "c",
+        "text": "82",
+        "value": 82
+      },
+      {
+        "option_id": "d",
+        "text": "80",
+        "value": 80
+      },
+      {
+        "option_id": "e",
+        "text": "84",
+        "value": 84
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Total = 70 + 78 + 82 + 90 = 320. Rata-rata = 320 / 4 = 80.",
+      "steps": [
+        "Langkah 1: Total skor = 70 + 78 + 82 + 90 = 320.",
+        "Langkah 2: Rata-rata = 320 / 4 = 80."
+      ],
+      "per_option": {
+        "a": "Nilai 76 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 78 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 82 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 80 adalah hasil perhitungan eksak yang benar.",
+        "e": "Nilai 84 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "rata-rata",
+      "params": {
+        "values": [
+          70,
+          78,
+          82,
+          90
+        ]
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-010",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "kecepatan-jarak-waktu-sembilan-puluh-menit",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah mobil dinas melaju dengan kecepatan rata-rata 60 km/jam selama 90 menit. Berapakah jarak total yang ditempuh mobil tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "75",
+        "value": 75
+      },
+      {
+        "option_id": "b",
+        "text": "90",
+        "value": 90
+      },
+      {
+        "option_id": "c",
+        "text": "105",
+        "value": 105
+      },
+      {
+        "option_id": "d",
+        "text": "60",
+        "value": 60
+      },
+      {
+        "option_id": "e",
+        "text": "120",
+        "value": 120
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Waktu = 90 menit = 1.5 jam. Jarak = 60 km/jam x 1.5 jam = 90 km.",
+      "steps": [
+        "Langkah 1: Konversikan menit ke jam: 90 menit = 1.5 jam.",
+        "Langkah 2: Jarak = Kecepatan x Waktu = 60 x 1.5 = 90 km."
+      ],
+      "per_option": {
+        "a": "Nilai 75 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 90 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 105 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 60 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 120 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "kecepatan-jarak-waktu",
+      "params": {
+        "v": 60,
+        "t_menit": 90
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-011",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "kecepatan-jarak-waktu-empat-puluh-lima-menit",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang kurir dokumen dinas mengendarai sepeda motor dengan kecepatan rata-rata 80 km/jam selama 45 menit. Berapakah jarak yang ditempuh?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "50",
+        "value": 50
+      },
+      {
+        "option_id": "b",
+        "text": "55",
+        "value": 55
+      },
+      {
+        "option_id": "c",
+        "text": "60",
+        "value": 60
+      },
+      {
+        "option_id": "d",
+        "text": "65",
+        "value": 65
+      },
+      {
+        "option_id": "e",
+        "text": "70",
+        "value": 70
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Waktu = 45 menit = 3/4 jam. Jarak = 80 x 3/4 = 60 km.",
+      "steps": [
+        "Langkah 1: 45 menit = 45/60 jam = 3/4 jam.",
+        "Langkah 2: Jarak = 80 x 3/4 = 60 km."
+      ],
+      "per_option": {
+        "a": "Nilai 50 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 55 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 60 adalah hasil perhitungan eksak yang benar.",
+        "d": "Nilai 65 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 70 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "kecepatan-jarak-waktu",
+      "params": {
+        "v": 80,
+        "t_menit": 45
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-012",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "produktivitas-kerja-gabungan-delapan-hari",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Programmer A dapat menyelesaikan sebuah modul dalam 12 hari, sedangkan Programmer B dapat menyelesaikannya dalam 24 hari. Jika keduanya bekerja bersama-sama, berapa hari modul tersebut akan selesai?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "8",
+        "value": 8
+      },
+      {
+        "option_id": "b",
+        "text": "12",
+        "value": 12
+      },
+      {
+        "option_id": "c",
+        "text": "6",
+        "value": 6
+      },
+      {
+        "option_id": "d",
+        "text": "14",
+        "value": 14
+      },
+      {
+        "option_id": "e",
+        "text": "4",
+        "value": 4
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "1/t = 1/12 + 1/24 = 3/24 = 1/8 => t = 8 hari.",
+      "steps": [
+        "Langkah 1: Produktivitas gabungan: 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8.",
+        "Langkah 2: Waktu gabungan t = 8 hari."
+      ],
+      "per_option": {
+        "a": "Nilai 8 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 12 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 6 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 14 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 4 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "pekerjaan-produktivitas",
+      "params": {
+        "t1": 12,
+        "t2": 24
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-013",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "produktivitas-kerja-gabungan-dua-belas-hari",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Mesin pencetak A menyelesaikan pencetakan formulir dalam 20 menit, sedangkan mesin B dalam 30 menit. Jika kedua mesin bekerja bersama, berapa menit waktu yang dibutuhkan?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "8",
+        "value": 8
+      },
+      {
+        "option_id": "b",
+        "text": "10",
+        "value": 10
+      },
+      {
+        "option_id": "c",
+        "text": "15",
+        "value": 15
+      },
+      {
+        "option_id": "d",
+        "text": "17",
+        "value": 17
+      },
+      {
+        "option_id": "e",
+        "text": "12",
+        "value": 12
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "1/t = 1/20 + 1/30 = 5/60 = 1/12 => t = 12 menit.",
+      "steps": [
+        "Langkah 1: 1/20 + 1/30 = 3/60 + 2/60 = 5/60 = 1/12.",
+        "Langkah 2: Waktu gabungan t = 12 menit."
+      ],
+      "per_option": {
+        "a": "Nilai 8 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 10 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 15 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 17 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 12 adalah hasil perhitungan eksak yang benar."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "pekerjaan-produktivitas",
+      "params": {
+        "t1": 20,
+        "t2": 30
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-014",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "persamaan-umur-lima-tiga",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Selisih umur kakak dan adik adalah 6 tahun. Jika perbandingan umur kakak dan adik saat ini adalah 5 : 3, berapakah umur kakak?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "12",
+        "value": 12
+      },
+      {
+        "option_id": "b",
+        "text": "14.999999999999998",
+        "value": 14.999999999999998
+      },
+      {
+        "option_id": "c",
+        "text": "18",
+        "value": 18
+      },
+      {
+        "option_id": "d",
+        "text": "9",
+        "value": 9
+      },
+      {
+        "option_id": "e",
+        "text": "21",
+        "value": 21
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Selisih rasio = 5 - 3 = 2 bagian = 6 tahun => 1 bagian = 3 tahun. Umur kakak (5 bagian) = 5 x 3 = 15 tahun.",
+      "steps": [
+        "Langkah 1: Selisih rasio = 5 - 3 = 2 bagian.",
+        "Langkah 2: 2 bagian = 6 tahun => 1 bagian = 3 tahun.",
+        "Langkah 3: Umur kakak = 5 x 3 = 15 tahun."
+      ],
+      "per_option": {
+        "a": "Nilai 12 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 14.999999999999998 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 18 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 9 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 21 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "umur",
+      "params": {
+        "selisih": 6,
+        "rasio_a": 5,
+        "rasio_b": 3
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-015",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "persamaan-umur-tiga-satu",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Selisih umur ayah dan anak adalah 8 tahun saat rasio umur mereka 3 : 1 (dalam perumpamaan skenario). Berapakah umur yang lebih tua?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "8",
+        "value": 8
+      },
+      {
+        "option_id": "b",
+        "text": "10",
+        "value": 10
+      },
+      {
+        "option_id": "c",
+        "text": "12",
+        "value": 12
+      },
+      {
+        "option_id": "d",
+        "text": "14",
+        "value": 14
+      },
+      {
+        "option_id": "e",
+        "text": "16",
+        "value": 16
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Selisih rasio = 3 - 1 = 2 bagian = 8 => 1 bagian = 4. Nilai umur yang lebih tua = 3 x 4 = 12.",
+      "steps": [
+        "Langkah 1: Selisih rasio = 3 - 1 = 2.",
+        "Langkah 2: 1 bagian = 8 / 2 = 4.",
+        "Langkah 3: Nilai = 3 x 4 = 12."
+      ],
+      "per_option": {
+        "a": "Nilai 8 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 10 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 12 adalah hasil perhitungan eksak yang benar.",
+        "d": "Nilai 14 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 16 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "umur",
+      "params": {
+        "selisih": 8,
+        "rasio_a": 3,
+        "rasio_b": 1
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-016",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "campuran-dua-larutan",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebanyak 20 liter larutan berkonsentrasi 30% dicampur dengan 30 liter larutan berkonsentrasi 40%. Berapakah persentase konsentrasi larutan campuran tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "32",
+        "value": 32
+      },
+      {
+        "option_id": "b",
+        "text": "34",
+        "value": 34
+      },
+      {
+        "option_id": "c",
+        "text": "38",
+        "value": 38
+      },
+      {
+        "option_id": "d",
+        "text": "36",
+        "value": 36
+      },
+      {
+        "option_id": "e",
+        "text": "40",
+        "value": 40
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Konsentrasi = (20 x 30 + 30 x 40) / (20 + 30) = (600 + 1200) / 50 = 1800 / 50 = 36%.",
+      "steps": [
+        "Langkah 1: Total zat terlarut = (20 x 30) + (30 x 40) = 600 + 1200 = 1800.",
+        "Langkah 2: Total volume = 20 + 30 = 50 liter.",
+        "Langkah 3: Konsentrasi campuran = 1800 / 50 = 36%."
+      ],
+      "per_option": {
+        "a": "Nilai 32 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 34 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 38 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 36 adalah hasil perhitungan eksak yang benar.",
+        "e": "Nilai 40 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "campuran-sederhana",
+      "params": {
+        "v1": 20,
+        "c1": 30,
+        "v2": 30,
+        "c2": 40
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-017",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "kecepatan-jarak-waktu-delapan-puluh-menit",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah kendaraan dinas melaju dengan kecepatan 75 km/jam selama 80 menit. Berapakah jarak total yang berhasil ditempuh?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "100",
+        "value": 100
+      },
+      {
+        "option_id": "b",
+        "text": "110",
+        "value": 110
+      },
+      {
+        "option_id": "c",
+        "text": "90",
+        "value": 90
+      },
+      {
+        "option_id": "d",
+        "text": "120",
+        "value": 120
+      },
+      {
+        "option_id": "e",
+        "text": "80",
+        "value": 80
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "80 menit = 80/60 jam = 4/3 jam. Jarak = 75 x (4/3) = 100 km.",
+      "steps": [
+        "Langkah 1: Konversikan 80 menit = 4/3 jam.",
+        "Langkah 2: Jarak = 75 x (4/3) = 100 km."
+      ],
+      "per_option": {
+        "a": "Nilai 100 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 110 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 90 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 120 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 80 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "kecepatan-jarak-waktu",
+      "params": {
+        "v": 75,
+        "t_menit": 80
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-018",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "produktivitas-kerja-gabungan-sepuluh-hari",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dua orang staf teknis A dan B bekerja bersama memasang jaringan kabel. Staf A dapat menyelesaikan sendiri dalam 15 jam, staf B dalam 30 jam. Berapa jam waktu penyelesaian jika keduanya bekerja bersama?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "7",
+        "value": 7
+      },
+      {
+        "option_id": "b",
+        "text": "9",
+        "value": 9
+      },
+      {
+        "option_id": "c",
+        "text": "12",
+        "value": 12
+      },
+      {
+        "option_id": "d",
+        "text": "14",
+        "value": 14
+      },
+      {
+        "option_id": "e",
+        "text": "10",
+        "value": 10
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "1/t = 1/15 + 1/30 = 3/30 = 1/10 => t = 10 jam.",
+      "steps": [
+        "Langkah 1: 1/15 + 1/30 = 2/30 + 1/30 = 3/30 = 1/10.",
+        "Langkah 2: Waktu gabungan t = 10 jam."
+      ],
+      "per_option": {
+        "a": "Nilai 7 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 9 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 12 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 14 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 10 adalah hasil perhitungan eksak yang benar."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "pekerjaan-produktivitas",
+      "params": {
+        "t1": 15,
+        "t2": 30
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

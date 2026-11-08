@@ -973,5 +973,530 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-006",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "otonomi-daerah-asas",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pelimpahan sebagian wewenang pemerintahan oleh Pemerintah Pusat kepada Gubernur selaku wakil pemerintah pusat di daerah disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Asas Desentralisasi"
+      },
+      {
+        "option_id": "b",
+        "text": "Asas Dekonsentrasi"
+      },
+      {
+        "option_id": "c",
+        "text": "Asas Tugas Pembantuan (Medebewind)"
+      },
+      {
+        "option_id": "d",
+        "text": "Asas Sentralisasi Mutlak"
+      },
+      {
+        "option_id": "e",
+        "text": "Asas Federalisme Regional"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Dekonsentrasi adalah pelimpahan wewenang pusat ke wakil pusat (Gubernur/instansi vertikal). Desentralisasi adalah penyerahan urusan ke daerah otonom.",
+      "per_option": {
+        "a": "Desentralisasi adalah penyerahan urusan pemerintahan oleh pusat kepada daerah otonom berdasarkan asas otonomi.",
+        "b": "Dekonsentrasi adalah pelimpahan wewenang pusat kepada perangkat vertikal atau gubernur selaku wakil pusat.",
+        "c": "Tugas Pembantuan adalah penugasan dari pusat/provinsi kepada desa/daerah disertai pembiayaan.",
+        "d": "Sentralisasi mutlak memusatkan seluruh keputusan di ibukota tanpa pendelegasian.",
+        "e": "Indonesia menganut negara kesatuan dengan desentralisasi, bukan negara federal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-007",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "deklarasi-djuanda",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Deklarasi Djuanda yang dicetuskan pada tanggal 13 Desember 1957 memiliki arti penting bagi kedaulatan wilayah NKRI karena...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyatakan bahwa laut di antara dan menghubungkan pulau-pulau nusantara adalah bagian integral dari wilayah kedaulatan Indonesia"
+      },
+      {
+        "option_id": "b",
+        "text": "Menetapkan pembagian wilayah Indonesia ke dalam 16 negara bagian serikat"
+      },
+      {
+        "option_id": "c",
+        "text": "Menyerahkan pengelolaan wilayah teritorial laut kepada armada dagang internasional"
+      },
+      {
+        "option_id": "d",
+        "text": "Membatasi garis pantai Indonesia hanya sejauh 3 mil laut dari masing-masing pulau"
+      },
+      {
+        "option_id": "e",
+        "text": "Menyetujui pangkalan militer negara asing didirikan di perairan selat strategis nusantara"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Deklarasi Djuanda melahirkan konsep negara kepulauan (Archipelagic State) yang mengintegrasikan daratan dan lautan nusantara.",
+      "per_option": {
+        "a": "Deklarasi Djuanda menyatakan laut bukan pemisah melainkan penghubung dan pemersatu pulau-pulau NKRI.",
+        "b": "Deklarasi Djuanda memperkuat negara kesatuan, bukan mendirikan negara serikat.",
+        "c": "Aturan kolonial 1939 (3 mil) justru diubah menjadi 12 mil dari garis pangkal terluar kepulauan.",
+        "d": "Indonesia berdaulat penuh atas perairan pedalaman dan tidak mengizinkan pangkalan militer asing.",
+        "e": "Wilayah laut nusantara adalah kesatuan kedaulatan mutlak NKRI."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-008",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "wawasan-nusantara",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Wawasan Nusantara berkedudukan sebagai visi kebangsaan dan geopolitik Indonesia. Salah satu implementasi wawasan nusantara di bidang pertahanan siber adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memfokuskan pengamanan jaringan internet hanya di sekitar gedung kementerian ibukota pusat"
+      },
+      {
+        "option_id": "b",
+        "text": "Mengizinkan lalu lintas data rahasia intelijen melintasi peladen publik tanpa proteksi enkripsi"
+      },
+      {
+        "option_id": "c",
+        "text": "Membangun infrastruktur pertahanan informasi terpadu yang memantau dan melindungi seluruh ruang siber nusantara tanpa diskriminasi wilayah"
+      },
+      {
+        "option_id": "d",
+        "text": "Menolak kerja sama pengamanan informasi dengan instansi pemerintah daerah di kepulauan"
+      },
+      {
+        "option_id": "e",
+        "text": "Menutup seluruh akses komunikasi digital antarwarga masyarakat di wilayah perbatasan laut"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Wawasan Nusantara memandang seluruh ruang darat, laut, udara, dan siber nusantara sebagai satu kesatuan pertahanan dan keamanan.",
+      "per_option": {
+        "a": "Memfokuskan pengamanan hanya di pusat mengabaikan kerentanan pertahanan wilayah daerah perbatasan.",
+        "b": "Membiarkan data rahasia tanpa enkripsi membahayakan ketahanan informasi nasional.",
+        "c": "Pertahanan siber terpadu mencerminkan doktrin persatuan wilayah nusantara sebagai satu kesatuan utuh.",
+        "d": "Kerja sama pusat-daerah adalah pilar utama keterpaduan wawasan nusantara.",
+        "e": "Warga perbatasan berhak atas komunikasi dan informasi publik untuk kemakmuran hidup."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-009",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "batas-wilayah-laut",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Zona Ekonomi Eksklusif (ZEE) Indonesia memiliki batas selebar...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "3 mil laut diukur dari pasang surut pantai terendah"
+      },
+      {
+        "option_id": "b",
+        "text": "12 mil laut diukur dari garis pantai pulau terluar"
+      },
+      {
+        "option_id": "c",
+        "text": "24 mil laut diukur dari garis batas laut teritorial"
+      },
+      {
+        "option_id": "d",
+        "text": "200 mil laut diukur dari garis pangkal laut wilayah Indonesia"
+      },
+      {
+        "option_id": "e",
+        "text": "350 mil laut diukur dari palung laut terdalam"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Laut Teritorial = 12 mil laut. Zona Tambahan = 24 mil laut. Zona Ekonomi Eksklusif (ZEE) = 200 mil laut (UNCLOS 1982).",
+      "per_option": {
+        "a": "3 mil laut adalah batas Teritoriale Zee en Maritieme Kringen Ordonnantie 1939 peninggalan Belanda.",
+        "b": "12 mil laut adalah lebar Laut Teritorial tempat berlakunya kedaulatan penuh negara.",
+        "c": "24 mil laut adalah batas terluar Zona Tambahan tempat berlakunya pengawasan bea cukai/imigrasi.",
+        "d": "200 mil laut adalah lebar Zona Ekonomi Eksklusif untuk hak berdaulat eksplorasi dan eksploitasi SDA laut.",
+        "e": "350 mil laut adalah batas maksimal Landas Kontinen dengan pembuktian geologis ilmiah."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-010",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "urusan-pemerintahan",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan UU No. 23 Tahun 2014 tentang Pemerintahan Daerah, urusan pemerintahan yang sepenuhnya menjadi kewenangan Pemerintah Pusat (urusan pemerintahan absolut) meliputi...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pendidikan, kebudayaan, kesehatan masyarakat, dan pengelolaan pasar tradisional"
+      },
+      {
+        "option_id": "b",
+        "text": "Pariwisata daerah, perhubungan darat lokal, dan penanaman modal usaha mikro"
+      },
+      {
+        "option_id": "c",
+        "text": "Pengelolaan air limbah, penerangan jalan umum, dan kebersihan lingkungan kota"
+      },
+      {
+        "option_id": "d",
+        "text": "Penyelenggaraan transportasi bus antarkota dalam satu wilayah kabupaten"
+      },
+      {
+        "option_id": "e",
+        "text": "Politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "6 Urusan Pemerintahan Absolut: Hankam, Polugri, Yustisi, Moneter/Fiskal Nasional, dan Agama.",
+      "per_option": {
+        "a": "Pendidikan dan kesehatan adalah urusan pemerintahan konkuren wajib terkait pelayanan dasar.",
+        "b": "Pariwisata dan penanaman modal adalah urusan pemerintahan konkuren pilihan bagi daerah.",
+        "c": "Kebersihan dan limbah adalah urusan konkuren wajib pelayanan publik pemerintah daerah.",
+        "d": "Transportasi lokal diatur oleh dinas perhubungan daerah setempat.",
+        "e": "Enam urusan absolut mutlak menjadi wewenang pusat: Polugri, Pertahanan, Keamanan, Yustisi, Moneter/Fiskal, dan Agama."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-011",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "integrasi-era-digital",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Peran strategis seorang ASN IT dalam memperkokoh integrasi nasional di era digital adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyaring konten disinformasi dan hoaks yang berpotensi memecah belah persatuan suku, agama, dan antargolongan"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyebarkan kembali berita kontroversial yang belum terbukti kebenarannya agar memicu perdebatan sengit"
+      },
+      {
+        "option_id": "c",
+        "text": "Membuat akun anonim untuk memprovokasi pengguna media sosial yang berbeda preferensi politik"
+      },
+      {
+        "option_id": "d",
+        "text": "Membocorkan arsip korespondensi rahasia pimpinan instansi untuk menarik perhatian netizen"
+      },
+      {
+        "option_id": "e",
+        "text": "Mendukung gerakan separatis di ruang obrolan maya demi kebebasan berekspresi tanpa batas"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "ASN berfungsi sebagai perekat dan pemersatu bangsa (UU ASN) dengan melawan hoaks dan narasi pemecah belah bangsa.",
+      "per_option": {
+        "a": "Memerangi hoaks dan narasi adu domba menjaga stabilitas ketertiban umum dan keutuhan persatuan nasional.",
+        "b": "Menyebarkan berita bohong menciderai integritas ASN dan dapat dijerat sanksi pidana UU ITE.",
+        "c": "Provokasi online melanggar kode etik dan asas netralitas aparatur sipil negara.",
+        "d": "Membocorkan rahasia kedinasan adalah pelanggaran berat terhadap sumpah jabatan.",
+        "e": "Mendukung separatisme melanggar janji setia kepada NKRI dan UUD 1945."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-04-nkri-012",
+    "topic_id": "twk-04-nkri",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kedaulatan-data",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kedaulatan data nasional mensyaratkan penempatan pusat data yang mengelola data strategis publik di dalam wilayah yurisdiksi Indonesia. Tujuan utama kebijakan ini adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mencegah masyarakat Indonesia mengakses informasi dan berita dari kantor berita luar negeri"
+      },
+      {
+        "option_id": "b",
+        "text": "Memastikan seluruh perangkat keras komputer diimpor dari satu negara mitra dagang saja"
+      },
+      {
+        "option_id": "c",
+        "text": "Melindungi kerahasiaan data warga serta menjamin kepatuhan hukum dan keamanan nasional dari yurisdiksi asing"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengurangi kecepatan transfer data agar sistem perbankan lebih mudah dipantau secara manual"
+      },
+      {
+        "option_id": "e",
+        "text": "Membebankan pajak ganda pada setiap transaksi pengiriman surat elektronik antarwarga"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kedaulatan data menjamin data strategis publik berada di bawah yurisdiksi hukum Indonesia dan terlindungi dari intervensi asing.",
+      "per_option": {
+        "a": "Kedaulatan data tidak membatasi kebebasan masyarakat mengakses informasi ilmu pengetahuan global.",
+        "b": "Kedaulatan teknologi mengedepankan diversifikasi vendor dan peningkatan TKDN nasional.",
+        "c": "Penyimpanan data di wilayah yurisdiksi NKRI memastikan penegakan hukum dan perlindungan hak privasi warga negara.",
+        "d": "Infrastruktur pusat data modern dirancang untuk kecepatan tinggi dan keandalan tinggi.",
+        "e": "Penempatan data ditujukan untuk keamanan kedaulatan, bukan pembebanan pajak yang tidak wajar."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-04-nkri"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

@@ -973,5 +973,530 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-006",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "imbuhan-gabung-konfiks",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Penulisan kata bentukan berimbuhan gabung (awalan dan akhiran sekaligus) yang benar sesuai kaidah EYD/PUEBI adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mempertanggung jawabkan"
+      },
+      {
+        "option_id": "b",
+        "text": "Mempertanggungjawabkan"
+      },
+      {
+        "option_id": "c",
+        "text": "Mempertanggung-jawabkan"
+      },
+      {
+        "option_id": "d",
+        "text": "Memper tanggungjawabkan"
+      },
+      {
+        "option_id": "e",
+        "text": "Mempertanggung jawab kan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Jika bentuk dasar berupa gabungan kata mendapat awalan dan akhiran sekaligus, unsur gabungan kata itu ditulis serangkai.",
+      "per_option": {
+        "a": "Penulisan terpisah salah karena mendapat awalan dan akhiran sekaligus (harus dirangkai).",
+        "b": "Bentuk dasar \"tanggung jawab\" mendapat konfiks memper-...-kan, sehingga ditulis serangkai: \"mempertanggungjawabkan\".",
+        "c": "Tanda hubung tidak digunakan dalam konfiks pengimbuhan kata gabung.",
+        "d": "Pemisahan awalan memper- dengan kata dasar melanggar kaidah morfologi bahasa Indonesia.",
+        "e": "Akhiran -kan tidak boleh dipisah dari kata dasar."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.12"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-007",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "istilah-teknologi-baku",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Padanan istilah teknologi informasi dalam bahasa Indonesia baku yang tepat untuk kata \"browser\", \"server\", dan \"device\" berturut-turut adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Penjelajah, penyaji, dan perkakas"
+      },
+      {
+        "option_id": "b",
+        "text": "Peramban, penampung, dan alat"
+      },
+      {
+        "option_id": "c",
+        "text": "Peramban, peladen, dan gawai"
+      },
+      {
+        "option_id": "d",
+        "text": "Pencari, pengolah, dan mesin"
+      },
+      {
+        "option_id": "e",
+        "text": "Pelayar, penyedia, dan instrumen"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "KBBI dan Glosarium Istilah Komputer menetapkan padanan baku: browser = peramban, server = peladen, device = gawai.",
+      "per_option": {
+        "a": "Penjelajah dan penyaji bukan padanan leksikal resmi bidang teknologi informasi.",
+        "b": "Penampung bukan padanan untuk server (padanan resminya adalah peladen).",
+        "c": "Peramban (browser), peladen (server), dan gawai (device) adalah istilah resmi yang dibakukan dalam KBBI.",
+        "d": "Pencari biasanya padanan untuk search engine (mesin pencari).",
+        "e": "Pelayar bukan istilah baku untuk aplikasi web browser."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.12"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-008",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "tanda-baca-koma",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Penggunaan tanda baca koma (,) yang tepat terdapat pada kalimat...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Sistem basis data telah diperbarui secara berkala, tetapi gangguan sinkronisasi jaringan masih sering terjadi."
+      },
+      {
+        "option_id": "b",
+        "text": "Sistem basis data telah diperbarui secara berkala tetapi, gangguan sinkronisasi jaringan masih sering terjadi."
+      },
+      {
+        "option_id": "c",
+        "text": "Sistem basis data telah diperbarui, secara berkala tetapi gangguan sinkronisasi jaringan masih sering terjadi."
+      },
+      {
+        "option_id": "d",
+        "text": "Sistem basis data telah diperbarui secara berkala tetapi gangguan, sinkronisasi jaringan masih sering terjadi."
+      },
+      {
+        "option_id": "e",
+        "text": "Sistem basis data, telah diperbarui secara berkala tetapi gangguan sinkronisasi jaringan masih sering terjadi."
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Tanda baca koma (,) digunakan sebelum kata penghubung intrakalimat yang menyatakan pertentangan (seperti tetapi, melainkan, sedangkan).",
+      "per_option": {
+        "a": "Tanda koma diletakkan tepat sebelum konjungsi pertentangan \"tetapi\" dalam kalimat majemuk setara.",
+        "b": "Tanda koma dilarang diletakkan setelah konjungsi intrakalimat \"tetapi\".",
+        "c": "Meletakkan koma memisahkan predikat dan keterangan cara adalah salah.",
+        "d": "Tanda koma di tengah frasa nomina mengganggu kesatuan makna.",
+        "e": "Tanda koma tidak boleh memisahkan subjek dengan predikat intinya."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.12"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-009",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "huruf-kapital-geografi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Penulisan huruf kapital yang benar terdapat pada kalimat...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pemerintah merencanakan pembangunan pusat data nasional terpadu di kawasan danau Toba, Provinsi Sumatera Utara."
+      },
+      {
+        "option_id": "b",
+        "text": "Pemerintah merencanakan pembangunan pusat data nasional terpadu di kawasan Danau toba, provinsi Sumatera Utara."
+      },
+      {
+        "option_id": "c",
+        "text": "Pemerintah merencanakan pembangunan pusat data nasional terpadu di kawasan Danau Toba, Provinsi sumatera utara."
+      },
+      {
+        "option_id": "d",
+        "text": "Pemerintah merencanakan pembangunan pusat data nasional terpadu di kawasan Danau Toba, Provinsi Sumatera Utara."
+      },
+      {
+        "option_id": "e",
+        "text": "Pemerintah merencanakan pembangunan pusat data nasional terpadu di kawasan danau toba, provinsi sumatera utara."
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Huruf kapital dipakai sebagai huruf pertama nama geografi yang diikuti nama diri (Danau Toba, Provinsi Sumatera Utara).",
+      "per_option": {
+        "a": "Kata \"danau\" harus diawali huruf kapital jika diikuti nama diri geografisnya (\"Danau Toba\").",
+        "b": "Nama diri \"Toba\" harus diawali huruf kapital.",
+        "c": "Nama diri wilayah \"Sumatera Utara\" wajib diawali huruf kapital.",
+        "d": "Penulisan \"Danau Toba\" dan \"Provinsi Sumatera Utara\" sepenuhnya tepat sesuai kaidah EYD.",
+        "e": "Seluruh unsur nama diri geografi wajib menggunakan huruf kapital."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.12"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-010",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kalimat-efektif-kehematan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kalimat berikut yang merupakan kalimat efektif dan tidak mengalami pleonasme (pemborosan kata) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Semua para pranata komputer hadir dalam seminar keamanan siber nasional."
+      },
+      {
+        "option_id": "b",
+        "text": "Seluruh pranata komputer hadir dalam seminar keamanan siber nasional."
+      },
+      {
+        "option_id": "c",
+        "text": "Seluruh pranata komputer saling bantu-membantu dalam menyelesaikan pekerjaan."
+      },
+      {
+        "option_id": "d",
+        "text": "Rapat koordinasi tersebut dihadiri oleh daripada pejabat eselon dua."
+      },
+      {
+        "option_id": "e",
+        "text": "Demi untuk meningkatkan kinerja, sistem operasi peladen harus diperbarui."
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Hindari pemborosan: \"semua para\" (cukup \"semua\" atau \"para\"), \"saling bantu-membantu\" (cukup \"saling membantu\"), \"demi untuk\" (cukup \"demi\" atau \"untuk\").",
+      "per_option": {
+        "a": "\"Semua para\" adalah pleonasme (pemborosan kata jamak ganda).",
+        "b": "Kalimat efektif, lugas, hemat kata, dan gramatikal.",
+        "c": "\"Saling bantu-membantu\" adalah pleonasme; gunakan \"saling membantu\" atau \"bantu-membantu\".",
+        "d": "Kata \"daripada\" tidak tepat digunakan untuk menyatakan pelaku/kehadiran.",
+        "e": "\"Demi untuk\" adalah perangkapan konjungsi tujuan yang tidak hemat."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.12"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-011",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kata-gabung-terikat",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Penulisan unsur terikat yang benar terdapat pada kata...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Infrastruktur pasca bencana"
+      },
+      {
+        "option_id": "b",
+        "text": "Infrastruktur pasca-bencana"
+      },
+      {
+        "option_id": "c",
+        "text": "Infrastruktur pascabencana"
+      },
+      {
+        "option_id": "d",
+        "text": "Infrastruktur pasca/bencana"
+      },
+      {
+        "option_id": "e",
+        "text": "Infrastruktur pasca_bencana"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Unsur terikat (antar-, pasca-, sub-, non-, semi-, tuna-) ditulis serangkai dengan kata yang mengikutinya, kecuali jika diikuti kata berhuruf kapital (pasca-Reformasi).",
+      "per_option": {
+        "a": "Bentuk terikat \"pasca-\" tidak boleh ditulis terpisah dari kata dasarnya jika diikuti kata umum.",
+        "b": "Tanda hubung (-) hanya digunakan jika diikuti kata yang diawali huruf kapital (misalnya: pasca-Lebaran).",
+        "c": "Penulisan serangkai \"pascabencana\" benar sesuai aturan bentuk terikat bahasa Indonesia.",
+        "d": "Garis miring tidak digunakan dalam morfologi penggabungan kata terikat.",
+        "e": "Karakter garis bawah (underscore) bukan tanda baca baku bahasa Indonesia."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.12"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-09-bahasa-indonesia-012",
+    "topic_id": "twk-09-bahasa-indonesia",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kalimat-efektif-kelogisan",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kalimat resmi dalam naskah dinas yang memenuhi prinsip kelogisan makna adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Waktu dan tempat kami persilakan kepada Bapak Kepala Dinas."
+      },
+      {
+        "option_id": "b",
+        "text": "Untuk mempersingkat waktu, acara segera kami mulai."
+      },
+      {
+        "option_id": "c",
+        "text": "Bagi pegawai yang membawa laptop harap dikumpulkan di meja depan."
+      },
+      {
+        "option_id": "d",
+        "text": "Mayat wanita yang ditemukan itu memakai baju kaos hitam."
+      },
+      {
+        "option_id": "e",
+        "text": "Kepada Bapak Kepala Dinas, kami persilakan menyampaikan kata sambutan."
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Kelogisan makna: \"waktu dan tempat\" tidak dapat dipersilakan karena bukan manusia; yang dipersilakan adalah pembicara.",
+      "per_option": {
+        "a": "Tidak logis karena waktu dan tempat adalah benda mati yang tidak dapat berjalan/dipersilakan.",
+        "b": "Waktu tidak dapat dipersingkat atau dipadatkan; yang dapat diefisienkan adalah durasi acara.",
+        "c": "Penggunaan \"Bagi... harap dikumpulkan\" membuat subjek kalimat menjadi rancu (anacoluthon).",
+        "d": "Mayat sudah meninggal dan tidak dapat melakukan tindakan aktif \"memakai baju\" (seharusnya: \"berpakaian\").",
+        "e": "Kalimat logis dan santun menempatkan subjek persona yang dipersilakan menyampaikan sambutan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-09-bahasa-indonesia"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.12"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

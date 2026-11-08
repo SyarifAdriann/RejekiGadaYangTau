@@ -1142,5 +1142,2997 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-006",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 6] Dalam tim perancangan aplikasi dinas, pengembang senior menginginkan arsitektur monolitik konvensional, sedangkan pengembang junior mengusulkan teknologi microservices modern. Sebagai anggota tim, sikap yang Anda ambil adalah... (Variasi 1)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengajukan sesi uji coba perbandingan (proof of concept) kecil berbasis data beban kerja nyata dan mendiskusikan kelebihan serta risiko keduanya secara objektif dalam forum tim",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Mendukung usulan pengembang junior karena teknologi modern biasanya lebih disukai oleh pimpinan",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Mengikuti pendapat pengembang senior sepenuhnya untuk menjaga keharmonisan dan menghormati senioritas",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Membiarkan perdebatan berlanjut tanpa ikut campur hingga salah satu pihak mengalah sendiri",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Membuat kelompok kubu tandingan di luar rapat resmi dan membicarakan kelemahan rekan kerja",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 6: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Rekan kerja satu tim",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Kolaborasi konstruktif berbasis uji coba objektif dan musyawarah profesional",
+      "why_other_options_weaker": "Memihak tanpa data atau memicu perpecahan di internal tim",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-007",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-2",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 7] Proyek sistem integrasi Satu Data menuntut pertukaran API dengan instansi mitra, namun penghubung (PIC) dari instansi mitra sangat lambat membalas pesan dan dokumen teknis. Tindakan Anda adalah... (Variasi 2)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengirimkan surat teguran dinas resmi yang ditandatangani kepala instansi untuk menekan instansi mitra",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menghubungi PIC melalui telepon secara santun untuk menanyakan kendala yang dihadapi, menawarkan bantuan teknis, dan menjadwalkan pertemuan koordinasi daring singkat yang disepakati bersama",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Menunggu dengan pasif sampai instansi mitra merespons dengan sendirinya agar tidak terkesan mendesak",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Melaporkan kelemahan instansi mitra kepada media agar mendapat perhatian publik",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menghentikan proses integrasi dan memutuskan hubungan kerja sama sepihak tanpa lapor atasan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 7: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Mitra kerja lintas instansi",
+      "risk_level": "rendah",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Komunikasi asertif, proaktif, dan empatik menjalin sinergi kemitraan lintas instansi",
+      "why_other_options_weaker": "Konfrontatif tanpa memahami kendala atau pasif menelantarkan target proyek",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-008",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-3",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 8] Seorang rekan satu tim Anda terlihat stres dan tertinggal jauh dalam menyelesaikan modul penugasan karena baru pertama kali menggunakan framework baru. Tugas Anda sendiri sudah selesai lebih awal. Tindakan Anda adalah... (Variasi 3)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menikmati waktu luang dengan berselancar di internet karena tugas pribadi sudah tuntas",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Memberitahu pimpinan bahwa rekan tersebut tidak kompeten dan sebaiknya diganti dengan staf lain",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menawarkan bantuan dengan tulus untuk mendampingi rekan tersebut memecahkan kode yang buntu (pair programming) serta berbagi referensi belajar yang efektif",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Mengerjakan seluruh tugas rekan tersebut secara diam-diam agar tim tidak mendapat teguran pimpinan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Mengejek ketidakmampuan rekan tersebut di depan anggota tim lainnya saat jam makan siang",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 8: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Rekan sejawat",
+      "risk_level": "sedang",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Semangat gotong royong dan transfer pengetahuan untuk kesuksesan bersama tim",
+      "why_other_options_weaker": "Egois individualis atau mengambil alih tanpa mendidik rekan kerja mandiri",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-009",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-4",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 9] Pimpinan instansi yang berlatar belakang non-teknis menuntut fitur aplikasi yang secara teknis keamanan informasi berisiko tinggi membocorkan data. Sikap Anda adalah... (Variasi 4)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Meminta bantuan pihak vendor swasta untuk berbicara kepada pimpinan agar Anda tidak disalahkan",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menuruti perintah pimpinan apa adanya tanpa memberi peringatan karena beliau adalah pemegang otoritas",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak mentah-mentah permintaan pimpinan dengan mengutip istilah-istilah bahasa pemrograman yang rumit",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menyampaikan penjelasan secara santun menggunakan analogi sederhana yang mudah dipahami tentang risiko keamanan tersebut, serta menawarkan alternatif solusi teknis yang aman dan tetap memenuhi kebutuhan beliau",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Mengabaikan instruksi pimpinan dan berpura-pura lupa saat ditanya perkembangan fitur tersebut",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 9: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Pimpinan instansi",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Komunikasi asertif solutif yang menjembatani bahasa teknis dengan kepentingan strategis pimpinan",
+      "why_other_options_weaker": "Menuruti risiko fatal secara buta atau menolak secara arogan tanpa solusi alternatif",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-010",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-5",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 10] Untuk meningkatkan kompetensi dan mencari solusi atas kendala teknologi di kantor, inisiatif jejaring kerja yang paling tepat Anda lakukan adalah... (Variasi 5)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bergabung dengan grup peretas ilegal di forum gelap untuk mencari jalan pintas penyelesaian kode",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Menyimpan sendiri setiap ilmu baru yang didapat agar memiliki keunggulan kompetitif pribadi di kantor",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Membatasi pergaulan profesional hanya dengan rekan kerja yang berasal dari satu almamater kampus",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengikuti seminar teknologi hanya jika biaya pendaftaran dan uang sakunya ditanggung sepenuhnya oleh kantor",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Aktif berpartisipasi dalam komunitas pengembang perangkat lunak sumber terbuka (open source) dan forum profesional ASN guna berbagi praktik terbaik tata kelola SPBE",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 10: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Komunitas profesional TI eksternal",
+      "risk_level": "sedang",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Jejaring terbuka profesional yang berorientasi pada transfer ilmu dan kemajuan instansi",
+      "why_other_options_weaker": "Eksklusif primordial atau berorientasi keuntungan materi semata",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-011",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-6",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 11] Dalam rapat uji pengguna, perwakilan dari divisi pengguna mengkritik keras sistem yang Anda kembangkan dengan menyebut tampilannya membingungkan dan tidak ramah pengguna. Respons Anda adalah... (Variasi 6)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mendengarkan kritik tersebut dengan pikiran terbuka dan tenang, mencatat poin-poin ketidaknyamanan pengguna secara rinci, serta mengajak mereka merancang perbaikan antarmuka bersama",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Membela diri dengan menjelaskan bahwa sistem sudah sesuai spesifikasi dokumen kontrak awal",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Diam saja selama rapat dan merasa tersinggung secara pribadi atas masukan yang diberikan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menyalahkan divisi pengguna karena dianggap tidak membaca buku petunjuk manual aplikasi",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Membalas kritik dengan menyerang kinerja divisi mereka yang dinilai sering lambat mengunggah data",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 11: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Divisi pengguna internal",
+      "risk_level": "rendah",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Kedewasaan emosional menerima umpan balik untuk perbaikan berkelanjutan sistem",
+      "why_other_options_weaker": "Defensif reaktif atau menyerang balik rekan kerja",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-012",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 12] Dalam tim perancangan aplikasi dinas, pengembang senior menginginkan arsitektur monolitik konvensional, sedangkan pengembang junior mengusulkan teknologi microservices modern. Sebagai anggota tim, sikap yang Anda ambil adalah... (Variasi 7)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mendukung usulan pengembang junior karena teknologi modern biasanya lebih disukai oleh pimpinan",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Mengajukan sesi uji coba perbandingan (proof of concept) kecil berbasis data beban kerja nyata dan mendiskusikan kelebihan serta risiko keduanya secara objektif dalam forum tim",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Mengikuti pendapat pengembang senior sepenuhnya untuk menjaga keharmonisan dan menghormati senioritas",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Membiarkan perdebatan berlanjut tanpa ikut campur hingga salah satu pihak mengalah sendiri",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Membuat kelompok kubu tandingan di luar rapat resmi dan membicarakan kelemahan rekan kerja",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 12: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Rekan kerja satu tim",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Kolaborasi konstruktif berbasis uji coba objektif dan musyawarah profesional",
+      "why_other_options_weaker": "Memihak tanpa data atau memicu perpecahan di internal tim",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-013",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-2",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 13] Proyek sistem integrasi Satu Data menuntut pertukaran API dengan instansi mitra, namun penghubung (PIC) dari instansi mitra sangat lambat membalas pesan dan dokumen teknis. Tindakan Anda adalah... (Variasi 8)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Melaporkan kelemahan instansi mitra kepada media agar mendapat perhatian publik",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menunggu dengan pasif sampai instansi mitra merespons dengan sendirinya agar tidak terkesan mendesak",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menghubungi PIC melalui telepon secara santun untuk menanyakan kendala yang dihadapi, menawarkan bantuan teknis, dan menjadwalkan pertemuan koordinasi daring singkat yang disepakati bersama",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Mengirimkan surat teguran dinas resmi yang ditandatangani kepala instansi untuk menekan instansi mitra",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menghentikan proses integrasi dan memutuskan hubungan kerja sama sepihak tanpa lapor atasan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 13: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Mitra kerja lintas instansi",
+      "risk_level": "rendah",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Komunikasi asertif, proaktif, dan empatik menjalin sinergi kemitraan lintas instansi",
+      "why_other_options_weaker": "Konfrontatif tanpa memahami kendala atau pasif menelantarkan target proyek",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-014",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-3",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 14] Seorang rekan satu tim Anda terlihat stres dan tertinggal jauh dalam menyelesaikan modul penugasan karena baru pertama kali menggunakan framework baru. Tugas Anda sendiri sudah selesai lebih awal. Tindakan Anda adalah... (Variasi 9)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menikmati waktu luang dengan berselancar di internet karena tugas pribadi sudah tuntas",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Memberitahu pimpinan bahwa rekan tersebut tidak kompeten dan sebaiknya diganti dengan staf lain",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Mengerjakan seluruh tugas rekan tersebut secara diam-diam agar tim tidak mendapat teguran pimpinan",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menawarkan bantuan dengan tulus untuk mendampingi rekan tersebut memecahkan kode yang buntu (pair programming) serta berbagi referensi belajar yang efektif",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Mengejek ketidakmampuan rekan tersebut di depan anggota tim lainnya saat jam makan siang",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 14: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Rekan sejawat",
+      "risk_level": "sedang",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Semangat gotong royong dan transfer pengetahuan untuk kesuksesan bersama tim",
+      "why_other_options_weaker": "Egois individualis atau mengambil alih tanpa mendidik rekan kerja mandiri",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-015",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-4",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 15] Pimpinan instansi yang berlatar belakang non-teknis menuntut fitur aplikasi yang secara teknis keamanan informasi berisiko tinggi membocorkan data. Sikap Anda adalah... (Variasi 10)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengabaikan instruksi pimpinan dan berpura-pura lupa saat ditanya perkembangan fitur tersebut",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Meminta bantuan pihak vendor swasta untuk berbicara kepada pimpinan agar Anda tidak disalahkan",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Menuruti perintah pimpinan apa adanya tanpa memberi peringatan karena beliau adalah pemegang otoritas",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menolak mentah-mentah permintaan pimpinan dengan mengutip istilah-istilah bahasa pemrograman yang rumit",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menyampaikan penjelasan secara santun menggunakan analogi sederhana yang mudah dipahami tentang risiko keamanan tersebut, serta menawarkan alternatif solusi teknis yang aman dan tetap memenuhi kebutuhan beliau",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 15: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Pimpinan instansi",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Komunikasi asertif solutif yang menjembatani bahasa teknis dengan kepentingan strategis pimpinan",
+      "why_other_options_weaker": "Menuruti risiko fatal secara buta atau menolak secara arogan tanpa solusi alternatif",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-016",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-5",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 16] Untuk meningkatkan kompetensi dan mencari solusi atas kendala teknologi di kantor, inisiatif jejaring kerja yang paling tepat Anda lakukan adalah... (Variasi 11)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Aktif berpartisipasi dalam komunitas pengembang perangkat lunak sumber terbuka (open source) dan forum profesional ASN guna berbagi praktik terbaik tata kelola SPBE",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Mengikuti seminar teknologi hanya jika biaya pendaftaran dan uang sakunya ditanggung sepenuhnya oleh kantor",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Membatasi pergaulan profesional hanya dengan rekan kerja yang berasal dari satu almamater kampus",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menyimpan sendiri setiap ilmu baru yang didapat agar memiliki keunggulan kompetitif pribadi di kantor",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Bergabung dengan grup peretas ilegal di forum gelap untuk mencari jalan pintas penyelesaian kode",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 16: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Komunitas profesional TI eksternal",
+      "risk_level": "sedang",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Jejaring terbuka profesional yang berorientasi pada transfer ilmu dan kemajuan instansi",
+      "why_other_options_weaker": "Eksklusif primordial atau berorientasi keuntungan materi semata",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-017",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-6",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 17] Dalam rapat uji pengguna, perwakilan dari divisi pengguna mengkritik keras sistem yang Anda kembangkan dengan menyebut tampilannya membingungkan dan tidak ramah pengguna. Respons Anda adalah... (Variasi 12)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membela diri dengan menjelaskan bahwa sistem sudah sesuai spesifikasi dokumen kontrak awal",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Mendengarkan kritik tersebut dengan pikiran terbuka dan tenang, mencatat poin-poin ketidaknyamanan pengguna secara rinci, serta mengajak mereka merancang perbaikan antarmuka bersama",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Diam saja selama rapat dan merasa tersinggung secara pribadi atas masukan yang diberikan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menyalahkan divisi pengguna karena dianggap tidak membaca buku petunjuk manual aplikasi",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Membalas kritik dengan menyerang kinerja divisi mereka yang dinilai sering lambat mengunggah data",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 17: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Divisi pengguna internal",
+      "risk_level": "rendah",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Kedewasaan emosional menerima umpan balik untuk perbaikan berkelanjutan sistem",
+      "why_other_options_weaker": "Defensif reaktif atau menyerang balik rekan kerja",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-018",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 18] Dalam tim perancangan aplikasi dinas, pengembang senior menginginkan arsitektur monolitik konvensional, sedangkan pengembang junior mengusulkan teknologi microservices modern. Sebagai anggota tim, sikap yang Anda ambil adalah... (Variasi 13)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membiarkan perdebatan berlanjut tanpa ikut campur hingga salah satu pihak mengalah sendiri",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Mengikuti pendapat pengembang senior sepenuhnya untuk menjaga keharmonisan dan menghormati senioritas",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Mengajukan sesi uji coba perbandingan (proof of concept) kecil berbasis data beban kerja nyata dan mendiskusikan kelebihan serta risiko keduanya secara objektif dalam forum tim",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Mendukung usulan pengembang junior karena teknologi modern biasanya lebih disukai oleh pimpinan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Membuat kelompok kubu tandingan di luar rapat resmi dan membicarakan kelemahan rekan kerja",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 18: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Rekan kerja satu tim",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Kolaborasi konstruktif berbasis uji coba objektif dan musyawarah profesional",
+      "why_other_options_weaker": "Memihak tanpa data atau memicu perpecahan di internal tim",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-019",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-2",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 19] Proyek sistem integrasi Satu Data menuntut pertukaran API dengan instansi mitra, namun penghubung (PIC) dari instansi mitra sangat lambat membalas pesan dan dokumen teknis. Tindakan Anda adalah... (Variasi 14)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Melaporkan kelemahan instansi mitra kepada media agar mendapat perhatian publik",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menunggu dengan pasif sampai instansi mitra merespons dengan sendirinya agar tidak terkesan mendesak",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Mengirimkan surat teguran dinas resmi yang ditandatangani kepala instansi untuk menekan instansi mitra",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menghubungi PIC melalui telepon secara santun untuk menanyakan kendala yang dihadapi, menawarkan bantuan teknis, dan menjadwalkan pertemuan koordinasi daring singkat yang disepakati bersama",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Menghentikan proses integrasi dan memutuskan hubungan kerja sama sepihak tanpa lapor atasan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 19: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Mitra kerja lintas instansi",
+      "risk_level": "rendah",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Komunikasi asertif, proaktif, dan empatik menjalin sinergi kemitraan lintas instansi",
+      "why_other_options_weaker": "Konfrontatif tanpa memahami kendala atau pasif menelantarkan target proyek",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-020",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-3",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 20] Seorang rekan satu tim Anda terlihat stres dan tertinggal jauh dalam menyelesaikan modul penugasan karena baru pertama kali menggunakan framework baru. Tugas Anda sendiri sudah selesai lebih awal. Tindakan Anda adalah... (Variasi 15)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengejek ketidakmampuan rekan tersebut di depan anggota tim lainnya saat jam makan siang",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Menikmati waktu luang dengan berselancar di internet karena tugas pribadi sudah tuntas",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Memberitahu pimpinan bahwa rekan tersebut tidak kompeten dan sebaiknya diganti dengan staf lain",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengerjakan seluruh tugas rekan tersebut secara diam-diam agar tim tidak mendapat teguran pimpinan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menawarkan bantuan dengan tulus untuk mendampingi rekan tersebut memecahkan kode yang buntu (pair programming) serta berbagi referensi belajar yang efektif",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 20: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Rekan sejawat",
+      "risk_level": "sedang",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Semangat gotong royong dan transfer pengetahuan untuk kesuksesan bersama tim",
+      "why_other_options_weaker": "Egois individualis atau mengambil alih tanpa mendidik rekan kerja mandiri",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-021",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-4",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 21] Pimpinan instansi yang berlatar belakang non-teknis menuntut fitur aplikasi yang secara teknis keamanan informasi berisiko tinggi membocorkan data. Sikap Anda adalah... (Variasi 16)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyampaikan penjelasan secara santun menggunakan analogi sederhana yang mudah dipahami tentang risiko keamanan tersebut, serta menawarkan alternatif solusi teknis yang aman dan tetap memenuhi kebutuhan beliau",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak mentah-mentah permintaan pimpinan dengan mengutip istilah-istilah bahasa pemrograman yang rumit",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Menuruti perintah pimpinan apa adanya tanpa memberi peringatan karena beliau adalah pemegang otoritas",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Meminta bantuan pihak vendor swasta untuk berbicara kepada pimpinan agar Anda tidak disalahkan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mengabaikan instruksi pimpinan dan berpura-pura lupa saat ditanya perkembangan fitur tersebut",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 21: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Pimpinan instansi",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Komunikasi asertif solutif yang menjembatani bahasa teknis dengan kepentingan strategis pimpinan",
+      "why_other_options_weaker": "Menuruti risiko fatal secara buta atau menolak secara arogan tanpa solusi alternatif",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-022",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-5",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 22] Untuk meningkatkan kompetensi dan mencari solusi atas kendala teknologi di kantor, inisiatif jejaring kerja yang paling tepat Anda lakukan adalah... (Variasi 17)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengikuti seminar teknologi hanya jika biaya pendaftaran dan uang sakunya ditanggung sepenuhnya oleh kantor",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Aktif berpartisipasi dalam komunitas pengembang perangkat lunak sumber terbuka (open source) dan forum profesional ASN guna berbagi praktik terbaik tata kelola SPBE",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Membatasi pergaulan profesional hanya dengan rekan kerja yang berasal dari satu almamater kampus",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menyimpan sendiri setiap ilmu baru yang didapat agar memiliki keunggulan kompetitif pribadi di kantor",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Bergabung dengan grup peretas ilegal di forum gelap untuk mencari jalan pintas penyelesaian kode",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 22: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Komunitas profesional TI eksternal",
+      "risk_level": "sedang",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Jejaring terbuka profesional yang berorientasi pada transfer ilmu dan kemajuan instansi",
+      "why_other_options_weaker": "Eksklusif primordial atau berorientasi keuntungan materi semata",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-023",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-6",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 23] Dalam rapat uji pengguna, perwakilan dari divisi pengguna mengkritik keras sistem yang Anda kembangkan dengan menyebut tampilannya membingungkan dan tidak ramah pengguna. Respons Anda adalah... (Variasi 18)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyalahkan divisi pengguna karena dianggap tidak membaca buku petunjuk manual aplikasi",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Diam saja selama rapat dan merasa tersinggung secara pribadi atas masukan yang diberikan",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Mendengarkan kritik tersebut dengan pikiran terbuka dan tenang, mencatat poin-poin ketidaknyamanan pengguna secara rinci, serta mengajak mereka merancang perbaikan antarmuka bersama",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Membela diri dengan menjelaskan bahwa sistem sudah sesuai spesifikasi dokumen kontrak awal",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Membalas kritik dengan menyerang kinerja divisi mereka yang dinilai sering lambat mengunggah data",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 23: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Divisi pengguna internal",
+      "risk_level": "rendah",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Kedewasaan emosional menerima umpan balik untuk perbaikan berkelanjutan sistem",
+      "why_other_options_weaker": "Defensif reaktif atau menyerang balik rekan kerja",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-024",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 24] Dalam tim perancangan aplikasi dinas, pengembang senior menginginkan arsitektur monolitik konvensional, sedangkan pengembang junior mengusulkan teknologi microservices modern. Sebagai anggota tim, sikap yang Anda ambil adalah... (Variasi 19)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membiarkan perdebatan berlanjut tanpa ikut campur hingga salah satu pihak mengalah sendiri",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Mengikuti pendapat pengembang senior sepenuhnya untuk menjaga keharmonisan dan menghormati senioritas",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Mendukung usulan pengembang junior karena teknologi modern biasanya lebih disukai oleh pimpinan",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Mengajukan sesi uji coba perbandingan (proof of concept) kecil berbasis data beban kerja nyata dan mendiskusikan kelebihan serta risiko keduanya secara objektif dalam forum tim",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Membuat kelompok kubu tandingan di luar rapat resmi dan membicarakan kelemahan rekan kerja",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 24: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Rekan kerja satu tim",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Kolaborasi konstruktif berbasis uji coba objektif dan musyawarah profesional",
+      "why_other_options_weaker": "Memihak tanpa data atau memicu perpecahan di internal tim",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-025",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-2",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 25] Proyek sistem integrasi Satu Data menuntut pertukaran API dengan instansi mitra, namun penghubung (PIC) dari instansi mitra sangat lambat membalas pesan dan dokumen teknis. Tindakan Anda adalah... (Variasi 20)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menghentikan proses integrasi dan memutuskan hubungan kerja sama sepihak tanpa lapor atasan",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Melaporkan kelemahan instansi mitra kepada media agar mendapat perhatian publik",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Menunggu dengan pasif sampai instansi mitra merespons dengan sendirinya agar tidak terkesan mendesak",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengirimkan surat teguran dinas resmi yang ditandatangani kepala instansi untuk menekan instansi mitra",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menghubungi PIC melalui telepon secara santun untuk menanyakan kendala yang dihadapi, menawarkan bantuan teknis, dan menjadwalkan pertemuan koordinasi daring singkat yang disepakati bersama",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 25: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Mitra kerja lintas instansi",
+      "risk_level": "rendah",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Komunikasi asertif, proaktif, dan empatik menjalin sinergi kemitraan lintas instansi",
+      "why_other_options_weaker": "Konfrontatif tanpa memahami kendala atau pasif menelantarkan target proyek",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-026",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-3",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 26] Seorang rekan satu tim Anda terlihat stres dan tertinggal jauh dalam menyelesaikan modul penugasan karena baru pertama kali menggunakan framework baru. Tugas Anda sendiri sudah selesai lebih awal. Tindakan Anda adalah... (Variasi 21)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menawarkan bantuan dengan tulus untuk mendampingi rekan tersebut memecahkan kode yang buntu (pair programming) serta berbagi referensi belajar yang efektif",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Mengerjakan seluruh tugas rekan tersebut secara diam-diam agar tim tidak mendapat teguran pimpinan",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Memberitahu pimpinan bahwa rekan tersebut tidak kompeten dan sebaiknya diganti dengan staf lain",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menikmati waktu luang dengan berselancar di internet karena tugas pribadi sudah tuntas",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mengejek ketidakmampuan rekan tersebut di depan anggota tim lainnya saat jam makan siang",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 26: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Rekan sejawat",
+      "risk_level": "sedang",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Semangat gotong royong dan transfer pengetahuan untuk kesuksesan bersama tim",
+      "why_other_options_weaker": "Egois individualis atau mengambil alih tanpa mendidik rekan kerja mandiri",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-027",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-4",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 27] Pimpinan instansi yang berlatar belakang non-teknis menuntut fitur aplikasi yang secara teknis keamanan informasi berisiko tinggi membocorkan data. Sikap Anda adalah... (Variasi 22)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menolak mentah-mentah permintaan pimpinan dengan mengutip istilah-istilah bahasa pemrograman yang rumit",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menyampaikan penjelasan secara santun menggunakan analogi sederhana yang mudah dipahami tentang risiko keamanan tersebut, serta menawarkan alternatif solusi teknis yang aman dan tetap memenuhi kebutuhan beliau",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Menuruti perintah pimpinan apa adanya tanpa memberi peringatan karena beliau adalah pemegang otoritas",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Meminta bantuan pihak vendor swasta untuk berbicara kepada pimpinan agar Anda tidak disalahkan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mengabaikan instruksi pimpinan dan berpura-pura lupa saat ditanya perkembangan fitur tersebut",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 27: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Pimpinan instansi",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Komunikasi asertif solutif yang menjembatani bahasa teknis dengan kepentingan strategis pimpinan",
+      "why_other_options_weaker": "Menuruti risiko fatal secara buta atau menolak secara arogan tanpa solusi alternatif",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-028",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-5",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 28] Untuk meningkatkan kompetensi dan mencari solusi atas kendala teknologi di kantor, inisiatif jejaring kerja yang paling tepat Anda lakukan adalah... (Variasi 23)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyimpan sendiri setiap ilmu baru yang didapat agar memiliki keunggulan kompetitif pribadi di kantor",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Membatasi pergaulan profesional hanya dengan rekan kerja yang berasal dari satu almamater kampus",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Aktif berpartisipasi dalam komunitas pengembang perangkat lunak sumber terbuka (open source) dan forum profesional ASN guna berbagi praktik terbaik tata kelola SPBE",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Mengikuti seminar teknologi hanya jika biaya pendaftaran dan uang sakunya ditanggung sepenuhnya oleh kantor",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Bergabung dengan grup peretas ilegal di forum gelap untuk mencari jalan pintas penyelesaian kode",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 28: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Komunitas profesional TI eksternal",
+      "risk_level": "sedang",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Jejaring terbuka profesional yang berorientasi pada transfer ilmu dan kemajuan instansi",
+      "why_other_options_weaker": "Eksklusif primordial atau berorientasi keuntungan materi semata",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-029",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-6",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 29] Dalam rapat uji pengguna, perwakilan dari divisi pengguna mengkritik keras sistem yang Anda kembangkan dengan menyebut tampilannya membingungkan dan tidak ramah pengguna. Respons Anda adalah... (Variasi 24)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyalahkan divisi pengguna karena dianggap tidak membaca buku petunjuk manual aplikasi",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Diam saja selama rapat dan merasa tersinggung secara pribadi atas masukan yang diberikan",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Membela diri dengan menjelaskan bahwa sistem sudah sesuai spesifikasi dokumen kontrak awal",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Mendengarkan kritik tersebut dengan pikiran terbuka dan tenang, mencatat poin-poin ketidaknyamanan pengguna secara rinci, serta mengajak mereka merancang perbaikan antarmuka bersama",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Membalas kritik dengan menyerang kinerja divisi mereka yang dinilai sering lambat mengunggah data",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 29: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Divisi pengguna internal",
+      "risk_level": "rendah",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Kedewasaan emosional menerima umpan balik untuk perbaikan berkelanjutan sistem",
+      "why_other_options_weaker": "Defensif reaktif atau menyerang balik rekan kerja",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-030",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 30] Dalam tim perancangan aplikasi dinas, pengembang senior menginginkan arsitektur monolitik konvensional, sedangkan pengembang junior mengusulkan teknologi microservices modern. Sebagai anggota tim, sikap yang Anda ambil adalah... (Variasi 25)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membuat kelompok kubu tandingan di luar rapat resmi dan membicarakan kelemahan rekan kerja",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Membiarkan perdebatan berlanjut tanpa ikut campur hingga salah satu pihak mengalah sendiri",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Mengikuti pendapat pengembang senior sepenuhnya untuk menjaga keharmonisan dan menghormati senioritas",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mendukung usulan pengembang junior karena teknologi modern biasanya lebih disukai oleh pimpinan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Mengajukan sesi uji coba perbandingan (proof of concept) kecil berbasis data beban kerja nyata dan mendiskusikan kelebihan serta risiko keduanya secara objektif dalam forum tim",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 30: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Rekan kerja satu tim",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Kolaborasi konstruktif berbasis uji coba objektif dan musyawarah profesional",
+      "why_other_options_weaker": "Memihak tanpa data atau memicu perpecahan di internal tim",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-031",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-2",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 31] Proyek sistem integrasi Satu Data menuntut pertukaran API dengan instansi mitra, namun penghubung (PIC) dari instansi mitra sangat lambat membalas pesan dan dokumen teknis. Tindakan Anda adalah... (Variasi 26)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menghubungi PIC melalui telepon secara santun untuk menanyakan kendala yang dihadapi, menawarkan bantuan teknis, dan menjadwalkan pertemuan koordinasi daring singkat yang disepakati bersama",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Mengirimkan surat teguran dinas resmi yang ditandatangani kepala instansi untuk menekan instansi mitra",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Menunggu dengan pasif sampai instansi mitra merespons dengan sendirinya agar tidak terkesan mendesak",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Melaporkan kelemahan instansi mitra kepada media agar mendapat perhatian publik",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menghentikan proses integrasi dan memutuskan hubungan kerja sama sepihak tanpa lapor atasan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 31: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Mitra kerja lintas instansi",
+      "risk_level": "rendah",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Komunikasi asertif, proaktif, dan empatik menjalin sinergi kemitraan lintas instansi",
+      "why_other_options_weaker": "Konfrontatif tanpa memahami kendala atau pasif menelantarkan target proyek",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-032",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-3",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 32] Seorang rekan satu tim Anda terlihat stres dan tertinggal jauh dalam menyelesaikan modul penugasan karena baru pertama kali menggunakan framework baru. Tugas Anda sendiri sudah selesai lebih awal. Tindakan Anda adalah... (Variasi 27)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengerjakan seluruh tugas rekan tersebut secara diam-diam agar tim tidak mendapat teguran pimpinan",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menawarkan bantuan dengan tulus untuk mendampingi rekan tersebut memecahkan kode yang buntu (pair programming) serta berbagi referensi belajar yang efektif",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Memberitahu pimpinan bahwa rekan tersebut tidak kompeten dan sebaiknya diganti dengan staf lain",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menikmati waktu luang dengan berselancar di internet karena tugas pribadi sudah tuntas",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mengejek ketidakmampuan rekan tersebut di depan anggota tim lainnya saat jam makan siang",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 32: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Rekan sejawat",
+      "risk_level": "sedang",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Semangat gotong royong dan transfer pengetahuan untuk kesuksesan bersama tim",
+      "why_other_options_weaker": "Egois individualis atau mengambil alih tanpa mendidik rekan kerja mandiri",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-033",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-4",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 33] Pimpinan instansi yang berlatar belakang non-teknis menuntut fitur aplikasi yang secara teknis keamanan informasi berisiko tinggi membocorkan data. Sikap Anda adalah... (Variasi 28)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Meminta bantuan pihak vendor swasta untuk berbicara kepada pimpinan agar Anda tidak disalahkan",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menuruti perintah pimpinan apa adanya tanpa memberi peringatan karena beliau adalah pemegang otoritas",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menyampaikan penjelasan secara santun menggunakan analogi sederhana yang mudah dipahami tentang risiko keamanan tersebut, serta menawarkan alternatif solusi teknis yang aman dan tetap memenuhi kebutuhan beliau",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Menolak mentah-mentah permintaan pimpinan dengan mengutip istilah-istilah bahasa pemrograman yang rumit",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Mengabaikan instruksi pimpinan dan berpura-pura lupa saat ditanya perkembangan fitur tersebut",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 33: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Pimpinan instansi",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Komunikasi asertif solutif yang menjembatani bahasa teknis dengan kepentingan strategis pimpinan",
+      "why_other_options_weaker": "Menuruti risiko fatal secara buta atau menolak secara arogan tanpa solusi alternatif",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-034",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-5",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 34] Untuk meningkatkan kompetensi dan mencari solusi atas kendala teknologi di kantor, inisiatif jejaring kerja yang paling tepat Anda lakukan adalah... (Variasi 29)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyimpan sendiri setiap ilmu baru yang didapat agar memiliki keunggulan kompetitif pribadi di kantor",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Membatasi pergaulan profesional hanya dengan rekan kerja yang berasal dari satu almamater kampus",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Mengikuti seminar teknologi hanya jika biaya pendaftaran dan uang sakunya ditanggung sepenuhnya oleh kantor",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Aktif berpartisipasi dalam komunitas pengembang perangkat lunak sumber terbuka (open source) dan forum profesional ASN guna berbagi praktik terbaik tata kelola SPBE",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Bergabung dengan grup peretas ilegal di forum gelap untuk mencari jalan pintas penyelesaian kode",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 34: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Komunitas profesional TI eksternal",
+      "risk_level": "sedang",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Jejaring terbuka profesional yang berorientasi pada transfer ilmu dan kemajuan instansi",
+      "why_other_options_weaker": "Eksklusif primordial atau berorientasi keuntungan materi semata",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-035",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-6",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 35] Dalam rapat uji pengguna, perwakilan dari divisi pengguna mengkritik keras sistem yang Anda kembangkan dengan menyebut tampilannya membingungkan dan tidak ramah pengguna. Respons Anda adalah... (Variasi 30)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membalas kritik dengan menyerang kinerja divisi mereka yang dinilai sering lambat mengunggah data",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Menyalahkan divisi pengguna karena dianggap tidak membaca buku petunjuk manual aplikasi",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Diam saja selama rapat dan merasa tersinggung secara pribadi atas masukan yang diberikan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Membela diri dengan menjelaskan bahwa sistem sudah sesuai spesifikasi dokumen kontrak awal",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Mendengarkan kritik tersebut dengan pikiran terbuka dan tenang, mencatat poin-poin ketidaknyamanan pengguna secara rinci, serta mengajak mereka merancang perbaikan antarmuka bersama",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 35: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Divisi pengguna internal",
+      "risk_level": "rendah",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Kedewasaan emosional menerima umpan balik untuk perbaikan berkelanjutan sistem",
+      "why_other_options_weaker": "Defensif reaktif atau menyerang balik rekan kerja",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-036",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 36] Dalam tim perancangan aplikasi dinas, pengembang senior menginginkan arsitektur monolitik konvensional, sedangkan pengembang junior mengusulkan teknologi microservices modern. Sebagai anggota tim, sikap yang Anda ambil adalah... (Variasi 31)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengajukan sesi uji coba perbandingan (proof of concept) kecil berbasis data beban kerja nyata dan mendiskusikan kelebihan serta risiko keduanya secara objektif dalam forum tim",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Mendukung usulan pengembang junior karena teknologi modern biasanya lebih disukai oleh pimpinan",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Mengikuti pendapat pengembang senior sepenuhnya untuk menjaga keharmonisan dan menghormati senioritas",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Membiarkan perdebatan berlanjut tanpa ikut campur hingga salah satu pihak mengalah sendiri",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Membuat kelompok kubu tandingan di luar rapat resmi dan membicarakan kelemahan rekan kerja",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 36: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Rekan kerja satu tim",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Kolaborasi konstruktif berbasis uji coba objektif dan musyawarah profesional",
+      "why_other_options_weaker": "Memihak tanpa data atau memicu perpecahan di internal tim",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-037",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-2",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 37] Proyek sistem integrasi Satu Data menuntut pertukaran API dengan instansi mitra, namun penghubung (PIC) dari instansi mitra sangat lambat membalas pesan dan dokumen teknis. Tindakan Anda adalah... (Variasi 32)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengirimkan surat teguran dinas resmi yang ditandatangani kepala instansi untuk menekan instansi mitra",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menghubungi PIC melalui telepon secara santun untuk menanyakan kendala yang dihadapi, menawarkan bantuan teknis, dan menjadwalkan pertemuan koordinasi daring singkat yang disepakati bersama",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Menunggu dengan pasif sampai instansi mitra merespons dengan sendirinya agar tidak terkesan mendesak",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Melaporkan kelemahan instansi mitra kepada media agar mendapat perhatian publik",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menghentikan proses integrasi dan memutuskan hubungan kerja sama sepihak tanpa lapor atasan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 37: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Mitra kerja lintas instansi",
+      "risk_level": "rendah",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Komunikasi asertif, proaktif, dan empatik menjalin sinergi kemitraan lintas instansi",
+      "why_other_options_weaker": "Konfrontatif tanpa memahami kendala atau pasif menelantarkan target proyek",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-038",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-3",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 38] Seorang rekan satu tim Anda terlihat stres dan tertinggal jauh dalam menyelesaikan modul penugasan karena baru pertama kali menggunakan framework baru. Tugas Anda sendiri sudah selesai lebih awal. Tindakan Anda adalah... (Variasi 33)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menikmati waktu luang dengan berselancar di internet karena tugas pribadi sudah tuntas",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Memberitahu pimpinan bahwa rekan tersebut tidak kompeten dan sebaiknya diganti dengan staf lain",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menawarkan bantuan dengan tulus untuk mendampingi rekan tersebut memecahkan kode yang buntu (pair programming) serta berbagi referensi belajar yang efektif",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Mengerjakan seluruh tugas rekan tersebut secara diam-diam agar tim tidak mendapat teguran pimpinan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Mengejek ketidakmampuan rekan tersebut di depan anggota tim lainnya saat jam makan siang",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 38: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Rekan sejawat",
+      "risk_level": "sedang",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Semangat gotong royong dan transfer pengetahuan untuk kesuksesan bersama tim",
+      "why_other_options_weaker": "Egois individualis atau mengambil alih tanpa mendidik rekan kerja mandiri",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-039",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "jejaring-kerja-4",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Jejaring Kerja & Komunikasi 39] Pimpinan instansi yang berlatar belakang non-teknis menuntut fitur aplikasi yang secara teknis keamanan informasi berisiko tinggi membocorkan data. Sikap Anda adalah... (Variasi 34)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Meminta bantuan pihak vendor swasta untuk berbicara kepada pimpinan agar Anda tidak disalahkan",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menuruti perintah pimpinan apa adanya tanpa memberi peringatan karena beliau adalah pemegang otoritas",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak mentah-mentah permintaan pimpinan dengan mengutip istilah-istilah bahasa pemrograman yang rumit",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menyampaikan penjelasan secara santun menggunakan analogi sederhana yang mudah dipahami tentang risiko keamanan tersebut, serta menawarkan alternatif solusi teknis yang aman dan tetap memenuhi kebutuhan beliau",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Mengabaikan instruksi pimpinan dan berpura-pura lupa saat ditanya perkembangan fitur tersebut",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 39: Komunikasi asertif, sinergi tim, dan kolaborasi konstruktif lintas instansi merupakan fondasi jejaring kerja ASN profesional.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "sosial_budaya_kolaborasi",
+      "stakeholder": "Pimpinan instansi",
+      "risk_level": "tinggi",
+      "authority_boundary": "Kolaborasi kedinasan tim dan mitra",
+      "best_action": "Komunikasi asertif solutif yang menjembatani bahasa teknis dengan kepentingan strategis pimpinan",
+      "why_other_options_weaker": "Menuruti risiko fatal secara buta atau menolak secara arogan tanpa solusi alternatif",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

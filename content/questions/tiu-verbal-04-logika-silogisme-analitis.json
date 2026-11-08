@@ -973,5 +973,765 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-006",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "kombinasi-universal-partikular",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Semua pengembang perangkat lunak wajib memahami algoritma dasar.\nPremis 2: Sebagian pengembang perangkat lunak menguasai administrasi basis data.\n\nSimpulan yang paling sah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Sebagian yang menguasai administrasi basis data wajib memahami algoritma dasar"
+      },
+      {
+        "option_id": "b",
+        "text": "Semua yang menguasai administrasi basis data adalah pengembang perangkat lunak"
+      },
+      {
+        "option_id": "c",
+        "text": "Tidak ada pengembang perangkat lunak yang tidak memahami administrasi basis data"
+      },
+      {
+        "option_id": "d",
+        "text": "Semua yang memahami algoritma dasar pasti menguasai administrasi basis data"
+      },
+      {
+        "option_id": "e",
+        "text": "Sebagian pengembang perangkat lunak tidak wajib memahami algoritma dasar"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kombinasi premis universal (Semua P adalah Q) dan partikular (Sebagian P adalah R) menghasilkan simpulan partikular: Sebagian R adalah Q.",
+      "per_option": {
+        "a": "Sebagian yang menguasai basis data (anggota P) wajib memahami algoritma dasar (Q).",
+        "b": "Generalisasi keliru; administrator basis data murni bisa jadi bukan pengembang perangkat lunak.",
+        "c": "Bertentangan dengan premis 2 yang menyebutkan hanya \"sebagian\".",
+        "d": "Menyalahi aturan konversi hukum silogisme predikat.",
+        "e": "Bertentangan dengan premis 1 yang berlaku universal untuk \"semua\"."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-007",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "modus-tollens",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Jika server utama mengalami kelebihan beban, sistem pencadangan darurat otomatis aktif.\nPremis 2: Sistem pencadangan darurat tidak aktif.\n\nSimpulan yang sah menurut kaidah penarikan kesimpulan adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Server utama mengalami pemadaman total"
+      },
+      {
+        "option_id": "b",
+        "text": "Server utama tidak mengalami kelebihan beban"
+      },
+      {
+        "option_id": "c",
+        "text": "Sistem pencadangan darurat mengalami kerusakan teknis"
+      },
+      {
+        "option_id": "d",
+        "text": "Jaringan internet kantor terputus total"
+      },
+      {
+        "option_id": "e",
+        "text": "Beban server utama melebihi kapasitas normal"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kaidah Modus Tollens: Jika p -> q, dan ~q, maka simpulannya adalah ~p.",
+      "per_option": {
+        "a": "Pemadaman total tidak memiliki kaitan langsung dengan logika premis.",
+        "b": "Sesuai hukum Modus Tollens: p -> q, ~q, maka disimpulkan ~p (server utama tidak mengalami kelebihan beban).",
+        "c": "Kondisi kerusakan sistem tidak dinyatakan dalam premis.",
+        "d": "Kondisi jaringan internet berada di luar cakupan premis.",
+        "e": "Pernyataan ini kontradiktif dengan ingkaran premis konsekuen."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-008",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "modus-ponens",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Seluruh modul aplikasi yang lolos uji integrasi dapat langsung dirilis ke peladen produksi.\nPremis 2: Modul otentikasi single sign-on dinyatakan lolos uji integrasi.\n\nSimpulan yang sah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Modul otentikasi single sign-on harus diuji ulang dari awal"
+      },
+      {
+        "option_id": "b",
+        "text": "Seluruh peladen produksi mengalami peremajaan sistem"
+      },
+      {
+        "option_id": "c",
+        "text": "Modul otentikasi single sign-on dapat langsung dirilis ke peladen produksi"
+      },
+      {
+        "option_id": "d",
+        "text": "Hanya modul otentikasi yang dapat dirilis ke peladen produksi"
+      },
+      {
+        "option_id": "e",
+        "text": "Modul lain tidak boleh dirilis ke peladen produksi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kaidah Modus Ponens: Jika p -> q, dan p benar, maka q disimpulkan benar.",
+      "per_option": {
+        "a": "Uji ulang bertentangan dengan premis bahwa modul telah dinyatakan lolos.",
+        "b": "Kondisi peremajaan peladen tidak terdapat pada premis.",
+        "c": "Sesuai Modus Ponens: karena lolos uji integrasi (p), maka modul dapat dirilis ke peladen produksi (q).",
+        "d": "Kata \"hanya\" merupakan pembatasan sepihak yang tidak didukung premis universal.",
+        "e": "Premis tidak melarang modul lain yang juga lolos uji integrasi untuk dirilis."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-009",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "silogisme-hipotetis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Jika koneksi jaringan internet terputus, sinkronisasi data ke cloud terhenti.\nPremis 2: Jika sinkronisasi data ke cloud terhenti, laporan kerja harian staf IT tertunda.\n\nSimpulan yang sah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Jika laporan kerja harian tidak tertunda, koneksi internet pasti terputus"
+      },
+      {
+        "option_id": "b",
+        "text": "Koneksi internet tidak akan pernah terputus selama staf IT bekerja"
+      },
+      {
+        "option_id": "c",
+        "text": "Laporan kerja harian tertunda meskipun sinkronisasi data cloud berjalan lancar"
+      },
+      {
+        "option_id": "d",
+        "text": "Jika koneksi jaringan internet terputus, laporan kerja harian staf IT tertunda"
+      },
+      {
+        "option_id": "e",
+        "text": "Sinkronisasi data ke cloud terhenti walaupun koneksi internet stabil"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Kaidah Silogisme Hipotetis: p -> q dan q -> r, maka disimpulkan p -> r.",
+      "per_option": {
+        "a": "Konversi terbalik ini salah (kebalikan dari kontraposisi).",
+        "b": "Asumsi kemutlakan tanpa dasar premis.",
+        "c": "Bertentangan dengan premis 2 yang mengaitkan keterlambatan dengan terhentinya sinkronisasi.",
+        "d": "Silogisme rantai: p -> q dan q -> r menghasilkan simpulan logis p -> r.",
+        "e": "Kontradiksi dengan hubungan sebab-akibat pada premis 1."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-010",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "premis-negatif-universal",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Tidak ada dokumen rahasia negara yang boleh diunggah ke repositori publik terbuka.\nPremis 2: Berkas konfigurasi kunci enkripsi X adalah dokumen rahasia negara.\n\nSimpulan yang sah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Berkas konfigurasi kunci enkripsi X tidak boleh diunggah ke repositori publik terbuka"
+      },
+      {
+        "option_id": "b",
+        "text": "Sebagian berkas konfigurasi kunci enkripsi X boleh diunggah jika disandikan"
+      },
+      {
+        "option_id": "c",
+        "text": "Semua berkas yang ada di repositori publik terbuka adalah dokumen rahasia negara"
+      },
+      {
+        "option_id": "d",
+        "text": "Berkas konfigurasi kunci enkripsi X boleh diunggah atas izin rekan kerja"
+      },
+      {
+        "option_id": "e",
+        "text": "Dokumen rahasia negara dapat diakses oleh publik tanpa batasan hak akses"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Premis universal negatif: Tidak ada A yang B. Jika x adalah A, maka x bukan B.",
+      "per_option": {
+        "a": "Penarikan kesimpulan deduktif mutlak: berkas X dilarang diunggah ke repositori terbuka.",
+        "b": "Pengecualian tanpa dasar karena premis 1 menyatakan larangan mutlak \"tidak ada\".",
+        "c": "Kesalahan pembalikan subjek dan predikat premis universal negatif.",
+        "d": "Izin rekan kerja tidak dapat membatalkan larangan konstitusional dokumen rahasia.",
+        "e": "Kontradiksi langsung dengan definisi dokumen rahasia pada premis 1."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-011",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "silogisme-disjungtif",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Kegagalan otentikasi login disebabkan oleh kata sandi kedaluwarsa atau akun pengguna terkunci.\nPremis 2: Akun pengguna tidak terkunci.\n\nSimpulan yang sah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pengguna berhasil melakukan otentikasi login dengan lancar"
+      },
+      {
+        "option_id": "b",
+        "text": "Kegagalan otentikasi login disebabkan oleh kata sandi kedaluwarsa"
+      },
+      {
+        "option_id": "c",
+        "text": "Server basis data mengalami pemadaman perangkat keras"
+      },
+      {
+        "option_id": "d",
+        "text": "Jaringan lokal kantor sedang dalam masa perawatan berkala"
+      },
+      {
+        "option_id": "e",
+        "text": "Akun pengguna mengalami penghapusan permanen"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Silogisme Disjungtif (Modus Tollendo Ponens): p v q, dan ~q, maka disimpulkan p.",
+      "per_option": {
+        "a": "Premis menyatakan bahwa telah terjadi kegagalan otentikasi.",
+        "b": "Berdasarkan silogisme disjungtif: p atau q, jika bukan q, maka p (disebabkan kata sandi kedaluwarsa).",
+        "c": "Pemadaman perangkat keras tidak ada dalam premis pilihan disjungsi.",
+        "d": "Perawatan berkala berada di luar premis yang diberikan.",
+        "e": "Akun terhapus tidak tercantum dalam alternatif premis."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-012",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "penalaran-negasi-kontraposisi",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis: Jika seorang pranata komputer berintegritas tinggi, ia tidak akan pernah membocorkan data pribadi pemohon layanan.\n\nPernyataan yang setara (ekuivalen secara kontraposisi) dengan premis di atas adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Jika seseorang tidak berintegritas tinggi, ia pasti membocorkan data pribadi pemohon layanan"
+      },
+      {
+        "option_id": "b",
+        "text": "Jika seseorang tidak membocorkan data pribadi, ia pasti berintegritas tinggi"
+      },
+      {
+        "option_id": "c",
+        "text": "Jika seseorang membocorkan data pribadi pemohon layanan, ia bukan pranata komputer yang berintegritas tinggi"
+      },
+      {
+        "option_id": "d",
+        "text": "Semua pranata komputer membocorkan data pribadi pemohon layanan"
+      },
+      {
+        "option_id": "e",
+        "text": "Tidak ada pranata komputer yang memiliki integritas tinggi dalam bekerja"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Prinsip Kontraposisi: Pernyataan implikasi p -> ~q ekuivalen logis dengan q -> ~p.",
+      "per_option": {
+        "a": "Invers (~p -> q) bukan pernyataan yang ekuivalen secara logika formal.",
+        "b": "Konvers (q -> p) rentan mengalami fallacy penegasan konsekuen.",
+        "c": "Kontraposisi dari p -> ~q adalah q -> ~p (membocorkan data berarti tidak berintegritas tinggi).",
+        "d": "Generalisasi liar tanpa dasar logika premis.",
+        "e": "Klaim pesimistis yang bertentangan dengan premis pembuka."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-013",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "partikular-partikular-fallacy",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Sebagian pegawai divisi infrastruktur menguasai konfigurasi router Cisco.\nPremis 2: Sebagian pegawai divisi infrastruktur menguasai pemrograman Python.\n\nBerdasarkan kedua premis di atas, simpulan yang benar adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Semua pegawai divisi infrastruktur menguasai router Cisco dan Python"
+      },
+      {
+        "option_id": "b",
+        "text": "Sebagian pegawai yang menguasai router Cisco pasti menguasai Python"
+      },
+      {
+        "option_id": "c",
+        "text": "Tidak ada pegawai divisi infrastruktur yang menguasai kedua kompetensi tersebut"
+      },
+      {
+        "option_id": "d",
+        "text": "Hanya sedikit pegawai yang menguasai salah satu dari kedua keahlian tersebut"
+      },
+      {
+        "option_id": "e",
+        "text": "Tidak dapat ditarik simpulan pasti mengenai hubungan antara penguasaan router Cisco dan pemrograman Python"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Kaidah Silogisme: Dari dua premis partikular (\"sebagian\" dan \"sebagian\"), tidak dapat ditarik simpulan deduktif yang valid.",
+      "per_option": {
+        "a": "Dua premis partikular tidak pernah menghasilkan simpulan universal \"semua\".",
+        "b": "Himpunan irisan antara penguasa Cisco dan Python belum tentu ada.",
+        "c": "Pernyataan bahwa tidak ada yang menguasai keduanya tidak dapat dibuktikan pasti.",
+        "d": "Kuantifikasi \"hanya sedikit\" tidak terdefinisi secara matematis pada premis.",
+        "e": "Aturan baku silogisme kategoris: dua premis partikular tidak menghasilkan simpulan (no valid conclusion)."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-014",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "kategoris-seluruh-beberapa",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Semua laptop dinas generasi terbaru dilengkapi enkripsi perangkat keras TPM 2.0.\nPremis 2: Beberapa komputer portabel di ruang rapat pimpinan bukan perangkat generasi terbaru.\n\nSimpulan yang paling tepat adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Beberapa komputer portabel di ruang rapat pimpinan mungkin tidak dilengkapi enkripsi perangkat keras TPM 2.0"
+      },
+      {
+        "option_id": "b",
+        "text": "Semua komputer portabel di ruang rapat pimpinan dilengkapi enkripsi TPM 2.0"
+      },
+      {
+        "option_id": "c",
+        "text": "Tidak ada komputer portabel di ruang rapat pimpinan yang dilengkapi TPM 2.0"
+      },
+      {
+        "option_id": "d",
+        "text": "Semua laptop generasi terbaru berada di ruang rapat pimpinan"
+      },
+      {
+        "option_id": "e",
+        "text": "Komputer portabel di ruang rapat pimpinan bukan merupakan laptop dinas"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Karena bukan generasi terbaru, komputer tersebut belum tentu memiliki TPM 2.0.",
+      "per_option": {
+        "a": "Simpulan bernada kemungkinan yang tepat sesuai batasan informasi premis.",
+        "b": "Terlalu memastikan tanpa dukungan bukti universal.",
+        "c": "Menyimpulkan negasi total tanpa bukti yang memadai.",
+        "d": "Pernyataan membalik lokasi keberadaan laptop dinas secara sepihak.",
+        "e": "Premis menyebutnya sebagai komputer portabel (laptop), status kedinasannya tidak dibatalkan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-04-logika-silogisme-analitis-015",
+    "topic_id": "tiu-verbal-04-logika-silogisme-analitis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "penalaran-kondisional-evaluasi",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Premis 1: Pegawai yang datang terlambat lebih dari tiga kali dalam satu bulan dijatuhi hukuman disiplin teguran tertulis.\nPremis 2: Budi tidak dijatuhi hukuman disiplin teguran tertulis pada bulan ini.\n\nSimpulan yang sah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Budi tidak pernah datang terlambat sama sekali dalam bulan ini"
+      },
+      {
+        "option_id": "b",
+        "text": "Budi selalu hadir paling awal di kantor setiap hari kerja"
+      },
+      {
+        "option_id": "c",
+        "text": "Budi mendapatkan dispensasi khusus dari pimpinan kantor"
+      },
+      {
+        "option_id": "d",
+        "text": "Budi tidak datang terlambat lebih dari tiga kali dalam bulan ini"
+      },
+      {
+        "option_id": "e",
+        "text": "Aturan disiplin pegawai tidak diberlakukan untuk Budi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Modus Tollens: p -> q, ~q, maka disimpulkan ~p (tidak terlambat > 3 kali).",
+      "per_option": {
+        "a": "Bisa jadi Budi terlambat 1 atau 2 kali (karena ambang batas hukuman adalah > 3 kali).",
+        "b": "Hadir paling awal adalah spekulasi di luar premis.",
+        "c": "Dispensasi khusus tidak disebutkan dalam ketentuan premis.",
+        "d": "Sesuai Modus Tollens: karena tidak dijatuhi sanksi (~q), maka Budi tidak terlambat > 3 kali (~p).",
+        "e": "Asas kesetaraan hukum ASN melarang diskriminasi pengecualian aturan tanpa dasar legalitas."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-04-logika-silogisme-analitis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.3"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

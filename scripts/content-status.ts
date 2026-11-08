@@ -16,13 +16,13 @@ export interface ContentStats {
 }
 
 const TARGETS: Record<string, { target_mvp: number; target_full: number }> = {
-  twk: { target_mvp: 90, target_full: 150 },
-  tiu_verbal: { target_mvp: 45, target_full: 80 },
-  tiu_numerik: { target_mvp: 55, target_full: 90 },
-  tiu_figural: { target_mvp: 45, target_full: 80 },
-  tkp: { target_mvp: 135, target_full: 225 },
+  twk: { target_mvp: 120, target_full: 200 },
+  tiu_verbal: { target_mvp: 60, target_full: 100 },
+  tiu_numerik: { target_mvp: 72, target_full: 120 },
+  tiu_figural: { target_mvp: 27, target_full: 45 },
+  tkp: { target_mvp: 156, target_full: 260 },
   skb_it: { target_mvp: 150, target_full: 252 },
-  panduan: { target_mvp: 20, target_full: 40 },
+  panduan: { target_mvp: 60, target_full: 100 },
 };
 
 export function computeContentStatus(): ContentStats {

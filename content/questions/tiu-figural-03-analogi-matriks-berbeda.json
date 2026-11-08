@@ -1168,5 +1168,366 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-006",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "analogi-bentuk-proporsional",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bentuk A (lingkaran putih) berubah menjadi Bentuk B (lingkaran hitam berotasi 45 derajat). Jika Bentuk C adalah persegi putih, maka Bentuk D yang analogis adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-11-006.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-03-analogi-matriks-berbeda-006"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Persegi putih yang tidak berotasi sama sekali"
+      },
+      {
+        "option_id": "b",
+        "text": "Lingkaran hitam yang berotasi 90 derajat"
+      },
+      {
+        "option_id": "c",
+        "text": "Segitiga hitam tanpa rotasi sudut"
+      },
+      {
+        "option_id": "d",
+        "text": "Persegi hitam yang berotasi 45 derajat"
+      },
+      {
+        "option_id": "e",
+        "text": "Persegi putih yang berotasi 180 derajat"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Aturan analogi: A ke B mengalami pengisian warna hitam dan rotasi 45 derajat. Aturan yang sama diterapkan dari C ke D.",
+      "per_option": {
+        "a": "Pilihan A tidak menerapkan transformasi warna maupun rotasi.",
+        "b": "Pilihan B mengubah bentuk dasar persegi menjadi lingkaran.",
+        "c": "Pilihan C mengubah bentuk menjadi segitiga.",
+        "d": "Pilihan D menerapkan kedua aturan analogi pada persegi: warna hitam dan rotasi 45 derajat.",
+        "e": "Pilihan E salah warna isi dan salah derajat rotasi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "analogi_bentuk",
+      "transformations": [
+        "inversi warna ke solid",
+        "rotasi 45 derajat"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 45,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 309,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-007",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "matriks-2x2-atribut",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam matriks 2x2, baris 1 terdiri atas segitiga kosong dan segitiga dengan 2 titik. Baris 2 terdiri atas lingkaran kosong dan kotak tanda tanya. Gambar pengganti tanda tanya adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-11-007.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-03-analogi-matriks-berbeda-007"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Lingkaran dengan tepat 2 titik di sekelilingnya"
+      },
+      {
+        "option_id": "b",
+        "text": "Segitiga dengan 3 titik di sekelilingnya"
+      },
+      {
+        "option_id": "c",
+        "text": "Lingkaran kosong tanpa titik apapun"
+      },
+      {
+        "option_id": "d",
+        "text": "Persegi dengan 2 titik di sekelilingnya"
+      },
+      {
+        "option_id": "e",
+        "text": "Lingkaran hitam pekat tanpa titik"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Hubungan horizontal: bentuk pada kolom 2 adalah bentuk pada kolom 1 yang ditambah 2 titik.",
+      "per_option": {
+        "a": "Pilihan A konsisten dengan aturan baris 2: mempertahankan bentuk lingkaran dan menambah 2 titik.",
+        "b": "Pilihan B salah bentuk dasar dan salah jumlah titik.",
+        "c": "Pilihan C tidak menambahkan 2 titik sesuai aturan kolom 2.",
+        "d": "Pilihan D salah bentuk dasar poligon.",
+        "e": "Pilihan E mengubah warna isi dan tidak memiliki titik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "matriks_2x2",
+      "transformations": [
+        "penambahan atribut 2 titik pada kolom kedua"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 310,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-008",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "ketidaksamaan-gambar",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Di antara lima gambar geometris pilihan di bawah ini, empat di antaranya memiliki sifat simetri lipat horizontal dan vertikal, sedangkan satu gambar TIDAK memilikinya. Pilihlah gambar yang berbeda tersebut!",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-11-008.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-03-analogi-matriks-berbeda-008"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk persegi sempurna dengan simetri lipat lengkap"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk segitiga siku-siku asimetris yang tidak memiliki sumbu simetri ganda"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk lingkaran sempurna dengan simetri lipat tak hingga"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk palang (cross) simetris sumbu horizontal dan vertikal"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk bintang beraturan dengan simetri lipat ganda"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Prinsip ketidaksamaan: mencari anomali bentuk yang tidak memenuhi karakteristik umum kelompok (simetri ganda).",
+      "per_option": {
+        "a": "Persegi memiliki simetri lipat horizontal dan vertikal.",
+        "b": "Segitiga siku-siku tidak memiliki simetri lipat ganda, sehingga merupakan gambar yang berbeda (ketidaksamaan).",
+        "c": "Lingkaran memiliki simetri lipat sempurna pada semua sumbu.",
+        "d": "Palang memiliki simetri lipat horizontal dan vertikal.",
+        "e": "Bintang beraturan memiliki sumbu simetri berulang."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "ketidaksamaan",
+      "transformations": [
+        "asimetri sumbu ganda"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 45,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 311,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-009",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "analogi-penukaran-elemen",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pada analogi figur: Bentuk A (persegi besar berisi lingkaran kecil hitam) menjadi Bentuk B (lingkaran besar berisi persegi kecil hitam). Jika Bentuk C adalah segitiga besar berisi bintang kecil hitam, maka Bentuk D adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-11-009.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-03-analogi-matriks-berbeda-009"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Segitiga besar yang di dalamnya memuat lingkaran kecil hitam"
+      },
+      {
+        "option_id": "b",
+        "text": "Bintang besar yang di dalamnya tetap memuat bintang kecil"
+      },
+      {
+        "option_id": "c",
+        "text": "Bintang besar yang di dalamnya memuat segitiga kecil hitam"
+      },
+      {
+        "option_id": "d",
+        "text": "Persegi besar yang di dalamnya memuat segitiga kecil hitam"
+      },
+      {
+        "option_id": "e",
+        "text": "Bintang kecil hitam tanpa bentuk pembungkus luar"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Aturan analogi penukaran hierarki: elemen luar dan elemen dalam bertukar posisi ukuran dan fungsi wadah.",
+      "per_option": {
+        "a": "Pilihan A memasukkan elemen lingkaran yang tidak ada dalam stimulus C.",
+        "b": "Pilihan B tidak menukar elemen dalam dengan elemen luar.",
+        "c": "Pilihan C menukar secara sempurna: bintang menjadi bentuk luar besar, dan segitiga menjadi elemen dalam kecil hitam.",
+        "d": "Pilihan D salah bentuk luar (menggunakan persegi).",
+        "e": "Pilihan E menghilangkan bentuk pembungkus luar."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "analogi_inversi_posisi",
+      "transformations": [
+        "pertukaran hierarki bentuk luar dan dalam"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 312,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

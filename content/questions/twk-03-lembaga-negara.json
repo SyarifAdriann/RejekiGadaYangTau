@@ -973,5 +973,530 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-006",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "mahkamah-konstitusi",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Lembaga yudikatif yang berwenang menguji undang-undang terhadap Undang-Undang Dasar 1945 (judicial review) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mahkamah Agung Republik Indonesia"
+      },
+      {
+        "option_id": "b",
+        "text": "Komisi Yudisial Republik Indonesia"
+      },
+      {
+        "option_id": "c",
+        "text": "Mahkamah Konstitusi (Pasal 24C ayat 1)"
+      },
+      {
+        "option_id": "d",
+        "text": "Dewan Perwakilan Rakyat Komisi III"
+      },
+      {
+        "option_id": "e",
+        "text": "Badan Pembinaan Hukum Nasional"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Mahkamah Konstitusi menguji UU terhadap UUD, sedangkan Mahkamah Agung menguji peraturan di bawah UU terhadap UU.",
+      "per_option": {
+        "a": "Mahkamah Agung menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang.",
+        "b": "Komisi Yudisial mengusulkan Hakim Agung dan menjaga kode etik perilaku hakim.",
+        "c": "Mahkamah Konstitusi memegang kewenangan menguji konstitusionalitas undang-undang terhadap UUD 1945.",
+        "d": "DPR memegang kekuasaan membentuk undang-undang, bukan menguji keabsahan normanya di persidangan.",
+        "e": "BPHN adalah unit di kementerian eksekutif yang membidangi perencanaan dan pembinaan hukum."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-007",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "komisi-yudisial",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tugas pokok Komisi Yudisial (KY) sebagaimana diatur dalam Pasal 24B UUD 1945 adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengadili perkara tindak pidana korupsi yang dilakukan oleh pejabat tinggi negara"
+      },
+      {
+        "option_id": "b",
+        "text": "Mengusulkan pengangkatan hakim agung dan menjaga kehormatan, keluhuran martabat, serta perilaku hakim"
+      },
+      {
+        "option_id": "c",
+        "text": "Menetapkan vonis hukuman kasasi terhadap sengketa perdata masyarakat"
+      },
+      {
+        "option_id": "d",
+        "text": "Memeriksa laporan keuangan kementerian dan lembaga negara secara berkala"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengawasi jalannya pemilihan umum komisioner Komisi Pemberantasan Korupsi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 24B UUD 1945 mengatur KY sebagai lembaga mandiri yang mengusulkan Hakim Agung dan menegakkan etika kehakiman.",
+      "per_option": {
+        "a": "Pengadilan Tipikor dan KPK yang berwenang mengadili perkara tindak pidana korupsi.",
+        "b": "KY berwenang mengusulkan hakim agung serta menegakkan kehormatan dan etika profesi hakim.",
+        "c": "Vonis kasasi merupakan kewenangan mutlak Mahkamah Agung.",
+        "d": "Pemeriksaan laporan keuangan negara adalah tugas konstitusional BPK.",
+        "e": "Pengawasan pemilu diselenggarakan oleh Bawaslu."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-008",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "badan-pemeriksa-keuangan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan UUD 1945 Pasal 23E, hasil pemeriksaan atas pengelolaan dan tanggung jawab keuangan negara oleh BPK diserahkan kepada...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "DPR, DPD, dan DPRD sesuai dengan kewenangannya untuk ditindaklanjuti"
+      },
+      {
+        "option_id": "b",
+        "text": "Presiden dan para menteri koordinator semata untuk konsumsi rapat internal"
+      },
+      {
+        "option_id": "c",
+        "text": "Perusahaan konsultan akuntan publik swasta untuk disahkan ulang"
+      },
+      {
+        "option_id": "d",
+        "text": "Pihak kepolisian secara langsung tanpa pemberitahuan kepada dewan perwakilan"
+      },
+      {
+        "option_id": "e",
+        "text": "Bank Indonesia sebagai otoritas moneter nasional tertinggi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 23E ayat (2) menyatakan hasil pemeriksaan keuangan diserahkan kepada DPR, DPD, dan DPRD.",
+      "per_option": {
+        "a": "Hasil pemeriksaan diserahkan kepada lembaga perwakilan rakyat (DPR, DPD, DPRD) sebagai bentuk pengawasan publik.",
+        "b": "Laporan juga diserahkan kepada Presiden, namun mandat pengawasan utama ada pada lembaga perwakilan rakyat.",
+        "c": "BPK adalah lembaga audit eksternal negara yang independen dan mandiri, bukan subordinat swasta.",
+        "d": "Jika ditemukan indikasi pidana, BPK melaporkan ke APH, namun mandat penyerahan konstitusi kepada perwakilan.",
+        "e": "Bank Indonesia berfokus pada stabilitas nilai rupiah dan sistem pembayaran moneter."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-009",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "dewan-perwakilan-daerah",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dewan Perwakilan Daerah (DPD) memiliki kewenangan mengajukan rancangan undang-undang kepada DPR yang berkaitan dengan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Perjanjian internasional dan pernyataan perang melawan negara lain"
+      },
+      {
+        "option_id": "b",
+        "text": "Penetapan struktur hierarki kepangkatan kemiliteran nasional"
+      },
+      {
+        "option_id": "c",
+        "text": "Pengangkatan duta besar dan konsul jenderal di luar negeri"
+      },
+      {
+        "option_id": "d",
+        "text": "Otonomi daerah, hubungan pusat dan daerah, serta pengelolaan sumber daya ekonomi daerah (Pasal 22D)"
+      },
+      {
+        "option_id": "e",
+        "text": "Penetapan tarif pajak perdagangan internasional ekspor-impor"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pasal 22D mengatur kewenangan DPD dalam legislasi yang berkaitan dengan daerah, otonomi, dan perimbangan keuangan pusat-daerah.",
+      "per_option": {
+        "a": "Pernyataan perang dan perjanjian internasional adalah wewenang Presiden dengan persetujuan DPR (Pasal 11).",
+        "b": "Kebijakan pertahanan dan kemiliteran merupakan urusan pemerintahan absolut pusat di ranah Presiden dan DPR.",
+        "c": "Pengangkatan duta adalah wewenang Presiden dengan pertimbangan DPR (Pasal 13).",
+        "d": "DPD berwenang mengajukan dan membahas RUU terkait otonomi daerah dan perimbangan keuangan daerah.",
+        "e": "Kebijakan fiskal tarif nasional merupakan ranah kewenangan DPR dan Pemerintah Pusat."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-010",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "fungsi-dpr",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tiga fungsi utama Dewan Perwakilan Rakyat (DPR) yang ditegaskan dalam Pasal 20A ayat (1) UUD 1945 adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Fungsi yudikasi, fungsi eksekutif, dan fungsi federasi"
+      },
+      {
+        "option_id": "b",
+        "text": "Fungsi legislasi, fungsi anggaran, dan fungsi pengawasan"
+      },
+      {
+        "option_id": "c",
+        "text": "Fungsi penyidikan, fungsi penuntutan, dan fungsi vonis"
+      },
+      {
+        "option_id": "d",
+        "text": "Fungsi moneter, fungsi perbankan, dan fungsi fiskal"
+      },
+      {
+        "option_id": "e",
+        "text": "Fungsi pertahanan, fungsi diplomasi, dan fungsi perbantuan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 20A ayat (1) UUD 1945 menetapkan tiga fungsi DPR: fungsi legislasi, fungsi anggaran, dan fungsi pengawasan.",
+      "per_option": {
+        "a": "Yudikasi adalah ranah kekuasaan kehakiman (MA/MK), eksekutif adalah ranah Presiden.",
+        "b": "Legislasi (membentuk UU), anggaran (menyusun APBN), dan pengawasan (mengontrol jalannya pemerintahan).",
+        "c": "Penyidikan dan penuntutan adalah fungsi aparat penegak hukum (Polisi dan Kejaksaan).",
+        "d": "Moneter adalah ranah bank sentral (Bank Indonesia).",
+        "e": "Pertahanan dan diplomasi berada di bawah kepemimpinan Presiden sebagai kepala eksekutif."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-011",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "hak-angket-dpr",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hak DPR untuk melakukan penyelidikan terhadap pelaksanaan suatu undang-undang atau kebijakan pemerintah yang penting, strategis, dan berdampak luas disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Hak Interpelasi"
+      },
+      {
+        "option_id": "b",
+        "text": "Hak Menyatakan Pendapat"
+      },
+      {
+        "option_id": "c",
+        "text": "Hak Imunitas"
+      },
+      {
+        "option_id": "d",
+        "text": "Hak Protokoler"
+      },
+      {
+        "option_id": "e",
+        "text": "Hak Angket (Pasal 20A ayat 2)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Hak Angket adalah hak penyelidikan. Hak Interpelasi adalah hak meminta keterangan. Hak Menyatakan Pendapat adalah hak tindak lanjut.",
+      "per_option": {
+        "a": "Hak Interpelasi adalah hak meminta keterangan kepada pemerintah mengenai kebijakan penting.",
+        "b": "Hak Menyatakan Pendapat adalah hak menyatakan pendapat atas kebijakan atau tindak lanjut interpelasi/angket.",
+        "c": "Hak Imunitas adalah kekebalan hukum anggota dewan atas pernyataan dalam rapat kerja resmi.",
+        "d": "Hak Protokoler adalah hak perlakuan tata krama kedinasan resmi.",
+        "e": "Hak Angket secara spesifik merupakan hak DPR untuk melakukan penyelidikan terhadap kebijakan strategis pemerintah."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-03-lembaga-negara-012",
+    "topic_id": "twk-03-lembaga-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kedudukan-mpr-pasca-amendemen",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perubahan mendasar kedudukan MPR pasca-amendemen UUD 1945 dalam struktur ketatanegaraan Indonesia adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tidak lagi menjadi lembaga tertinggi negara pemegang kedaulatan rakyat penuh, melainkan lembaga tinggi negara setara dengan sistem check and balances"
+      },
+      {
+        "option_id": "b",
+        "text": "Dibubarkan fungsinya dan digantikan sepenuhnya oleh dewan pertimbangan kepresidenan"
+      },
+      {
+        "option_id": "c",
+        "text": "Memiliki kewenangan mengangkat menteri koordinator kabinet pemerintahan eksekutif"
+      },
+      {
+        "option_id": "d",
+        "text": "Dapat menjatuhkan vonis pidana terhadap pejabat negara yang terindikasi tindak pidana"
+      },
+      {
+        "option_id": "e",
+        "text": "Menjadi cabang kekuasaan yudikatif yang mengawasi hakim agung dan hakim konstitusi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasca-amendemen, Indonesia menganut prinsip kesetaraan cabang kekuasaan (check and balances) tanpa lembaga tertinggi negara.",
+      "per_option": {
+        "a": "MPR tidak lagi menjadi lembaga tertinggi negara, melainkan lembaga tinggi negara dengan kewenangan terbatas konstitusi.",
+        "b": "MPR tetap ada dan terdiri dari anggota DPR dan DPD (Pasal 2 ayat 1).",
+        "c": "Pengangkatan menteri adalah hak prerogatif murni Presiden dalam sistem presidensial.",
+        "d": "Vonis pidana hanya dapat dijatuhkan oleh pengadilan yudikatif independen.",
+        "e": "MPR adalah cabang legislatif/permufakatan, bukan pengawas peradilan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-03-lembaga-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

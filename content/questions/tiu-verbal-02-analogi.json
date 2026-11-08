@@ -973,5 +973,765 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-006",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "profesi-hasil-karya",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "PENGEMBANG : APLIKASI = ... : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kuas : Pelukis"
+      },
+      {
+        "option_id": "b",
+        "text": "Penulis : Buku"
+      },
+      {
+        "option_id": "c",
+        "text": "Dokter : Pasien"
+      },
+      {
+        "option_id": "d",
+        "text": "Sopir : Kendaraan"
+      },
+      {
+        "option_id": "e",
+        "text": "Guru : Sekolah"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Hubungan analogi profesi dan hasil karya yang diciptakan: Pengembang menciptakan aplikasi, sebagaimana Penulis menciptakan buku.",
+      "per_option": {
+        "a": "Kuas adalah alat pelukis, bukan profesi : hasil karya (terbalik dan jenis hubungan berbeda).",
+        "b": "Pengembang menghasilkan aplikasi, Penulis menghasilkan buku (hubungan profesi : hasil karya).",
+        "c": "Dokter menangani pasien (profesi : sasaran layanan).",
+        "d": "Sopir mengendarai kendaraan (profesi : obyek kerja).",
+        "e": "Guru mengajar di sekolah (profesi : tempat kerja)."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-007",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "fungsi-tujuan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "ENKRIPSI : KEAMANAN = VAKSINASI : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kekebalan"
+      },
+      {
+        "option_id": "b",
+        "text": "Penyakit"
+      },
+      {
+        "option_id": "c",
+        "text": "Jarum suntik"
+      },
+      {
+        "option_id": "d",
+        "text": "Rumah sakit"
+      },
+      {
+        "option_id": "e",
+        "text": "Dokter"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Hubungan tindakan dan tujuan yang dicapai: Enkripsi bertujuan memberikan keamanan data, sebagaimana Vaksinasi bertujuan memberikan kekebalan tubuh.",
+      "per_option": {
+        "a": "Enkripsi menghasilkan keamanan, vaksinasi menghasilkan kekebalan (tindakan : tujuan hasil).",
+        "b": "Penyakit adalah obyek yang dicegah oleh vaksinasi, bukan hasil yang diharapkan.",
+        "c": "Jarum suntik adalah instrumen alat untuk melakukan vaksinasi.",
+        "d": "Rumah sakit adalah tempat dilakukannya vaksinasi.",
+        "e": "Dokter adalah pelaku profesi medis yang melakukan vaksinasi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-008",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "alat-fungsi-pemeriksaan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "KOMPILATOR : SINTAKS = EDITOR : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Percetakan"
+      },
+      {
+        "option_id": "b",
+        "text": "Kamera"
+      },
+      {
+        "option_id": "c",
+        "text": "Tata bahasa"
+      },
+      {
+        "option_id": "d",
+        "text": "Komputer"
+      },
+      {
+        "option_id": "e",
+        "text": "Kertas"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kompilator memeriksa kebenaran sintaks kode program, sebagaimana Editor memeriksa kebenaran tata bahasa naskah.",
+      "per_option": {
+        "a": "Percetakan adalah tempat mencetak buku, bukan obyek pemeriksaan editor.",
+        "b": "Kamera adalah alat fotografer, bukan obyek editor bahasa.",
+        "c": "Kompilator mengoreksi sintaks program, Editor mengoreksi tata bahasa tulisan.",
+        "d": "Komputer adalah perangkat keras tempat bekerja.",
+        "e": "Kertas adalah media cetak tulisan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-009",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "sifat-karakteristik",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "MEMORI RAM : VOLATIL = HARDDISK : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Cepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Portabel"
+      },
+      {
+        "option_id": "c",
+        "text": "Virtual"
+      },
+      {
+        "option_id": "d",
+        "text": "Nonvolatil (permanen)"
+      },
+      {
+        "option_id": "e",
+        "text": "Digital"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Memori RAM bersifat volatil (data hilang saat daya mati), sedangkan Harddisk bersifat nonvolatil (permanen).",
+      "per_option": {
+        "a": "Cepat adalah karakteristik relatif kecepatan akses memori, bukan sifat retensi data.",
+        "b": "Portabel adalah sifat kemudahan dibawa.",
+        "c": "Virtual adalah konsep penyimpanan maya.",
+        "d": "Hubungan sifat penyimpanan: RAM bersifat volatil (sementara), Harddisk bersifat nonvolatil (permanen).",
+        "e": "Digital adalah format pengkodean biner pada kedua media."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-010",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "alat-output-sensorik",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "MONITOR : VISUAL = SPEAKER : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Teks"
+      },
+      {
+        "option_id": "b",
+        "text": "Warna"
+      },
+      {
+        "option_id": "c",
+        "text": "Kabel"
+      },
+      {
+        "option_id": "d",
+        "text": "Getaran"
+      },
+      {
+        "option_id": "e",
+        "text": "Audio"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Monitor menghasilkan output indra penglihatan (visual), sedangkan Speaker menghasilkan output indra pendengaran (audio).",
+      "per_option": {
+        "a": "Teks adalah salah satu bentuk sajian visual.",
+        "b": "Warna adalah elemen visual monitor.",
+        "c": "Kabel adalah media penghantar sinyal listrik.",
+        "d": "Getaran adalah fenomena fisik gelombang, namun modalitas output sensoriknya adalah suara/audio.",
+        "e": "Monitor adalah perangkat visual (penglihatan), Speaker adalah perangkat audio (pendengaran)."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-011",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "masalah-solusi",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "BUG : DEBUGGING = PENYAKIT : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pengobatan"
+      },
+      {
+        "option_id": "b",
+        "text": "Kuman"
+      },
+      {
+        "option_id": "c",
+        "text": "Infeksi"
+      },
+      {
+        "option_id": "d",
+        "text": "Apotek"
+      },
+      {
+        "option_id": "e",
+        "text": "Diagnosa"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Bug diatasi melalui proses debugging, sebagaimana Penyakit diatasi melalui proses pengobatan.",
+      "per_option": {
+        "a": "Bug diselesaikan dengan debugging, penyakit disembuhkan dengan pengobatan.",
+        "b": "Kuman adalah penyebab penyakit, bukan tindakan kuratif penanganan.",
+        "c": "Infeksi adalah kondisi patologis akibat serangan kuman.",
+        "d": "Apotek adalah tempat penjualan obat.",
+        "e": "Diagnosa adalah langkah identifikasi awal sebelum pengobatan dilakukan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-012",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "alat-kendali-obyek",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "TETIKUS (MOUSE) : KURSOR = SETIR : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Jalan raya"
+      },
+      {
+        "option_id": "b",
+        "text": "Roda kendaraan"
+      },
+      {
+        "option_id": "c",
+        "text": "Rem tangan"
+      },
+      {
+        "option_id": "d",
+        "text": "Mesin mobil"
+      },
+      {
+        "option_id": "e",
+        "text": "Spion"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Tetikus digunakan mengarahkan pergerakan kursor di layar, sebagaimana Setir digunakan mengarahkan pergerakan roda di kendaraan.",
+      "per_option": {
+        "a": "Jalan raya adalah lintasan yang dilalui kendaraan.",
+        "b": "Tetikus mengarahkan posisi kursor, setir mengarahkan arah belok roda kendaraan.",
+        "c": "Rem tangan berfungsi menghentikan putaran roda saat parkir.",
+        "d": "Mesin mobil berfungsi sebagai sumber tenaga penggerak.",
+        "e": "Spion berfungsi melihat pantulan visual ke arah belakang."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-013",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "obyek-wadah-penyimpanan",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "DOKUMEN FISIK : ARSIP = DATA ELEKTRONIK : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kabel jaringan"
+      },
+      {
+        "option_id": "b",
+        "text": "Kamera pengawas"
+      },
+      {
+        "option_id": "c",
+        "text": "Basis data (database)"
+      },
+      {
+        "option_id": "d",
+        "text": "Stopkontak"
+      },
+      {
+        "option_id": "e",
+        "text": "Layar kaca"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Dokumen fisik disimpan secara terstruktur di arsip, data elektronik disimpan secara terstruktur di basis data.",
+      "per_option": {
+        "a": "Kabel jaringan adalah media transmisi sinyal data, bukan tempat penyimpanan terorganisasi.",
+        "b": "Kamera pengawas adalah perangkat input perekam gambar visual.",
+        "c": "Arsip mengorganisasi dokumen fisik, basis data mengorganisasi data elektronik.",
+        "d": "Stopkontak adalah terminal daya listrik.",
+        "e": "Layar kaca adalah media penampil informasi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-014",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "instrumen-obyek-pengamatan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "TELESKOP : BINTANG = MIKROSKOP : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Planet"
+      },
+      {
+        "option_id": "b",
+        "text": "Laboratorium"
+      },
+      {
+        "option_id": "c",
+        "text": "Kacamata"
+      },
+      {
+        "option_id": "d",
+        "text": "Bakteri"
+      },
+      {
+        "option_id": "e",
+        "text": "Cahaya"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Teleskop alat bantu melihat obyek makro yang sangat jauh (bintang), mikroskop alat bantu melihat obyek mikro yang sangat kecil (bakteri).",
+      "per_option": {
+        "a": "Planet diamati menggunakan teleskop, bukan mikroskop.",
+        "b": "Laboratorium adalah tempat penggunaan alat mikroskop.",
+        "c": "Kacamata adalah lensa koreksi penglihatan mata.",
+        "d": "Teleskop mengamati benda angkasa sangat jauh (bintang), mikroskop mengamati jasad renik mikroskopis (bakteri).",
+        "e": "Cahaya adalah media penerang pengamatan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-02-analogi-015",
+    "topic_id": "tiu-verbal-02-analogi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "alat-besaran-pengukuran",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "TERMOMETER : SUHU = BAROMETER : ...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kecepatan angin"
+      },
+      {
+        "option_id": "b",
+        "text": "Kelembapan udara"
+      },
+      {
+        "option_id": "c",
+        "text": "Curah hujan"
+      },
+      {
+        "option_id": "d",
+        "text": "Ketinggian air"
+      },
+      {
+        "option_id": "e",
+        "text": "Tekanan udara"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Termometer mengukur besaran suhu, sedangkan Barometer mengukur besaran tekanan udara.",
+      "per_option": {
+        "a": "Kecepatan angin diukur menggunakan anemometer.",
+        "b": "Kelembapan udara diukur menggunakan higrometer.",
+        "c": "Curah hujan diukur menggunakan pluviometer / penakar hujan.",
+        "d": "Ketinggian air diukur menggunakan mistar duga / water level meter.",
+        "e": "Termometer mengukur suhu, Barometer secara spesifik mengukur tekanan udara atmosfer."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-02-analogi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.2"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

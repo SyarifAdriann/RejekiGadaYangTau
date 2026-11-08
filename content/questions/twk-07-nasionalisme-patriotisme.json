@@ -973,5 +973,530 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-006",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "nasionalisme-vs-chauvinisme",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Paham kebangsaan yang mencintai tanah air secara berlebihan hingga memandang rendah bangsa lain disebut...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Patriotisme progresif"
+      },
+      {
+        "option_id": "b",
+        "text": "Chauvinisme (nasionalisme sempit)"
+      },
+      {
+        "option_id": "c",
+        "text": "Nasionalisme humanis"
+      },
+      {
+        "option_id": "d",
+        "text": "Kosmopolitanisme terbuka"
+      },
+      {
+        "option_id": "e",
+        "text": "Internasionalisme universal"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Chauvinisme adalah rasa cinta tanah air yang berlebihan dan mengagungkan bangsa sendiri seraya merendahkan martabat bangsa lain.",
+      "per_option": {
+        "a": "Patriotisme progresif adalah semangat cinta tanah air yang diwujudkan melalui inovasi dan kemajuan peradaban.",
+        "b": "Chauvinisme bertentangan dengan Sila Kedua Pancasila yang menjunjung tinggi harkat martabat perikemanusiaan.",
+        "c": "Kosmopolitanisme adalah pandangan bahwa seluruh manusia merupakan satu komunitas dunia tunggal.",
+        "d": "Internasionalisme universal mengedepankan persaudaraan antarbangsa tanpa membeda-bedakan batas geografi.",
+        "e": "Nasionalisme Indonesia berakar pada perikemanusiaan yang adil dan beradab."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-007",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kebangkitan-nasional-1908",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hari Kebangkitan Nasional diperingati setiap tanggal 20 Mei karena bertepatan dengan momentum bersejarah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Berdirinya organisasi Boedi Oetomo pada tahun 1908 sebagai tonggak perjuangan modern berbasis pergerakan nasional"
+      },
+      {
+        "option_id": "b",
+        "text": "Ikrar pemuda nusantara dalam Kongres Pemuda II di Batavia"
+      },
+      {
+        "option_id": "c",
+        "text": "Pemberontakan serentak petani Banten melawan penjajah Hindia Belanda"
+      },
+      {
+        "option_id": "d",
+        "text": "Pembacaan naskah Proklamasi Kemerdekaan Indonesia oleh Soekarno-Hatta"
+      },
+      {
+        "option_id": "e",
+        "text": "Pelaksanaan Konferensi Asia Afrika pertama di Bandung"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Boedi Oetomo didirikan 20 Mei 1908 oleh dr. Soetomo atas gagasan dr. Wahidin Soedirohoesodo, mengubah pola perjuangan kedaerahan menjadi modern.",
+      "per_option": {
+        "a": "Boedi Oetomo memelopori perjuangan kebangsaan melalui pendidikan dan organisasi teratur berskala nasional.",
+        "b": "Kongres Pemuda II diselenggarakan pada 27-28 Oktober 1928 (Hari Sumpah Pemuda).",
+        "c": "Perlawanan kedaerahan belum menggunakan strategi organisasi pergerakan modern terpadu.",
+        "d": "Proklamasi Kemerdekaan diperingati setiap tanggal 17 Agustus 1945.",
+        "e": "Konferensi Asia Afrika berlangsung pada April 1955 di Gedung Merdeka Bandung."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-008",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "sumpah-pemuda-1928",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Salah satu butir ikrar Sumpah Pemuda tanggal 28 Oktober 1928 yang menjadi perekat persatuan komunikasi seluruh elemen bangsa Indonesia adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mewajibkan penggunaan satu mata uang rupiah di seluruh kepulauan"
+      },
+      {
+        "option_id": "b",
+        "text": "Menetapkan lambang negara burung garuda sebagai simbol perjuangan"
+      },
+      {
+        "option_id": "c",
+        "text": "Menjunjung bahasa persatuan, bahasa Indonesia"
+      },
+      {
+        "option_id": "d",
+        "text": "Membentuk angkatan perang kemerdekaan pemuda nusantara"
+      },
+      {
+        "option_id": "e",
+        "text": "Menyepakati sistem pemerintahan presidensial bagi negara merdeka"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Tiga butir ikrar: satu tumpah darah (tanah air Indonesia), satu bangsa (bangsa Indonesia), menjunjung bahasa persatuan (bahasa Indonesia).",
+      "per_option": {
+        "a": "Pemberlakuan mata uang adalah kebijakan fiskal pascakemerdekaan (ORI pada tahun 1946).",
+        "b": "Lambang Garuda Pancasila dirancang dan diresmikan pada tahun 1950.",
+        "c": "Ikrar ketiga Sumpah Pemuda secara visioner menetapkan bahasa Indonesia sebagai bahasa persatuan nasional.",
+        "d": "TNI dibentuk pascaproklamasi kemerdekaan (awalnya BKR, TKR, TRI, hingga TNI).",
+        "e": "Bentuk pemerintahan dibahas dan ditetapkan dalam sidang BPUPK dan PPKI tahun 1945."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-009",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "patriotisme-inovasi-it",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bentuk nyata sikap patriotisme seorang perekayasa perangkat lunak pemerintah dalam era perang informasi global adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menggunakan seluruh alokasi anggaran instansi untuk membeli lisensi aplikasi buatan luar negeri"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyebarkan rumor kelemahan infrastruktur digital lembaga negara ke media sosial demi sensasi"
+      },
+      {
+        "option_id": "c",
+        "text": "Membiarkan sistem pelayanan publik mengalami gangguan (down) berhari-hari tanpa analisis akar masalah"
+      },
+      {
+        "option_id": "d",
+        "text": "Membangun algoritma sistem keamanan siber yang tangguh guna memproteksi data rahasia negara dari intervensi asing"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengundurkan diri dari dinas saat negara sedang menghadapi ancaman krisis keamanan siber"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Patriotisme masa kini diwujudkan dengan menggunakan keahlian profesional untuk melindungi kedaulatan informasi bangsa.",
+      "per_option": {
+        "a": "Ketergantungan total pada perangkat asing tanpa kemandirian teknologi melemahkan kedaulatan negara.",
+        "b": "Mengeksploitasi celah keamanan ke ranah publik membahayakan stabilitas dan ketahanan nasional.",
+        "c": "Pembiaran sistem rusak merupakan pengabaian amanah pelayanan masyarakat.",
+        "d": "Dedikasi membangun sistem pengamanan data negara adalah perwujudan patriotisme di era siber.",
+        "e": "Meninggalkan tugas kedinasan saat krisis melanggar kode etik dan komitmen pengabdian abdi negara."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-010",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "filter-globalisasi",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam menghadapi arus globalisasi dan transformasi budaya digital, sikap nasionalis yang tepat bagi seorang ASN adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menolak secara mutlak seluruh teknologi dan metodologi kerja modern yang berasal dari luar negeri"
+      },
+      {
+        "option_id": "b",
+        "text": "Meniru gaya hidup individualis dan konsumtif negara barat tanpa mempertimbangkan etika sosial ketimuran"
+      },
+      {
+        "option_id": "c",
+        "text": "Mengganti kurikulum bahasa Indonesia resmi di kantor dengan bahasa asing dalam seluruh nota dinas"
+      },
+      {
+        "option_id": "d",
+        "text": "Menghapus seluruh adat istiadat dan kearifan lokal karena dianggap menghambat efisiensi kerja"
+      },
+      {
+        "option_id": "e",
+        "text": "Bersikap terbuka terhadap ilmu pengetahuan dan kemajuan Iptek dunia, namun menyaringnya dengan nilai-nilai kepribadian bangsa Pancasila"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Nasionalisme beradab bersikap selektif-adaptif: menyerap kemajuan teknologi global dengan filter nilai luhur Pancasila.",
+      "per_option": {
+        "a": "Menolak Iptek global menyebabkan ketertinggalan dan melemahkan daya saing bangsa di panggung dunia.",
+        "b": "Gaya hidup hedonis dan individualis bertentangan dengan nilai kegotongroyongan dan kesederhanaan.",
+        "c": "Bahasa Indonesia wajib digunakan dalam dokumen dan komunikasi resmi kenegaraan sesuai UU 24/2009.",
+        "d": "Kearifan lokal memperkaya khazanah kebudayaan nasional dan menjadi identitas jati diri bangsa.",
+        "e": "Sikap selektif menyerap Iptek berakar pada jati diri Pancasila menjaga martabat peradaban Indonesia."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-011",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kedaulatan-ekonomi-digital",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Nasionalisme ekonomi di sektor teknologi informasi pemerintah dapat diimplementasikan secara optimal melalui...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memprioritaskan pengadaan barang dan jasa perangkat lunak/keras yang memenuhi Tingkat Komponen Dalam Negeri (TKDN)"
+      },
+      {
+        "option_id": "b",
+        "text": "Melarang seluruh perusahaan swasta nasional bermitra dengan perusahaan teknologi multinasional terdaftar"
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak standarisasi mutu internasional dalam proses pengujian perangkat lunak pelayanan publik"
+      },
+      {
+        "option_id": "d",
+        "text": "Memperbolehkan impor server bekas tanpa sertifikasi keselamatan dan kelaikan fungsi teknis"
+      },
+      {
+        "option_id": "e",
+        "text": "Menghapuskan sistem lelang terbuka dan menunjuk langsung keluarga pejabat sebagai vendor tunggal"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kepatuhan pada regulasi TKDN merangsang tumbuhnya ekosistem industri teknologi lokal dan mengurangi devisa keluar.",
+      "per_option": {
+        "a": "Mendorong TKDN memperkuat kemandirian industri teknologi nasional dan membuka lapangan kerja insinyur lokal.",
+        "b": "Kemitraan transfer teknologi yang adil tetap dibutuhkan untuk percepatan transfer ilmu pengetahuan.",
+        "c": "Standarisasi mutu internasional (seperti ISO) justru wajib dipenuhi agar sistem andal dan aman.",
+        "d": "Perangkat keras bekas tanpa sertifikasi berisiko tinggi mengalami kegagalan fatal dan kebocoran data.",
+        "e": "Penunjukan keluarga pejabat adalah tindak nepotisme dan korupsi yang melanggar hukum pengadaan barang jasa."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-07-nasionalisme-patriotisme-012",
+    "topic_id": "twk-07-nasionalisme-patriotisme",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pelayanan-tanpa-diskriminasi",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sikap patriotik aparatur sipil negara dalam pelayanan publik harian tercermin nyata ketika...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mendahulukan penyelesaian berkas administrasi milik kerabat pejabat instansi dibandingkan warga antre"
+      },
+      {
+        "option_id": "b",
+        "text": "Meminta imbalan tambahan dari pengusaha sukses sebagai wujud sumbangan sukarela pengembangan kantor"
+      },
+      {
+        "option_id": "c",
+        "text": "Memberikan pelayanan terbaik dengan standar mutu yang sama kepada setiap warga negara tanpa memandang status sosial, afiliasi politik, dan suku bangsa"
+      },
+      {
+        "option_id": "d",
+        "text": "Memberikan informasi persyaratan layanan yang berbeda-beda tergantung penampilan pakaian pemohon"
+      },
+      {
+        "option_id": "e",
+        "text": "Menutup loket pelayanan lebih awal dari jam kerja resmi untuk menghadiri kampanye pemilihan kepala daerah"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Patriotisme ASN adalah pengabdian tulus kepada rakyat dengan memberikan pelayanan prima berkeadilan tanpa diskriminasi.",
+      "per_option": {
+        "a": "Mendahulukan kerabat melanggar asas kesetaraan pelayanan dan kode etik aparatur sipil negara.",
+        "b": "Meminta imbalan sukarela berkedok sumbangan adalah bentuk pemerasan dan gratifikasi ilegal.",
+        "c": "Pelayanan prima non-diskriminatif adalah manifestasi kecintaan pada segenap rakyat dan tumpah darah Indonesia.",
+        "d": "Diskriminasi berdasar penampilan mencerminkan arogansi birokrasi feodal yang merusak citra negara.",
+        "e": "Meninggalkan tugas dinas demi kampanye melanggar asas netralitas ASN dan disiplin jam kerja pegawai."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-07-nasionalisme-patriotisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.10"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

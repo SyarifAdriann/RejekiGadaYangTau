@@ -1194,5 +1194,1188 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-006",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "rasio-pembagian-tiga-dua",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jumlah dua bilangan adalah 150. Jika perbandingan kedua bilangan tersebut adalah 3 : 2, berapakah nilai bilangan yang lebih besar?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "60",
+        "value": 60
+      },
+      {
+        "option_id": "b",
+        "text": "75",
+        "value": 75
+      },
+      {
+        "option_id": "c",
+        "text": "90",
+        "value": 90
+      },
+      {
+        "option_id": "d",
+        "text": "105",
+        "value": 105
+      },
+      {
+        "option_id": "e",
+        "text": "120",
+        "value": 120
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Bagian bilangan terbesar = 3 / (3 + 2) x 150 = 3/5 x 150 = 90.",
+      "steps": [
+        "Langkah 1: Total bagian rasio = 3 + 2 = 5 bagian.",
+        "Langkah 2: Nilai per bagian = 150 / 5 = 30.",
+        "Langkah 3: Nilai bilangan terbesar (3 bagian) = 3 x 30 = 90."
+      ],
+      "per_option": {
+        "a": "Nilai 60 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 75 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 90 adalah hasil perhitungan eksak yang benar.",
+        "d": "Nilai 105 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 120 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "rasio-pembagian",
+      "params": {
+        "ratio_a": 3,
+        "ratio_b": 2,
+        "total": 150
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-007",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "rasio-pembagian-empat-lima",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah proyek TI membagi anggaran total 180 juta antara tim pengembang dan tim pengujian dengan rasio 4 : 5. Berapakah anggaran untuk tim pengembang?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "60",
+        "value": 60
+      },
+      {
+        "option_id": "b",
+        "text": "80",
+        "value": 80
+      },
+      {
+        "option_id": "c",
+        "text": "90",
+        "value": 90
+      },
+      {
+        "option_id": "d",
+        "text": "70",
+        "value": 70
+      },
+      {
+        "option_id": "e",
+        "text": "100",
+        "value": 100
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Anggaran tim pengembang = 4 / (4 + 5) x 180 = 4/9 x 180 = 80.",
+      "steps": [
+        "Langkah 1: Total rasio = 4 + 5 = 9.",
+        "Langkah 2: Nilai tim pengembang = (4 / 9) x 180 = 80."
+      ],
+      "per_option": {
+        "a": "Nilai 60 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 80 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 90 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 70 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 100 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "rasio-pembagian",
+      "params": {
+        "ratio_a": 4,
+        "ratio_b": 5,
+        "total": 180
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-008",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-senilai-lima-delapan",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Jika 5 unit workstation membutuhkan alokasi daya listrik sebesar 45 watt, berapakah daya yang dibutuhkan oleh 8 unit workstation yang sejenis?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "72",
+        "value": 72
+      },
+      {
+        "option_id": "b",
+        "text": "80",
+        "value": 80
+      },
+      {
+        "option_id": "c",
+        "text": "60",
+        "value": 60
+      },
+      {
+        "option_id": "d",
+        "text": "88",
+        "value": 88
+      },
+      {
+        "option_id": "e",
+        "text": "64",
+        "value": 64
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Daya per unit = 45 / 5 = 9 watt. Untuk 8 unit = 8 x 9 = 72 watt.",
+      "steps": [
+        "Langkah 1: Hitung daya per unit workstation: 45 / 5 = 9 watt.",
+        "Langkah 2: Kalikan dengan 8 unit: 8 x 9 = 72 watt."
+      ],
+      "per_option": {
+        "a": "Nilai 72 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 80 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 60 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 88 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 64 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "senilai",
+      "params": {
+        "a1": 5,
+        "b1": 45,
+        "a2": 8
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-009",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-senilai-belasan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah sistem komputasi mampu menyelesaikan pemrosesan 96 berkas dalam waktu 12 menit. Berapa banyak berkas yang dapat diselesaikan dalam waktu 15 menit dengan kecepatan yang sama?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "100",
+        "value": 100
+      },
+      {
+        "option_id": "b",
+        "text": "110",
+        "value": 110
+      },
+      {
+        "option_id": "c",
+        "text": "130",
+        "value": 130
+      },
+      {
+        "option_id": "d",
+        "text": "120",
+        "value": 120
+      },
+      {
+        "option_id": "e",
+        "text": "140",
+        "value": 140
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Kecepatan = 96 / 12 = 8 berkas per menit. Dalam 15 menit = 15 x 8 = 120 berkas.",
+      "steps": [
+        "Langkah 1: Kecepatan pemrosesan = 96 / 12 = 8 berkas/menit.",
+        "Langkah 2: Dalam 15 menit = 15 x 8 = 120 berkas."
+      ],
+      "per_option": {
+        "a": "Nilai 100 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 110 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 130 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 120 adalah hasil perhitungan eksak yang benar.",
+        "e": "Nilai 140 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "senilai",
+      "params": {
+        "a1": 12,
+        "b1": 96,
+        "a2": 15
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-010",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-berbalik-nilai-pekerja",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah pekerjaan pengujian perangkat lunak dapat diselesaikan oleh 6 orang penguji dalam waktu 20 hari. Jika jumlah penguji ditambah menjadi 8 orang, berapa hari pekerjaan tersebut dapat diselesaikan?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "10",
+        "value": 10
+      },
+      {
+        "option_id": "b",
+        "text": "13",
+        "value": 13
+      },
+      {
+        "option_id": "c",
+        "text": "15",
+        "value": 15
+      },
+      {
+        "option_id": "d",
+        "text": "17",
+        "value": 17
+      },
+      {
+        "option_id": "e",
+        "text": "20",
+        "value": 20
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Beban kerja = 6 x 20 = 120 orang-hari. Dengan 8 orang = 120 / 8 = 15 hari.",
+      "steps": [
+        "Langkah 1: Perbandingan berbalik nilai: a1 x b1 = a2 x b2.",
+        "Langkah 2: 6 x 20 = 8 x b2 => 120 = 8 x b2.",
+        "Langkah 3: b2 = 120 / 8 = 15 hari."
+      ],
+      "per_option": {
+        "a": "Nilai 10 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 13 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 15 adalah hasil perhitungan eksak yang benar.",
+        "d": "Nilai 17 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 20 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "berbalik-nilai",
+      "params": {
+        "a1": 6,
+        "b1": 20,
+        "a2": 8
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-011",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-berbalik-nilai-mesin",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebanyak 15 unit server dapat memproses migrasi data dalam waktu 24 jam. Jika ditambah sehingga menjadi 18 unit server sejenis, berapa jam waktu migrasi yang dibutuhkan?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "16",
+        "value": 16
+      },
+      {
+        "option_id": "b",
+        "text": "20",
+        "value": 20
+      },
+      {
+        "option_id": "c",
+        "text": "24",
+        "value": 24
+      },
+      {
+        "option_id": "d",
+        "text": "12",
+        "value": 12
+      },
+      {
+        "option_id": "e",
+        "text": "28",
+        "value": 28
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Total jam-server = 15 x 24 = 360. Dengan 18 server = 360 / 18 = 20 jam.",
+      "steps": [
+        "Langkah 1: 15 x 24 = 18 x t.",
+        "Langkah 2: 360 = 18 x t => t = 360 / 18 = 20 jam."
+      ],
+      "per_option": {
+        "a": "Nilai 16 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 20 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 24 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 12 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 28 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "berbalik-nilai",
+      "params": {
+        "a1": 15,
+        "b1": 24,
+        "a2": 18
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-012",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "tabel-persentase-kelulusan",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dari total 150 pelamar formasi analis sistem, sebanyak 45 orang dinyatakan memenuhi syarat passing grade. Berapakah persentase kelulusan pelamar tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "30",
+        "value": 30
+      },
+      {
+        "option_id": "b",
+        "text": "35",
+        "value": 35
+      },
+      {
+        "option_id": "c",
+        "text": "20",
+        "value": 20
+      },
+      {
+        "option_id": "d",
+        "text": "40",
+        "value": 40
+      },
+      {
+        "option_id": "e",
+        "text": "25",
+        "value": 25
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Persentase = (45 / 150) x 100% = 30%.",
+      "steps": [
+        "Langkah 1: Hitung perbandingan bagian terhadap total: 45 / 150 = 3/10.",
+        "Langkah 2: Ubah ke persentase: (3/10) x 100% = 30%."
+      ],
+      "per_option": {
+        "a": "Nilai 30 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 35 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 20 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 40 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 25 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "tabel-persentase",
+      "params": {
+        "part": 45,
+        "total": 150
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-013",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "rasio-pembagian-tujuh-tiga",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebanyak 200 unit lisensi perangkat lunak dibagikan kepada Dinas A dan Dinas B dengan rasio 7 : 3. Berapa unit lisensi yang diterima Dinas A?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "120",
+        "value": 120
+      },
+      {
+        "option_id": "b",
+        "text": "130",
+        "value": 130
+      },
+      {
+        "option_id": "c",
+        "text": "100",
+        "value": 100
+      },
+      {
+        "option_id": "d",
+        "text": "160",
+        "value": 160
+      },
+      {
+        "option_id": "e",
+        "text": "140",
+        "value": 140
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Bagian Dinas A = 7 / (7 + 3) x 200 = 7/10 x 200 = 140 unit.",
+      "steps": [
+        "Langkah 1: Total rasio = 7 + 3 = 10 bagian.",
+        "Langkah 2: Bagian Dinas A = (7 / 10) x 200 = 140 unit."
+      ],
+      "per_option": {
+        "a": "Nilai 120 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 130 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 100 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 160 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 140 adalah hasil perhitungan eksak yang benar."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "rasio-pembagian",
+      "params": {
+        "ratio_a": 7,
+        "ratio_b": 3,
+        "total": 200
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-014",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-senilai-empat-tujuh",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Empat unit printer cetak kartu identitas mampu menghasilkan 64 kartu dalam 10 menit. Berapa banyak kartu yang dapat dihasilkan oleh 7 unit printer sejenis dalam waktu yang sama?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "96",
+        "value": 96
+      },
+      {
+        "option_id": "b",
+        "text": "104",
+        "value": 104
+      },
+      {
+        "option_id": "c",
+        "text": "120",
+        "value": 120
+      },
+      {
+        "option_id": "d",
+        "text": "112",
+        "value": 112
+      },
+      {
+        "option_id": "e",
+        "text": "128",
+        "value": 128
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Produksi per printer = 64 / 4 = 16 kartu. Untuk 7 printer = 7 x 16 = 112 kartu.",
+      "steps": [
+        "Langkah 1: Produksi per printer = 64 / 4 = 16 kartu.",
+        "Langkah 2: Untuk 7 printer = 7 x 16 = 112 kartu."
+      ],
+      "per_option": {
+        "a": "Nilai 96 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 104 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 120 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 112 adalah hasil perhitungan eksak yang benar.",
+        "e": "Nilai 128 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "senilai",
+      "params": {
+        "a1": 4,
+        "b1": 64,
+        "a2": 7
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-015",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-berbalik-nilai-sepuluh-dua-puluh-lima",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah proyek migrasi database dikerjakan oleh 10 programmer dalam waktu 30 hari. Jika pimpinan menginginkan pekerjaan selesai dengan melibatkan 25 programmer, berapa hari waktu yang dibutuhkan?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "8",
+        "value": 8
+      },
+      {
+        "option_id": "b",
+        "text": "10",
+        "value": 10
+      },
+      {
+        "option_id": "c",
+        "text": "12",
+        "value": 12
+      },
+      {
+        "option_id": "d",
+        "text": "14",
+        "value": 14
+      },
+      {
+        "option_id": "e",
+        "text": "16",
+        "value": 16
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "10 x 30 = 25 x t => 300 = 25t => t = 12 hari.",
+      "steps": [
+        "Langkah 1: 10 x 30 = 25 x t.",
+        "Langkah 2: 300 = 25 x t => t = 12 hari."
+      ],
+      "per_option": {
+        "a": "Nilai 8 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 10 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 12 adalah hasil perhitungan eksak yang benar.",
+        "d": "Nilai 14 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 16 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "berbalik-nilai",
+      "params": {
+        "a1": 10,
+        "b1": 30,
+        "a2": 25
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-016",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "tabel-persentase-dua-ratus-lima-puluh",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dari 250 tiket aduan kendala teknis yang masuk ke helpdesk, sebanyak 75 tiket terselesaikan dalam waktu kurang dari satu jam. Berapa persentase tiket yang terselesaikan cepat tersebut?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "20",
+        "value": 20
+      },
+      {
+        "option_id": "b",
+        "text": "30",
+        "value": 30
+      },
+      {
+        "option_id": "c",
+        "text": "40",
+        "value": 40
+      },
+      {
+        "option_id": "d",
+        "text": "25",
+        "value": 25
+      },
+      {
+        "option_id": "e",
+        "text": "35",
+        "value": 35
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Persentase = (75 / 250) x 100% = (3 / 10) x 100% = 30%.",
+      "steps": [
+        "Langkah 1: 75 / 250 = 3/10.",
+        "Langkah 2: (3/10) x 100% = 30%."
+      ],
+      "per_option": {
+        "a": "Nilai 20 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 30 adalah hasil perhitungan eksak yang benar.",
+        "c": "Nilai 40 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 25 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 35 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "tabel-persentase",
+      "params": {
+        "part": 75,
+        "total": 250
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-017",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-senilai-delapan-sebelas",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebanyak 8 router jaringan mampu menangani 120 titik koneksi nirkabel. Berapa banyak titik koneksi yang dapat ditangani oleh 11 router yang berdaya tampung setara?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "165",
+        "value": 165
+      },
+      {
+        "option_id": "b",
+        "text": "180",
+        "value": 180
+      },
+      {
+        "option_id": "c",
+        "text": "150",
+        "value": 150
+      },
+      {
+        "option_id": "d",
+        "text": "195",
+        "value": 195
+      },
+      {
+        "option_id": "e",
+        "text": "135",
+        "value": 135
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kapasitas per router = 120 / 8 = 15 titik. Untuk 11 router = 11 x 15 = 165 titik.",
+      "steps": [
+        "Langkah 1: Kapasitas per router = 120 / 8 = 15 titik.",
+        "Langkah 2: Untuk 11 router = 11 x 15 = 165 titik."
+      ],
+      "per_option": {
+        "a": "Nilai 165 adalah hasil perhitungan eksak yang benar.",
+        "b": "Nilai 180 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 150 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 195 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 135 merupakan pengecoh dari kesalahan langkah kalkulasi."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "senilai",
+      "params": {
+        "a1": 8,
+        "b1": 120,
+        "a2": 11
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-018",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "perbandingan-berbalik-nilai-dua-belas-dua-puluh",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebuah pekerjaan instalasi kabel fiber optik dapat diselesaikan oleh 12 teknisi dalam 35 hari. Jika ditugaskan 20 teknisi dengan kapasitas setara, berapa hari waktu yang dibutuhkan?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "16",
+        "value": 16
+      },
+      {
+        "option_id": "b",
+        "text": "18",
+        "value": 18
+      },
+      {
+        "option_id": "c",
+        "text": "20",
+        "value": 20
+      },
+      {
+        "option_id": "d",
+        "text": "24",
+        "value": 24
+      },
+      {
+        "option_id": "e",
+        "text": "21",
+        "value": 21
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "12 x 35 = 420. Dengan 20 teknisi = 420 / 20 = 21 hari.",
+      "steps": [
+        "Langkah 1: Total beban orang-hari = 12 x 35 = 420.",
+        "Langkah 2: Waktu dengan 20 teknisi = 420 / 20 = 21 hari."
+      ],
+      "per_option": {
+        "a": "Nilai 16 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "b": "Nilai 18 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "c": "Nilai 20 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "d": "Nilai 24 merupakan pengecoh dari kesalahan langkah kalkulasi.",
+        "e": "Nilai 21 adalah hasil perhitungan eksak yang benar."
+      }
+    },
+    "target_seconds": 50,
+    "tags": [
+      "tiu",
+      "tiu-numerik",
+      "tiu-numerik-03-perbandingan-kuantitatif"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "berbalik-nilai",
+      "params": {
+        "a1": 12,
+        "b1": 35,
+        "a2": 20
+      },
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

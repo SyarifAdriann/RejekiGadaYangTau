@@ -973,5 +973,530 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-006",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "sembilan-nilai-integritas",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sembilan nilai integritas yang dirumuskan oleh Komisi Pemberantasan Korupsi (KPK) untuk membangun budaya antikorupsi meliputi...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Jujur, peduli, mandiri, disiplin, tanggung jawab, kerja keras, sederhana, berani, dan adil"
+      },
+      {
+        "option_id": "b",
+        "text": "Kaya, terhormat, berkuasa, disegani, cerdas, berwibawa, loyal, patuh, dan taktis"
+      },
+      {
+        "option_id": "c",
+        "text": "Cepat, hemat, efisien, kompetitif, agresif, tangguh, fleksibel, bebas, dan terbuka"
+      },
+      {
+        "option_id": "d",
+        "text": "Birokratis, formal, hierarkis, kaku, tertutup, curiga, teliti, waspada, dan tegas"
+      },
+      {
+        "option_id": "e",
+        "text": "Nasionalis, religius, populis, toleran, humanis, sosialis, demokratis, kritis, dan aktif"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "KPK merumuskan 9 Nilai Integritas: Jujur, Peduli, Mandiri, Disiplin, Tanggung Jawab, Kerja Keras, Sederhana, Berani, Adil (disingkat: Jumat Bersepeda KK).",
+      "per_option": {
+        "a": "Sembilan nilai integritas KPK ini menjadi tolok ukur pembentukan karakter aparatur sipil negara berintegritas tinggi.",
+        "b": "Materi dan kekuasaan bukan nilai integritas moral antikorupsi.",
+        "c": "Efisiensi adalah nilai kinerja, bukan rumpun nilai integritas dasar pembasmi korupsi.",
+        "d": "Birokrasi kaku dan tertutup justru berpotensi menyuburkan praktik korupsi.",
+        "e": "Rumpun nilai sosiopolitik bukan rumusan spesifik nilai integritas KPK."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.13"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-007",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "gratifikasi-vs-suap",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan UU No. 20 Tahun 2001 jo UU No. 31 Tahun 1999, perbedaan mendasar antara gratifikasi dan suap adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Gratifikasi selalu berupa uang tunai, sedangkan suap selalu berupa barang elektronik atau fasilitas liburan"
+      },
+      {
+        "option_id": "b",
+        "text": "Suap selalu disertai kesepakatan transaksional di awal untuk memengaruhi keputusan, sedangkan gratifikasi diberikan tanpa kesepakatan awal terkait jabatan penerima"
+      },
+      {
+        "option_id": "c",
+        "text": "Suap hanya berlaku bagi anggota kepolisian, sedangkan gratifikasi berlaku bagi aparatur sipil negara kementerian"
+      },
+      {
+        "option_id": "d",
+        "text": "Gratifikasi diperbolehkan oleh undang-undang asalkan nominalnya di bawah lima puluh juta rupiah"
+      },
+      {
+        "option_id": "e",
+        "text": "Suap tidak memiliki sanksi pidana jika pelakunya telah meminta maaf secara terbuka kepada publik"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Suap ada meeting of minds (kesepakatan pamrih), sedangkan gratifikasi adalah pemberian dalam arti luas terkait jabatan tanpa kesepakatan di muka.",
+      "per_option": {
+        "a": "Bentuk suap dan gratifikasi bisa berupa uang, barang, komisi, tiket perjalanan, fasilitas penginapan, dll.",
+        "b": "Suap memiliki unsur transaksional/pamrih (tanam budi bersyarat), sedangkan gratifikasi tidak memiliki kesepakatan di awal namun terkait jabatan.",
+        "c": "Subjek hukum suap dan gratifikasi berlaku sama bagi seluruh penyelenggara negara dan ASN.",
+        "d": "Pemberian gratifikasi ilegal berapapun nilainya wajib dilaporkan ke KPK dalam waktu 30 hari kerja.",
+        "e": "Suap adalah tindak pidana korupsi yang memiliki ancaman hukuman penjara dan denda berat."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.13"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-008",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pelaporan-gratifikasi-30-hari",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Batas waktu maksimal bagi seorang aparatur sipil negara untuk melaporkan penerimaan gratifikasi kepada Komisi Pemberantasan Korupsi (KPK) adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "7 hari kalender sejak pengiriman barang"
+      },
+      {
+        "option_id": "b",
+        "text": "14 hari kerja setelah pelaksanaan audit tahunan"
+      },
+      {
+        "option_id": "c",
+        "text": "30 hari kerja terhitung sejak tanggal gratifikasi tersebut diterima (Pasal 12C UU Tipikor)"
+      },
+      {
+        "option_id": "d",
+        "text": "60 hari kalender menjelang akhir tahun anggaran"
+      },
+      {
+        "option_id": "e",
+        "text": "90 hari kerja terhitung sejak laporan harta kekayaan diserahkan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pasal 12C ayat (2) UU No. 20/2001: penerima gratifikasi wajib melapor ke KPK paling lambat 30 hari kerja sejak tanggal penerimaan.",
+      "per_option": {
+        "a": "7 hari kalender terlalu singkat dan tidak sesuai dengan bunyi teks undang-undang.",
+        "b": "Pelaporan tidak boleh menunggu audit tahunan selesai.",
+        "c": "UU No. 20 Tahun 2001 secara eksplisit menetapkan batas 30 hari kerja agar penerima dibebaskan dari ancaman pidana gratifikasi.",
+        "d": "60 hari melewati batas toleransi hukum pelaporan gratifikasi.",
+        "e": "LHKPN adalah kewajiban terpisah dari pelaporan insidental penerimaan gratifikasi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.13"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-009",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "benturan-kepentingan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang anggota tim pengadaan perangkat server kementerian memiliki saham minoritas pada perusahaan distributor TI yang ikut serta dalam proses tender tender LPSE instansi tersebut. Tindakan berintegritas yang wajib dilakukan adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tetap menjadi panitia lelang dan membocorkan nilai pagu penawaran rahasia perusahaan kompetitor"
+      },
+      {
+        "option_id": "b",
+        "text": "Meminta komisi keuntungan dari perusahaan tersebut jika perusahaannya berhasil memenangkan tender"
+      },
+      {
+        "option_id": "c",
+        "text": "Merahasiakan kepemilikan saham tersebut karena jumlah sahamnya dinilai kecil dan tidak signifikan"
+      },
+      {
+        "option_id": "d",
+        "text": "Mendeklarasikan benturan kepentingan secara tertulis kepada atasan dan mengundurkan diri dari kepanitiaan lelang tersebut"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengubah spesifikasi teknis komputer di sistem tender agar hanya cocok dengan produk perusahaannya"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Penanganan benturan kepentingan mewajibkan deklarasi terbuka dan penarikan diri dari proses pengambilan keputusan terkait.",
+      "per_option": {
+        "a": "Membocorkan rahasia dokumen tender adalah perbuatan curang dan tindak pidana korupsi persekongkolan tender.",
+        "b": "Meminta komisi (kickback) merupakan penerimaan suap yang diancam pidana korupsi berat.",
+        "c": "Merahasiakan kepemilikan saham melanggar asas transparansi dan integritas pengadaan barang jasa pemerintah.",
+        "d": "Deklarasi tertulis dan penarikan diri melindungi objektivitas keputusan serta mencegah delik korupsi.",
+        "e": "Mengarahkan spesifikasi teknis melanggar prinsip persaingan usaha yang sehat dan adil."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.13"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-010",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "whistleblowing-system",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Fungsi utama Whistleblowing System (WBS) dalam tata kelola instansi pemerintah adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyediakan mekanisme pelaporan dugaan tindak pidana korupsi yang aman dan menjamin kerahasiaan identitas pelapor"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyebarkan informasi pelanggaran pegawai ke media daring agar viral dan mendapat sanksi sosial"
+      },
+      {
+        "option_id": "c",
+        "text": "Membuat daftar hitam (blacklist) pegawai yang sering mengkritik kebijakan pimpinan instansi"
+      },
+      {
+        "option_id": "d",
+        "text": "Memfasilitasi pengaduan sengketa rumah tangga dan utang piutang pribadi antarkaryawan kantor"
+      },
+      {
+        "option_id": "e",
+        "text": "Menggantikan sepenuhnya peran aparat penegak hukum dan persidangan peradilan yudikatif"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "WBS adalah saluran internal yang aman dan terlindungi untuk melaporkan indikasi korupsi dan kecurangan.",
+      "per_option": {
+        "a": "WBS menjamin perlindungan kerahasiaan pelapor agar pegawai berani melaporkan indikasi fraud/korupsi tanpa takut intimidasi.",
+        "b": "WBS bersifat rahasia dan investigatif profesional, bukan sarana menyebarkan aib di media sosial.",
+        "c": "WBS bukan alat kekuasaan membungkam kritik konstruktif pegawai.",
+        "d": "WBS khusus menangani pelanggaran hukum, etika, dan korupsi kedinasan, bukan urusan perdata personal.",
+        "e": "WBS adalah instrumen pengawasan internal, sedangkan penegakan vonis tetap wewenang peradilan hukum."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.13"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-011",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "etika-root-database",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang pranata komputer memegang hak akses tertinggi (root administrator) pada basis data kepegawaian nasional. Tindakan yang mencerminkan integritas tinggi dalam pengelolaan data tersebut adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memanfaatkan hak akses root untuk menghapus rekam jejak indisipliner rekan dekat demi membantu promosi jabatan"
+      },
+      {
+        "option_id": "b",
+        "text": "Menjual basis data nomor kontak dan riwayat pendidikan pegawai kepada lembaga bimbingan belajar swasta"
+      },
+      {
+        "option_id": "c",
+        "text": "Hanya mengakses dan memodifikasi data berdasarkan surat tugas resmi yang sah serta mengaktifkan catatan riwayat audit (audit trail)"
+      },
+      {
+        "option_id": "d",
+        "text": "Mematikan fitur pencatatan log aktivitas sistem agar kinerja server basis data berjalan lebih ringan"
+      },
+      {
+        "option_id": "e",
+        "text": "Membagikan kata sandi root kepada seluruh staf baru agar memudahkan pembagian tugas saat lembur"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Integritas teknis mewajibkan akses berbasis tugas kedinasan resmi, pencatatan log audit transparan, dan kerahasiaan data.",
+      "per_option": {
+        "a": "Memanipulasi data riwayat pegawai adalah kejahatan pemalsuan surat dan penyalahgunaan wewenang.",
+        "b": "Menjual data pribadi ASN melanggar UU Pelindungan Data Pribadi (UU 27/2022) dan UU ITE.",
+        "c": "Akses berbasis izin resmi dan pengaktifan audit trail menjamin akuntabilitas serta mencegah fraud manipulasi data.",
+        "d": "Mematikan log audit menghilangkan rekam jejak forensik pengawasan sistem elektronik.",
+        "e": "Membagikan kredensial root melanggar protokol keamanan informasi standar ISO 27001."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.13"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-10-integritas-antikorupsi-012",
+    "topic_id": "twk-10-integritas-antikorupsi",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "spbe-pencegahan-korupsi",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Penerapan Sistem Pemerintahan Berbasis Elektronik (SPBE) seperti e-Katalog dan LPSE terbukti efektif mencegah korupsi karena...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menghilangkan seluruh kewajiban pemeriksaan laporan keuangan oleh Badan Pemeriksa Keuangan"
+      },
+      {
+        "option_id": "b",
+        "text": "Memberikan kebebasan mutlak kepada pejabat pembuat komitmen menentukan harga tanpa batas acuan pasar"
+      },
+      {
+        "option_id": "c",
+        "text": "Membuat proses pengadaan barang pemerintah menjadi rahasia dan tidak dapat dipantau oleh masyarakat luas"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengurangi jumlah pegawai negeri sipil hingga separuh agar anggaran gaji dapat dialihkan ke proyek"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengurangi interaksi tatap muka langsung, memutus celah negosiasi bawah meja, serta menciptakan transparansi jejak digital harga dan transaksi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Digitalisasi layanan publik meminimalisasi discretionary power dan tatap muka yang sering menjadi sarang suap dan pemerasan.",
+      "per_option": {
+        "a": "Audit BPK tetap berjalan bahkan dipermudah oleh ketersediaan rekaman transaksi digital terverifikasi.",
+        "b": "e-Katalog justru menetapkan batas harga acuan pasar transparan yang mengikat penyedia.",
+        "c": "Sistem pengadaan elektronik dirancang transparan agar publik dan aparat dapat memantau proses lelang.",
+        "d": "Tujuan utama adalah efisiensi dan transparansi integritas, bukan pemutusan hubungan kerja sepihak.",
+        "e": "Transparansi digital menutup celah gratifikasi, suap, dan mark-up harga barang pengadaan negara."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-10-integritas-antikorupsi"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.13"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

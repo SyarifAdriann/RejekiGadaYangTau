@@ -1142,5 +1142,2997 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-006",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 6] Anda dipindahtugaskan ke kantor unit pelayanan di daerah pedalaman yang memiliki adat istiadat dan kebiasaan sosial yang sangat berbeda dari kota asal Anda. Sikap adaptasi yang paling tepat adalah... (Varian 1)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menghormati dan mempelajari adat istiadat setempat dengan rendah hati, aktif berbaur dengan masyarakat lokal, serta mengidentifikasi potensi penerapan teknologi yang relevan dengan kebutuhan warga",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Fokus bekerja di dalam ruangan kantor saja dan membatasi pergaulan sosial di luar jam dinas",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Mengajak warga setempat untuk segera meninggalkan kebiasaan adat mereka dan beralih ke gaya hidup kota",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengajukan permohonan mutasi kembali ke kota asal secepatnya dengan alasan tidak cocok dengan lingkungan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mengeluhkan kondisi daerah penempatan di media sosial dan membandingkannya secara negatif dengan kota asal",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 6: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Masyarakat daerah penempatan",
+      "risk_level": "tinggi",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Penyesuaian diri inklusif, menghormati kearifan lokal, dan kontribusi nyata",
+      "why_other_options_weaker": "Menolak beradaptasi atau memandang rendah budaya masyarakat setempat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-007",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-2",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 7] Instansi menerapkan sistem administrasi tanpa kertas (paperless) baru. Beberapa pegawai senior mengeluh dan enggan beralih karena terbiasa dengan tanda tangan basah dan arsip fisik. Tindakan Anda adalah... (Varian 2)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Melaporkan pegawai senior yang menolak kepada kepala dinas agar dijatuhi sanksi pemotongan tunjangan",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menunjukkan empati, mengadakan sesi bimbingan teknis yang santai dan bertahap bagi pegawai senior, serta mendampingi mereka membiasakan diri menggunakan tanda tangan elektronik secara aman",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Membiarkan pegawai senior tetap memakai cara lama, sementara pegawai muda menggunakan sistem baru",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengejek rekan senior sebagai orang yang gagap teknologi di grup obrolan kantor",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Ikut-ikutan menolak sistem baru agar disukai dan tidak dimusuhi oleh pegawai senior",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 7: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Pegawai senior kantor",
+      "risk_level": "rendah",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Kepemimpinan adaptasi teknologi yang sabar, inklusif, dan mengayomi seluruh generasi kerja",
+      "why_other_options_weaker": "Menyerah pada resistensi atau merusak harmoni kerja antargenerasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-008",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-3",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 8] Menjelang pilkada serentak, salah seorang kerabat dekat Anda maju sebagai calon kepala daerah. Di media sosial keluarga, Anda diminta menyukai (like), membagikan (share), dan mengomentari postingan kampanyenya. Sikap Anda adalah... (Varian 3)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membuat postingan yang memuji calon kerabat tersebut di akun media sosial pribadi pada akhir pekan",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Mengikuti kampanye secara langsung di lapangan asalkan tidak mengenakan seragam dinas batik korpri",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak permintaan tersebut dengan sopan dan memberi pemahaman kepada keluarga mengenai regulasi ketat netralitas ASN yang melarang dukungan politik praktis dalam bentuk apapun",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Menyukai postingan kampanye secara diam-diam menggunakan akun samaran anonim",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menggunakan fasilitas kendaraan dinas kantor untuk membantu mobilisasi tim sukses keluarga",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 8: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Masyarakat dan tatanan politik negara",
+      "risk_level": "sedang",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Menegakkan netralitas ASN secara teguh dan mengedukasi keluarga dengan santun",
+      "why_other_options_weaker": "Melanggar asas netralitas yang diwajibkan oleh UU ASN dan peraturan pemerintah",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-009",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-4",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 9] Dalam perayaan syukuran kantor, salah seorang rekan kerja menyajikan hidangan tradisional khas daerahnya yang belum pernah Anda jumpai dan baunya terasa asing bagi Anda. Sikap Anda adalah... (Varian 4)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengambil makanan tersebut namun membuangnya secara diam-diam ke tempat sampah saat rekan tidak melihat",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak makanan tersebut secara terbuka dan mengatakan bahwa aromanya tidak sedap di hadapan rekan lain",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak secara halus dengan alasan sudah kenyang tanpa memperlihatkan raut wajah tidak suka",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menghargai keramahan rekan tersebut, mencicipi hidangan dengan antusias dan santun, serta menanyakan filosofi makna tradisi hidangan tersebut",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Mengejek hidangan daerah tersebut di media sosial kantor sebagai tradisi yang aneh",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 9: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Rekan kerja multikultural",
+      "risk_level": "tinggi",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Penghormatan tulus terhadap kebinekaan kuliner dan kekayaan budaya nusantara",
+      "why_other_options_weaker": "Mencela atau bersikap pura-pura yang mencederai perasaan rekan kerja",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-010",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-5",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 10] Kementerian pusat menerbitkan surat edaran baru yang mewajibkan seluruh format laporan kinerja tahunan diubah dalam waktu tiga hari sebelum batas akhir tahun anggaran. Sikap Anda adalah... (Varian 5)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membolos dari kantor selama tiga hari agar tidak dibebani pekerjaan revisi format laporan tersebut",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak mengubah format laporan sebelum mendapat uang lembur tambahan dari bendahara kantor",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Menyerahkan laporan dengan format lama dan berharap pihak verifikator pusat memaklumi keterlambatan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengeluh panjang lebar di grup kantor mengenai ketidakmampuan kementerian pusat merencanakan jadwal",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Segera mempelajari pedoman format baru, membuat template otomatis untuk mempermudah rekan satu unit, dan berkoordinasi mengatur pembagian tugas agar laporan selesai tepat waktu",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 10: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Kementerian Pembina dan Instansi",
+      "risk_level": "sedang",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Agilitas dan fleksibilitas tinggi menghadapi perubahan dinamis birokrasi pemerintahan",
+      "why_other_options_weaker": "Menolak perubahan, mengeluh tanpa solusi, atau melalaikan kewajiban kedinasan",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-011",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-6",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 11] Rekan kerja di sebelah meja Anda memiliki gaya kerja yang suka mendengarkan musik dengan volume sedang saat fokus ngoding, sementara Anda membutuhkan ketenangan mutlak saat memeriksa logika algoritma. Sikap Anda adalah... (Varian 6)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Berbicara secara ramah dan santun empat mata, menyampaikan kebutuhan Anda akan ketenangan, serta menyarankan penggunaan earphone/headphone agar keduanya tetap nyaman dan produktif bekerja",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Menyindir perilaku rekan tersebut di status media sosial agar ia merasa bersalah",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Menahan kekesalan di dalam hati dan bekerja dengan perasaan dongkol sepanjang hari",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Membalas dengan menyetel musik yang lebih keras dari perangkat komputer Anda sendiri",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Membentak rekan tersebut di hadapan seluruh pegawai di ruangan dan menuduhnya tidak tahu aturan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 11: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Rekan kerja satu ruangan",
+      "risk_level": "rendah",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Komunikasi interpersonal dewasa yang menyelesaikan friksi secara damai dan win-win solution",
+      "why_other_options_weaker": "Pasif agresif atau meledak emosional merusak suasana kerja tim",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-012",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 12] Anda dipindahtugaskan ke kantor unit pelayanan di daerah pedalaman yang memiliki adat istiadat dan kebiasaan sosial yang sangat berbeda dari kota asal Anda. Sikap adaptasi yang paling tepat adalah... (Varian 7)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Fokus bekerja di dalam ruangan kantor saja dan membatasi pergaulan sosial di luar jam dinas",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menghormati dan mempelajari adat istiadat setempat dengan rendah hati, aktif berbaur dengan masyarakat lokal, serta mengidentifikasi potensi penerapan teknologi yang relevan dengan kebutuhan warga",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Mengajak warga setempat untuk segera meninggalkan kebiasaan adat mereka dan beralih ke gaya hidup kota",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengajukan permohonan mutasi kembali ke kota asal secepatnya dengan alasan tidak cocok dengan lingkungan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mengeluhkan kondisi daerah penempatan di media sosial dan membandingkannya secara negatif dengan kota asal",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 12: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Masyarakat daerah penempatan",
+      "risk_level": "tinggi",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Penyesuaian diri inklusif, menghormati kearifan lokal, dan kontribusi nyata",
+      "why_other_options_weaker": "Menolak beradaptasi atau memandang rendah budaya masyarakat setempat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-013",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-2",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 13] Instansi menerapkan sistem administrasi tanpa kertas (paperless) baru. Beberapa pegawai senior mengeluh dan enggan beralih karena terbiasa dengan tanda tangan basah dan arsip fisik. Tindakan Anda adalah... (Varian 8)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengejek rekan senior sebagai orang yang gagap teknologi di grup obrolan kantor",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Membiarkan pegawai senior tetap memakai cara lama, sementara pegawai muda menggunakan sistem baru",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menunjukkan empati, mengadakan sesi bimbingan teknis yang santai dan bertahap bagi pegawai senior, serta mendampingi mereka membiasakan diri menggunakan tanda tangan elektronik secara aman",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Melaporkan pegawai senior yang menolak kepada kepala dinas agar dijatuhi sanksi pemotongan tunjangan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Ikut-ikutan menolak sistem baru agar disukai dan tidak dimusuhi oleh pegawai senior",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 13: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Pegawai senior kantor",
+      "risk_level": "rendah",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Kepemimpinan adaptasi teknologi yang sabar, inklusif, dan mengayomi seluruh generasi kerja",
+      "why_other_options_weaker": "Menyerah pada resistensi atau merusak harmoni kerja antargenerasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-014",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-3",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 14] Menjelang pilkada serentak, salah seorang kerabat dekat Anda maju sebagai calon kepala daerah. Di media sosial keluarga, Anda diminta menyukai (like), membagikan (share), dan mengomentari postingan kampanyenya. Sikap Anda adalah... (Varian 9)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membuat postingan yang memuji calon kerabat tersebut di akun media sosial pribadi pada akhir pekan",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Mengikuti kampanye secara langsung di lapangan asalkan tidak mengenakan seragam dinas batik korpri",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menyukai postingan kampanye secara diam-diam menggunakan akun samaran anonim",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menolak permintaan tersebut dengan sopan dan memberi pemahaman kepada keluarga mengenai regulasi ketat netralitas ASN yang melarang dukungan politik praktis dalam bentuk apapun",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Menggunakan fasilitas kendaraan dinas kantor untuk membantu mobilisasi tim sukses keluarga",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 14: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Masyarakat dan tatanan politik negara",
+      "risk_level": "sedang",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Menegakkan netralitas ASN secara teguh dan mengedukasi keluarga dengan santun",
+      "why_other_options_weaker": "Melanggar asas netralitas yang diwajibkan oleh UU ASN dan peraturan pemerintah",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-015",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-4",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 15] Dalam perayaan syukuran kantor, salah seorang rekan kerja menyajikan hidangan tradisional khas daerahnya yang belum pernah Anda jumpai dan baunya terasa asing bagi Anda. Sikap Anda adalah... (Varian 10)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengejek hidangan daerah tersebut di media sosial kantor sebagai tradisi yang aneh",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Mengambil makanan tersebut namun membuangnya secara diam-diam ke tempat sampah saat rekan tidak melihat",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak makanan tersebut secara terbuka dan mengatakan bahwa aromanya tidak sedap di hadapan rekan lain",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menolak secara halus dengan alasan sudah kenyang tanpa memperlihatkan raut wajah tidak suka",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menghargai keramahan rekan tersebut, mencicipi hidangan dengan antusias dan santun, serta menanyakan filosofi makna tradisi hidangan tersebut",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 15: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Rekan kerja multikultural",
+      "risk_level": "tinggi",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Penghormatan tulus terhadap kebinekaan kuliner dan kekayaan budaya nusantara",
+      "why_other_options_weaker": "Mencela atau bersikap pura-pura yang mencederai perasaan rekan kerja",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-016",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-5",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 16] Kementerian pusat menerbitkan surat edaran baru yang mewajibkan seluruh format laporan kinerja tahunan diubah dalam waktu tiga hari sebelum batas akhir tahun anggaran. Sikap Anda adalah... (Varian 11)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Segera mempelajari pedoman format baru, membuat template otomatis untuk mempermudah rekan satu unit, dan berkoordinasi mengatur pembagian tugas agar laporan selesai tepat waktu",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Mengeluh panjang lebar di grup kantor mengenai ketidakmampuan kementerian pusat merencanakan jadwal",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Menyerahkan laporan dengan format lama dan berharap pihak verifikator pusat memaklumi keterlambatan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menolak mengubah format laporan sebelum mendapat uang lembur tambahan dari bendahara kantor",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Membolos dari kantor selama tiga hari agar tidak dibebani pekerjaan revisi format laporan tersebut",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 16: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Kementerian Pembina dan Instansi",
+      "risk_level": "sedang",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Agilitas dan fleksibilitas tinggi menghadapi perubahan dinamis birokrasi pemerintahan",
+      "why_other_options_weaker": "Menolak perubahan, mengeluh tanpa solusi, atau melalaikan kewajiban kedinasan",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-017",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-6",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 17] Rekan kerja di sebelah meja Anda memiliki gaya kerja yang suka mendengarkan musik dengan volume sedang saat fokus ngoding, sementara Anda membutuhkan ketenangan mutlak saat memeriksa logika algoritma. Sikap Anda adalah... (Varian 12)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyindir perilaku rekan tersebut di status media sosial agar ia merasa bersalah",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Berbicara secara ramah dan santun empat mata, menyampaikan kebutuhan Anda akan ketenangan, serta menyarankan penggunaan earphone/headphone agar keduanya tetap nyaman dan produktif bekerja",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Menahan kekesalan di dalam hati dan bekerja dengan perasaan dongkol sepanjang hari",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Membalas dengan menyetel musik yang lebih keras dari perangkat komputer Anda sendiri",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Membentak rekan tersebut di hadapan seluruh pegawai di ruangan dan menuduhnya tidak tahu aturan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 17: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Rekan kerja satu ruangan",
+      "risk_level": "rendah",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Komunikasi interpersonal dewasa yang menyelesaikan friksi secara damai dan win-win solution",
+      "why_other_options_weaker": "Pasif agresif atau meledak emosional merusak suasana kerja tim",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-018",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 18] Anda dipindahtugaskan ke kantor unit pelayanan di daerah pedalaman yang memiliki adat istiadat dan kebiasaan sosial yang sangat berbeda dari kota asal Anda. Sikap adaptasi yang paling tepat adalah... (Varian 13)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengajukan permohonan mutasi kembali ke kota asal secepatnya dengan alasan tidak cocok dengan lingkungan",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Mengajak warga setempat untuk segera meninggalkan kebiasaan adat mereka dan beralih ke gaya hidup kota",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menghormati dan mempelajari adat istiadat setempat dengan rendah hati, aktif berbaur dengan masyarakat lokal, serta mengidentifikasi potensi penerapan teknologi yang relevan dengan kebutuhan warga",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Fokus bekerja di dalam ruangan kantor saja dan membatasi pergaulan sosial di luar jam dinas",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Mengeluhkan kondisi daerah penempatan di media sosial dan membandingkannya secara negatif dengan kota asal",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 18: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Masyarakat daerah penempatan",
+      "risk_level": "tinggi",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Penyesuaian diri inklusif, menghormati kearifan lokal, dan kontribusi nyata",
+      "why_other_options_weaker": "Menolak beradaptasi atau memandang rendah budaya masyarakat setempat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-019",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-2",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 19] Instansi menerapkan sistem administrasi tanpa kertas (paperless) baru. Beberapa pegawai senior mengeluh dan enggan beralih karena terbiasa dengan tanda tangan basah dan arsip fisik. Tindakan Anda adalah... (Varian 14)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengejek rekan senior sebagai orang yang gagap teknologi di grup obrolan kantor",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Membiarkan pegawai senior tetap memakai cara lama, sementara pegawai muda menggunakan sistem baru",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Melaporkan pegawai senior yang menolak kepada kepala dinas agar dijatuhi sanksi pemotongan tunjangan",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menunjukkan empati, mengadakan sesi bimbingan teknis yang santai dan bertahap bagi pegawai senior, serta mendampingi mereka membiasakan diri menggunakan tanda tangan elektronik secara aman",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Ikut-ikutan menolak sistem baru agar disukai dan tidak dimusuhi oleh pegawai senior",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 19: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Pegawai senior kantor",
+      "risk_level": "rendah",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Kepemimpinan adaptasi teknologi yang sabar, inklusif, dan mengayomi seluruh generasi kerja",
+      "why_other_options_weaker": "Menyerah pada resistensi atau merusak harmoni kerja antargenerasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-020",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-3",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 20] Menjelang pilkada serentak, salah seorang kerabat dekat Anda maju sebagai calon kepala daerah. Di media sosial keluarga, Anda diminta menyukai (like), membagikan (share), dan mengomentari postingan kampanyenya. Sikap Anda adalah... (Varian 15)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menggunakan fasilitas kendaraan dinas kantor untuk membantu mobilisasi tim sukses keluarga",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Membuat postingan yang memuji calon kerabat tersebut di akun media sosial pribadi pada akhir pekan",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Mengikuti kampanye secara langsung di lapangan asalkan tidak mengenakan seragam dinas batik korpri",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menyukai postingan kampanye secara diam-diam menggunakan akun samaran anonim",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menolak permintaan tersebut dengan sopan dan memberi pemahaman kepada keluarga mengenai regulasi ketat netralitas ASN yang melarang dukungan politik praktis dalam bentuk apapun",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 20: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Masyarakat dan tatanan politik negara",
+      "risk_level": "sedang",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Menegakkan netralitas ASN secara teguh dan mengedukasi keluarga dengan santun",
+      "why_other_options_weaker": "Melanggar asas netralitas yang diwajibkan oleh UU ASN dan peraturan pemerintah",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-021",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-4",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 21] Dalam perayaan syukuran kantor, salah seorang rekan kerja menyajikan hidangan tradisional khas daerahnya yang belum pernah Anda jumpai dan baunya terasa asing bagi Anda. Sikap Anda adalah... (Varian 16)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menghargai keramahan rekan tersebut, mencicipi hidangan dengan antusias dan santun, serta menanyakan filosofi makna tradisi hidangan tersebut",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak secara halus dengan alasan sudah kenyang tanpa memperlihatkan raut wajah tidak suka",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak makanan tersebut secara terbuka dan mengatakan bahwa aromanya tidak sedap di hadapan rekan lain",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengambil makanan tersebut namun membuangnya secara diam-diam ke tempat sampah saat rekan tidak melihat",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mengejek hidangan daerah tersebut di media sosial kantor sebagai tradisi yang aneh",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 21: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Rekan kerja multikultural",
+      "risk_level": "tinggi",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Penghormatan tulus terhadap kebinekaan kuliner dan kekayaan budaya nusantara",
+      "why_other_options_weaker": "Mencela atau bersikap pura-pura yang mencederai perasaan rekan kerja",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-022",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-5",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 22] Kementerian pusat menerbitkan surat edaran baru yang mewajibkan seluruh format laporan kinerja tahunan diubah dalam waktu tiga hari sebelum batas akhir tahun anggaran. Sikap Anda adalah... (Varian 17)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengeluh panjang lebar di grup kantor mengenai ketidakmampuan kementerian pusat merencanakan jadwal",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Segera mempelajari pedoman format baru, membuat template otomatis untuk mempermudah rekan satu unit, dan berkoordinasi mengatur pembagian tugas agar laporan selesai tepat waktu",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Menyerahkan laporan dengan format lama dan berharap pihak verifikator pusat memaklumi keterlambatan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menolak mengubah format laporan sebelum mendapat uang lembur tambahan dari bendahara kantor",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Membolos dari kantor selama tiga hari agar tidak dibebani pekerjaan revisi format laporan tersebut",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 22: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Kementerian Pembina dan Instansi",
+      "risk_level": "sedang",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Agilitas dan fleksibilitas tinggi menghadapi perubahan dinamis birokrasi pemerintahan",
+      "why_other_options_weaker": "Menolak perubahan, mengeluh tanpa solusi, atau melalaikan kewajiban kedinasan",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-023",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-6",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 23] Rekan kerja di sebelah meja Anda memiliki gaya kerja yang suka mendengarkan musik dengan volume sedang saat fokus ngoding, sementara Anda membutuhkan ketenangan mutlak saat memeriksa logika algoritma. Sikap Anda adalah... (Varian 18)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membalas dengan menyetel musik yang lebih keras dari perangkat komputer Anda sendiri",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menahan kekesalan di dalam hati dan bekerja dengan perasaan dongkol sepanjang hari",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Berbicara secara ramah dan santun empat mata, menyampaikan kebutuhan Anda akan ketenangan, serta menyarankan penggunaan earphone/headphone agar keduanya tetap nyaman dan produktif bekerja",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Menyindir perilaku rekan tersebut di status media sosial agar ia merasa bersalah",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Membentak rekan tersebut di hadapan seluruh pegawai di ruangan dan menuduhnya tidak tahu aturan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 23: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Rekan kerja satu ruangan",
+      "risk_level": "rendah",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Komunikasi interpersonal dewasa yang menyelesaikan friksi secara damai dan win-win solution",
+      "why_other_options_weaker": "Pasif agresif atau meledak emosional merusak suasana kerja tim",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-024",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 24] Anda dipindahtugaskan ke kantor unit pelayanan di daerah pedalaman yang memiliki adat istiadat dan kebiasaan sosial yang sangat berbeda dari kota asal Anda. Sikap adaptasi yang paling tepat adalah... (Varian 19)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengajukan permohonan mutasi kembali ke kota asal secepatnya dengan alasan tidak cocok dengan lingkungan",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Mengajak warga setempat untuk segera meninggalkan kebiasaan adat mereka dan beralih ke gaya hidup kota",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Fokus bekerja di dalam ruangan kantor saja dan membatasi pergaulan sosial di luar jam dinas",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menghormati dan mempelajari adat istiadat setempat dengan rendah hati, aktif berbaur dengan masyarakat lokal, serta mengidentifikasi potensi penerapan teknologi yang relevan dengan kebutuhan warga",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Mengeluhkan kondisi daerah penempatan di media sosial dan membandingkannya secara negatif dengan kota asal",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 24: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Masyarakat daerah penempatan",
+      "risk_level": "tinggi",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Penyesuaian diri inklusif, menghormati kearifan lokal, dan kontribusi nyata",
+      "why_other_options_weaker": "Menolak beradaptasi atau memandang rendah budaya masyarakat setempat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-025",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-2",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 25] Instansi menerapkan sistem administrasi tanpa kertas (paperless) baru. Beberapa pegawai senior mengeluh dan enggan beralih karena terbiasa dengan tanda tangan basah dan arsip fisik. Tindakan Anda adalah... (Varian 20)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Ikut-ikutan menolak sistem baru agar disukai dan tidak dimusuhi oleh pegawai senior",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Mengejek rekan senior sebagai orang yang gagap teknologi di grup obrolan kantor",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Membiarkan pegawai senior tetap memakai cara lama, sementara pegawai muda menggunakan sistem baru",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Melaporkan pegawai senior yang menolak kepada kepala dinas agar dijatuhi sanksi pemotongan tunjangan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menunjukkan empati, mengadakan sesi bimbingan teknis yang santai dan bertahap bagi pegawai senior, serta mendampingi mereka membiasakan diri menggunakan tanda tangan elektronik secara aman",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 25: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Pegawai senior kantor",
+      "risk_level": "rendah",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Kepemimpinan adaptasi teknologi yang sabar, inklusif, dan mengayomi seluruh generasi kerja",
+      "why_other_options_weaker": "Menyerah pada resistensi atau merusak harmoni kerja antargenerasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-026",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-3",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 26] Menjelang pilkada serentak, salah seorang kerabat dekat Anda maju sebagai calon kepala daerah. Di media sosial keluarga, Anda diminta menyukai (like), membagikan (share), dan mengomentari postingan kampanyenya. Sikap Anda adalah... (Varian 21)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menolak permintaan tersebut dengan sopan dan memberi pemahaman kepada keluarga mengenai regulasi ketat netralitas ASN yang melarang dukungan politik praktis dalam bentuk apapun",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Menyukai postingan kampanye secara diam-diam menggunakan akun samaran anonim",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Mengikuti kampanye secara langsung di lapangan asalkan tidak mengenakan seragam dinas batik korpri",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Membuat postingan yang memuji calon kerabat tersebut di akun media sosial pribadi pada akhir pekan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menggunakan fasilitas kendaraan dinas kantor untuk membantu mobilisasi tim sukses keluarga",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 26: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Masyarakat dan tatanan politik negara",
+      "risk_level": "sedang",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Menegakkan netralitas ASN secara teguh dan mengedukasi keluarga dengan santun",
+      "why_other_options_weaker": "Melanggar asas netralitas yang diwajibkan oleh UU ASN dan peraturan pemerintah",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-027",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-4",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 27] Dalam perayaan syukuran kantor, salah seorang rekan kerja menyajikan hidangan tradisional khas daerahnya yang belum pernah Anda jumpai dan baunya terasa asing bagi Anda. Sikap Anda adalah... (Varian 22)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menolak secara halus dengan alasan sudah kenyang tanpa memperlihatkan raut wajah tidak suka",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menghargai keramahan rekan tersebut, mencicipi hidangan dengan antusias dan santun, serta menanyakan filosofi makna tradisi hidangan tersebut",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak makanan tersebut secara terbuka dan mengatakan bahwa aromanya tidak sedap di hadapan rekan lain",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengambil makanan tersebut namun membuangnya secara diam-diam ke tempat sampah saat rekan tidak melihat",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mengejek hidangan daerah tersebut di media sosial kantor sebagai tradisi yang aneh",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 27: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Rekan kerja multikultural",
+      "risk_level": "tinggi",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Penghormatan tulus terhadap kebinekaan kuliner dan kekayaan budaya nusantara",
+      "why_other_options_weaker": "Mencela atau bersikap pura-pura yang mencederai perasaan rekan kerja",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-028",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-5",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 28] Kementerian pusat menerbitkan surat edaran baru yang mewajibkan seluruh format laporan kinerja tahunan diubah dalam waktu tiga hari sebelum batas akhir tahun anggaran. Sikap Anda adalah... (Varian 23)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menolak mengubah format laporan sebelum mendapat uang lembur tambahan dari bendahara kantor",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menyerahkan laporan dengan format lama dan berharap pihak verifikator pusat memaklumi keterlambatan",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Segera mempelajari pedoman format baru, membuat template otomatis untuk mempermudah rekan satu unit, dan berkoordinasi mengatur pembagian tugas agar laporan selesai tepat waktu",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Mengeluh panjang lebar di grup kantor mengenai ketidakmampuan kementerian pusat merencanakan jadwal",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Membolos dari kantor selama tiga hari agar tidak dibebani pekerjaan revisi format laporan tersebut",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 28: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Kementerian Pembina dan Instansi",
+      "risk_level": "sedang",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Agilitas dan fleksibilitas tinggi menghadapi perubahan dinamis birokrasi pemerintahan",
+      "why_other_options_weaker": "Menolak perubahan, mengeluh tanpa solusi, atau melalaikan kewajiban kedinasan",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-029",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-6",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 29] Rekan kerja di sebelah meja Anda memiliki gaya kerja yang suka mendengarkan musik dengan volume sedang saat fokus ngoding, sementara Anda membutuhkan ketenangan mutlak saat memeriksa logika algoritma. Sikap Anda adalah... (Varian 24)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membalas dengan menyetel musik yang lebih keras dari perangkat komputer Anda sendiri",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menahan kekesalan di dalam hati dan bekerja dengan perasaan dongkol sepanjang hari",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menyindir perilaku rekan tersebut di status media sosial agar ia merasa bersalah",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Berbicara secara ramah dan santun empat mata, menyampaikan kebutuhan Anda akan ketenangan, serta menyarankan penggunaan earphone/headphone agar keduanya tetap nyaman dan produktif bekerja",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Membentak rekan tersebut di hadapan seluruh pegawai di ruangan dan menuduhnya tidak tahu aturan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 29: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Rekan kerja satu ruangan",
+      "risk_level": "rendah",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Komunikasi interpersonal dewasa yang menyelesaikan friksi secara damai dan win-win solution",
+      "why_other_options_weaker": "Pasif agresif atau meledak emosional merusak suasana kerja tim",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-030",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 30] Anda dipindahtugaskan ke kantor unit pelayanan di daerah pedalaman yang memiliki adat istiadat dan kebiasaan sosial yang sangat berbeda dari kota asal Anda. Sikap adaptasi yang paling tepat adalah... (Varian 25)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengeluhkan kondisi daerah penempatan di media sosial dan membandingkannya secara negatif dengan kota asal",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Mengajukan permohonan mutasi kembali ke kota asal secepatnya dengan alasan tidak cocok dengan lingkungan",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Mengajak warga setempat untuk segera meninggalkan kebiasaan adat mereka dan beralih ke gaya hidup kota",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Fokus bekerja di dalam ruangan kantor saja dan membatasi pergaulan sosial di luar jam dinas",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menghormati dan mempelajari adat istiadat setempat dengan rendah hati, aktif berbaur dengan masyarakat lokal, serta mengidentifikasi potensi penerapan teknologi yang relevan dengan kebutuhan warga",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 30: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Masyarakat daerah penempatan",
+      "risk_level": "tinggi",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Penyesuaian diri inklusif, menghormati kearifan lokal, dan kontribusi nyata",
+      "why_other_options_weaker": "Menolak beradaptasi atau memandang rendah budaya masyarakat setempat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-031",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-2",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 31] Instansi menerapkan sistem administrasi tanpa kertas (paperless) baru. Beberapa pegawai senior mengeluh dan enggan beralih karena terbiasa dengan tanda tangan basah dan arsip fisik. Tindakan Anda adalah... (Varian 26)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menunjukkan empati, mengadakan sesi bimbingan teknis yang santai dan bertahap bagi pegawai senior, serta mendampingi mereka membiasakan diri menggunakan tanda tangan elektronik secara aman",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Melaporkan pegawai senior yang menolak kepada kepala dinas agar dijatuhi sanksi pemotongan tunjangan",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Membiarkan pegawai senior tetap memakai cara lama, sementara pegawai muda menggunakan sistem baru",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengejek rekan senior sebagai orang yang gagap teknologi di grup obrolan kantor",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Ikut-ikutan menolak sistem baru agar disukai dan tidak dimusuhi oleh pegawai senior",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 31: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Pegawai senior kantor",
+      "risk_level": "rendah",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Kepemimpinan adaptasi teknologi yang sabar, inklusif, dan mengayomi seluruh generasi kerja",
+      "why_other_options_weaker": "Menyerah pada resistensi atau merusak harmoni kerja antargenerasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-032",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-3",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 32] Menjelang pilkada serentak, salah seorang kerabat dekat Anda maju sebagai calon kepala daerah. Di media sosial keluarga, Anda diminta menyukai (like), membagikan (share), dan mengomentari postingan kampanyenya. Sikap Anda adalah... (Varian 27)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyukai postingan kampanye secara diam-diam menggunakan akun samaran anonim",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak permintaan tersebut dengan sopan dan memberi pemahaman kepada keluarga mengenai regulasi ketat netralitas ASN yang melarang dukungan politik praktis dalam bentuk apapun",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Mengikuti kampanye secara langsung di lapangan asalkan tidak mengenakan seragam dinas batik korpri",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Membuat postingan yang memuji calon kerabat tersebut di akun media sosial pribadi pada akhir pekan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Menggunakan fasilitas kendaraan dinas kantor untuk membantu mobilisasi tim sukses keluarga",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 32: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Masyarakat dan tatanan politik negara",
+      "risk_level": "sedang",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Menegakkan netralitas ASN secara teguh dan mengedukasi keluarga dengan santun",
+      "why_other_options_weaker": "Melanggar asas netralitas yang diwajibkan oleh UU ASN dan peraturan pemerintah",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-033",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-4",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 33] Dalam perayaan syukuran kantor, salah seorang rekan kerja menyajikan hidangan tradisional khas daerahnya yang belum pernah Anda jumpai dan baunya terasa asing bagi Anda. Sikap Anda adalah... (Varian 28)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengambil makanan tersebut namun membuangnya secara diam-diam ke tempat sampah saat rekan tidak melihat",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak makanan tersebut secara terbuka dan mengatakan bahwa aromanya tidak sedap di hadapan rekan lain",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menghargai keramahan rekan tersebut, mencicipi hidangan dengan antusias dan santun, serta menanyakan filosofi makna tradisi hidangan tersebut",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Menolak secara halus dengan alasan sudah kenyang tanpa memperlihatkan raut wajah tidak suka",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Mengejek hidangan daerah tersebut di media sosial kantor sebagai tradisi yang aneh",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 33: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Rekan kerja multikultural",
+      "risk_level": "tinggi",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Penghormatan tulus terhadap kebinekaan kuliner dan kekayaan budaya nusantara",
+      "why_other_options_weaker": "Mencela atau bersikap pura-pura yang mencederai perasaan rekan kerja",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-034",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-5",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 34] Kementerian pusat menerbitkan surat edaran baru yang mewajibkan seluruh format laporan kinerja tahunan diubah dalam waktu tiga hari sebelum batas akhir tahun anggaran. Sikap Anda adalah... (Varian 29)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menolak mengubah format laporan sebelum mendapat uang lembur tambahan dari bendahara kantor",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menyerahkan laporan dengan format lama dan berharap pihak verifikator pusat memaklumi keterlambatan",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Mengeluh panjang lebar di grup kantor mengenai ketidakmampuan kementerian pusat merencanakan jadwal",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Segera mempelajari pedoman format baru, membuat template otomatis untuk mempermudah rekan satu unit, dan berkoordinasi mengatur pembagian tugas agar laporan selesai tepat waktu",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Membolos dari kantor selama tiga hari agar tidak dibebani pekerjaan revisi format laporan tersebut",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 34: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Kementerian Pembina dan Instansi",
+      "risk_level": "sedang",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Agilitas dan fleksibilitas tinggi menghadapi perubahan dinamis birokrasi pemerintahan",
+      "why_other_options_weaker": "Menolak perubahan, mengeluh tanpa solusi, atau melalaikan kewajiban kedinasan",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-035",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-6",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 35] Rekan kerja di sebelah meja Anda memiliki gaya kerja yang suka mendengarkan musik dengan volume sedang saat fokus ngoding, sementara Anda membutuhkan ketenangan mutlak saat memeriksa logika algoritma. Sikap Anda adalah... (Varian 30)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membentak rekan tersebut di hadapan seluruh pegawai di ruangan dan menuduhnya tidak tahu aturan",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Membalas dengan menyetel musik yang lebih keras dari perangkat komputer Anda sendiri",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Menahan kekesalan di dalam hati dan bekerja dengan perasaan dongkol sepanjang hari",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Menyindir perilaku rekan tersebut di status media sosial agar ia merasa bersalah",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Berbicara secara ramah dan santun empat mata, menyampaikan kebutuhan Anda akan ketenangan, serta menyarankan penggunaan earphone/headphone agar keduanya tetap nyaman dan produktif bekerja",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pembahasan Kasus 35: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.",
+        "b": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Rekan kerja satu ruangan",
+      "risk_level": "rendah",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Komunikasi interpersonal dewasa yang menyelesaikan friksi secara damai dan win-win solution",
+      "why_other_options_weaker": "Pasif agresif atau meledak emosional merusak suasana kerja tim",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-036",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-1",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 36] Anda dipindahtugaskan ke kantor unit pelayanan di daerah pedalaman yang memiliki adat istiadat dan kebiasaan sosial yang sangat berbeda dari kota asal Anda. Sikap adaptasi yang paling tepat adalah... (Varian 31)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menghormati dan mempelajari adat istiadat setempat dengan rendah hati, aktif berbaur dengan masyarakat lokal, serta mengidentifikasi potensi penerapan teknologi yang relevan dengan kebutuhan warga",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Fokus bekerja di dalam ruangan kantor saja dan membatasi pergaulan sosial di luar jam dinas",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Mengajak warga setempat untuk segera meninggalkan kebiasaan adat mereka dan beralih ke gaya hidup kota",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengajukan permohonan mutasi kembali ke kota asal secepatnya dengan alasan tidak cocok dengan lingkungan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Mengeluhkan kondisi daerah penempatan di media sosial dan membandingkannya secara negatif dengan kota asal",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Kasus 36: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "b": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Masyarakat daerah penempatan",
+      "risk_level": "tinggi",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Penyesuaian diri inklusif, menghormati kearifan lokal, dan kontribusi nyata",
+      "why_other_options_weaker": "Menolak beradaptasi atau memandang rendah budaya masyarakat setempat",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-037",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-2",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 37] Instansi menerapkan sistem administrasi tanpa kertas (paperless) baru. Beberapa pegawai senior mengeluh dan enggan beralih karena terbiasa dengan tanda tangan basah dan arsip fisik. Tindakan Anda adalah... (Varian 32)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Melaporkan pegawai senior yang menolak kepada kepala dinas agar dijatuhi sanksi pemotongan tunjangan",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Menunjukkan empati, mengadakan sesi bimbingan teknis yang santai dan bertahap bagi pegawai senior, serta mendampingi mereka membiasakan diri menggunakan tanda tangan elektronik secara aman",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Membiarkan pegawai senior tetap memakai cara lama, sementara pegawai muda menggunakan sistem baru",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Mengejek rekan senior sebagai orang yang gagap teknologi di grup obrolan kantor",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Ikut-ikutan menolak sistem baru agar disukai dan tidak dimusuhi oleh pegawai senior",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Kasus 37: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "b": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "c": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "d": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Pegawai senior kantor",
+      "risk_level": "rendah",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Kepemimpinan adaptasi teknologi yang sabar, inklusif, dan mengayomi seluruh generasi kerja",
+      "why_other_options_weaker": "Menyerah pada resistensi atau merusak harmoni kerja antargenerasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-038",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-3",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 38] Menjelang pilkada serentak, salah seorang kerabat dekat Anda maju sebagai calon kepala daerah. Di media sosial keluarga, Anda diminta menyukai (like), membagikan (share), dan mengomentari postingan kampanyenya. Sikap Anda adalah... (Varian 33)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membuat postingan yang memuji calon kerabat tersebut di akun media sosial pribadi pada akhir pekan",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Mengikuti kampanye secara langsung di lapangan asalkan tidak mengenakan seragam dinas batik korpri",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak permintaan tersebut dengan sopan dan memberi pemahaman kepada keluarga mengenai regulasi ketat netralitas ASN yang melarang dukungan politik praktis dalam bentuk apapun",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Menyukai postingan kampanye secara diam-diam menggunakan akun samaran anonim",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Menggunakan fasilitas kendaraan dinas kantor untuk membantu mobilisasi tim sukses keluarga",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Kasus 38: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "d": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Masyarakat dan tatanan politik negara",
+      "risk_level": "sedang",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Menegakkan netralitas ASN secara teguh dan mengedukasi keluarga dengan santun",
+      "why_other_options_weaker": "Melanggar asas netralitas yang diwajibkan oleh UU ASN dan peraturan pemerintah",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-03-pelayanan-sosbud-jejaring-profesionalisme-039",
+    "topic_id": "tkp-03-pelayanan-sosbud-jejaring-profesionalisme",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "sosial-budaya-4",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "[Kasus Sosial Budaya & Adaptasi 39] Dalam perayaan syukuran kantor, salah seorang rekan kerja menyajikan hidangan tradisional khas daerahnya yang belum pernah Anda jumpai dan baunya terasa asing bagi Anda. Sikap Anda adalah... (Varian 34)",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengambil makanan tersebut namun membuangnya secara diam-diam ke tempat sampah saat rekan tidak melihat",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Menolak makanan tersebut secara terbuka dan mengatakan bahwa aromanya tidak sedap di hadapan rekan lain",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Menolak secara halus dengan alasan sudah kenyang tanpa memperlihatkan raut wajah tidak suka",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Menghargai keramahan rekan tersebut, mencicipi hidangan dengan antusias dan santun, serta menanyakan filosofi makna tradisi hidangan tersebut",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Mengejek hidangan daerah tersebut di media sosial kantor sebagai tradisi yang aneh",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pembahasan Kasus 39: Fleksibilitas beradaptasi terhadap perubahan, penghormatan keberagaman multikultural, dan ketegasan netralitas politik adalah ciri ASN BerAKHLAK.",
+      "per_option": {
+        "a": "Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.",
+        "b": "Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.",
+        "c": "Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.",
+        "d": "Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.",
+        "e": "Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-03-pelayanan-sosbud-jejaring-profesionalisme"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "Rekan kerja multikultural",
+      "risk_level": "tinggi",
+      "authority_boundary": "Interaksi sosial dan profesional kedinasan",
+      "best_action": "Penghormatan tulus terhadap kebinekaan kuliner dan kekayaan budaya nusantara",
+      "why_other_options_weaker": "Mencela atau bersikap pura-pura yang mencederai perasaan rekan kerja",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

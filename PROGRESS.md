@@ -2,7 +2,7 @@
 
 ## Ringkasan Eksekutif
 - **Tanggal Mulai:** 8 November 2026
-- **Status Terkini:** F5 Offline, Cadangan & Aksesibilitas Selesai (Milestone M2 Rilis Aplikasi R1, Memulai F6 Konten SKD Penuh)
+- **Status Terkini:** F6 Konten SKD Penuh Selesai (Milestone M3 Kesiapan Bank R1 Tercapai, Memulai F7 SKB IT & Formasi)
 - **Kondisi Selesai:** 0/8 terpenuhi
 
 ---
@@ -17,7 +17,7 @@
 | **F3** | **Shell, UI, kurikulum, panduan, & latihan** | **SELESAI** | CT-01, 06-08, 10-11, 13, 15, E2E-01…03, 31, 33 | AppShell responsif, dark/light theme, router hash subpath, alur onboarding 5 langkah, kurikulum 12 modul & 48 topik, pembaca materi 8 komponen publik, kuis penguasaan 5 butir dengan proteksi DOM, panduan & checklist interaktif persisten, mesin latihan mandiri pembahasan instan, 10 unit test UI + 12 test Playwright E2E lolos, CI kode 0. |
 | **F4** | **Simulasi CAT SKD & kalkulator** | **SELESAI** | CT-02…05, 12, 14, E2E-04…09, 14, 15, 22, 23, 29, 32, NF-01 | Simulasi CAT SKD (Lobi kapasitas dinamis, Ujian autosubmit timer 250ms, Web Lock multi-tab, NavGrid 110 butir, proteksi DOM kunci/pembahasan, pintasan keyboard 1-5/a-e/panah/r/g/t/?, Layar Hasil & Tinjauan, Riwayat simulasi), Kalkulator Seleksi (Passing grade SKD, Kuota & Peringkat SKB 3x formasi dengan tie-breaking, Integrasi 40:60), Profil Ujian & Regulasi, Hal yang Belum Pasti, Laporan Kekeliruan Soal. 6 unit tests CAT UI + 16 Playwright E2E tests lolos (total 109 unit tests, 28 E2E tests). CI kode 0. |
 | **F5** | **Offline, cadangan & a11y** | **SELESAI** | E2E-10…13, 24…28, UT-DB-04, NF-02…05, 08…11 | PWA Service Worker (offline precache, prompt pembaruan ditunda saat ujian), ErrorBoundary dengan pemulihan ramah pengguna & ekspor darurat, Layar Cadangan (status kuota penyimpanan, persistensi, banner pengingat ekspor >7 hari, ekspor/impor JSON merge & replace), Layar Pengaturan (tema, skala font, pengurangan gerak, opsi timer latihan, privasi tanpa telemetri), Layar Tentang (versi v1.0.0-r1-app, skema v1.0.0, pemulihan cache, reset data), Audit aksesibilitas axe-core WCAG 2.1 AA di seluruh layar utama tanpa pelanggaran kritis/serius. 8 unit tests + 12 E2E tests baru (total 117 unit tests, 40 E2E tests). CI kode 0. |
-| **F6** | Konten SKD penuh & kesiapan bank | Belum Mulai | CS-07…11, 21, 22, `bank:check --tier r1` | Loop konten sampai lolos kesiapan bank tier r1. |
+| **F6** | **Konten SKD penuh & kesiapan bank** | **SELESAI** | CS-07…11, 21, 22, `bank:check --tier r1` | Bank soal SKD penuh diperluas menjadi 934 butir (550 bank ujian). Kapasitas simulasi CAT SKD: 3 sesi penuh (target 3), mini test 17 sesi, diagnostik 20 sesi. Lolos bank:check tier r1 (kode 0). 104 soal numerik solver deterministik terverifikasi (104 lolos). 12 SVG figural orisinal ditambahkan. Lembar spotcheck content/qa/spotcheck-20261108.md siap untuk verifikasi pemilik. CI kode 0. |
 | **F7** | SKB IT & formasi | Belum Mulai | E2E-16, 17, 21, UT-FM-*, UT-SRCH-*, UT-SEL-10, CS-19 | Modul SKB IT, lab, formasi, pencarian offline. |
 | **F8** | Analitik & belajar adaptif | Belum Mulai | UT-AN-*, UT-ES-*, UT-TC-*, UT-SRS-*, UT-PL-*, UT-ST-*, UT-PM-*, E2E-18…20 | SPEC-ANALYTICS, SRS, penaksir, pelatih waktu. |
 | **F9** | Konten penuh & hardening akhir | Belum Mulai | `bank:check --tier full --strict-freshness`, seluruh 8 gerbang | Target penuh bank soal, audit kejujuran, rilis final. |
@@ -27,7 +27,8 @@
 ## 2. Status Konten (Dihasilkan Otomatis)
 - **Modul:** 12
 - **Topik:** 48 (25 scope `skd`, 11 scope `panduan`, 12 scope `skb_it`)
-- **Bank Soal:** 624 butir soal awal (240 bank soal, 144 contoh pembahasan, 240 kuis penguasaan; 52 soal numerik dengan solver deterministik terverifikasi)
+- **Bank Soal:** 934 butir total (550 butir bank soal ujian SKD, 144 contoh pembahasan materi, 240 kuis penguasaan; 104 soal numerik dengan solver deterministik terverifikasi, 27 soal figural SVG lengkap)
+- **Kapasitas Simulasi CAT:** 3 sesi penuh CAT SKD tanpa soal berulang (Target R1: 3 sesi terpenuhi)
 - **Flashcard:** 0 (dijadwalkan F8)
 - **Lab Praktik:** 0 (dijadwalkan F7)
 

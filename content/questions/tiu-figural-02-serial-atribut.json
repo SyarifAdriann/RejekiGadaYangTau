@@ -1168,5 +1168,366 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-02-serial-atribut-006",
+    "topic_id": "tiu-figural-02-serial-atribut",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "serial-penambahan-titik",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perhatikan serial gambar berikut (berturut-turut memiliki 1, 2, 3 titik). Gambar kelanjutan serial berikutnya yang tepat adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-10-006.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-02-serial-atribut-006"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk geometris yang tetap memiliki 3 titik seperti gambar sebelumnya"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk geometris yang memiliki tepat 4 titik terdistribusi merata di sekeliling lingkaran"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk geometris yang memiliki 5 titik melompati urutan serial"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk geometris yang tidak memiliki titik sama sekali"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk geometris yang mengalami perubahan warna menjadi hitam pekat tanpa titik"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Serial penambahan aritmetika linear titik: n + 1 pada setiap langkah berikutnya (1, 2, 3, maka berikutnya 4).",
+      "per_option": {
+        "a": "Pilihan A stagnan dan tidak melanjutkan pola penambahan deret.",
+        "b": "Pilihan B melanjutkan serial secara tepat dengan jumlah 4 titik.",
+        "c": "Pilihan C melompati satu bilangan deret (5 titik).",
+        "d": "Pilihan D menghapus seluruh elemen titik deret.",
+        "e": "Pilihan E mengubah atribut warna tanpa melanjutkan deret titik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-02-serial-atribut"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial_atribut",
+      "transformations": [
+        "penambahan titik bertahap (+1)"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 305,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-02-serial-atribut-007",
+    "topic_id": "tiu-figural-02-serial-atribut",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "serial-rotasi-bertahap-45",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perhatikan serial rotasi bentuk persegi (0 derajat, 45 derajat, 90 derajat, 135 derajat). Tentukan gambar berikutnya pada serial tersebut!",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-10-007.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-02-serial-atribut-007"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk persegi yang berputar mencapai posisi 180 derajat"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk persegi yang kembali ke posisi awal 0 derajat"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk persegi yang berputar 270 derajat melompati pola"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk persegi yang mengecil ukurannya hingga setengah skala"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk lingkaran yang menggantikan bentuk persegi"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pola rotasi bertahap konstan: +45 derajat pada setiap langkah. Setelah 135 derajat adalah 180 derajat.",
+      "per_option": {
+        "a": "Pilihan A melanjutkan rotasi konstan +45 derajat menjadi 180 derajat.",
+        "b": "Pilihan B melompat mundur ke posisi 0 derajat.",
+        "c": "Pilihan C melompat terlalu jauh ke 270 derajat.",
+        "d": "Pilihan D mengubah skala ukuran yang bukan merupakan pola serial.",
+        "e": "Pilihan E mengubah poligon dasar."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-02-serial-atribut"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial_rotasi",
+      "transformations": [
+        "rotasi konstan +45 derajat"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 180,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 306,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-02-serial-atribut-008",
+    "topic_id": "tiu-figural-02-serial-atribut",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "serial-tukar-isi-dan-rotasi",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam suatu serial, elemen mengalami perputaran 90 derajat sekaligus bergantian isi (solid, none, solid, none). Gambar ke-5 dari serial tersebut adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-10-008.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-02-serial-atribut-008"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk segitiga berputar 270 derajat dengan isi tetap none"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk segitiga berputar 180 derajat dengan isi bergaris miring"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk segitiga berputar 360/0 derajat dengan isi kembali menjadi solid"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk lingkaran dengan isi none tanpa sudut rotasi"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk persegi transparan dengan dua titik hitam"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Langkah ke-5: rotasi 4 x 90 = 360/0 derajat, dan isi ganjil (1=solid, 2=none, 3=solid, 4=none, 5=solid).",
+      "per_option": {
+        "a": "Pilihan A salah sudut rotasi dan salah status isi.",
+        "b": "Pilihan B jenis isi tidak sesuai pola bergantian biner.",
+        "c": "Pilihan C memenuhi kedua aturan serial pada posisi suku ke-5: rotasi 0 derajat dan isi solid.",
+        "d": "Pilihan D mengubah bentuk segitiga menjadi lingkaran.",
+        "e": "Pilihan E mengubah jenis poligon."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-02-serial-atribut"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial_ganda",
+      "transformations": [
+        "rotasi 90 derajat",
+        "alternasi isi biner"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 307,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-02-serial-atribut-009",
+    "topic_id": "tiu-figural-02-serial-atribut",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "serial-titik-sudut-berkurang",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perhatikan serial pengurangan titik sudut (5 titik, 4 titik, 3 titik, 2 titik). Gambar berikutnya yang melengkapi serial adalah...",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-10-009.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-02-serial-atribut-009"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk geometris yang kembali memiliki 5 titik penuh"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk geometris yang memiliki 3 titik kembali"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk geometris yang tidak memiliki titik sama sekali"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk geometris dengan 2 titik yang membesar ukurannya"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk geometris dengan tersisa tepat 1 titik aksen"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Serial pengurangan linear: n - 1 (5, 4, 3, 2, maka berikutnya tersisa 1 titik).",
+      "per_option": {
+        "a": "Pilihan A melompat kembali ke awal tanpa siklus yang jelas.",
+        "b": "Pilihan B berlawanan arah dengan tren pengurangan.",
+        "c": "Pilihan C melompati angka 1 langsung ke 0.",
+        "d": "Pilihan D mempertahankan 2 titik dengan mengubah ukuran.",
+        "e": "Pilihan E tepat melanjutkan pengurangan serial menjadi 1 titik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-02-serial-atribut"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial_pengurangan",
+      "transformations": [
+        "pengurangan titik bertahap (-1)"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 308,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

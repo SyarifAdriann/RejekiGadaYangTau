@@ -973,5 +973,530 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-006",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "dasar-konstitusional",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kewajiban dan hak setiap warga negara untuk ikut serta dalam upaya pembelaan negara diatur dalam UUD 1945 pada...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pasal 27 ayat (1)"
+      },
+      {
+        "option_id": "b",
+        "text": "Pasal 27 ayat (3)"
+      },
+      {
+        "option_id": "c",
+        "text": "Pasal 27 ayat (2)"
+      },
+      {
+        "option_id": "d",
+        "text": "Pasal 28 ayat (1)"
+      },
+      {
+        "option_id": "e",
+        "text": "Pasal 29 ayat (2)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 27 ayat (3) menyatakan: \"Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.\"",
+      "per_option": {
+        "a": "Pasal 27 ayat (1) mengatur persamaan kedudukan di dalam hukum dan pemerintahan.",
+        "b": "Pasal 27 ayat (3) secara eksplisit mengatur hak dan kewajiban pembelaan negara bagi setiap warga negara.",
+        "c": "Pasal 27 ayat (2) mengatur hak atas pekerjaan dan penghidupan yang layak bagi kemanusiaan.",
+        "d": "Pasal 28 mengatur kebebasan berserikat, berkumpul, dan mengeluarkan pendapat.",
+        "e": "Pasal 29 ayat (2) mengatur kemerdekaan memeluk agama dan beribadat menurut agamanya."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-007",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "lima-nilai-dasar",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, lima nilai dasar bela negara adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban untuk bangsa dan negara, serta kemampuan awal bela negara"
+      },
+      {
+        "option_id": "b",
+        "text": "Disiplin militer, keberanian perang, loyalitas komando, kepatuhan mutlak, dan kekuatan fisik"
+      },
+      {
+        "option_id": "c",
+        "text": "Nasionalisme sempit, chauvinisme, penolakan produk luar negeri, persenjataan, dan ketahanan pangan"
+      },
+      {
+        "option_id": "d",
+        "text": "Kekompakan partai politik, solidaritas serikat kerja, kebersamaan daerah, perlawanan gerilya, dan diplomasi"
+      },
+      {
+        "option_id": "e",
+        "text": "Ketaatan hukum adat, pengorbanan harta benda, penguasaan bela diri, loyalitas pimpinan, dan keberanian fisik"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "UU 23/2019 Pasal 7 ayat (3) merinci 5 nilai dasar bela negara: Cinta Tanah Air, Sadar Berbangsa/Bernegara, Setia Pancasila, Rela Berkorban, Kemampuan Awal.",
+      "per_option": {
+        "a": "Kelima nilai dasar ini merupakan doktrin resmi pembinaan kesadaran bela negara di Indonesia.",
+        "b": "Bela negara bukan semata-mata militerisme fisik, melainkan sikap mental dan integritas seluruh warga negara.",
+        "c": "Chauvinisme adalah nasionalisme sempit yang bertentangan dengan perikemanusiaan Pancasila.",
+        "d": "Bela negara melampaui kepentingan golongan atau partai politik tertentu.",
+        "e": "Bela diri fisik hanya bagian kecil dari kemampuan awal, bukan fondasi utama nilai bela negara."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-008",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "cinta-tanah-air-it",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Implementasi nilai \"Cinta Tanah Air\" bagi seorang praktisi teknologi informasi aparatur negara tercermin nyata melalui...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membeli perangkat lunak berlisensi ilegal untuk menghemat pengeluaran anggaran instansi"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyebarluaskan dokumen arsitektur keamanan siber pemerintah ke komunitas peretas internasional"
+      },
+      {
+        "option_id": "c",
+        "text": "Mengkritik seluruh produk lokal di media sosial tanpa memberikan kontribusi solusi perbaikan teknis"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengutamakan pemanfaatan dan pengembangan perangkat lunak karya anak bangsa (TKDN) demi kemandirian teknologi nasional"
+      },
+      {
+        "option_id": "e",
+        "text": "Menolak mempelajari teknologi mutakhir dari luar negeri karena dianggap melunturkan budaya lokal"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Cinta tanah air diwujudkan dengan menjaga kedaulatan digital dan memajukan karya teknologi anak bangsa.",
+      "per_option": {
+        "a": "Perangkat lunak bajakan melanggar hukum hak cipta dan membuka celah kerentanan malware berbahaya.",
+        "b": "Membocorkan arsitektur sistem rahasia adalah pengkhianatan terhadap keamanan pertahanan negara.",
+        "c": "Mencela tanpa solusi melemahkan semangat inovasi teknologi dalam negeri.",
+        "d": "Pemberdayaan produk karya anak bangsa memperkuat ketahanan ekonomi dan kedaulatan digital nasional.",
+        "e": "Mempelajari teknologi global secara kritis penting untuk meningkatkan daya saing bangsa."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-009",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kemampuan-awal-bela-negara",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Nilai \"Kemampuan Awal Bela Negara\" bagi seorang ASN tidak hanya diukur dari kesehatan fisik, tetapi juga mencakup kesiapan psikis berupa...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Keahlian meretas server instansi pesaing untuk memperoleh data rahasia strategi kebijakan"
+      },
+      {
+        "option_id": "b",
+        "text": "Kemampuan berdebat keras dan mengalahkan pendapat rekan kerja dalam setiap diskusi formal"
+      },
+      {
+        "option_id": "c",
+        "text": "Integritas moral, etika profesi, kecerdasan emosional, dan ketangguhan mental dalam melayani publik"
+      },
+      {
+        "option_id": "d",
+        "text": "Ketahanan begadang berhari-hari tanpa istirahat saat mengerjakan proyek sampingan di luar dinas"
+      },
+      {
+        "option_id": "e",
+        "text": "Kepatuhan buta pada instruksi pimpinan meskipun melanggar ketentuan perundang-undangan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kemampuan awal bela negara psikis mencakup integritas, etika, kecerdasan spiritual-emosional, dan ketaatan hukum.",
+      "per_option": {
+        "a": "Meretas server secara ilegal adalah tindak pidana siber yang merusak tatanan hukum.",
+        "b": "Arogansi debat bertolak belakang dengan etika dan kecerdasan emosional aparatur negara.",
+        "c": "Integritas moral dan ketahanan etika adalah fondasi utama kesiapan psikis membela negara.",
+        "d": "Mengabaikan kesehatan fisik merusak kemampuan berkelanjutan menjalankan tugas negara.",
+        "e": "Kepatuhan ASN dibatasi oleh hukum; dilarang mematuhi perintah yang nyata-nyata melanggar UU."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-010",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "komponen-pertahanan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam sistem pertahanan semesta (Sishankamrata) menghadapi ancaman militer, kedudukan Tentara Nasional Indonesia (TNI) adalah sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Komponen Cadangan"
+      },
+      {
+        "option_id": "b",
+        "text": "Komponen Pendukung"
+      },
+      {
+        "option_id": "c",
+        "text": "Komponen Khusus Kepolisian"
+      },
+      {
+        "option_id": "d",
+        "text": "Komponen Perbantuan Sipil"
+      },
+      {
+        "option_id": "e",
+        "text": "Komponen Utama (Pasal 30 ayat 2 UUD 1945 jo UU No. 23/2019)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Sishankamrata membagi sumber daya pertahanan: Komponen Utama (TNI), Komponen Cadangan, dan Komponen Pendukung.",
+      "per_option": {
+        "a": "Komponen Cadangan adalah warga negara dan sumber daya nasional yang disiapkan dikerahkan saat darurat perang.",
+        "b": "Komponen Pendukung adalah sumber daya nasional yang digunakan meningkatkan kekuatan Komponen Utama/Cadangan.",
+        "c": "Polri bertugas menjaga keamanan dan ketertiban masyarakat serta penegakan hukum.",
+        "d": "Aparatur sipil negara dapat berperan dalam komponen cadangan atau komponen pendukung pertahanan.",
+        "e": "TNI secara konstitusional merupakan Komponen Utama dalam pertahanan negara menghadapi ancaman militer."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-011",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "ancaman-nirmiliter-siber",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Ancaman nonmiliter berdimensi teknologi dan keselamatan umum yang dihadapi Indonesia saat ini antara lain berupa...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Serangan siber terhadap infrastruktur informasi vital nasional, spionase data strategis, dan sabotase sistem pelayanan publik"
+      },
+      {
+        "option_id": "b",
+        "text": "Invasi kapal perang angkatan laut negara tetangga di wilayah laut lepas internasional"
+      },
+      {
+        "option_id": "c",
+        "text": "Agresi bersenjata pasukan infanteri lintas batas di garis perbatasan darat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pemberontakan militer bersenjata yang bertujuan mendirikan negara boneka federal"
+      },
+      {
+        "option_id": "e",
+        "text": "Blokade pangkalan udara komersial oleh pesawat tempur supersonik asing"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Ancaman siber dan spionase data adalah contoh ancaman nirmiliter/hibrida yang menargetkan kelumpuhan sistem vital negara.",
+      "per_option": {
+        "a": "Perang siber dan sabotase informasi vital adalah ancaman nirmiliter modern paling nyata bagi kedaulatan bangsa.",
+        "b": "Invasi armada laut perang merupakan bentuk ancaman agresi militer konvensional.",
+        "c": "Agresi bersenjata infanteri adalah ancaman militer darat klasik.",
+        "d": "Pemberontakan militer bersenjata adalah ancaman militer dari dalam negeri.",
+        "e": "Blokade pangkalan udara adalah tindakan perang agresi militer."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-06-bela-negara-012",
+    "topic_id": "twk-06-bela-negara",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "rela-berkorban-bela-negara",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Saat server pusat layanan gawat darurat bencana alam mengalami kerusakan mendadak di tengah malam libur akhir pekan, wujud nilai \"Rela Berkorban untuk Bangsa dan Negara\" bagi pranata komputer piket adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menunggu hingga hari kerja berikutnya untuk melakukan perbaikan sesuai jam kantor resmi instansi"
+      },
+      {
+        "option_id": "b",
+        "text": "Segera merespons panggilan darurat dan berupaya memulihkan sistem secara maksimal demi keselamatan warga terdampak bencana"
+      },
+      {
+        "option_id": "c",
+        "text": "Meminta uang lembur khusus di muka sebelum bersedia membuka laptop pemantau jaringan"
+      },
+      {
+        "option_id": "d",
+        "text": "Mematikan ponsel agar tidak dihubungi oleh petugas posko penanggulangan bencana"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengalihkan panggilan darurat masyarakat ke nomor pengaduan instansi swasta tanpa koordinasi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Rela berkorban bermakna bersedia menyumbangkan waktu, tenaga, dan keahlian demi keselamatan sesama warga bangsa.",
+      "per_option": {
+        "a": "Menunda perbaikan sistem darurat bencana alam dapat berakibat fatal pada hilangnya nyawa warga.",
+        "b": "Rela berkorban diwujudkan dengan dedikasi tinggi merespons kondisi darurat demi kemanusiaan dan bangsa.",
+        "c": "Menuntut pembayaran di muka saat krisis kemanusiaan bertentangan dengan etika pengabdian luhur ASN.",
+        "d": "Menghindar dari tanggung jawab darurat adalah pelanggaran berat disiplin dan sumpah jabatan.",
+        "e": "Lepas tangan tanpa solusi membahayakan koordinasi penyelamatan korban bencana."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-06-bela-negara"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.9"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

@@ -973,5 +973,530 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-006",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kedaulatan-rakyat-hukum",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "UUD 1945 Pasal 1 ayat (2) hasil amendemen menyatakan: \"Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar\". Makna pasal ini adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kedaulatan rakyat tidak lagi dilaksanakan sepenuhnya oleh MPR, melainkan diatur melalui mekanisme pembagian kekuasaan konstitusi"
+      },
+      {
+        "option_id": "b",
+        "text": "MPR tetap menjadi lembaga tertinggi negara pemegang mandat tunggal kedaulatan rakyat"
+      },
+      {
+        "option_id": "c",
+        "text": "Rakyat bebas mengambil alih gedung pemerintahan sewaktu-waktu tanpa mekanisme hukum perwakilan"
+      },
+      {
+        "option_id": "d",
+        "text": "Presiden dapat membubarkan Dewan Perwakilan Rakyat apabila terjadi kebuntuan politik legislasi"
+      },
+      {
+        "option_id": "e",
+        "text": "Kekuasaan kehakiman berada di bawah kendali pengawasan langsung kementerian hukum eksekutif"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 1 ayat (2) menggeser konsep supremasi parlemen (MPR) menuju supremasi konstitusi (konstitusionalisme).",
+      "per_option": {
+        "a": "Supremasi konstitusi menggantikan konsep lembaga tertinggi negara sehingga check and balances berjalan efektif.",
+        "b": "Sebelum amendemen, kedaulatan dilakukan sepenuhnya oleh MPR; pasca-amendemen menurut UUD.",
+        "c": "Kedaulatan rakyat disalurkan melalui mekanisme konstitusi dan pemilu yang sah.",
+        "d": "Presiden tidak dapat membubarkan atau membekukan DPR (Pasal 7C UUD 1945).",
+        "e": "Kekuasaan kehakiman adalah kekuasaan yang merdeka dan bebas dari campur tangan eksekutif (Pasal 24 ayat 1)."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-007",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "tahapan-amendemen",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pembatasan masa jabatan Presiden dan Wakil Presiden maksimal dua periode masa jabatan (5 tahun x 2) disahkan pada...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Amendemen Kedua UUD 1945 pada Sidang Tahunan MPR tahun 2000"
+      },
+      {
+        "option_id": "b",
+        "text": "Amendemen Ketiga UUD 1945 pada Sidang Tahunan MPR tahun 2001"
+      },
+      {
+        "option_id": "c",
+        "text": "Amendemen Keempat UUD 1945 pada Sidang Tahunan MPR tahun 2002"
+      },
+      {
+        "option_id": "d",
+        "text": "Amendemen Pertama UUD 1945 pada Sidang Umum MPR tahun 1999 (Pasal 7)"
+      },
+      {
+        "option_id": "e",
+        "text": "Dekret Presiden 5 Juli 1959 di hadapan parlemen"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pasal 7 UUD 1945 diamendemen pertama kali pada tahun 1999 untuk mencegah kekuasaan kepresidenan tanpa batas.",
+      "per_option": {
+        "a": "Amendemen Kedua tahun 2000 berfokus pada bab HAM, Pemda, DPR, dan Hankam.",
+        "b": "Amendemen Ketiga tahun 2001 berfokus pada Lembaga Kepresidenan, MK, KY, BPK, Pemilu.",
+        "c": "Amendemen Keempat tahun 2002 berfokus pada komposisi MPR, DPD, Pendidikan, dan Perekonomian.",
+        "d": "Pasal 7 diamendemen pada Perubahan Pertama tahun 1999: dapat dipilih kembali hanya untuk satu kali masa jabatan.",
+        "e": "Dekret Presiden 1959 mengembalikan ke naskah asli UUD 1945 yang belum membatasi masa jabatan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-008",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "hak-asasi-manusia",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Hak warga negara untuk berkomunikasi dan memperoleh informasi untuk mengembangkan pribadi dan lingkungan sosialnya dijamin dalam UUD 1945 Pasal...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pasal 28A"
+      },
+      {
+        "option_id": "b",
+        "text": "Pasal 28C"
+      },
+      {
+        "option_id": "c",
+        "text": "Pasal 28F"
+      },
+      {
+        "option_id": "d",
+        "text": "Pasal 28G"
+      },
+      {
+        "option_id": "e",
+        "text": "Pasal 28I"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pasal 28F menjamin hak berkomunikasi, memperoleh, mengolah, dan menyampaikan informasi menggunakan segala saluran.",
+      "per_option": {
+        "a": "Pasal 28A mengatur hak untuk hidup dan mempertahankan kehidupannya.",
+        "b": "Pasal 28C mengatur hak mengembangkan diri melalui pemenuhan kebutuhan dasar dan pendidikan.",
+        "c": "Pasal 28F secara khusus menjadi fondasi konstitusional hak akses informasi dan teknologi digital.",
+        "d": "Pasal 28G mengatur hak perlindungan diri pribadi, kehormatan, dan rasa aman dari ancaman.",
+        "e": "Pasal 28I mengatur hak-hak asasi yang tidak dapat dikurangi dalam keadaan apapun (non-derogable rights)."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-009",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "perekonomian-nasional",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sistem perekonomian nasional Indonesia berlandaskan demokrasi ekonomi dengan prinsip efisiensi berkeadilan sebagaimana diatur dalam UUD 1945 Pasal 33 ayat (1) disusun sebagai...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Sistem pasar bebas tanpa intervensi dan kendali regulasi negara"
+      },
+      {
+        "option_id": "b",
+        "text": "Usaha bersama berdasar atas asas kekeluargaan"
+      },
+      {
+        "option_id": "c",
+        "text": "Monopoli penuh aparatur pemerintah terhadap seluruh sektor industri"
+      },
+      {
+        "option_id": "d",
+        "text": "Kepemilikan modal tunggal oleh konglomerasi korporasi swasta"
+      },
+      {
+        "option_id": "e",
+        "text": "Sistem pertukaran barter antarpulau secara tertutup"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pasal 33 ayat (1) menegaskan perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan.",
+      "per_option": {
+        "a": "Pasar bebas murni tanpa kendali bertentangan dengan asas demokrasi ekonomi Pancasila.",
+        "b": "Teks konstitusi menyatakan perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan.",
+        "c": "Monopoli mutlak mematikan inisiatif kreatif ekonomi rakyat.",
+        "d": "Konsentrasi modal pada segelintir elit memicu ketimpangan sosial tajam.",
+        "e": "Sistem barter tertutup tidak relevan dengan perdagangan ekonomi terbuka modern berkeadilan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-010",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "anggaran-pendidikan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Alokasi anggaran pendidikan sekurang-kurangnya 20% dari APBN dan APBD bertujuan untuk memajukan ilmu pengetahuan dan teknologi dengan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menghapuskan seluruh kurikulum ilmu sosial dan sejarah kebangsaan"
+      },
+      {
+        "option_id": "b",
+        "text": "Mengutamakan sertifikasi komersial berbiaya mahal bagi seluruh guru dan dosen"
+      },
+      {
+        "option_id": "c",
+        "text": "Membiayai proyek politik instansi pendidikan tanpa audit pertanggungjawaban"
+      },
+      {
+        "option_id": "d",
+        "text": "Membatasi riset teknologi hanya pada bidang militer dan persenjataan"
+      },
+      {
+        "option_id": "e",
+        "text": "Menjunjung tinggi nilai-nilai agama dan persatuan bangsa untuk kemajuan peradaban (Pasal 31 ayat 5)"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pasal 31 ayat (5) mengamanatkan pemerintah memajukan Iptek dengan menjunjung tinggi nilai agama dan persatuan bangsa.",
+      "per_option": {
+        "a": "Pendidikan nasional mengintegrasikan Iptek dengan budi pekerti dan sejarah kebangsaan.",
+        "b": "Sertifikasi guru bertujuan meningkatkan kompetensi pedagogis, bukan komersialisasi.",
+        "c": "Seluruh dana APBN pendidikan wajib dikelola secara akuntabel dan diaudit BPK.",
+        "d": "Riset mencakup seluruh aspek peradaban, termasuk ketahanan pangan, kesehatan, dan TI.",
+        "e": "Konstitusi secara tegas memadukan kemajuan Iptek dengan keluhuran nilai agama dan persatuan bangsa."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-011",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "kewenangan-perubahan-uud",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Pasal 37 UUD 1945, usul perubahan pasal-pasal UUD dapat diagendakan dalam sidang MPR apabila diajukan oleh sekurang-kurangnya...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "1/2 dari jumlah anggota DPR dan dihadiri oleh seluruh pimpinan partai politik"
+      },
+      {
+        "option_id": "b",
+        "text": "1/4 dari jumlah anggota DPD dan disetujui langsung oleh Mahkamah Konstitusi"
+      },
+      {
+        "option_id": "c",
+        "text": "1/3 dari jumlah anggota MPR dan dihadiri oleh sekurang-kurangnya 2/3 dari jumlah anggota MPR"
+      },
+      {
+        "option_id": "d",
+        "text": "Seluruh anggota dewan kabinet kepresidenan dalam sidang paripurna"
+      },
+      {
+        "option_id": "e",
+        "text": "Mayoritas mutlak 3/4 dari seluruh gubernur provinsi di Indonesia"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pasal 37: usul diajukan min 1/3 anggota MPR, sidang dihadiri min 2/3 anggota, putusan diambil min 50%+1 seluruh anggota.",
+      "per_option": {
+        "a": "Syarat usul adalah 1/3 dari jumlah anggota MPR secara tertulis.",
+        "b": "Kewenangan amendemen ada pada MPR, bukan persetujuan sepihak MK.",
+        "c": "Pasal 37 ayat (1) dan (3) mengatur kuorum usul 1/3 dan kuorum kehadiran 2/3 anggota MPR.",
+        "d": "Kabinet eksekutif tidak memiliki hak konstitusional mengubah naskah UUD.",
+        "e": "Gubernur daerah memimpin eksekutif daerah, sedangkan kewenangan amendemen konstitusi berada pada MPR."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-02-uud-1945-amendemen-012",
+    "topic_id": "twk-02-uud-1945-amendemen",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pasal-7c-presiden-dpr",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Salah satu perbaikan mendasar dalam ketatanegaraan Indonesia pasca-amendemen untuk mencegah kembalinya otoritarianisme adalah adanya ketentuan Pasal 7C UUD 1945 yang menyatakan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Presiden tidak dapat membekukan dan/atau membubarkan Dewan Perwakilan Rakyat"
+      },
+      {
+        "option_id": "b",
+        "text": "DPR memiliki kekuasaan mutlak mencopot menteri kabinet tanpa persetujuan Presiden"
+      },
+      {
+        "option_id": "c",
+        "text": "Presiden dapat menjabat tanpa batasan periode asalkan terpilih dalam pemilu langsung"
+      },
+      {
+        "option_id": "d",
+        "text": "Mahkamah Agung berhak membatalkan hasil pemilihan umum kepala daerah secara sepihak"
+      },
+      {
+        "option_id": "e",
+        "text": "Panglima TNI memegang hak veto terhadap setiap rancangan undang-undang anggaran"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 7C menjamin kedudukan DPR tidak dapat dibubarkan oleh Presiden, mengakhiri preseden masa lalu.",
+      "per_option": {
+        "a": "Pasal 7C secara tegas melarang Presiden membekukan atau membubarkan DPR sebagai mitra sejajar.",
+        "b": "Menteri diangkat dan diberhentikan oleh Presiden karena kabinet bertanggung jawab kepada Presiden.",
+        "c": "Masa jabatan Presiden dibatasi secara ketat maksimal dua periode (Pasal 7).",
+        "d": "Sengketa pemilu kepala daerah menjadi kewenangan peradilan sesuai mandat undang-undang.",
+        "e": "TNI tunduk pada supremasi sipil dan kebijakan politik negara."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-02-uud-1945-amendemen"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

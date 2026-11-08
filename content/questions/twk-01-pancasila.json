@@ -973,5 +973,530 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-006",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pengamalan-sila-1",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang ASN IT ditugaskan memelihara server pada hari besar keagamaan rekan kerjanya. Sikap yang paling mencerminkan pengamalan Sila Pertama Pancasila adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menolak tugas pemeliharaan karena menganggap hari libur keagamaan berlaku mutlak untuk seluruh pegawai tanpa kecuali"
+      },
+      {
+        "option_id": "b",
+        "text": "Bersedia bertukar jadwal piket pemeliharaan secara sukarela untuk menghormati hak ibadah rekan kerja"
+      },
+      {
+        "option_id": "c",
+        "text": "Meminta rekan kerja yang sedang merayakan hari besar untuk tetap hadir membantu pemantauan sistem dari rumah"
+      },
+      {
+        "option_id": "d",
+        "text": "Menyerahkan tanggung jawab pemeliharaan server sepenuhnya kepada staf outsourcing tanpa pengawasan"
+      },
+      {
+        "option_id": "e",
+        "text": "Meminta kompensasi finansial berlipat sebelum bersedia menjalankan tugas dinas pemeliharaan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Sila Pertama menekankan toleransi dan penghormatan terhadap kebebasan menjalankan ibadah dan perayaan keagamaan rekan kerja.",
+      "per_option": {
+        "a": "Menolak tugas dinas tanpa kompromi mengabaikan kelangsungan layanan publik kritis.",
+        "b": "Sikap proaktif bertukar jadwal piket menghargai hak beribadah rekan kerja sesuai nilai ketuhanan.",
+        "c": "Memaksa rekan yang merayakan hari besar untuk bekerja melanggar prinsip toleransi beragama.",
+        "d": "Lepas tangan kepada outsourcing tanpa pengawasan melanggar akuntabilitas kedinasan ASN.",
+        "e": "Menuntut kompensasi berlebih mencerminkan orientasi materi daripada pengabdian toleran."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-007",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pengamalan-sila-2",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam perancangan aplikasi bantuan sosial, tim pengembang menemukan adanya potensi diskriminasi algoritma terhadap kelompok masyarakat rentan. Tindakan yang mencerminkan Sila Kedua Pancasila adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Melanjutkan peluncuran aplikasi apa adanya dengan pertimbangan efisiensi waktu penyelesaian proyek sistem"
+      },
+      {
+        "option_id": "b",
+        "text": "Menghapus fitur verifikasi kelayakan otomatis dan mengalihkan seluruh validasi manual kepada pejabat lokal"
+      },
+      {
+        "option_id": "c",
+        "text": "Mengkalibrasi ulang parameter algoritma agar adil, inklusif, dan tidak membedakan latar belakang sosial penerima hak"
+      },
+      {
+        "option_id": "d",
+        "text": "Menyembunyikan temuan bias data tersebut dari laporan uji kelayakan sistem demi menjaga reputasi instansi"
+      },
+      {
+        "option_id": "e",
+        "text": "Membatasi akses pendaftaran aplikasi hanya untuk warga yang memiliki perangkat ponsel pintar tipe terbaru"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Sila Kedua menjamin perlakuan yang adil, manusiawi, dan tidak diskriminatif terhadap seluruh warga negara.",
+      "per_option": {
+        "a": "Membiarkan bias algoritma melanggar prinsip keadilan dan kemanusiaan yang beradab.",
+        "b": "Menghapus otomatisasi secara total menimbulkan inefisiensi tanpa menyelesaikan akar masalah teknis.",
+        "c": "Mengkalibrasi ulang algoritma memastikan perlakuan setara dan adil bagi seluruh lapisan masyarakat.",
+        "d": "Menutup-nutupi kelemahan sistem bertentangan dengan prinsip transparansi dan kejujuran ilmiah.",
+        "e": "Membatasi spesifikasi perangkat mendiskriminasi masyarakat ekonomi menengah ke bawah."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-008",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pengamalan-sila-3",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Saat terjadi insiden siber yang menyerang basis data kependudukan nasional, sikap ASN IT yang berlandaskan Sila Ketiga Pancasila adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengutamakan koordinasi tanggap darurat dan keselamatan data nasional di atas ego sektoral institusi sendiri"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyalahkan unit kerja instansi lain di media sosial untuk melepaskan diri dari tuntutan publik"
+      },
+      {
+        "option_id": "c",
+        "text": "Menutup akses komunikasi data secara sepihak tanpa memberitahu lembaga pengelola keamanan siber negara"
+      },
+      {
+        "option_id": "d",
+        "text": "Menunggu arahan tertulis berbelit-belit sementara kebocoran data terus berlangsung secara masif"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengarsipkan data cadangan di server pribadi yang tidak terdaftar demi keamanan data unit sendiri"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Sila Ketiga mengamanatkan persatuan bangsa dan menolak ego sektoral demi keutuhan serta keselamatan nasional.",
+      "per_option": {
+        "a": "Sinergi tanggap darurat lintas instansi menomorsatukan persatuan dan keutuhan keamanan negara.",
+        "b": "Menyalahkan pihak lain mencederai soliditas aparatur negara dalam menghadapi krisis.",
+        "c": "Memutus koordinasi memperlambat langkah penanganan insiden siber terpadu.",
+        "d": "Pasif menunggu birokrasi saat darurat mengorbankan kepentingan publik yang lebih besar.",
+        "e": "Menyimpan data dinas di server pribadi ilegal melanggar hukum dan protokol keamanan informasi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-009",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pengamalan-sila-4",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam forum koordinasi SPBE, terjadi perdebatan hangat mengenai pemilihan framework perangkat lunak standar. Sikap yang selaras dengan Sila Keempat Pancasila adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Memaksakan framework pilihan sendiri dengan ancaman tidak akan ikut serta dalam proses pengkodean"
+      },
+      {
+        "option_id": "b",
+        "text": "Membiarkan rapat berlarut-larut tanpa keputusan hingga batas waktu proyek berakhir secara mandek"
+      },
+      {
+        "option_id": "c",
+        "text": "Mengambil keputusan voting kilat tanpa memberi kesempatan penjelasan bagi opsi alternatif yang kredibel"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengedepankan musyawarah berbasis kajian teknis objektif dan menghargai konsensus bersama secara bertanggung jawab"
+      },
+      {
+        "option_id": "e",
+        "text": "Menyerahkan keputusan sepihak kepada vendor eksternal tanpa mempertimbangkan kedaulatan teknologi instansi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Sila Keempat mengedepankan musyawarah yang dipimpin oleh hikmat kebijaksanaan demi mencapai mufakat.",
+      "per_option": {
+        "a": "Egoisme dan ancaman memboikot bertentangan dengan semangat kekeluargaan permusyawaratan.",
+        "b": "Berlarut-larut tanpa hasil menunjukkan ketiadaan kepemimpinan bijaksana.",
+        "c": "Voting tanpa telaah mendalam mengabaikan substansi kebenaran teknis.",
+        "d": "Musyawarah berbasis kajian objektif mencerminkan kebijaksanaan dalam permusyawaratan perwakilan.",
+        "e": "Melepas kedaulatan teknologi kepada vendor swasta merugikan kepentingan negara jangka panjang."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-010",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pengamalan-sila-5",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pemerataan fasilitas laboratorium komputer dan koneksi internet di sekolah-sekolah perbatasan adalah wujud pengamalan Sila Kelima Pancasila karena...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mendorong penjualan produk gawai dari produsen multinasional tertentu di daerah pedesaan"
+      },
+      {
+        "option_id": "b",
+        "text": "Merupakan syarat administratif belaka agar instansi memperoleh penghargaan dari organisasi internasional"
+      },
+      {
+        "option_id": "c",
+        "text": "Dapat dijadikan sumber pendapatan retribusi daerah baru bagi pemerintah kabupaten setempat"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengurangi beban anggaran pusat dengan membebankan biaya pemeliharaan mandiri pada warga setempat"
+      },
+      {
+        "option_id": "e",
+        "text": "Menjamin keadilan sosial bagi seluruh generasi bangsa untuk memperoleh sarana belajar setara"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Sila Kelima menjamin hak keadilan sosial dan pemerataan akses pendidikan serta teknologi bagi segenap warga.",
+      "per_option": {
+        "a": "Pemerataan adalah amanat keadilan konstitusional, bukan ajang komersialisasi merek gawai.",
+        "b": "Kewajiban negara berakar pada nilai luhur Pancasila, bukan sekadar mengejar piagam penghargaan.",
+        "c": "Fasilitas pendidikan dasar adalah layanan publik gratis, bukan obyek retribusi komersial.",
+        "d": "Membebani warga tidak mampu di perbatasan bertolak belakang dengan keadilan sosial.",
+        "e": "Keadilan sosial terwujud nyata saat anak-anak di daerah perbatasan menikmati akses belajar setara."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-011",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "sejarah-piagam-jakarta",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Penghapusan tujuh kata dalam Piagam Jakarta pada tanggal 18 Agustus 1945 oleh para pendiri bangsa menunjukkan bahwa...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Terjadi intervensi militer asing yang memaksa penyeragaman ideologi negara"
+      },
+      {
+        "option_id": "b",
+        "text": "Para pendiri bangsa memiliki kebesaran jiwa dan kenegarawanan demi persatuan Republik Indonesia"
+      },
+      {
+        "option_id": "c",
+        "text": "Para tokoh Islam tidak peduli dengan nilai-nilai syariat dalam kehidupan pribadi dan bermasyarakat"
+      },
+      {
+        "option_id": "d",
+        "text": "Konstitusi negara disusun secara tergesa-gesa tanpa melalui perdebatan konseptual yang matang"
+      },
+      {
+        "option_id": "e",
+        "text": "Sistem pemerintahan federal resmi disepakati untuk menggantikan cita-cita negara kesatuan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Penghapusan tujuh kata menunjukkan kenegarawanan para tokoh bangsa demi merekatkan persatuan dari barat hingga timur.",
+      "per_option": {
+        "a": "Keputusan murni hasil musyawarah kenegarawanan putra bangsa, bukan desakan kekuatan asing.",
+        "b": "Kebesaran jiwa para pendiri bangsa berhasil menyelamatkan persatuan bangsa majemuk sejak hari pertama kemerdekaan.",
+        "c": "Tokoh Islam justru menunjukkan teladan pengorbanan tertinggi demi kemaslahatan persatuan nasional.",
+        "d": "Perdebatan BPUPK dan PPKI berlangsung sangat mendalam, filosofis, dan komprehensif.",
+        "e": "Konsensus para pendiri bangsa secara konsisten adalah bentuk Negara Kesatuan Republik Indonesia."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-01-pancasila-012",
+    "topic_id": "twk-01-pancasila",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "ideologi-terbuka",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Sebagai ideologi terbuka, dimensi fleksibilitas Pancasila bermakna bahwa...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Sila-sila dalam Pancasila dapat diganti sewaktu-waktu melalui keputusan menteri hukum"
+      },
+      {
+        "option_id": "b",
+        "text": "Pancasila dapat digabungkan dengan paham komunisme dan liberalisme menjadi ideologi campuran"
+      },
+      {
+        "option_id": "c",
+        "text": "Pancasila memiliki keluwesan merespons tantangan zaman melalui penafsiran instrumental dan praksis tanpa mengubah nilai dasarnya"
+      },
+      {
+        "option_id": "d",
+        "text": "Masyarakat bebas melanggar ketentuan hukum asalkan memiliki niat subjektif yang baik"
+      },
+      {
+        "option_id": "e",
+        "text": "Pemerintah berwenang membubarkan lembaga negara tanpa dasar mekanisme konstitusi formal"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Dimensi fleksibilitas ideologi terbuka memampukan adaptasi perkembangan Iptek dan zaman melalui nilai instrumental.",
+      "per_option": {
+        "a": "Nilai dasar Pancasila bersifat tetap dan tidak boleh diubah oleh pejabat manapun.",
+        "b": "Pancasila memiliki kepribadian luhur tersendiri dan menolak paham ateisme maupun individualisme ekstrem.",
+        "c": "Keluwesan instrumental memungkinkan regulasi SPBE dan UU siber tumbuh berlandaskan nilai dasar luhur bangsa.",
+        "d": "Ketaatan pada hukum positif adalah cerminan keteraturan bangsa beradab.",
+        "e": "Penyelenggaraan negara wajib patuh pada batas-batas kewenangan konstitusi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-01-pancasila"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

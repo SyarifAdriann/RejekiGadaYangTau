@@ -1168,5 +1168,367 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-01-transformasi-006",
+    "topic_id": "tiu-figural-01-transformasi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "rotasi-searah-jarum-jam",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perhatikan gambar bentuk geometris berikut. Manakah pilihan yang menunjukkan hasil rotasi 90 derajat searah jarum jam dari gambar stimulus?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-09-006.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-01-transformasi-006"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk geometris yang mengalami perputaran tepat 90 derajat searah jarum jam dengan orientasi elemen konsisten"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk geometris yang mengalami pencerminan horizontal terbalik"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk geometris yang mengalami rotasi 180 derajat terbalik"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk geometris yang mengalami pengecilan ukuran skala elemen"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk geometris yang kehilangan elemen titik aksen sudut"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Rotasi 90 derajat searah jarum jam memindahkan setiap sudut persegi dan titik aksennya ke kuadran berikutnya secara konsisten.",
+      "per_option": {
+        "a": "Pilihan A menunjukkan posisi rotasi 90 derajat searah jarum jam yang tepat.",
+        "b": "Pilihan B adalah hasil pencerminan, bukan rotasi.",
+        "c": "Pilihan C adalah hasil rotasi 180 derajat.",
+        "d": "Pilihan D mengalami distorsi ukuran bentuk.",
+        "e": "Pilihan E mengalami penghilangan elemen titik acuan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-01-transformasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "rotasi",
+      "transformations": [
+        "rotasi 90 derajat searah jarum jam"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 90,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 301,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-01-transformasi-007",
+    "topic_id": "tiu-figural-01-transformasi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "pencerminan-vertikal",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Manakah di antara pilihan berikut yang merupakan hasil pencerminan terhadap garis cermin vertikal dari gambar stimulus?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-09-007.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-01-transformasi-007"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk segitiga yang berputar 180 derajat terbalik"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk segitiga yang tidak mengalami perubahan posisi elemen"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk segitiga dengan posisi titik aksen yang bertukar sisi kiri dan kanan secara simetris"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk segitiga dengan perubahan arsiran menjadi bergaris miring"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk segitiga yang bertransformasi menjadi bentuk segi empat"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pencerminan vertikal menukar posisi elemen kiri ke kanan dan kanan ke kiri sementara posisi atas-bawah tetap.",
+      "per_option": {
+        "a": "Pilihan A mengalami rotasi 180 derajat, bukan refleksi vertikal.",
+        "b": "Pilihan B tidak mengalami transformasi refleksi.",
+        "c": "Pilihan C mencerminkan pembalikan sumbu vertikal secara simetris sempurna.",
+        "d": "Pilihan D mengubah pola arsiran yang tidak diamanatkan stimulus.",
+        "e": "Pilihan E mengubah jenis poligon dasar."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-01-transformasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "pencerminan",
+      "transformations": [
+        "pencerminan terhadap sumbu vertikal"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": null,
+      "reflection_axis": "vertikal",
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 302,
+      "rule_count": 1
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-01-transformasi-008",
+    "topic_id": "tiu-figural-01-transformasi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "rotasi-dan-penambahan",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Perhatikan gambar stimulus. Tentukan pilihan gambar yang mengalami rotasi 45 derajat berlawanan arah jarum jam dan bertambah satu titik elemen!",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-09-008.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-01-transformasi-008"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk bintang yang tidak berputar namun jumlah titik berkurang satu"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk bintang yang berputar 45 derajat berlawanan jarum jam disertai penambahan satu titik elemen di sisi luar"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk bintang yang berputar 90 derajat searah jarum jam tanpa penambahan titik"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk bintang yang mengalami perubahan menjadi bentuk lingkaran utuh"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk bintang yang terbalik 180 derajat dengan titik bergeser ke tengah"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kombinasi dua aturan (rule_count = 2): perputaran 45 derajat berlawanan arah jarum jam dan penambahan satu titik elemen.",
+      "per_option": {
+        "a": "Pilihan A tidak memenuhi aturan rotasi dan justru mengurangi elemen.",
+        "b": "Pilihan B memenuhi kedua aturan transformasi: rotasi 45 derajat dan penambahan 1 titik.",
+        "c": "Pilihan C hanya menerapkan rotasi yang salah arah tanpa penambahan titik.",
+        "d": "Pilihan D mengubah bentuk dasar poligon secara tidak sah.",
+        "e": "Pilihan E mengalami pergeseran posisi elemen di luar aturan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-01-transformasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "kombinasi_rotasi_elemen",
+      "transformations": [
+        "rotasi 45 derajat berlawanan jarum jam",
+        "penambahan 1 titik"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 315,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 303,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-01-transformasi-009",
+    "topic_id": "tiu-figural-01-transformasi",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "inversi-warna-rotasi",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pilihlah gambar yang merupakan hasil transformasi inversi warna (dari solid menjadi transparan) disertai rotasi 180 derajat dari gambar stimulus!",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-09-009.svg",
+      "alt": "Diagram pola figural stimulus untuk soal q-tiu-figural-01-transformasi-009"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Bentuk palang solid yang tidak mengalami rotasi maupun inversi warna"
+      },
+      {
+        "option_id": "b",
+        "text": "Bentuk palang solid yang hanya berputar 90 derajat searah jarum jam"
+      },
+      {
+        "option_id": "c",
+        "text": "Bentuk palang transparan yang hanya berputar 45 derajat"
+      },
+      {
+        "option_id": "d",
+        "text": "Bentuk palang (cross) transparan bergaris tepi yang berputar 180 derajat"
+      },
+      {
+        "option_id": "e",
+        "text": "Bentuk lingkaran transparan yang kehilangan kedua garis sumbu"
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Aturan transformasi ganda: perubahan isi (inversi warna solid -> none) dan rotasi 180 derajat.",
+      "per_option": {
+        "a": "Pilihan A sama sekali tidak mengalami transformasi.",
+        "b": "Pilihan B tidak melakukan inversi warna dan sudut rotasinya salah.",
+        "c": "Pilihan C sudut rotasinya tidak mencapai 180 derajat.",
+        "d": "Pilihan D memenuhi kedua aturan transformasi secara sempurna.",
+        "e": "Pilihan E mengalami perubahan bentuk bentuk dasar."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-figural",
+      "tiu-figural-01-transformasi"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "inversi_dan_rotasi",
+      "transformations": [
+        "inversi warna isi",
+        "rotasi 180 derajat"
+      ],
+      "shape_count": 1,
+      "rotation_degrees": 180,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 304,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.4"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

@@ -973,5 +973,530 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-006",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "peristiwa-rengasdengklok",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tujuan utama golongan muda membawa Ir. Soekarno dan Drs. Mohammad Hatta ke Rengasdengklok pada tanggal 16 Agustus 1945 adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menjauhkan kedua pemimpin bangsa dari pengaruh Jepang agar kemerdekaan diproklamasikan atas kekuatan bangsa sendiri"
+      },
+      {
+        "option_id": "b",
+        "text": "Memaksa kedua tokoh menandatangani penyerahan kekuasaan kepada komandan militer Sekutu"
+      },
+      {
+        "option_id": "c",
+        "text": "Mengamankan kedua pemimpin dari kejaran pasukan Belanda yang mendarat di pelabuhan Jakarta"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengadakan perundingan pembagian kursi menteri kabinet pertama Republik Indonesia"
+      },
+      {
+        "option_id": "e",
+        "text": "Menyembunyikan naskah otentik naskah proklamasi di bunker bawah tanah militer PETA"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Peristiwa Rengasdengklok menegaskan tekad para pemuda agar proklamasi kemerdekaan murni karya bangsa sendiri, bukan \"hadiah\" Jepang.",
+      "per_option": {
+        "a": "Golongan muda mendesak proklamasi segera diumumkan tanpa menunggu izin dari pihak militer Jepang (Gunseikan).",
+        "b": "Kemerdekaan diproklamasikan mandiri, bukan menyerahkan kekuasaan kepada Sekutu.",
+        "c": "Pasukan Belanda (NICA) baru mendarat beberapa minggu setelah proklamasi kemerdekaan dikumandangkan.",
+        "d": "Penyusunan kabinet dilakukan setelah proklamasi pada sidang PPKI lanjutan.",
+        "e": "Naskah proklamasi baru dirumuskan pada malam harinya di kediaman Laksamana Tadashi Maeda di Jakarta."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.11"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-007",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "perjanjian-linggarjati",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam Perundingan Linggarjati yang ditandatangani pada Maret 1947, Belanda mengakui kedaulatan de facto Republik Indonesia atas wilayah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Seluruh wilayah bekas Hindia Belanda dari Sabang sampai Merauke"
+      },
+      {
+        "option_id": "b",
+        "text": "Jawa, Madura, dan Sumatera"
+      },
+      {
+        "option_id": "c",
+        "text": "Pulau Jawa, Bali, dan Nusa Tenggara Barat"
+      },
+      {
+        "option_id": "d",
+        "text": "Sumatera, Kalimantan Barat, dan Sulawesi Selatan"
+      },
+      {
+        "option_id": "e",
+        "text": "Hanya wilayah Daerah Istimewa Yogyakarta dan sekitarnya"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Perjanjian Linggarjati: Belanda mengakui secara de facto wilayah Republik Indonesia atas Jawa, Madura, dan Sumatera.",
+      "per_option": {
+        "a": "Pengakuan atas seluruh wilayah nusantara baru tercapai setelah perjuangan diplomasi panjang dan KMB 1949.",
+        "b": "Wilayah de facto RI dalam Perjanjian Linggarjati disepakati meliputi Jawa, Madura, dan Sumatera.",
+        "c": "Bali dan Nusa Tenggara saat itu berada di bawah kontrol bentukan negara boneka Belanda (NIT).",
+        "d": "Kalimantan dan Sulawesi tidak termasuk dalam cakupan pengakuan de facto Linggarjati.",
+        "e": "Wilayah RI yang menyempit hanya seputar Yogyakarta terjadi akibat Perjanjian Renville 1948."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.11"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-008",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "pemerintah-darurat-pdri",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Saat Agresi Militer Belanda II tanggal 19 Desember 1948 melumpuhkan ibukota Yogyakarta dan menawan Soekarno-Hatta, keberlangsungan Republik Indonesia diselamatkan melalui mandat pembentukan...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pemerintahan Pengasingan di markas besar Perserikatan Bangsa-Bangsa di New York"
+      },
+      {
+        "option_id": "b",
+        "text": "Komando Gerilya Semesta di bawah pimpinan tunggal Kolonel A.H. Nasution di Bandung"
+      },
+      {
+        "option_id": "c",
+        "text": "Pemerintah Darurat Republik Indonesia (PDRI) di Bukittinggi yang dipimpin oleh Mr. Sjafruddin Prawiranegara"
+      },
+      {
+        "option_id": "d",
+        "text": "Negara Pasundan Merdeka di bawah pengawasan komisi tiga negara penengah"
+      },
+      {
+        "option_id": "e",
+        "text": "Dewan Perwakilan Sementara di pengasingan Pulau Bangka pimpinan Sutan Sjahrir"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Presiden Soekarno mengirim kawat mandat kepada Mr. Sjafruddin Prawiranegara di Sumatera untuk membentuk PDRI.",
+      "per_option": {
+        "a": "Perjuangan diplomasi di PBB didukung oleh delegasi RI, namun pemerintahan resmi dipertahankan oleh PDRI di Sumatera.",
+        "b": "Jenderal Soedirman dan Nasution memimpin perang gerilya di pedalaman, sementara kepemimpinan politik dipegang PDRI.",
+        "c": "PDRI di Sumatera membuktikan kepada dunia internasional bahwa pemerintahan Republik Indonesia tidak pernah runtuh.",
+        "d": "Negara Pasundan adalah negara federal boneka bentukan van Mook untuk memecah belah Indonesia.",
+        "e": "Sutan Sjahrir berjuang di jalur diplomasi luar negeri PBB dan internasional."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.11"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-009",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "serangan-umum-1-maret-1949",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Arti strategis Serangan Umum 1 Maret 1949 di Yogyakarta bagi perjuangan mempertahankan kemerdekaan adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengusir seluruh tentara Belanda dari seluruh wilayah kepulauan nusantara dalam satu hari"
+      },
+      {
+        "option_id": "b",
+        "text": "Menjadi penanda berakhirnya seluruh rangkaian perundingan diplomasi meja bundar"
+      },
+      {
+        "option_id": "c",
+        "text": "Menghancurkan seluruh armada kapal perang angkatan laut Belanda di Laut Jawa"
+      },
+      {
+        "option_id": "d",
+        "text": "Membuktikan kepada dunia internasional dan PBB bahwa TNI dan eksistensi Republik Indonesia masih sangat kuat"
+      },
+      {
+        "option_id": "e",
+        "text": "Mengakibatkan Belanda menyerah tanpa syarat kepada pimpinan panglima TNI di Yogyakarta"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Serangan Umum 1 Maret selama 6 jam berhasil mematahkan propaganda Belanda yang mengklaim RI dan TNI sudah musnah.",
+      "per_option": {
+        "a": "Serangan Umum berlangsung selama 6 jam untuk menduduki Yogyakarta guna membantah propaganda Belanda di PBB.",
+        "b": "Perundingan KMB baru diselenggarakan beberapa bulan setelahnya pada akhir tahun 1949.",
+        "c": "Serangan Umum adalah operasi gerilya darat gabungan TNI dan rakyat di kawasan ibukota Yogyakarta.",
+        "d": "Secara politis dan diplomatik, serangan ini membuka mata PBB bahwa RI masih berdaulat dan militernya eksis.",
+        "e": "Belanda baru mengakui kedaulatan setelah perundingan Roem-Royen dan KMB Den Haag."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.11"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-010",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "integritas-tokoh-hatta",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Drs. Mohammad Hatta dikenal sebagai teladan integritas tertinggi bangsa Indonesia. Salah satu kisah nyata yang menggambarkan kesederhanaan dan kejujuran beliau hingga akhir hayat adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyimpan guntingan iklan sepatu Bally dalam buku catatannya tanpa pernah mampu membelinya karena menolak memanfaatkan uang negara"
+      },
+      {
+        "option_id": "b",
+        "text": "Mengalihkan tanah hibah perkebunan sawit negara atas nama keluarga besarnya di Sumatera"
+      },
+      {
+        "option_id": "c",
+        "text": "Meminta jatah saham pada perusahaan tambang minyak asing yang beroperasi di wilayah Indonesia"
+      },
+      {
+        "option_id": "d",
+        "text": "Menerima hadiah mobil mewah dari pengusaha swasta dengan imbalan izin konsesi perdagangan"
+      },
+      {
+        "option_id": "e",
+        "text": "Menggunakan fasilitas pesawat kepresidenan untuk keperluan liburan pribadi sanak saudaranya"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kisah Bung Hatta dan sepatu Bally menjadi simbol abadi integritas, kesederhanaan, dan kehati-hatian mengelola keuangan negara.",
+      "per_option": {
+        "a": "Bung Hatta menolak menggunakan pos anggaran negara untuk kepentingan pribadi meskipun beliau adalah Wakil Presiden.",
+        "b": "Bung Hatta sangat membenci korupsi dan nepotisme, hidup dari uang pensiun yang sangat terbatas.",
+        "c": "Bung Hatta tidak pernah mau menerima gratifikasi atau saham dari korporasi manapun.",
+        "d": "Bung Hatta menolak segala bentuk pemberian hadiah yang terkait dengan jabatannya.",
+        "e": "Bung Hatta memisahkan secara tegas antara fasilitas dinas negara dan kebutuhan pribadi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.11"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-011",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "integritas-jenderal-soedirman",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Keteladanan kepemimpinan Panglima Besar Jenderal Soedirman saat memimpin perang gerilya mempertahankan kemerdekaan adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menyerah kepada pasukan Belanda di dalam keraton agar mendapat pengobatan dokter spesialis"
+      },
+      {
+        "option_id": "b",
+        "text": "Menginstruksikan seluruh prajurit meletakkan senjata dan menunggu bantuan logistik Sekutu"
+      },
+      {
+        "option_id": "c",
+        "text": "Menyembunyikan diri di luar negeri dan memantau pertempuran melalui siaran radio jarak jauh"
+      },
+      {
+        "option_id": "d",
+        "text": "Menuntut jabatan politik tertinggi di kabinet sebelum bersedia memimpin taktik perang"
+      },
+      {
+        "option_id": "e",
+        "text": "Memilih keluar masuk hutan memimpin pasukan gerilya dalam kondisi sakit paru-paru berat demi menjaga kehormatan kedaulatan bangsa"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Jenderal Soedirman menolak beristirahat dan bergerilya dengan ditandu, menunjukkan loyalitas dan pengorbanan tanpa pamrih.",
+      "per_option": {
+        "a": "Jenderal Soedirman menolak tawaran menyerah dan memilih terus berjuang bersama prajuritnya di medan laga.",
+        "b": "Soedirman memegang teguh prinsip TNI tidak akan pernah menyerah selama hayat masih dikandung badan.",
+        "c": "Beliau memimpin langsung di garis depan bersama rakyat di pedalaman Jawa.",
+        "d": "Soedirman adalah jenderal lapangan yang hidup murni demi kemerdekaan bangsa tanpa pamrih kekuasaan politik.",
+        "e": "Keteguhan memimpin perang gerilya dalam kondisi fisik kritis membuktikan dedikasi tertinggi bela negara."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.11"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-08-sejarah-perjuangan-012",
+    "topic_id": "twk-08-sejarah-perjuangan",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "konferensi-meja-bundar",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Konferensi Meja Bundar (KMB) yang diselenggarakan di Den Haag pada akhir tahun 1949 menghasilkan keputusan penting, yaitu...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Indonesia resmi menjadi anggota persemakmuran (commonwealth) di bawah mahkota Kerajaan Belanda"
+      },
+      {
+        "option_id": "b",
+        "text": "Belanda menyerahkan dan mengakui kedaulatan Indonesia secara penuh dan tanpa syarat kepada Republik Indonesia Serikat (RIS)"
+      },
+      {
+        "option_id": "c",
+        "text": "Wilayah Irian Barat diserahkan seketika pada hari penandatanganan naskah pengakuan kedaulatan"
+      },
+      {
+        "option_id": "d",
+        "text": "Indonesia wajib membayar ganti rugi seluruh persenjataan perang tentara Sekutu selama perang Pasifik"
+      },
+      {
+        "option_id": "e",
+        "text": "Sistem ketatanegaraan Indonesia diubah menjadi monarki konstitusional dengan gubernur jenderal"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Hasil utama KMB: pengakuan kedaulatan kepada RIS pada 27 Desember 1949, dengan penundaan penyelesaian Irian Barat 1 tahun.",
+      "per_option": {
+        "a": "Indonesia adalah negara republik merdeka yang berdaulat penuh, bukan dominion persemakmuran Belanda.",
+        "b": "KMB mengakhiri konflik bersenjata dengan pengakuan kedaulatan Belanda kepada RIS.",
+        "c": "Status Irian Barat disepakati akan diselesaikan melalui perundingan dalam waktu satu tahun (namun tertunda hingga 1963).",
+        "d": "Indonesia hanya menyetujui pelunasan sebagian utang Hindia Belanda, bukan biaya perang Sekutu.",
+        "e": "Bentuk negara adalah republik federal (RIS) yang tak lama kemudian kembali menjadi NKRI pada Agustus 1950."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-08-sejarah-perjuangan"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.11"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

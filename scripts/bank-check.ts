@@ -166,8 +166,9 @@ export function checkBankReadiness(options?: {
   if (examProfile) {
     const capacityReport = computeBankCapacity(qindex, topicsCatalog, examProfile);
     const distinctSessions = capacityReport.per_mode.ujian_penuh.max_distinct_sessions;
-    console.log(`[bank:check] Kapasitas simulasi SKD penuh: ${distinctSessions} sesi`);
-    console.log(`[bank:check] Target kapasitas: ${requiredCapacity} sesi`);
+    console.log(`[bank:check] Kapasitas simulasi SKD penuh: ${distinctSessions} sesi (Target: ${requiredCapacity})`);
+    console.log(`[bank:check] Kapasitas mini test: ${capacityReport.per_mode.mini_test.max_distinct_sessions} sesi`);
+    console.log(`[bank:check] Kapasitas diagnostik: ${capacityReport.per_mode.diagnostik.max_distinct_sessions} sesi`);
 
     if (distinctSessions < requiredCapacity) {
       const limitings = capacityReport.per_mode.ujian_penuh.limiting;
@@ -178,10 +179,57 @@ export function checkBankReadiness(options?: {
           subtest: limiting.subtest as 'twk' | 'tiu' | 'tkp' | 'skb_it',
           difficulty: limiting.difficulty,
           have: limiting.have,
-          need: limiting.need_per_session * requiredCapacity - limiting.have,
+          need: Math.max(1, limiting.need_per_session * requiredCapacity - limiting.have),
           reason: `Kapasitas simulasi (${distinctSessions}) kurang dari target (${requiredCapacity}). Sel pembatas: ${limiting.subtest} (${limiting.difficulty ?? 'total'}).`,
           priority: 1,
           how_to_fix: `Tambahkan soal orisinal terverifikasi untuk subtes ${limiting.subtest} kesulitan ${limiting.difficulty ?? 'sesuai kisi-kisi'} sesuai CONTENT-PIPELINE §5.`,
+        });
+      }
+    }
+
+    const miniTarget = tier === 'full' ? 5 : 3;
+    if (capacityReport.per_mode.mini_test.max_distinct_sessions < miniTarget) {
+      gaps.push({
+        gap_id: 'g-cap-mini-test',
+        kind: 'sel_simulasi',
+        have: capacityReport.per_mode.mini_test.max_distinct_sessions,
+        need: miniTarget - capacityReport.per_mode.mini_test.max_distinct_sessions,
+        reason: `Kapasitas mini test (${capacityReport.per_mode.mini_test.max_distinct_sessions}) kurang dari target (${miniTarget}).`,
+        priority: 2,
+        how_to_fix: 'Tambahkan soal bank eligible untuk memenuhi kebutuhan mini test.',
+      });
+    }
+
+    const diagTarget = tier === 'full' ? 3 : 2;
+    if (capacityReport.per_mode.diagnostik.max_distinct_sessions < diagTarget) {
+      gaps.push({
+        gap_id: 'g-cap-diagnostik',
+        kind: 'sel_simulasi',
+        have: capacityReport.per_mode.diagnostik.max_distinct_sessions,
+        need: diagTarget - capacityReport.per_mode.diagnostik.max_distinct_sessions,
+        reason: `Kapasitas diagnostik (${capacityReport.per_mode.diagnostik.max_distinct_sessions}) kurang dari target (${diagTarget}).`,
+        priority: 2,
+        how_to_fix: 'Tambahkan soal bank eligible dengan variasi kesulitan pada tiap topik.',
+      });
+    }
+  }
+
+  // 4. Periksa kuota minimum per topik (C-01)
+  for (const topic of topicsCatalog) {
+    if (topic.scope === 'skd' || (tier === 'full' && topic.scope === 'skb_it')) {
+      const topicBank = eligibleQuestions.filter((q) => q.topic_id === topic.topic_id);
+      const targetCount = tier === 'full' ? topic.question_targets.total : topic.question_targets.min_mvp;
+      if (topicBank.length < targetCount) {
+        gaps.push({
+          gap_id: `g-topik-${topic.topic_id}`,
+          kind: 'jumlah_topik',
+          topic_id: topic.topic_id,
+          subtest: (topic.subtest as 'twk' | 'tiu' | 'tkp' | 'skb_it' | null) ?? undefined,
+          have: topicBank.length,
+          need: targetCount - topicBank.length,
+          reason: `Jumlah soal eligible pada topik ${topic.topic_id} (${topicBank.length}) kurang dari target tier ${tier} (${targetCount}).`,
+          priority: 1,
+          how_to_fix: `Tambahkan ${targetCount - topicBank.length} soal orisinal terverifikasi pada topik ${topic.topic_id}.`,
         });
       }
     }
@@ -289,11 +337,6 @@ export function checkBankReadiness(options?: {
 if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith('bank-check.ts')) {
   const result = checkBankReadiness();
   if (!result.pass) {
-    // Pada cabang kerja selama pengembangan F2, tampilkan kesenjangan tanpa langsung menghentikan proses jika hanya kerangka
-    // Namun saat dipanggil dengan perintah formal, ikuti exit code
-    const isStrict = process.argv.includes('--strict-freshness');
-    if (isStrict) {
-      process.exit(1);
-    }
+    process.exit(1);
   }
 }

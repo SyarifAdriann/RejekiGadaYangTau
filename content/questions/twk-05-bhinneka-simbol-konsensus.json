@@ -973,5 +973,530 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-006",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "asal-usul-semboyan",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Frasa semboyan \"Bhinneka Tunggal Ika\" secara historis dipetik dari karya sastra klasik nusantara, yaitu...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kitab Negarakertagama karya Mpu Prapanca pada masa pemerintahan Prabu Hayam Wuruk"
+      },
+      {
+        "option_id": "b",
+        "text": "Serat Centhini karya Pakubuwana V pada era Kesultanan Mataram Islam"
+      },
+      {
+        "option_id": "c",
+        "text": "Kakawin Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit abad ke-14"
+      },
+      {
+        "option_id": "d",
+        "text": "Kitab Pararaton karya pujangga Kerajaan Singasari yang mengisahkan Ken Arok"
+      },
+      {
+        "option_id": "e",
+        "text": "Babad Tanah Jawi karya para pujangga istana Surakarta abad ke-18"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Frasa lengkap: \"Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa\" termaktub dalam pupuh 139 bait 5 Kakawin Sutasoma karya Mpu Tantular.",
+      "per_option": {
+        "a": "Negarakertagama memuat deskripsi wilayah dan tata negara Majapahit, bukan sumber semboyan Bhinneka Tunggal Ika.",
+        "b": "Serat Centhini adalah ensiklopedia sastra dan budaya Jawa abad ke-19.",
+        "c": "Kakawin Sutasoma secara otentik memuat frasa Bhinneka Tunggal Ika yang mengajarkan toleransi Siwa-Buddha.",
+        "d": "Kitab Pararaton mengisahkan riwayat raja-raja Singasari dan Majapahit.",
+        "e": "Babad Tanah Jawi adalah babad silsilah para penguasa di tanah Jawa."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-007",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "lambang-garuda-pancasila",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Tokoh bangsa yang mengetuai Panitia Lencana Negara dan merancang bentuk awal Lambang Negara Garuda Pancasila adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Sultan Hamid II (Syarif Abdul Hamid Alkadrie)"
+      },
+      {
+        "option_id": "b",
+        "text": "Mr. Muhammad Yamin"
+      },
+      {
+        "option_id": "c",
+        "text": "Ki Hadjar Dewantara"
+      },
+      {
+        "option_id": "d",
+        "text": "Prof. Dr. Soepomo"
+      },
+      {
+        "option_id": "e",
+        "text": "Raden Saleh Sjarif Boestaman"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Rancangan awal Garuda Pancasila dibuat oleh Sultan Hamid II, yang kemudian disempurnakan oleh Presiden Soekarno.",
+      "per_option": {
+        "a": "Sultan Hamid II merancang lambang Garuda Pancasila yang disetujui pemerintah RIS pada Februari 1950.",
+        "b": "Muhammad Yamin adalah anggota panitia, namun rancangannya berupa pohon beringin tidak terpilih.",
+        "c": "Ki Hadjar Dewantara adalah anggota panitia lambang negara yang memberi masukan orisinalitas figur.",
+        "d": "Soepomo adalah perancang arsitektur konstitusi UUD 1945, bukan lencana negara.",
+        "e": "Raden Saleh adalah pelukis kenamaan era kolonial abad ke-19."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-008",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "uu-24-2009-simbol-negara",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Berdasarkan Undang-Undang No. 24 Tahun 2009, perlakuan yang tepat terhadap Bendera Negara Sang Merah Putih adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Boleh digunakan sebagai pembungkus barang dagangan komersial asalkan bernuansa patriotik"
+      },
+      {
+        "option_id": "b",
+        "text": "Dapat ditulisi slogan promosi organisasi kemasyarakatan pada bagian kain berwarna putih"
+      },
+      {
+        "option_id": "c",
+        "text": "Boleh dikibarkan dalam kondisi rusak, robek, atau kusam jika berada di halaman belakang kantor"
+      },
+      {
+        "option_id": "d",
+        "text": "Wajib dikibarkan pada setiap peringatan Hari Kemerdekaan RI tanggal 17 Agustus oleh warga negara, instansi, dan perwakilan RI di luar negeri"
+      },
+      {
+        "option_id": "e",
+        "text": "Dilarang dikibarkan di lingkungan perumahan warga umum tanpa izin tertulis dari kepolisian"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "UU 24/2009 mengatur penghormatan bendera negara dan secara tegas melarang perusakan, penulisan huruf/angka, atau komersialisasi.",
+      "per_option": {
+        "a": "Pasal 24 UU 24/2009 melarang penggunaan bendera negara untuk pembungkus barang komersial.",
+        "b": "Mencoret atau menulisi bendera negara dengan huruf/angka merupakan tindak pidana larangan lambang negara.",
+        "c": "Pengibaran bendera yang rusak, robek, luntur, atau kusam dilarang oleh undang-undang.",
+        "d": "Pengibaran pada tanggal 17 Agustus adalah kewajiban warga negara dan instansi pemerintah sesuai Pasal 7.",
+        "e": "Warga negara berhak dan wajib mengibarkan bendera pada hari-hari besar nasional tanpa perlu izin polisi."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-009",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "empat-konsensus-dasar",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Empat konsensus dasar kehidupan berbangsa dan bernegara yang menjadi benteng keutuhan Indonesia meliputi...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pancasila, GBHN, Dekret Presiden 1959, dan Piagam Jakarta"
+      },
+      {
+        "option_id": "b",
+        "text": "Pancasila, UUD 1945, Negara Kesatuan Republik Indonesia, dan Bhinneka Tunggal Ika"
+      },
+      {
+        "option_id": "c",
+        "text": "UUD 1945, Konferensi Meja Bundar, Orde Pembangunan, dan Sumpah Pemuda"
+      },
+      {
+        "option_id": "d",
+        "text": "Proklamasi Kemerdekaan, Manifesto Politik, Wawasan Nusantara, dan SPBE"
+      },
+      {
+        "option_id": "e",
+        "text": "Pembukaan UUD 1945, Garis-Garis Besar Haluan Negara, APBN, dan Trias Politica"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Empat Konsensus Dasar (sering disebut Empat Pilar Kebangsaan): Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika.",
+      "per_option": {
+        "a": "GBHN dan Piagam Jakarta bukan bagian dari konsensus dasar ketatanegaraan aktif.",
+        "b": "Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika adalah empat konsensus dasar berbangsa.",
+        "c": "KMB dan Orde Pembangunan adalah rekaman babak sejarah, bukan fondasi konsensus dasar filosofis.",
+        "d": "SPBE dan Wawasan Nusantara adalah kerangka teknis dan geopolitik operasional.",
+        "e": "APBN adalah instrumen keuangan tahunan negara."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-010",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "multikulturalisme-inklusivitas",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Seorang pranata komputer pemerintah merancang antarmuka portal layanan kependudukan. Bentuk penerapan nilai Bhinneka Tunggal Ika dalam perancangan sistem tersebut adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Mengutamakan estetika ornamen kedaerahan suku pembuat aplikasi sehingga menutup ruang bagi identitas suku lain"
+      },
+      {
+        "option_id": "b",
+        "text": "Menyediakan formulir pendaftaran yang mewajibkan input identitas suku dan marga keluarga besar pemohon"
+      },
+      {
+        "option_id": "c",
+        "text": "Membatasi kuota pendaftaran harian hanya untuk warga asli yang berdomisili di pusat ibukota provinsi"
+      },
+      {
+        "option_id": "d",
+        "text": "Menggunakan dialek bahasa gaul kelompok tertentu agar aplikasi terkesan modern bagi kalangan pemuda kota"
+      },
+      {
+        "option_id": "e",
+        "text": "Menyediakan fitur aksesibilitas bagi penyandang disabilitas serta navigasi bahasa yang lugas tanpa bias kultural kelompok tertentu"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Inklusivitas digital memastikan layanan ramah bagi semua kalangan, suku, budaya, dan kelompok berkebutuhan khusus.",
+      "per_option": {
+        "a": "Aplikasi publik nasional harus netral dan mencerminkan persatuan nusantara, bukan primordialisme kedaerahan sempit.",
+        "b": "Pertanyaan diskriminatif mengenai suku/marga melanggar prinsip kesetaraan layanan publik.",
+        "c": "Pembatasan kuota geografis mencederai keadilan akses bagi warga di pulau terpencil.",
+        "d": "Bahasa resmi aplikasi publik wajib bahasa Indonesia baku yang dipahami seluruh rakyat.",
+        "e": "Aksesibilitas disabilitas dan keterbukaan tanpa bias adalah wujud kebinekaan inklusif di era digital."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-011",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "harmonisasi-hukum-adat",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Pasal 18B ayat (2) UUD 1945 mengakui dan menghormati kesatuan-kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya sepanjang...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip Negara Kesatuan Republik Indonesia"
+      },
+      {
+        "option_id": "b",
+        "text": "Mendapat pengakuan tertulis dari organisasi perhimpunan antarbangsa di luar negeri"
+      },
+      {
+        "option_id": "c",
+        "text": "Tidak memiliki hutan adat yang berdekatan dengan area izin pertambangan korporasi"
+      },
+      {
+        "option_id": "d",
+        "text": "Menerapkan sistem peradilan adat yang memiliki wewenang eksekusi pidana mati mandiri"
+      },
+      {
+        "option_id": "e",
+        "text": "Menyerahkan seluruh tanah ulayat kepada kepemilikan pribadi pejabat daerah setempat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pasal 18B ayat (2): negara mengakui masyarakat hukum adat sepanjang masih hidup, sesuai peradaban, dan prinsip NKRI.",
+      "per_option": {
+        "a": "Syarat konstitusional: sepanjang masih hidup, sesuai perkembangan zaman, dan sesuai prinsip NKRI.",
+        "b": "Pengakuan hukum adat berakar pada konstitusi nasional, bukan ketergantungan asing.",
+        "c": "Hukum adat tidak boleh bertentangan dengan HAM dan peradilan pidana nasional.",
+        "d": "Tanah ulayat dilindungi hak komunalnya dan tidak boleh dirampas sepihak.",
+        "e": "Masyarakat hukum adat diakui eksistensinya dalam bingkai negara kesatuan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-twk-05-bhinneka-simbol-konsensus-012",
+    "topic_id": "twk-05-bhinneka-simbol-konsensus",
+    "scope": "skd",
+    "subtest": "twk",
+    "tiu_area": null,
+    "subtopic": "toleransi-keberagaman-kerja",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Dalam tim pengembang sistem TI instansi pusat yang anggotanya berasal dari berbagai latar belakang etnis dan agama, langkah terbaik pemimpin tim untuk memelihara spirit kebinekaan adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membagi kelompok kerja proyek berdasarkan kesamaan latar belakang etnis untuk meminimalisasi potensi gesekan"
+      },
+      {
+        "option_id": "b",
+        "text": "Menghindari pembicaraan tugas penting dan menyerahkan seluruh pengambilan keputusan kepada staf yang paling dominan"
+      },
+      {
+        "option_id": "c",
+        "text": "Membangun budaya kerja profesional berbasis meritokrasi, saling menghargai ritual keagamaan, dan mendorong kolaborasi lintas latar belakang"
+      },
+      {
+        "option_id": "d",
+        "text": "Melarang rekan kerja mengenakan atribut keagamaan personal yang sah selama berada di lingkungan gedung instansi"
+      },
+      {
+        "option_id": "e",
+        "text": "Menetapkan jadwal lembur rutin pada jam ibadah wajib tanpa memberikan dispensasi waktu yang memadai"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Meritokrasi dan toleransi saling melengkapi untuk merawat harmoni keberagaman di lingkungan birokrasi profesional.",
+      "per_option": {
+        "a": "Segregasi etnis memecah belah persatuan dan menciptakan kotak-kotak primordial di kantor.",
+        "b": "Menghindari komunikasi justru memicu prasangka dan menurunkan produktivitas tim kerja.",
+        "c": "Meritokrasi profesional yang diimbangi penghormatan keagamaan menguatkan ikatan kebangsaan.",
+        "d": "Atribut keagamaan yang sopan dan sah dilindungi oleh hak asasi kebebasan beragama.",
+        "e": "Memaksa lembur di waktu ibadah mencederai hak konstitusional beribadah pegawai."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "twk",
+      "twk-05-bhinneka-simbol-konsensus"
+    ],
+    "regulation_dependent": true,
+    "regulation_year": 2024,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_2",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_2#2.8"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]

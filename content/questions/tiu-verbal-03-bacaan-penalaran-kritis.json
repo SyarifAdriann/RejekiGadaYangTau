@@ -973,5 +973,765 @@
     "last_verified": "2026-11-06",
     "revision": 1,
     "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-006",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "ide-pokok-spbe",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah paragraf berikut:\n\"Transformasi digital di sektor pemerintahan melalui Sistem Pemerintahan Berbasis Elektronik (SPBE) bukan sekadar pengadaan infrastruktur peladen dan komputer baru. Esensi reformasi digital terletak pada keterpaduan proses bisnis, standarisasi tata kelola data nasional, serta perubahan budaya kerja aparatur menuju keterbukaan informasi. Tanpa interoperabilitas antarsistem instansi, digitalisasi hanya akan melahirkan pulau-pulau aplikasi yang saling terisolasi dan memboroskan anggaran negara.\"\n\nIde pokok paragraf di atas adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Anggaran pengadaan server kementerian mengalami pemborosan yang sangat parah"
+      },
+      {
+        "option_id": "b",
+        "text": "Esensi SPBE terletak pada keterpaduan tata kelola dan proses bisnis, bukan sekadar infrastruktur"
+      },
+      {
+        "option_id": "c",
+        "text": "Pemerintah pusat melarang instansi daerah membuat aplikasi pelayanan baru"
+      },
+      {
+        "option_id": "d",
+        "text": "Teknologi komputer modern tidak diperlukan dalam birokrasi pemerintahan"
+      },
+      {
+        "option_id": "e",
+        "text": "Seluruh pegawai negeri wajib digantikan oleh sistem kecerdasan buatan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Ide pokok kalimat utama paragraf menegaskan esensi reformasi digital SPBE pada tata kelola data dan proses bisnis terpadu.",
+      "per_option": {
+        "a": "Pemborosan anggaran hanya dampak negatif dari ketiadaan interoperabilitas, bukan ide pokok.",
+        "b": "Ide pokok merangkum gagasan sentral paragraf mengenai hakikat sejati transformasi SPBE.",
+        "c": "Paragraf tidak melarang teknologi, melainkan menekankan keterpaduan arsitektur sistem.",
+        "d": "Komputer dan peladen tetap dibutuhkan sebagai sarana pendukung.",
+        "e": "Tidak ada wacana penggantian total pegawai dengan AI pada teks."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-007",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "fakta-vs-opini",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah kalimat-kalimat berikut:\n(1) Serangan siber ransomware berhasil melumpuhkan akses pusat data sementara di beberapa kantor dinas.\n(2) Insiden tersebut mengakibatkan gangguan antrean pada layanan paspor dan imigrasi bandara selama empat hari.\n(3) Menurut sebagian pengamat, sistem keamanan siber Indonesia merupakan yang paling lemah di kawasan Asia Tenggara.\n(4) Badan Siber dan Sandi Negara segera menerjunkan tim tanggap darurat forensik digital ke lokasi pusat data.\n\nKalimat yang berisi opini (pendapat subjektif) adalah nomor...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kalimat (3)"
+      },
+      {
+        "option_id": "b",
+        "text": "Kalimat (1)"
+      },
+      {
+        "option_id": "c",
+        "text": "Kalimat (2)"
+      },
+      {
+        "option_id": "d",
+        "text": "Kalimat (4)"
+      },
+      {
+        "option_id": "e",
+        "text": "Semua kalimat di atas adalah fakta terverifikasi"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kalimat (3) memuat frasa \"menurut sebagian pengamat\" dan penilaian subjektif superlatif \"paling lemah\".",
+      "per_option": {
+        "a": "Kalimat (3) merupakan opini karena berisi tafsir subjektif pengamat yang belum tentu memiliki tolok ukur kuantitatif mutlak.",
+        "b": "Kalimat (1) adalah kalimat fakta peristiwa serangan teknis yang terjadi secara objektif.",
+        "c": "Kalimat (2) adalah fakta peristiwa dampak durasi antrean yang dapat diverifikasi datanya.",
+        "d": "Kalimat (4) adalah fakta tindakan institusional yang dilakukan BSSN.",
+        "e": "Terdapat kalimat opini yang jelas pada kalimat nomor (3)."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-008",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "simpulan-paragraf-sdi",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah teks berikut:\n\"Kebijakan Satu Data Indonesia (SDI) dirancang untuk mengatasi fenomena tumpang-tindih data sektoral antarkementerian. Selama bertahun-tahun, data luas lahan pertanian, penerima subsidi pupuk, dan angka kemiskinan seringkali berbeda drastis antara instansi satu dengan lainnya. Dengan penerapan standar metadata baku, kode referensi tunggal, dan portal interoperabilitas, kebijakan SDI diharapkan menjadi rujukan tunggal dalam perumusan keputusan strategis pemerintah.\"\n\nSimpulan yang paling tepat dari teks tersebut adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Kementerian Pertanian adalah instansi yang paling sering memalsukan data statistik"
+      },
+      {
+        "option_id": "b",
+        "text": "Data kemiskinan di Indonesia tidak akan pernah dapat dihitung secara akurat"
+      },
+      {
+        "option_id": "c",
+        "text": "Kebijakan Satu Data Indonesia hadir untuk menyatukan standar data sektoral agar kebijakan negara berbasis data yang valid"
+      },
+      {
+        "option_id": "d",
+        "text": "Subsidi pupuk bagi petani harus dihentikan sementara sampai portal SDI selesai dibangun"
+      },
+      {
+        "option_id": "e",
+        "text": "Portal SDI hanya dapat diakses oleh peneliti perguruan tinggi negeri terakreditasi A"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Simpulan merangkum tujuan utama SDI: menghapus disparitas data melalui standarisasi untuk mendukung akurasi kebijakan publik.",
+      "per_option": {
+        "a": "Menyudutkan satu instansi adalah fitnah yang tidak tertulis pada teks.",
+        "b": "Klaim pesimistis ekstrem bertentangan dengan optimisme reformasi data dalam bacaan.",
+        "c": "Simpulan logis komprehensif merangkum latar belakang, metode standarisasi, dan tujuan strategis SDI.",
+        "d": "Penghentian subsidi tidak pernah disinggung dalam teks.",
+        "e": "SDI adalah inisiatif keterbukaan data pemerintah untuk rujukan kebijakan nasional."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-009",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "pernyataan-sesuai-teks",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah kutipan berikut:\n\"Penerapan komputasi awan (cloud computing) oleh instansi pemerintah mampu memangkas biaya pemeliharaan server fisik lokal hingga 40 persen per tahun. Selain penghematan anggaran listrik dan pendingin ruangan data center, sistem cloud pemerintah juga mempermudah mekanisme disaster recovery saat terjadi bencana fisik di suatu daerah.\"\n\nPernyataan yang SESUAI dengan kutipan di atas adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Komputasi awan mengakibatkan pemadaman listrik total di seluruh gedung instansi"
+      },
+      {
+        "option_id": "b",
+        "text": "Pemerintah melarang pemanfaatan sistem disaster recovery di wilayah rawan gempa"
+      },
+      {
+        "option_id": "c",
+        "text": "Biaya pemeliharaan server lokal naik 40 persen setelah migrasi ke cloud"
+      },
+      {
+        "option_id": "d",
+        "text": "Komputasi awan membantu penghematan anggaran operasional dan mempermudah pemulihan bencana sistem pemerintah"
+      },
+      {
+        "option_id": "e",
+        "text": "Pusat data fisik lokal lebih tahan bencana dibandingkan komputasi awan"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Kutipan secara eksplisit menyebut pemangkasan biaya operasional (40%) dan kemudahan disaster recovery pemulihan bencana.",
+      "per_option": {
+        "a": "Teks menyebutkan penghematan anggaran listrik, bukan pemadaman total.",
+        "b": "Disaster recovery justru dipermudah dan didorong implementasinya.",
+        "c": "Biaya dipangkas (turun 40%), bukan naik.",
+        "d": "Cloud mempermudah pemulihan bencana dibandingkan server fisik lokal.",
+        "e": "Pernyataan d selaras sempurna dengan isi kutipan bacaan."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-010",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "maksud-tersirat-penulis",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah teks berikut:\n\"Kita sering membanggakan angka penetrasi pengguna internet di Indonesia yang menembus ratusan juta jiwa. Namun, di balik angka fantastis itu, mayoritas aktivitas online masyarakat masih terkonsentrasi pada konsumsi hiburan pasif di media sosial, sementara pemanfaatan untuk edukasi formal, literasi keuangan, dan ekonomi produktif masih sangat minim. Fenomena ini ibarat memiliki jalan tol megah yang hanya dilintasi delapan puluh persen oleh kendaraan mainan.\"\n\nMaksud tersirat penulis melalui metafora \"jalan tol dan kendaraan mainan\" adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Menuntut pemerintah menutup seluruh jalan tol yang melintasi pulau Jawa"
+      },
+      {
+        "option_id": "b",
+        "text": "Mengkritisi ketimpangan antara infrastruktur digital yang maju dengan kualitas pemanfaatannya yang belum produktif"
+      },
+      {
+        "option_id": "c",
+        "text": "Mengimbau produsen mainan anak untuk menghentikan penjualan mobil mainan"
+      },
+      {
+        "option_id": "d",
+        "text": "Mengharuskan tarif langganan internet dinaikkan agar masyarakat jera bermain media sosial"
+      },
+      {
+        "option_id": "e",
+        "text": "Menilai bahwa pembangunan infrastruktur jaringan internet di Indonesia sia-sia belaka"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Penulis menggunakan analogi jalan tol (infrastruktur besar) dan kendaraan mainan (aktivitas tidak produktif) untuk menyindir kesenjangan nilai guna.",
+      "per_option": {
+        "a": "Penafsiran harfiah yang keliru terhadap majas metafora penulis.",
+        "b": "Maksud tersirat adalah otokritik terhadap rendahnya literasi produktif di tengah kemajuan infrastruktur digital.",
+        "c": "Kekeliruan memahami perumpamaan kiasan sastra.",
+        "d": "Kenaikan tarif bukan solusi literasi yang ditawarkan penulis.",
+        "e": "Infrastruktur tetap penting, yang dikritik adalah rendahnya produktivitas pemanfaatannya."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-011",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "penentuan-judul-teks",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah teks berikut:\n\"Implementasi kecerdasan buatan (artificial intelligence) dalam mendeteksi anomali transaksi penyaluran bantuan sosial terbukti meningkatkan akurasi data kemiskinan hingga 85 persen. Algoritma pembelajaran mesin mampu mengenali pola transaksi fiktif, kepemilikan ganda nomor induk kependudukan, dan ketidaksesuaian aset pemohon secara seketika (real-time). Melalui inovasi ini, potensi kebocoran anggaran negara dapat dicegah sebelum dana dicairkan ke rekening yang salah sasaran.\"\n\nJudul yang paling tepat dan representatif untuk bacaan di atas adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pemanfaatan Kecerdasan Buatan dalam Pencegahan Salah Sasaran Bantuan Sosial"
+      },
+      {
+        "option_id": "b",
+        "text": "Kegagalan Penyaluran Bantuan Sosial di Indonesia"
+      },
+      {
+        "option_id": "c",
+        "text": "Bahaya Ancaman Algoritma Pembelajaran Mesin bagi Masyarakat Miskin"
+      },
+      {
+        "option_id": "d",
+        "text": "Penghapusan Nomor Induk Kependudukan oleh Sistem Komputer"
+      },
+      {
+        "option_id": "e",
+        "text": "Daftar Hitam Rekening Penerima Bantuan Keuangan Pemerintah"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Judul yang baik merangkum subyek teknologi (AI) dan obyek manfaat utama (pencegahan salah sasaran bansos).",
+      "per_option": {
+        "a": "Judul ini tepat, positif, representatif, dan merangkum seluruh pesan keberhasilan sistem AI pada teks.",
+        "b": "Teks justru membahas keberhasilan dan solusi pencegahan kebocoran bantuan.",
+        "c": "AI pada teks digunakan secara konstruktif melindungi hak warga miskin.",
+        "d": "NIK tidak dihapus, melainkan diverifikasi agar tidak ganda.",
+        "e": "Teks tidak membahas pembuatan daftar hitam, melainkan deteksi pola fiktif."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-012",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "kelemahan-arsitektur-monolitik",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah kutipan teknis berikut:\n\"Banyak portal pelayanan publik generasi awal dibangun dengan arsitektur monolitik, di mana modul pengguna, pembayaran, pendaftaran, dan pelaporan terikat erat dalam satu basis kode tunggal. Ketika terjadi lonjakan akses pada modul pendaftaran seleksi, seluruh sistem berpotensi mengalami crash karena modul-modul lain ikut terbebani dan tidak dapat diskalakan secara mandiri. Hal inilah yang mendorong transisi ke arsitektur layanan mikro (microservices).\"\n\nBerdasarkan kutipan di atas, kelemahan mendasar arsitektur monolitik adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Membutuhkan biaya lisensi perangkat lunak yang jauh lebih mahal daripada microservices"
+      },
+      {
+        "option_id": "b",
+        "text": "Tidak dapat diakses melalui peramban web pada komputer pribadi"
+      },
+      {
+        "option_id": "c",
+        "text": "Keterikatan erat antarfitur membuat sistem tidak dapat diskalakan per modul dan rentan mengalami kelumpuhan total saat satu modul terbebani"
+      },
+      {
+        "option_id": "d",
+        "text": "Seluruh basis kode sumber harus disimpan di kantor kementerian pusat secara manual"
+      },
+      {
+        "option_id": "e",
+        "text": "Menyebabkan kerusakan permanen pada fisik prosesor komputer pengguna"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Teks menegaskan modularitas yang terikat erat (tightly coupled) membuat sistem monolitik tidak fleksibel diskalakan saat beban puncak.",
+      "per_option": {
+        "a": "Biaya lisensi bukan faktor teknis utama yang disorot kutipan.",
+        "b": "Aplikasi monolitik tetap dapat diakses melalui web browser umum.",
+        "c": "Tightly coupled dan ketiadaan independensi penskalaan (scaling) adalah kelemahan spesifik monolitik menurut teks.",
+        "d": "Lokasi penyimpanan repositori kode tidak membatalkan arsitektur monolitik.",
+        "e": "Kelemahan berada pada perangkat lunak sisi server, bukan merusak prosesor klien."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-013",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "hak-pemilik-data-pdp",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah teks berikut:\n\"Undang-Undang No. 27 Tahun 2022 tentang Pelindungan Data Pribadi secara tegas menempatkan subjek data pribadi sebagai pemilik hak utama. Pengendali data di instansi pemerintah wajib meminta persetujuan yang sah dan eksplisit sebelum memproses data warga. Selain itu, pemilik data berhak meminta perbaikan atas kesalahan data dirinya, menuntut ganti rugi atas kebocoran data akibat kelalaian, serta menarik kembali persetujuan pemrosesan data sewaktu-waktu.\"\n\nSalah satu hak subjek data pribadi yang ditegaskan dalam teks adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Berhak menghapus basis data kependudukan nasional secara sepihak dari rumah"
+      },
+      {
+        "option_id": "b",
+        "text": "Wajib menyerahkan seluruh kata sandi rekening bank kepada petugas dinas"
+      },
+      {
+        "option_id": "c",
+        "text": "Berhak membagikan data identitas tetangga ke media sosial tanpa izin"
+      },
+      {
+        "option_id": "d",
+        "text": "Dibebaskan dari seluruh kewajiban hukum sebagai warga negara Republik Indonesia"
+      },
+      {
+        "option_id": "e",
+        "text": "Berhak meminta perbaikan atas data dirinya yang salah dan menuntut ganti rugi jika terjadi kebocoran akibat kelalaian"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Teks menyebutkan hak meminta perbaikan kesalahan data, hak ganti rugi kebocoran akibat kelalaian, dan hak menarik persetujuan.",
+      "per_option": {
+        "a": "Warga negara tidak memiliki hak merusak atau menghapus basis data nasional.",
+        "b": "Kata sandi pribadi adalah data rahasia yang tidak boleh diserahkan kepada pihak lain.",
+        "c": "Membagikan data orang lain tanpa hak melanggar ketentuan pidana UU PDP.",
+        "d": "Hak privasi data tidak menghapuskan kewajiban hukum konstitusional warga.",
+        "e": "Hak perbaikan data dan hak ganti rugi kebocoran tertulis eksplisit di dalam teks."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-014",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "kerja-jarak-jauh-asn",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah teks berikut:\n\"Penerapan skema kerja fleksibel (Flexible Working Arrangement) bagi ASN di bidang teknologi informasi menuntut pergeseran paradigma evaluasi kinerja. Parameter keberhasilan tidak lagi diukur dari jam kehadiran fisik di kantor, melainkan dari ketercapaian target luaran proyek perangkat lunak dan keandalan sistem yang dikelola. Sistem pemantauan kinerja berbasis penugasan digital menjadi kunci menjaga disiplin dan akuntabilitas kerja jarak jauh.\"\n\nKalimat utama paragraf di atas adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pegawai negeri sipil tidak perlu lagi mematuhi aturan disiplin jam kerja kantor"
+      },
+      {
+        "option_id": "b",
+        "text": "Penerapan skema kerja fleksibel bagi ASN di bidang TI menuntut pergeseran paradigma evaluasi kinerja"
+      },
+      {
+        "option_id": "c",
+        "text": "Aplikasi komputer pemantau proyek berhasil menggantikan peran pimpinan instansi"
+      },
+      {
+        "option_id": "d",
+        "text": "Seluruh kantor kementerian harus segera ditutup dan dijual kepada investor swasta"
+      },
+      {
+        "option_id": "e",
+        "text": "Target luaran perangkat lunak tidak dapat diukur secara kuantitatif"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kalimat utama terletak di awal paragraf (deduktif): tuntutan pergeseran paradigma evaluasi pada skema kerja fleksibel.",
+      "per_option": {
+        "a": "Disiplin tetap wajib ditegakkan melalui akuntabilitas target luaran.",
+        "b": "Kalimat pertama merupakan kalimat utama yang memuat gagasan sentral paragraf deduktif ini.",
+        "c": "Pimpinan tetap memegang peran supervisi melalui sistem digital.",
+        "d": "Gedung kantor dinas tetap merupakan aset milik negara yang sah.",
+        "e": "Target luaran perangkat lunak justru dapat diukur secara objektif."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-verbal-03-bacaan-penalaran-kritis-015",
+    "topic_id": "tiu-verbal-03-bacaan-penalaran-kritis",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "verbal",
+    "subtopic": "inklusivitas-web-wcag",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Bacalah kutipan berikut:\n\"Standar aksesibilitas Web Content Accessibility Guidelines (WCAG) 2.1 level AA menetapkan empat prinsip fundamental dalam desain web publik: perceivable (dapat dirasakan), operable (dapat dioperasikan), understandable (dapat dipahami), dan robust (tangguh). Portal instansi yang memenuhi standar ini memastikan bahwa tuna netra pengguna pembaca layar (screen reader) maupun difabel fisik pengguna keyboard dapat mengakses informasi layanan secara mandiri tanpa hambatan arsitektur digital.\"\n\nSimpulan induktif dari kutipan bacaan tersebut adalah...",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Penerapan standar WCAG pada portal instansi menjamin kesetaraan hak akses layanan digital bagi seluruh warga, termasuk penyandang disabilitas"
+      },
+      {
+        "option_id": "b",
+        "text": "Penggunaan mouse komputer diwajibkan bagi seluruh pengguna aplikasi pemerintahan"
+      },
+      {
+        "option_id": "c",
+        "text": "Penyandang disabilitas dilarang mengakses layanan publik jika tidak memiliki screen reader tipe premium"
+      },
+      {
+        "option_id": "d",
+        "text": "Portal instansi pemerintah hanya boleh dibangun dengan teks hitam putih tanpa gambar grafis"
+      },
+      {
+        "option_id": "e",
+        "text": "Prinsip keterpahaman web hanya berlaku bagi pakar teknologi informasi bersertifikat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kepatuhan pada WCAG menjamin inklusivitas dan non-diskriminasi bagi seluruh warga berkebutuhan khusus.",
+      "per_option": {
+        "a": "Simpulan induktif merangkum pesan utama teks bahwa WCAG mewujudkan keadilan aksesibilitas bagi semua warga.",
+        "b": "WCAG justru mewajibkan aksesibilitas keyboard tanpa ketergantungan pada mouse.",
+        "c": "Layanan publik wajib mudah diakses oleh perangkat screen reader standar tanpa biaya memberatkan.",
+        "d": "Gambar grafis diperbolehkan asalkan disertai teks alternatif (alt text) deskriptif.",
+        "e": "Prinsip understandable ditujukan untuk kemudahan pemahaman masyarakat awam pengguna awam."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu",
+      "tiu-verbal",
+      "tiu-verbal-03-bacaan-penalaran-kritis"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-08",
+      "independent_resolve": "cocok",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_3",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_3#3.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-08",
+    "revision": 1,
+    "key_revision": 1
   }
 ]
