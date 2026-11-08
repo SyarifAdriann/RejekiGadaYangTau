@@ -1,0 +1,70 @@
+[
+  {
+    "faq_id": "faq-01-beda-cpns-pns",
+    "question": "Apa perbedaan antara CPNS dan PNS?",
+    "answer": "CPNS adalah Calon Pegawai Negeri Sipil yang sedang menjalani masa prajabatan/percobaan selama 1 tahun (termasuk Latsar) dengan gaji 80%. PNS adalah pegawai yang telah lulus masa percobaan, dinyatakan sehat rohani dan jasmani, dan telah mengucapkan sumpah/janji PNS serta menerima gaji 100%.",
+    "topic_ids": ["kehidupan-01-prajabatan-latsar", "seleksi-01-regulasi-format"],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "sources": [
+      {
+        "title": "UU No. 20 Tahun 2023 tentang ASN",
+        "url": "https://peraturan.go.id",
+        "accessed_at": "2026-11-06",
+        "publisher": "Pemerintah RI",
+        "research_anchor": "Bab_7#7.3"
+      }
+    ]
+  },
+  {
+    "faq_id": "faq-02-akreditasi-jurusan",
+    "question": "Apakah akreditasi program studi yang dipakai adalah saat lulus atau saat mendaftar?",
+    "answer": "Mengacu ketentuan BKN dan KemenPANRB, akreditasi yang diakui umumnya adalah akreditasi program studi/perguruan tinggi yang tertera pada ijazah atau sertifikat akreditasi pada saat kelulusan pelamar (kecuali pengumuman instansi menentukan lain).",
+    "topic_ids": ["admin-01-administrasi-strategi-formasi"],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "sources": [
+      {
+        "title": "Buku Petunjuk Pendaftaran SSCASN BKN",
+        "url": "https://sscasn.bkn.go.id",
+        "accessed_at": "2026-11-06",
+        "publisher": "BKN",
+        "research_anchor": "Bab_1#1.3"
+      }
+    ]
+  },
+  {
+    "faq_id": "faq-03-sertifikat-toefl",
+    "question": "Apakah semua instansi mewajibkan TOEFL/IELTS untuk pelamar IT?",
+    "answer": "Tidak. Persyaratan TOEFL/IELTS ditentukan oleh masing-masing instansi (biasanya kementerian pusat tertentu seperti Kemlu, Kemenkeu, Bappenas). Banyak instansi daerah dan kementerian lain yang tidak mensyaratkan TOEFL. Selalu periksa pengumuman resmi instansi tujuan.",
+    "topic_ids": ["admin-01-administrasi-strategi-formasi"],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "sources": [
+      {
+        "title": "Pengumuman Pengadaan CPNS Berbagai Instansi",
+        "url": null,
+        "accessed_at": "2026-11-06",
+        "publisher": "KemenPANRB/Instansi",
+        "research_anchor": "Bab_1#1.3"
+      }
+    ]
+  },
+  {
+    "faq_id": "faq-04-bobot-skd-skb",
+    "question": "Bagaimana pembobotan nilai akhir SKD dan SKB?",
+    "answer": "Berdasarkan peraturan resmi nasional, integrasi nilai akhir CPNS menggunakan bobot 40% SKD dan 60% SKB, dengan skala nilai akhir 0-100.",
+    "topic_ids": ["seleksi-01-regulasi-format"],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "sources": [
+      {
+        "title": "PermenPANRB Pengadaan Pegawai Negeri Sipil",
+        "url": "https://jdih.menpan.go.id",
+        "accessed_at": "2026-11-06",
+        "publisher": "KemenPANRB",
+        "research_anchor": "Bab_0#0.3.8"
+      }
+    ]
+  }
+]

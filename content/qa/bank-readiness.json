@@ -1,0 +1,11 @@
+{
+  "tier": "r1",
+  "strict_freshness": false,
+  "pass": false,
+  "checked_at": "2026-11-08T04:00:28.091Z",
+  "eligible_questions_count": 125,
+  "summary": {
+    "gap_count": 1,
+    "total_questions_needed": 115
+  }
+}

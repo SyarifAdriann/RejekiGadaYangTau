@@ -1,0 +1,146 @@
+[
+  {
+    "term_id": "sscasn",
+    "term": "SSCASN",
+    "aliases": ["Sistem Seleksi Calon ASN", "Portal SSCASN"],
+    "definition": "Sistem Seleksi Calon Aparatur Sipil Negara, portal resmi nasional terintegrasi berbasis web milik BKN untuk pendaftaran dan seleksi CASN se-Indonesia.",
+    "related_topic_ids": ["admin-01-administrasi-strategi-formasi", "seleksi-01-regulasi-format"],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "sources": [
+      {
+        "title": "Portal Resmi SSCASN BKN",
+        "url": "https://sscasn.bkn.go.id",
+        "accessed_at": "2026-11-06",
+        "publisher": "BKN",
+        "research_anchor": "Bab_11#11.3.4"
+      }
+    ]
+  },
+  {
+    "term_id": "cat",
+    "term": "CAT (Computer Assisted Test)",
+    "aliases": ["CAT BKN", "Computer Assisted Test"],
+    "definition": "Metode seleksi dengan alat bantu komputer yang digunakan untuk mendapatkan standar minimal kompetensi dasar bagi pelamar secara objektif, transparan, dan akuntabel.",
+    "related_topic_ids": ["seleksi-01-regulasi-format", "strategi-03-waktu-stres-hari-h"],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "sources": [
+      {
+        "title": "Peraturan BKN tentang Pedoman Penyelenggaraan CAT",
+        "url": "https://www.bkn.go.id",
+        "accessed_at": "2026-11-06",
+        "publisher": "BKN",
+        "research_anchor": "Bab_0#0.3.3"
+      }
+    ]
+  },
+  {
+    "term_id": "skd",
+    "term": "SKD (Seleksi Kompetensi Dasar)",
+    "aliases": ["Seleksi Kompetensi Dasar"],
+    "definition": "Tahap seleksi CPNS yang bertujuan menilai kesesuaian antara kompetensi dasar pelamar dengan standar kompetensi dasar PNS, terdiri atas TWK, TIU, dan TKP.",
+    "related_topic_ids": ["seleksi-01-regulasi-format"],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "sources": [
+      {
+        "title": "Keputusan Menteri PANRB No. 321 Tahun 2024",
+        "url": "https://jdih.menpan.go.id/dokumen-hukum/kepmen/321-tahun-2024",
+        "accessed_at": "2026-11-06",
+        "publisher": "KemenPANRB",
+        "research_anchor": "Bab_0#0.3.5"
+      }
+    ]
+  },
+  {
+    "term_id": "skb",
+    "term": "SKB (Seleksi Kompetensi Bidang)",
+    "aliases": ["Seleksi Kompetensi Bidang"],
+    "definition": "Tahap seleksi yang bertujuan menilai kesesuaian antara kompetensi bidang yang dimiliki pelamar dengan tuntutan jabatan yang dilamar.",
+    "related_topic_ids": ["seleksi-01-regulasi-format", "skb-it-01-algoritma-pemrograman"],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "sources": [
+      {
+        "title": "PermenPANRB Pengadaan PNS",
+        "url": "https://jdih.menpan.go.id",
+        "accessed_at": "2026-11-06",
+        "publisher": "KemenPANRB",
+        "research_anchor": "Bab_0#0.3.7"
+      }
+    ]
+  },
+  {
+    "term_id": "twk",
+    "term": "TWK (Tes Wawasan Kebangsaan)",
+    "aliases": ["Tes Wawasan Kebangsaan"],
+    "definition": "Bagian subtes SKD untuk menilai penguasaan pengetahuan dan kemampuan mengimplementasikan nasionalisme, integritas, bela negara, pilar negara, dan bahasa Indonesia.",
+    "related_topic_ids": ["twk-01-pancasila", "twk-02-uud-1945"],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "sources": [
+      {
+        "title": "KepmenPANRB 321/2024",
+        "url": "https://jdih.menpan.go.id",
+        "accessed_at": "2026-11-06",
+        "publisher": "KemenPANRB",
+        "research_anchor": "Bab_0#0.3.5"
+      }
+    ]
+  },
+  {
+    "term_id": "tiu",
+    "term": "TIU (Tes Intelegensia Umum)",
+    "aliases": ["Tes Intelegensia Umum"],
+    "definition": "Bagian subtes SKD untuk menilai kemampuan verbal, numerik, dan figural.",
+    "related_topic_ids": ["tiu-num-01-operasi-hitung", "tiu-verb-01-analogi"],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "sources": [
+      {
+        "title": "KepmenPANRB 321/2024",
+        "url": "https://jdih.menpan.go.id",
+        "accessed_at": "2026-11-06",
+        "publisher": "KemenPANRB",
+        "research_anchor": "Bab_0#0.3.5"
+      }
+    ]
+  },
+  {
+    "term_id": "tkp",
+    "term": "TKP (Tes Karakteristik Pribadi)",
+    "aliases": ["Tes Karakteristik Pribadi"],
+    "definition": "Bagian subtes SKD untuk menilai penguasaan pengetahuan dan kemampuan mengimplementasikan pelayanan publik, jejaring kerja, sosial budaya, teknologi informasi, profesionalisme, dan anti-radikalisme.",
+    "related_topic_ids": ["tkp-01-pelayanan-publik"],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "sources": [
+      {
+        "title": "KepmenPANRB 321/2024",
+        "url": "https://jdih.menpan.go.id",
+        "accessed_at": "2026-11-06",
+        "publisher": "KemenPANRB",
+        "research_anchor": "Bab_0#0.3.5"
+      }
+    ]
+  },
+  {
+    "term_id": "spbe",
+    "term": "SPBE",
+    "aliases": ["Sistem Pemerintahan Berbasis Elektronik", "e-Government"],
+    "definition": "Penyelenggaraan pemerintahan yang memanfaatkan teknologi informasi dan komunikasi untuk memberikan layanan kepada pengguna SPBE sebagaimana diatur dalam Perpres No. 95 Tahun 2018.",
+    "related_topic_ids": ["skb-it-10-spbe-arsitektur-pemerintah"],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "sources": [
+      {
+        "title": "Perpres No. 95 Tahun 2018 tentang SPBE",
+        "url": "https://jdih.setkab.go.id",
+        "accessed_at": "2026-11-06",
+        "publisher": "Pemerintah RI",
+        "research_anchor": "Bab_10#10.3"
+      }
+    ]
+  }
+]

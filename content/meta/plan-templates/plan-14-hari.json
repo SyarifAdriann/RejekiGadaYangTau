@@ -1,0 +1,203 @@
+{
+  "plan_template_id": "plan-14-hari",
+  "title": "Rencana 14 hari — Mode pemantapan",
+  "days_total": 14,
+  "level": "pemantapan",
+  "description": "Rencana dua minggu pemantapan mencakup latihan campuran SKD dan SKB IT terarah, simulasi penuh, dan review bank kesalahan.",
+  "rest_days": [7, 14],
+  "days": [
+    {
+      "day": 1,
+      "focus": "Diagnosis dan baseline",
+      "tasks": [
+        {
+          "task_id": "p14-d01-t1",
+          "label": "Mini-test diagnostik SKD",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "simulation", "mode": "diagnostik" }
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "focus": "TWK Pancasila dan Konstitusi",
+      "tasks": [
+        {
+          "task_id": "p14-d02-t1",
+          "label": "Materi Pancasila",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "twk-01-pancasila" }
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "focus": "TWK Integritas dan Sejarah",
+      "tasks": [
+        {
+          "task_id": "p14-d03-t1",
+          "label": "Integritas & Anti Korupsi",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "twk-05-integritas-anti-korupsi" }
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "focus": "TIU Verbal dan Analitis",
+      "tasks": [
+        {
+          "task_id": "p14-d04-t1",
+          "label": "Analogi Kata dan Silogisme",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "tiu-verb-01-analogi" }
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "focus": "TIU Numerik Dasar",
+      "tasks": [
+        {
+          "task_id": "p14-d05-t1",
+          "label": "Operasi Hitung Pecahan & Persen",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "tiu-num-01-operasi-hitung" }
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "focus": "TIU Deret dan Soal Cerita",
+      "tasks": [
+        {
+          "task_id": "p14-d06-t1",
+          "label": "Deret Angka",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "tiu-num-02-deret" }
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "focus": "TKP BerAKHLAK dan Konsolidasi",
+      "tasks": [
+        {
+          "task_id": "p14-d07-t1",
+          "label": "Etika & Core Values BerAKHLAK",
+          "track": "skd",
+          "est_minutes": 35,
+          "link": { "type": "topic", "topic_id": "tkp-01-berakhlak" }
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "focus": "TIU Figural",
+      "tasks": [
+        {
+          "task_id": "p14-d08-t1",
+          "label": "Analogi Figural & Serial",
+          "track": "skd",
+          "est_minutes": 35,
+          "link": { "type": "topic", "topic_id": "tiu-fig-01-analogi-figural" }
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "focus": "SKB IT Pemrograman & Algoritma",
+      "tasks": [
+        {
+          "task_id": "p14-d09-t1",
+          "label": "Algoritma & Pemrograman Dasar",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-01-algoritma-pemrograman" }
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "focus": "SKB IT Basis Data dan SQL",
+      "tasks": [
+        {
+          "task_id": "p14-d10-t1",
+          "label": "Basis Data Relasional & SQL",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-03-basis-data-sql" }
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "focus": "SKB IT Jaringan dan Keamanan",
+      "tasks": [
+        {
+          "task_id": "p14-d11-t1",
+          "label": "Jaringan Komputer & Subnetting",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-05-jaringan-komputer" }
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "focus": "SKB IT Rekayasa Perangkat Lunak",
+      "tasks": [
+        {
+          "task_id": "p14-d12-t1",
+          "label": "SDLC & Rekayasa Perangkat Lunak",
+          "track": "skb_it",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "skb-it-04-rekayasa-perangkat-lunak" }
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "focus": "Simulasi SKD Penuh",
+      "tasks": [
+        {
+          "task_id": "p14-d13-t1",
+          "label": "Simulasi SKD 110 Soal",
+          "track": "skd",
+          "est_minutes": 100,
+          "link": { "type": "simulation", "mode": "ujian_penuh" }
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "focus": "Review Kesalahan dan Istirahat",
+      "tasks": [
+        {
+          "task_id": "p14-d14-t1",
+          "label": "Review Bank Kesalahan",
+          "track": "skd",
+          "est_minutes": 30,
+          "link": { "type": "review", "kind": "bank_kesalahan" }
+        }
+      ]
+    }
+  ],
+  "authored": "research",
+  "confidence": "verified",
+  "last_verified": "2026-11-06",
+  "sources": [
+    {
+      "title": "Research Pack Bab 11 — Topik 11B",
+      "url": null,
+      "accessed_at": null,
+      "research_anchor": "Bab_11#11B"
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "plan_template_id": "plan-30-hari",
+  "title": "Rencana 30 hari — Mode komprehensif dari nol",
+  "days_total": 30,
+  "level": "komprehensif",
+  "description": "Rencana komprehensif satu bulan dari nol, mencakup diagnosis awal, penguasaan bertahap seluruh modul SKD dan SKB IT, latihan soal terarah, dan simulasi penuh.",
+  "rest_days": [7, 14, 21, 30],
+  "days": [
+    {
+      "day": 1,
+      "focus": "Diagnosis dan pengenalan seleksi CPNS",
+      "tasks": [
+        {
+          "task_id": "p30-d01-t1",
+          "label": "Membaca regulasi resmi CPNS",
+          "track": "umum",
+          "est_minutes": 30,
+          "link": { "type": "topic", "topic_id": "seleksi-01-regulasi-format" }
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "focus": "Diagnosis baseline kemampuan awal",
+      "tasks": [
+        {
+          "task_id": "p30-d02-t1",
+          "label": "Tes diagnostik kemampuan",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "simulation", "mode": "diagnostik" }
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "focus": "TWK Pancasila",
+      "tasks": [
+        {
+          "task_id": "p30-d03-t1",
+          "label": "Nilai Pancasila",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "twk-01-pancasila" }
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "focus": "TWK Konstitusi UUD 1945",
+      "tasks": [
+        {
+          "task_id": "p30-d04-t1",
+          "label": "UUD 1945 dan sistem ketatanegaraan",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "twk-02-uud-1945" }
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "focus": "TWK NKRI dan Bhinneka Tunggal Ika",
+      "tasks": [
+        {
+          "task_id": "p30-d05-t1",
+          "label": "Wawasan kebangsaan NKRI",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "twk-03-nkri-bhinneka-tunggal-ika" }
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "focus": "TIU Verbal Kosakata dan Sinonim",
+      "tasks": [
+        {
+          "task_id": "p30-d06-t1",
+          "label": "Kosakata dan sinonim/antonim",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "tiu-verb-02-silogisme-analitis" }
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "focus": "Istirahat dan evaluasi minggu 1",
+      "tasks": [
+        {
+          "task_id": "p30-d07-t1",
+          "label": "Review kesalahan minggu 1",
+          "track": "skd",
+          "est_minutes": 25,
+          "link": { "type": "review", "kind": "bank_kesalahan" }
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "focus": "TIU Verbal Analogi Kata",
+      "tasks": [
+        {
+          "task_id": "p30-d08-t1",
+          "label": "Hubungan padanan kata",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "tiu-verb-01-analogi" }
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "focus": "TIU Numerik Hitung Cepat",
+      "tasks": [
+        {
+          "task_id": "p30-d09-t1",
+          "label": "Operasi hitung pecahan dan desimal",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "tiu-num-01-operasi-hitung" }
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "focus": "TIU Numerik Deret Angka",
+      "tasks": [
+        {
+          "task_id": "p30-d10-t1",
+          "label": "Pola deret angka bertingkat",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "tiu-num-02-deret" }
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "focus": "TIU Perbandingan Kuantitatif",
+      "tasks": [
+        {
+          "task_id": "p30-d11-t1",
+          "label": "Perbandingan senilai dan berbalik nilai",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "tiu-num-03-perbandingan-kuantitatif" }
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "focus": "TIU Soal Cerita Matematika",
+      "tasks": [
+        {
+          "task_id": "p30-d12-t1",
+          "label": "Aritmetika sosial dan soal cerita",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "tiu-num-04-soal-cerita" }
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "focus": "TIU Figural Analogi dan Serial",
+      "tasks": [
+        {
+          "task_id": "p30-d13-t1",
+          "label": "Analogi dan kelanjutan pola figural",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "tiu-fig-01-analogi-figural" }
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "focus": "Istirahat dan evaluasi minggu 2",
+      "tasks": [
+        {
+          "task_id": "p30-d14-t1",
+          "label": "Mini test SKD tengah periode",
+          "track": "skd",
+          "est_minutes": 35,
+          "link": { "type": "simulation", "mode": "mini_test" }
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "focus": "TKP Pelayanan Publik dan BerAKHLAK",
+      "tasks": [
+        {
+          "task_id": "p30-d15-t1",
+          "label": "Nilai dasar ASN BerAKHLAK",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "tkp-01-berakhlak" }
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "focus": "TKP Etika dan Disiplin",
+      "tasks": [
+        {
+          "task_id": "p30-d16-t1",
+          "label": "Kode etik dan disiplin ASN",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "tkp-02-hak-kewajiban-etik-disiplin" }
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "focus": "TKP Jejaring Kerja dan TIK",
+      "tasks": [
+        {
+          "task_id": "p30-d17-t1",
+          "label": "Pemanfaatan TIK dan anti radikalisme",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "tkp-04-tik-adaptasi-antiradikalisme" }
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "focus": "SKB IT Pemrograman Dasar",
+      "tasks": [
+        {
+          "task_id": "p30-d18-t1",
+          "label": "Sintaks, kontrol alur, dan fungsi",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-01-algoritma-pemrograman" }
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "focus": "SKB IT Struktur Data",
+      "tasks": [
+        {
+          "task_id": "p30-d19-t1",
+          "label": "Array, stack, queue, tree, dan graph",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-02-struktur-data" }
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "focus": "SKB IT Algoritma Lanjut",
+      "tasks": [
+        {
+          "task_id": "p30-d20-t1",
+          "label": "Latihan algoritma pemrograman",
+          "track": "skb_it",
+          "est_minutes": 40,
+          "link": { "type": "practice", "subtest": "skb_it", "question_count": 15 }
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "focus": "Istirahat dan evaluasi minggu 3",
+      "tasks": [
+        {
+          "task_id": "p30-d21-t1",
+          "label": "Review kesalahan materi IT",
+          "track": "skb_it",
+          "est_minutes": 30,
+          "link": { "type": "review", "kind": "bank_kesalahan" }
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "focus": "SKB IT Basis Data Relasional dan SQL",
+      "tasks": [
+        {
+          "task_id": "p30-d22-t1",
+          "label": "Query SQL dan optimasi index",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-03-basis-data-sql" }
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "focus": "SKB IT Jaringan Komputer",
+      "tasks": [
+        {
+          "task_id": "p30-d23-t1",
+          "label": "Subnetting dan protokol jaringan",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-05-jaringan-komputer" }
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "focus": "SKB IT Keamanan Informasi Cyber",
+      "tasks": [
+        {
+          "task_id": "p30-d24-t1",
+          "label": "Ancaman siber dan keamanan sistem",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-06-keamanan-informasi-cyber" }
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "focus": "SKB IT Sistem Operasi dan Cloud",
+      "tasks": [
+        {
+          "task_id": "p30-d25-t1",
+          "label": "Linux server dan cloud computing",
+          "track": "skb_it",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "skb-it-07-sistem-operasi-cloud" }
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "focus": "SKB IT Rekayasa Perangkat Lunak & Proyek",
+      "tasks": [
+        {
+          "task_id": "p30-d26-t1",
+          "label": "Manajemen proyek dan SDLC",
+          "track": "skb_it",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "skb-it-09-manajemen-layanan-proyek-ti" }
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "focus": "Regulasi TI Pemerintah SPBE dan PDP",
+      "tasks": [
+        {
+          "task_id": "p30-d27-t1",
+          "label": "Tata kelola SPBE dan UU PDP",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-10-spbe-arsitektur-pemerintah" }
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "focus": "Simulasi SKD Penuh Final",
+      "tasks": [
+        {
+          "task_id": "p30-d28-t1",
+          "label": "Simulasi CAT SKD 110 butir lengkap",
+          "track": "skd",
+          "est_minutes": 100,
+          "link": { "type": "simulation", "mode": "ujian_penuh" }
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "focus": "Perbaikan Area Lemah",
+      "tasks": [
+        {
+          "task_id": "p30-d29-t1",
+          "label": "Latihan fokus bank kesalahan",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "review", "kind": "bank_kesalahan" }
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "focus": "Konsolidasi Akhir dan Kesiapan Hari-H",
+      "tasks": [
+        {
+          "task_id": "p30-d30-t1",
+          "label": "Review checklist dokumen dan hari-H",
+          "track": "umum",
+          "est_minutes": 20,
+          "link": { "type": "guide", "route": "#/panduan" }
+        }
+      ]
+    }
+  ],
+  "authored": "research",
+  "confidence": "verified",
+  "last_verified": "2026-11-06",
+  "sources": [
+    {
+      "title": "Research Pack Bab 11 — Topik 11B",
+      "url": null,
+      "accessed_at": null,
+      "research_anchor": "Bab_11#11B"
+    }
+  ]
+}

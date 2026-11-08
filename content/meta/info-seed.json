@@ -1,0 +1,24 @@
+[
+  {
+    "entry_id": "info-cpns-2026-status",
+    "origin": "seed",
+    "title": "Status Regulasi Seleksi CPNS 2026",
+    "summary": "Per November 2026, pemerintah belum mengumumkan jadwal resmi atau PermenPANRB/KepmenPANRB baru untuk seleksi CPNS 2026. Aplikasi ini beroperasi menggunakan format dan passing grade resmi TA 2024 (KepmenPANRB No. 321/2024) sebagai baseline latihan.",
+    "effective_date": "2026-11-06",
+    "source_url": "https://www.bkn.go.id",
+    "updated_at": 1730900000000,
+    "seed_date": "2026-11-06",
+    "status": "resmi_terverifikasi"
+  },
+  {
+    "entry_id": "info-skd-baseline-2024",
+    "origin": "seed",
+    "title": "Format SKD CPNS Mengacu KepmenPANRB 321/2024",
+    "summary": "SKD terdiri atas 110 butir soal (30 TWK, 35 TIU, 45 TKP) dalam durasi 100 menit dengan nilai kumulatif maksimal 550. Passing grade formasi umum: TWK 65, TIU 80, TKP 166.",
+    "effective_date": "2024-07-29",
+    "source_url": "https://jdih.menpan.go.id/dokumen-hukum/kepmen/321-tahun-2024",
+    "updated_at": 1730900000000,
+    "seed_date": "2026-11-06",
+    "status": "resmi_terverifikasi"
+  }
+]

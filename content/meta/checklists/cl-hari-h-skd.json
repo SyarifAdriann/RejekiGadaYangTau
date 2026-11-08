@@ -1,0 +1,44 @@
+{
+  "checklist_id": "cl-hari-h-skd",
+  "kind": "hari_h",
+  "title": "Checklist Hari-H Ujian SKD CPNS",
+  "warning_text": "Ikuti kartu peserta, surat panggilan, dan pengumuman resmi instansi Anda. Ketentuan pakaian dan barang bawaan bersifat mengikat.",
+  "items": [
+    {
+      "item_id": "kartu-peserta",
+      "text": "Kartu Peserta Ujian CASN dicetak berwarna dan jelas",
+      "group": "Dokumen Wajib"
+    },
+    {
+      "item_id": "ktp-asli",
+      "text": "KTP elektronik asli atau Surat Keterangan Pengganti KTP asli yang masih berlaku",
+      "group": "Dokumen Wajib"
+    },
+    {
+      "item_id": "pakaian-resmi",
+      "text": "Kemeja putih polos berkerah, celana/rok panjang hitam formal (bukan jeans), sepatu pantofel hitam",
+      "group": "Pakaian"
+    },
+    {
+      "item_id": "pensil-kayu",
+      "text": "Pensil kayu 2B untuk coret-coret hitungan (jika diizinkan panitia)",
+      "group": "Perlengkapan"
+    },
+    {
+      "item_id": "hadir-awal",
+      "text": "Hadir di lokasi ujian minimal 90 menit sebelum sesi ujian dimulai untuk registrasi, penitipan barang, dan body checking",
+      "group": "Lokasi & Waktu"
+    }
+  ],
+  "confidence": "verified",
+  "last_verified": "2026-11-06",
+  "sources": [
+    {
+      "title": "Pengumuman BKN tentang Pelaksanaan SKD CASN",
+      "url": "https://www.bkn.go.id",
+      "accessed_at": "2026-11-06",
+      "publisher": "BKN",
+      "research_anchor": "Bab_11#11.4"
+    }
+  ]
+}

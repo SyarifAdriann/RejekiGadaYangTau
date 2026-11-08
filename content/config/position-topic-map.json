@@ -1,0 +1,80 @@
+{
+  "pranata_komputer": {
+    "title": "Pranata Komputer (Ahli Pertama)",
+    "core_topic_ids": [
+      "skb-it-01-algoritma-pemrograman",
+      "skb-it-02-struktur-data",
+      "skb-it-03-basis-data-sql",
+      "skb-it-04-rekayasa-perangkat-lunak",
+      "skb-it-05-jaringan-komputer",
+      "skb-it-07-sistem-operasi-cloud"
+    ],
+    "secondary_topic_ids": [
+      "skb-it-06-keamanan-informasi-cyber",
+      "skb-it-08-arsitektur-sistem-manajemen-data",
+      "skb-it-09-manajemen-layanan-proyek-ti",
+      "skb-it-10-spbe-arsitektur-pemerintah",
+      "skb-it-11-satu-data-indonesia-interoperabilitas",
+      "skb-it-12-pelindungan-data-pribadi-keamanan-spbe"
+    ]
+  },
+  "penata_kelola_sistem_ti": {
+    "title": "Penata Kelola Sistem dan Teknologi Informasi",
+    "core_topic_ids": [
+      "skb-it-08-arsitektur-sistem-manajemen-data",
+      "skb-it-09-manajemen-layanan-proyek-ti",
+      "skb-it-10-spbe-arsitektur-pemerintah",
+      "skb-it-11-satu-data-indonesia-interoperabilitas",
+      "skb-it-12-pelindungan-data-pribadi-keamanan-spbe"
+    ],
+    "secondary_topic_ids": [
+      "skb-it-03-basis-data-sql",
+      "skb-it-04-rekayasa-perangkat-lunak",
+      "skb-it-05-jaringan-komputer",
+      "skb-it-06-keamanan-informasi-cyber",
+      "skb-it-07-sistem-operasi-cloud"
+    ]
+  },
+  "statistisi": {
+    "title": "Statistisi / Analis Data",
+    "core_topic_ids": [
+      "skb-it-03-basis-data-sql",
+      "skb-it-08-arsitektur-sistem-manajemen-data",
+      "skb-it-11-satu-data-indonesia-interoperabilitas"
+    ],
+    "secondary_topic_ids": [
+      "skb-it-01-algoritma-pemrograman",
+      "skb-it-02-struktur-data",
+      "skb-it-10-spbe-arsitektur-pemerintah"
+    ]
+  },
+  "sandiman": {
+    "title": "Sandiman / Manggala Siber",
+    "core_topic_ids": [
+      "skb-it-05-jaringan-komputer",
+      "skb-it-06-keamanan-informasi-cyber",
+      "skb-it-07-sistem-operasi-cloud",
+      "skb-it-12-pelindungan-data-pribadi-keamanan-spbe"
+    ],
+    "secondary_topic_ids": [
+      "skb-it-01-algoritma-pemrograman",
+      "skb-it-03-basis-data-sql",
+      "skb-it-10-spbe-arsitektur-pemerintah"
+    ]
+  },
+  "manggala_informatika": {
+    "title": "Manggala Informatika",
+    "core_topic_ids": [
+      "skb-it-04-rekayasa-perangkat-lunak",
+      "skb-it-08-arsitektur-sistem-manajemen-data",
+      "skb-it-09-manajemen-layanan-proyek-ti",
+      "skb-it-10-spbe-arsitektur-pemerintah"
+    ],
+    "secondary_topic_ids": [
+      "skb-it-05-jaringan-komputer",
+      "skb-it-06-keamanan-informasi-cyber",
+      "skb-it-11-satu-data-indonesia-interoperabilitas",
+      "skb-it-12-pelindungan-data-pribadi-keamanan-spbe"
+    ]
+  }
+}

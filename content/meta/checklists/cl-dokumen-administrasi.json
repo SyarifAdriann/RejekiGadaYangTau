@@ -1,0 +1,49 @@
+{
+  "checklist_id": "cl-dokumen-administrasi",
+  "kind": "dokumen",
+  "title": "Checklist Unggah Dokumen Administrasi SSCASN",
+  "warning_text": "Periksa format (PDF/JPG), ukuran berkas maksimal, dan kejelasan scan sebelum submit. Kesalahan unggah dapat menggugurkan pelamar di tahap administrasi.",
+  "items": [
+    {
+      "item_id": "scan-ktp",
+      "text": "Scan e-KTP asli berwarna (format JPG/JPEG, ukuran sesuai ketentuan)",
+      "group": "Identitas"
+    },
+    {
+      "item_id": "pas-foto",
+      "text": "Pasfoto formal terbaru berlatar belakang merah (format JPG/JPEG)",
+      "group": "Identitas"
+    },
+    {
+      "item_id": "scan-ijazah",
+      "text": "Scan Ijazah asli S-1 (bukan legalisir, bukan SKL kecuali instansi mengizinkan)",
+      "group": "Pendidikan"
+    },
+    {
+      "item_id": "scan-transkrip",
+      "text": "Scan Transkrip Nilai akademik asli berwarna lengkap seluruh semester",
+      "group": "Pendidikan"
+    },
+    {
+      "item_id": "surat-lamaran",
+      "text": "Surat Lamaran sesuai format baku instansi bertanggal dan dibubuhi e-Meterai resmi",
+      "group": "Surat Pernyataan"
+    },
+    {
+      "item_id": "surat-pernyataan",
+      "text": "Surat Pernyataan 5 Poin / format instansi bertanda tangan dan e-Meterai",
+      "group": "Surat Pernyataan"
+    }
+  ],
+  "confidence": "verified",
+  "last_verified": "2026-11-06",
+  "sources": [
+    {
+      "title": "Buku Petunjuk Pendaftaran SSCASN BKN",
+      "url": "https://sscasn.bkn.go.id",
+      "accessed_at": "2026-11-06",
+      "publisher": "BKN",
+      "research_anchor": "Bab_1#1.3"
+    }
+  ]
+}

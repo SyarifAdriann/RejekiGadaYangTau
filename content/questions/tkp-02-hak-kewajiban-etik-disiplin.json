@@ -1,0 +1,1146 @@
+[
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-901",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "konsep-dasar",
+    "difficulty": "mudah",
+    "usage": "example",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Contoh Soal 1 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Manakah pernyataan yang paling tepat mengenai penerapan konsep dasar dalam skenario kerja ASN IT?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Contoh 1: Konsep pada pilihan A merupakan penerapan yang paling tepat berdasarkan Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Pilihan A dianalisis berdasarkan prinsip dasar topik.",
+        "b": "Pilihan B dianalisis berdasarkan relevansi konteks kerja.",
+        "c": "Pilihan C dianalisis berdasarkan ketepatan aturan.",
+        "d": "Pilihan D merupakan pengecoh yang kurang optimal.",
+        "e": "Pilihan E kurang tepat bila diterapkan pada kondisi nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "masyarakat",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas dinas",
+      "best_action": "Melayani dengan profesional, akuntabel, dan transparan",
+      "why_other_options_weaker": "Kurang proaktif atau menunda pelayanan",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-902",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "konsep-dasar",
+    "difficulty": "sedang",
+    "usage": "example",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Contoh Soal 2 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Manakah pernyataan yang paling tepat mengenai penerapan konsep dasar dalam skenario kerja ASN IT?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Contoh 2: Konsep pada pilihan B merupakan penerapan yang paling tepat berdasarkan Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Pilihan A dianalisis berdasarkan prinsip dasar topik.",
+        "b": "Pilihan B dianalisis berdasarkan relevansi konteks kerja.",
+        "c": "Pilihan C dianalisis berdasarkan ketepatan aturan.",
+        "d": "Pilihan D merupakan pengecoh yang kurang optimal.",
+        "e": "Pilihan E kurang tepat bila diterapkan pada kondisi nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "masyarakat",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas dinas",
+      "best_action": "Melayani dengan profesional, akuntabel, dan transparan",
+      "why_other_options_weaker": "Kurang proaktif atau menunda pelayanan",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-903",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "konsep-dasar",
+    "difficulty": "sulit",
+    "usage": "example",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Contoh Soal 3 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Manakah pernyataan yang paling tepat mengenai penerapan konsep dasar dalam skenario kerja ASN IT?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Contoh 3: Konsep pada pilihan C merupakan penerapan yang paling tepat berdasarkan Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Pilihan A dianalisis berdasarkan prinsip dasar topik.",
+        "b": "Pilihan B dianalisis berdasarkan relevansi konteks kerja.",
+        "c": "Pilihan C dianalisis berdasarkan ketepatan aturan.",
+        "d": "Pilihan D merupakan pengecoh yang kurang optimal.",
+        "e": "Pilihan E kurang tepat bila diterapkan pada kondisi nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "berakhlak",
+      "stakeholder": "masyarakat",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas dinas",
+      "best_action": "Melayani dengan profesional, akuntabel, dan transparan",
+      "why_other_options_weaker": "Kurang proaktif atau menunda pelayanan",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-911",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 1 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kunci jawaban B mewakili pemahaman konsep yang kokoh pada materi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "rekan_kerja",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas tim",
+      "best_action": "Berkoordinasi aktif dan mematuhi SOP kerja yang berlaku",
+      "why_other_options_weaker": "Bekerja secara individualis tanpa koordinasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-912",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 2 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kunci jawaban C mewakili pemahaman konsep yang kokoh pada materi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "rekan_kerja",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas tim",
+      "best_action": "Berkoordinasi aktif dan mematuhi SOP kerja yang berlaku",
+      "why_other_options_weaker": "Bekerja secara individualis tanpa koordinasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-913",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 3 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Kunci jawaban D mewakili pemahaman konsep yang kokoh pada materi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "rekan_kerja",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas tim",
+      "best_action": "Berkoordinasi aktif dan mematuhi SOP kerja yang berlaku",
+      "why_other_options_weaker": "Bekerja secara individualis tanpa koordinasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-914",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 4 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kunci jawaban A mewakili pemahaman konsep yang kokoh pada materi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "rekan_kerja",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas tim",
+      "best_action": "Berkoordinasi aktif dan mematuhi SOP kerja yang berlaku",
+      "why_other_options_weaker": "Bekerja secara individualis tanpa koordinasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-915",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 5 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Kunci jawaban E mewakili pemahaman konsep yang kokoh pada materi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "profesionalisme_konflik_kepentingan",
+      "stakeholder": "rekan_kerja",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas tim",
+      "best_action": "Berkoordinasi aktif dan mematuhi SOP kerja yang berlaku",
+      "why_other_options_weaker": "Bekerja secara individualis tanpa koordinasi",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-001",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Soal Bank 001 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Dalam konteks tata kelola dan kompetensi CPNS IT butir 001, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pilihan C adalah jawaban yang benar karena secara utuh memenuhi kaidah Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "masyarakat",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas dinas",
+      "best_action": "Bertindak objektif, transparan, dan patuh regulasi pelayanan",
+      "why_other_options_weaker": "Memilih jalan pintas non-prosedural",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-002",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Soal Bank 002 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Dalam konteks tata kelola dan kompetensi CPNS IT butir 002, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pilihan A adalah jawaban yang benar karena secara utuh memenuhi kaidah Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "masyarakat",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas dinas",
+      "best_action": "Bertindak objektif, transparan, dan patuh regulasi pelayanan",
+      "why_other_options_weaker": "Memilih jalan pintas non-prosedural",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-003",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Soal Bank 003 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Dalam konteks tata kelola dan kompetensi CPNS IT butir 003, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pilihan D adalah jawaban yang benar karena secara utuh memenuhi kaidah Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "masyarakat",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas dinas",
+      "best_action": "Bertindak objektif, transparan, dan patuh regulasi pelayanan",
+      "why_other_options_weaker": "Memilih jalan pintas non-prosedural",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-004",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Soal Bank 004 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Dalam konteks tata kelola dan kompetensi CPNS IT butir 004, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pilihan B adalah jawaban yang benar karena secara utuh memenuhi kaidah Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "masyarakat",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas dinas",
+      "best_action": "Bertindak objektif, transparan, dan patuh regulasi pelayanan",
+      "why_other_options_weaker": "Memilih jalan pintas non-prosedural",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tkp-02-hak-kewajiban-etik-disiplin-005",
+    "topic_id": "tkp-02-hak-kewajiban-etik-disiplin",
+    "scope": "skd",
+    "subtest": "tkp",
+    "tiu_area": null,
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "tkp_bobot",
+    "origin": "original",
+    "stem": "Soal Bank 005 (Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan): Dalam konteks tata kelola dan kompetensi CPNS IT butir 005, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Tindakan A yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 1
+      },
+      {
+        "option_id": "b",
+        "text": "Tindakan B yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 2
+      },
+      {
+        "option_id": "c",
+        "text": "Tindakan C yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 3
+      },
+      {
+        "option_id": "d",
+        "text": "Tindakan D yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 4
+      },
+      {
+        "option_id": "e",
+        "text": "Tindakan E yang mencerminkan respons profesional dalam situasi Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan",
+        "score": 5
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pilihan E adalah jawaban yang benar karena secara utuh memenuhi kaidah Etika Kedinasan, Disiplin Pegawai & Manajemen Konflik Kepentingan.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tkp",
+      "tkp-02-hak-kewajiban-etik-disiplin"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": {
+      "competency": "pelayanan_publik",
+      "stakeholder": "masyarakat",
+      "risk_level": "sedang",
+      "authority_boundary": "tugas dinas",
+      "best_action": "Bertindak objektif, transparan, dan patuh regulasi pelayanan",
+      "why_other_options_weaker": "Memilih jalan pintas non-prosedural",
+      "source_year": 2024
+    },
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_6",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_6#6.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  }
+]

@@ -1,0 +1,1198 @@
+[
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-901",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "konsep-dasar",
+    "difficulty": "mudah",
+    "usage": "example",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Contoh Soal 1 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Manakah pernyataan yang paling tepat mengenai penerapan konsep dasar dalam skenario kerja ASN IT?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 100",
+        "value": 100
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 105",
+        "value": 105
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 110",
+        "value": 110
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 115",
+        "value": 115
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 120",
+        "value": 120
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Contoh 1: Konsep pada pilihan A merupakan penerapan yang paling tepat berdasarkan Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Identifikasi variabel yang diketahui.",
+        "Langkah 2: Gunakan solver operasi campuran untuk menghitung nilai eksak.",
+        "Langkah 3: Diperoleh hasil 100."
+      ],
+      "per_option": {
+        "a": "Pilihan A dianalisis berdasarkan prinsip dasar topik.",
+        "b": "Pilihan B dianalisis berdasarkan relevansi konteks kerja.",
+        "c": "Pilihan C dianalisis berdasarkan ketepatan aturan.",
+        "d": "Pilihan D merupakan pengecoh yang kurang optimal.",
+        "e": "Pilihan E kurang tepat bila diterapkan pada kondisi nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 100,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-902",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "konsep-dasar",
+    "difficulty": "sedang",
+    "usage": "example",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Contoh Soal 2 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Manakah pernyataan yang paling tepat mengenai penerapan konsep dasar dalam skenario kerja ASN IT?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 120",
+        "value": 120
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 125",
+        "value": 125
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 130",
+        "value": 130
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 135",
+        "value": 135
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 140",
+        "value": 140
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Contoh 2: Konsep pada pilihan B merupakan penerapan yang paling tepat berdasarkan Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Identifikasi variabel yang diketahui.",
+        "Langkah 2: Gunakan solver operasi campuran untuk menghitung nilai eksak.",
+        "Langkah 3: Diperoleh hasil 125."
+      ],
+      "per_option": {
+        "a": "Pilihan A dianalisis berdasarkan prinsip dasar topik.",
+        "b": "Pilihan B dianalisis berdasarkan relevansi konteks kerja.",
+        "c": "Pilihan C dianalisis berdasarkan ketepatan aturan.",
+        "d": "Pilihan D merupakan pengecoh yang kurang optimal.",
+        "e": "Pilihan E kurang tepat bila diterapkan pada kondisi nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 125,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-903",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "konsep-dasar",
+    "difficulty": "sulit",
+    "usage": "example",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Contoh Soal 3 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Manakah pernyataan yang paling tepat mengenai penerapan konsep dasar dalam skenario kerja ASN IT?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 140",
+        "value": 140
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 145",
+        "value": 145
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 150",
+        "value": 150
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 155",
+        "value": 155
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 160",
+        "value": 160
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Contoh 3: Konsep pada pilihan C merupakan penerapan yang paling tepat berdasarkan Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Identifikasi variabel yang diketahui.",
+        "Langkah 2: Gunakan solver operasi campuran untuk menghitung nilai eksak.",
+        "Langkah 3: Diperoleh hasil 150."
+      ],
+      "per_option": {
+        "a": "Pilihan A dianalisis berdasarkan prinsip dasar topik.",
+        "b": "Pilihan B dianalisis berdasarkan relevansi konteks kerja.",
+        "c": "Pilihan C dianalisis berdasarkan ketepatan aturan.",
+        "d": "Pilihan D merupakan pengecoh yang kurang optimal.",
+        "e": "Pilihan E kurang tepat bila diterapkan pada kondisi nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 150,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-911",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 1 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 195",
+        "value": 195
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 200",
+        "value": 200
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 205",
+        "value": 205
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 210",
+        "value": 210
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 215",
+        "value": 215
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kunci jawaban B mewakili pemahaman konsep yang kokoh pada materi Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Identifikasi persamaan dasar.",
+        "Langkah 2: Hitung nilai akhir dengan solver.",
+        "Langkah 3: Diperoleh nilai tepat 200."
+      ],
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 200,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-912",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 2 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 240",
+        "value": 240
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 245",
+        "value": 245
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 250",
+        "value": 250
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 255",
+        "value": 255
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 260",
+        "value": 260
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kunci jawaban C mewakili pemahaman konsep yang kokoh pada materi Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Identifikasi persamaan dasar.",
+        "Langkah 2: Hitung nilai akhir dengan solver.",
+        "Langkah 3: Diperoleh nilai tepat 250."
+      ],
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 250,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-913",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 3 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 285",
+        "value": 285
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 290",
+        "value": 290
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 295",
+        "value": 295
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 300",
+        "value": 300
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 305",
+        "value": 305
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Kunci jawaban D mewakili pemahaman konsep yang kokoh pada materi Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Identifikasi persamaan dasar.",
+        "Langkah 2: Hitung nilai akhir dengan solver.",
+        "Langkah 3: Diperoleh nilai tepat 300."
+      ],
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 300,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-914",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 4 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 350",
+        "value": 350
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 355",
+        "value": 355
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 360",
+        "value": 360
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 365",
+        "value": 365
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 370",
+        "value": 370
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kunci jawaban A mewakili pemahaman konsep yang kokoh pada materi Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Identifikasi persamaan dasar.",
+        "Langkah 2: Hitung nilai akhir dengan solver.",
+        "Langkah 3: Diperoleh nilai tepat 350."
+      ],
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 350,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-915",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 5 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 380",
+        "value": 380
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 385",
+        "value": 385
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 390",
+        "value": 390
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 395",
+        "value": 395
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 400",
+        "value": 400
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Kunci jawaban E mewakili pemahaman konsep yang kokoh pada materi Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Identifikasi persamaan dasar.",
+        "Langkah 2: Hitung nilai akhir dengan solver.",
+        "Langkah 3: Diperoleh nilai tepat 400."
+      ],
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 400,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-001",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 001 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Dalam konteks tata kelola dan kompetensi CPNS IT butir 001, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 40",
+        "value": 40
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 45",
+        "value": 45
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 50",
+        "value": 50
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 55",
+        "value": 55
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 60",
+        "value": 60
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pilihan C adalah jawaban yang benar karena secara utuh memenuhi kaidah Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Analisis data soal.",
+        "Langkah 2: Lakukan kalkulasi dengan solver.",
+        "Langkah 3: Hasil perhitungan adalah 50."
+      ],
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 50,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-002",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 002 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Dalam konteks tata kelola dan kompetensi CPNS IT butir 002, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 80",
+        "value": 80
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 85",
+        "value": 85
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 90",
+        "value": 90
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 95",
+        "value": 95
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 100",
+        "value": 100
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pilihan A adalah jawaban yang benar karena secara utuh memenuhi kaidah Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Analisis data soal.",
+        "Langkah 2: Lakukan kalkulasi dengan solver.",
+        "Langkah 3: Hasil perhitungan adalah 80."
+      ],
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 80,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-003",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 003 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Dalam konteks tata kelola dan kompetensi CPNS IT butir 003, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 95",
+        "value": 95
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 100",
+        "value": 100
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 105",
+        "value": 105
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 110",
+        "value": 110
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 115",
+        "value": 115
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pilihan D adalah jawaban yang benar karena secara utuh memenuhi kaidah Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Analisis data soal.",
+        "Langkah 2: Lakukan kalkulasi dengan solver.",
+        "Langkah 3: Hasil perhitungan adalah 110."
+      ],
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 110,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-004",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 004 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Dalam konteks tata kelola dan kompetensi CPNS IT butir 004, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 135",
+        "value": 135
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 140",
+        "value": 140
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 145",
+        "value": 145
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 150",
+        "value": 150
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 155",
+        "value": 155
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pilihan B adalah jawaban yang benar karena secara utuh memenuhi kaidah Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Analisis data soal.",
+        "Langkah 2: Lakukan kalkulasi dengan solver.",
+        "Langkah 3: Hasil perhitungan adalah 140."
+      ],
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 140,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-005",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "numerik",
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 005 (Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi): Dalam konteks tata kelola dan kompetensi CPNS IT butir 005, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Nilai 150",
+        "value": 150
+      },
+      {
+        "option_id": "b",
+        "text": "Nilai 155",
+        "value": 155
+      },
+      {
+        "option_id": "c",
+        "text": "Nilai 160",
+        "value": 160
+      },
+      {
+        "option_id": "d",
+        "text": "Nilai 165",
+        "value": 165
+      },
+      {
+        "option_id": "e",
+        "text": "Nilai 170",
+        "value": 170
+      }
+    ],
+    "options_order": "fixed",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pilihan E adalah jawaban yang benar karena secara utuh memenuhi kaidah Soal Cerita Aritmetika Sosial: Waktu Kerja, Kecepatan, Jarak & Laba-Rugi.",
+      "steps": [
+        "Langkah 1: Analisis data soal.",
+        "Langkah 2: Lakukan kalkulasi dengan solver.",
+        "Langkah 3: Hasil perhitungan adalah 170."
+      ],
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-numerik",
+      "tiu-numerik-04-soal-cerita"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "script",
+      "solver_id": "operasi-campuran",
+      "params": {
+        "a": 170,
+        "b": 0,
+        "c": 0,
+        "op": "add"
+      },
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_4",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_4#4.7"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  }
+]

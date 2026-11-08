@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-11-08T04:00:28.091Z",
+  "tier": "r1",
+  "pass": false,
+  "summary": {
+    "gap_count": 1,
+    "total_questions_needed": 115
+  },
+  "gaps": [
+    {
+      "gap_id": "g-cap-tkp-total",
+      "kind": "sel_simulasi",
+      "subtest": "tkp",
+      "have": 20,
+      "need": 115,
+      "reason": "Kapasitas simulasi (0) kurang dari target (3). Sel pembatas: tkp (total).",
+      "priority": 1,
+      "how_to_fix": "Tambahkan soal orisinal terverifikasi untuk subtes tkp kesulitan sesuai kisi-kisi sesuai CONTENT-PIPELINE §5."
+    }
+  ]
+}

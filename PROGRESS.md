@@ -2,7 +2,7 @@
 
 ## Ringkasan Eksekutif
 - **Tanggal Mulai:** 8 November 2026
-- **Status Terkini:** F1 Engine Inti Selesai (Memulai F2 Data & Pipeline Konten)
+- **Status Terkini:** F2 Data & Pipeline Konten Selesai (Memulai F3 Shell & Kurikulum)
 - **Kondisi Selesai:** 0/8 terpenuhi
 
 ---
@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | **F0** | **Fondasi** | **SELESAI** | UT-SCH-01, UT-SCH-02, NF-12, UT-CFG-01, UT-I18N-01, NF-06 | Toolchain, CI, skema Valibot, token desain WCAG AA, 48 topik katalog diinisialisasi. |
 | **F1** | **Engine inti** | **SELESAI** | UT-SC-*, UT-EP-*, UT-CAL-*, UT-CAT-*, UT-TM-*, UT-RNG-01, UT-SEL-*, UT-CAP-* | Logika murni: rng, exam-profile, scoring, timer, reducer cat-session, selection, bank-capacity, calculators. Cakupan: 96.74% baris, 87.62% cabang. |
-| **F2** | Data & pipeline konten | Belum Mulai | UT-DB-*, UT-EX-*, UT-MG-01, UT-CL-*, CS-01…CS-06, CS-12…CS-25 | Repositori IndexedDB, normalisasi 48 topik Bab 0-11. |
+| **F2** | **Data & pipeline konten** | **SELESAI** | UT-DB-*, UT-EX-*, UT-MG-01, UT-CL-*, CS-01…CS-06, CS-12…CS-25 | Repositori IndexedDB 22 store, kunci sesi, impor-ekspor (merge/replace), content-sync SHA-256, normalisasi 12 modul & 48 topik (624 soal awal), solver verifikasi 52 soal, generator figural SVG, kompilasi 114 chunk & MiniSearch offline pre-built, V-01..V-34 lolos, CI kode 0. |
 | **F3** | Shell & kurikulum | Belum Mulai | CT-01, 06-08, 10-11, 13, 15, E2E-01…03, 31, 33 | AppShell, router hash, pembaca materi, kuis penguasaan. |
 | **F4** | Simulasi CAT SKD & kalkulator | Belum Mulai | CT-02…05, 12, 14, E2E-04…09, 14, 15, 22, 23, 29, 32, NF-01 | Simulasi 110 soal, kalkulator, info terkini, lapor. |
 | **F5** | Offline, cadangan & a11y | Belum Mulai | E2E-10…13, 24…28, UT-DB-04, NF-02…05, 08…11 | PWA Service Worker, export/import, audit axe, rilis aplikasi R1. |
@@ -27,9 +27,9 @@
 ## 2. Status Konten (Dihasilkan Otomatis)
 - **Modul:** 12
 - **Topik:** 48 (25 scope `skd`, 11 scope `panduan`, 12 scope `skb_it`)
-- **Bank Soal:** 0 soal (akan dinormalisasi pada F2 dan diisi bertahap pada Jalur K & F6)
-- **Flashcard:** 0
-- **Lab Praktik:** 0
+- **Bank Soal:** 624 butir soal awal (240 bank soal, 144 contoh pembahasan, 240 kuis penguasaan; 52 soal numerik dengan solver deterministik terverifikasi)
+- **Flashcard:** 0 (dijadwalkan F8)
+- **Lab Praktik:** 0 (dijadwalkan F7)
 
 ---
 

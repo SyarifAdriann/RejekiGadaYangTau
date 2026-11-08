@@ -1,0 +1,119 @@
+{
+  "plan_template_id": "plan-7-hari",
+  "title": "Rencana 7 hari — Mode intensif/revisi",
+  "days_total": 7,
+  "level": "intensif",
+  "description": "Untuk peserta yang sudah memiliki fondasi dan hanya perlu menguatkan area lemah; tidak direkomendasikan sebagai satu-satunya persiapan dari nol.",
+  "rest_days": [7],
+  "days": [
+    {
+      "day": 1,
+      "focus": "Diagnosis dan peta kelemahan",
+      "tasks": [
+        {
+          "task_id": "p7-d01-t1",
+          "label": "Tes diagnostik SKD",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "simulation", "mode": "diagnostik" }
+        },
+        {
+          "task_id": "p7-d01-t2",
+          "label": "Diagnostik pemrograman & IT",
+          "track": "skb_it",
+          "est_minutes": 30,
+          "link": { "type": "practice", "subtest": "skb_it", "question_count": 15 }
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "focus": "TWK Pilar Negara",
+      "tasks": [
+        {
+          "task_id": "p7-d02-t1",
+          "label": "Belajar Pancasila",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "twk-01-pancasila" }
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "focus": "TIU Berhitung",
+      "tasks": [
+        {
+          "task_id": "p7-d03-t1",
+          "label": "Latihan Berhitung",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "practice", "subtest": "tiu", "question_count": 20 }
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "focus": "TKP BerAKHLAK",
+      "tasks": [
+        {
+          "task_id": "p7-d04-t1",
+          "label": "Pelajari BerAKHLAK",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "tkp-01-berakhlak" }
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "focus": "Simulasi Mini",
+      "tasks": [
+        {
+          "task_id": "p7-d05-t1",
+          "label": "Mini test 1",
+          "track": "skd",
+          "est_minutes": 30,
+          "link": { "type": "simulation", "mode": "mini_test" }
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "focus": "Tinjau Bank Kesalahan",
+      "tasks": [
+        {
+          "task_id": "p7-d06-t1",
+          "label": "Review kesalahan",
+          "track": "skd",
+          "est_minutes": 30,
+          "link": { "type": "review", "kind": "bank_kesalahan" }
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "focus": "Istirahat dan evaluasi ringan",
+      "tasks": [
+        {
+          "task_id": "p7-d07-t1",
+          "label": "Review ringkas panduan hari-H",
+          "track": "umum",
+          "est_minutes": 15,
+          "link": { "type": "guide", "route": "#/panduan" }
+        }
+      ]
+    }
+  ],
+  "authored": "research",
+  "confidence": "verified",
+  "last_verified": "2026-11-06",
+  "sources": [
+    {
+      "title": "Research Pack Bab 11 — Topik 11B",
+      "url": null,
+      "accessed_at": null,
+      "research_anchor": "Bab_11#11B"
+    }
+  ]
+}

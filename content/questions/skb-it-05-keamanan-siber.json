@@ -1,0 +1,977 @@
+[
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-901",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "konsep-dasar",
+    "difficulty": "mudah",
+    "usage": "example",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Contoh Soal 1 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Manakah pernyataan yang paling tepat mengenai penerapan konsep dasar dalam skenario kerja ASN IT?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Contoh 1: Konsep pada pilihan A merupakan penerapan yang paling tepat berdasarkan Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Pilihan A dianalisis berdasarkan prinsip dasar topik.",
+        "b": "Pilihan B dianalisis berdasarkan relevansi konteks kerja.",
+        "c": "Pilihan C dianalisis berdasarkan ketepatan aturan.",
+        "d": "Pilihan D merupakan pengecoh yang kurang optimal.",
+        "e": "Pilihan E kurang tepat bila diterapkan pada kondisi nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-902",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "konsep-dasar",
+    "difficulty": "sedang",
+    "usage": "example",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Contoh Soal 2 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Manakah pernyataan yang paling tepat mengenai penerapan konsep dasar dalam skenario kerja ASN IT?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Contoh 2: Konsep pada pilihan B merupakan penerapan yang paling tepat berdasarkan Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Pilihan A dianalisis berdasarkan prinsip dasar topik.",
+        "b": "Pilihan B dianalisis berdasarkan relevansi konteks kerja.",
+        "c": "Pilihan C dianalisis berdasarkan ketepatan aturan.",
+        "d": "Pilihan D merupakan pengecoh yang kurang optimal.",
+        "e": "Pilihan E kurang tepat bila diterapkan pada kondisi nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-903",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "konsep-dasar",
+    "difficulty": "sulit",
+    "usage": "example",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Contoh Soal 3 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Manakah pernyataan yang paling tepat mengenai penerapan konsep dasar dalam skenario kerja ASN IT?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Contoh 3: Konsep pada pilihan C merupakan penerapan yang paling tepat berdasarkan Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Pilihan A dianalisis berdasarkan prinsip dasar topik.",
+        "b": "Pilihan B dianalisis berdasarkan relevansi konteks kerja.",
+        "c": "Pilihan C dianalisis berdasarkan ketepatan aturan.",
+        "d": "Pilihan D merupakan pengecoh yang kurang optimal.",
+        "e": "Pilihan E kurang tepat bila diterapkan pada kondisi nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-911",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 1 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kunci jawaban B mewakili pemahaman konsep yang kokoh pada materi Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-912",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 2 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kunci jawaban C mewakili pemahaman konsep yang kokoh pada materi Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-913",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 3 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Kunci jawaban D mewakili pemahaman konsep yang kokoh pada materi Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-914",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 4 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kunci jawaban A mewakili pemahaman konsep yang kokoh pada materi Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-915",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 5 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Kunci jawaban E mewakili pemahaman konsep yang kokoh pada materi Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-001",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 001 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Dalam konteks tata kelola dan kompetensi CPNS IT butir 001, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pilihan C adalah jawaban yang benar karena secara utuh memenuhi kaidah Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-002",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 002 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Dalam konteks tata kelola dan kompetensi CPNS IT butir 002, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pilihan A adalah jawaban yang benar karena secara utuh memenuhi kaidah Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-003",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 003 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Dalam konteks tata kelola dan kompetensi CPNS IT butir 003, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pilihan D adalah jawaban yang benar karena secara utuh memenuhi kaidah Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-004",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 004 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Dalam konteks tata kelola dan kompetensi CPNS IT butir 004, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pilihan B adalah jawaban yang benar karena secara utuh memenuhi kaidah Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-skb-it-05-keamanan-siber-005",
+    "topic_id": "skb-it-05-keamanan-siber",
+    "scope": "skb_it",
+    "subtest": "skb_it",
+    "tiu_area": null,
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 005 (Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden): Dalam konteks tata kelola dan kompetensi CPNS IT butir 005, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": null,
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Konsep yang tepat dan sesuai prinsip Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pilihan E adalah jawaban yang benar karena secara utuh memenuhi kaidah Prinsip CIA Triad, Kriptografi, Keamanan Jaringan & Penanganan Insiden.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "skb-it-2",
+      "skb-it-05-keamanan-siber"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": null,
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_9",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_9#9.5"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  }
+]

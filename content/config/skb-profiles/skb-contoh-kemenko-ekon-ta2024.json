@@ -1,0 +1,46 @@
+{
+  "skb_profile_id": "skb-contoh-kemenko-ekon-ta2024",
+  "title": "Contoh historis — Kemenko Perekonomian TA 2024",
+  "origin": "historical_example",
+  "skd_weight": 0.4,
+  "skb_weight": 0.6,
+  "components": [
+    {
+      "component_id": "cat",
+      "kind": "cat_skb",
+      "label": "CAT SKB",
+      "weight_in_skb": 0.5,
+      "cat": {
+        "question_count": 50,
+        "duration_minutes": 60,
+        "score_scale_max": 100,
+        "topic_filter": null
+      }
+    },
+    {
+      "component_id": "assessment",
+      "kind": "assessment",
+      "label": "Assessment",
+      "weight_in_skb": 0.25
+    },
+    {
+      "component_id": "praktik",
+      "kind": "praktik",
+      "label": "Praktik kerja",
+      "weight_in_skb": 0.25
+    }
+  ],
+  "year_label": "TA 2024 (contoh historis)",
+  "disclaimer": "Contoh historis dari pengumuman instansi; bukan jaminan berlaku pada periode lain. Jumlah soal dan durasi CAT pada profil ini adalah angka latihan.",
+  "confidence": "verified",
+  "last_verified": "2026-11-06",
+  "sources": [
+    {
+      "title": "Pengumuman CPNS Kemenko Perekonomian 2024",
+      "url": "https://rekrutmen.ekon.go.id/assets/downloads/cpns/Pengumuman%201%20Seleksi%20CPNS%20Ekon%20TA%202024.pdf",
+      "accessed_at": "2026-11-06",
+      "publisher": "Kemenko Perekonomian",
+      "research_anchor": "Bab_0#0.3.11"
+    }
+  ]
+}

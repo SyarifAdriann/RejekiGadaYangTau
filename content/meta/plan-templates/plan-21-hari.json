@@ -1,0 +1,294 @@
+{
+  "plan_template_id": "plan-21-hari",
+  "title": "Rencana 21 hari — Mode dari fondasi ke simulasi",
+  "days_total": 21,
+  "level": "fondasi",
+  "description": "Rencana tiga minggu menjabarkan ritme mingguan Research Pack: Minggu 1 fondasi SKD, Minggu 2 pendalaman SKD & IT, Minggu 3 integrasi, simulasi, dan kesiapan akhir.",
+  "rest_days": [7, 14, 21],
+  "days": [
+    {
+      "day": 1,
+      "focus": "Diagnosis dan baseline",
+      "tasks": [
+        {
+          "task_id": "p21-d01-t1",
+          "label": "Tes diagnostik kemampuan awal",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "simulation", "mode": "diagnostik" }
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "focus": "TWK Pancasila",
+      "tasks": [
+        {
+          "task_id": "p21-d02-t1",
+          "label": "Nilai dasar dan butir Pancasila",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "twk-01-pancasila" }
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "focus": "TWK UUD 1945",
+      "tasks": [
+        {
+          "task_id": "p21-d03-t1",
+          "label": "Konstitusi dan amandemen UUD 1945",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "twk-02-uud-1945" }
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "focus": "TIU Verbal Analogi",
+      "tasks": [
+        {
+          "task_id": "p21-d04-t1",
+          "label": "Relasi makna dan analogi kata",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "tiu-verb-01-analogi" }
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "focus": "TIU Numerik Hitung Cepat",
+      "tasks": [
+        {
+          "task_id": "p21-d05-t1",
+          "label": "Operasi hitung dasar, desimal, dan pecahan",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "tiu-num-01-operasi-hitung" }
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "focus": "TKP Pelayanan Publik",
+      "tasks": [
+        {
+          "task_id": "p21-d06-t1",
+          "label": "Prinsip BerAKHLAK dan orientasi pelayanan",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "tkp-01-berakhlak" }
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "focus": "Evaluasi Mingguan 1 & Istirahat",
+      "tasks": [
+        {
+          "task_id": "p21-d07-t1",
+          "label": "Review kesalahan minggu 1",
+          "track": "skd",
+          "est_minutes": 30,
+          "link": { "type": "review", "kind": "bank_kesalahan" }
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "focus": "TIU Deret dan Barisan",
+      "tasks": [
+        {
+          "task_id": "p21-d08-t1",
+          "label": "Pola deret aritmetika dan geometri",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "tiu-num-02-deret" }
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "focus": "TIU Logika dan Silogisme",
+      "tasks": [
+        {
+          "task_id": "p21-d09-t1",
+          "label": "Penalaran silogisme modus ponens/tollens",
+          "track": "skd",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "tiu-verb-04-silogisme" }
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "focus": "TIU Figural",
+      "tasks": [
+        {
+          "task_id": "p21-d10-t1",
+          "label": "Pola serial atribut dan rotasi",
+          "track": "skd",
+          "est_minutes": 35,
+          "link": { "type": "topic", "topic_id": "tiu-fig-01-analogi-figural" }
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "focus": "SKB IT Algoritma dan Struktur Data",
+      "tasks": [
+        {
+          "task_id": "p21-d11-t1",
+          "label": "Kompleksitas algoritma dan struktur data",
+          "track": "skb_it",
+          "est_minutes": 50,
+          "link": { "type": "topic", "topic_id": "skb-it-01-algoritma-pemrograman" }
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "focus": "SKB IT Basis Data",
+      "tasks": [
+        {
+          "task_id": "p21-d12-t1",
+          "label": "SQL DDL, DML, dan normalisasi",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-03-basis-data-sql" }
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "focus": "SKB IT Jaringan Komputer",
+      "tasks": [
+        {
+          "task_id": "p21-d13-t1",
+          "label": "Model OSI, TCP/IP, dan subnetting",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-05-jaringan-komputer" }
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "focus": "Evaluasi Mingguan 2 & Istirahat",
+      "tasks": [
+        {
+          "task_id": "p21-d14-t1",
+          "label": "Mini test evaluasi tengah",
+          "track": "skd",
+          "est_minutes": 30,
+          "link": { "type": "simulation", "mode": "mini_test" }
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "focus": "SKB IT Keamanan Informasi & Cyber",
+      "tasks": [
+        {
+          "task_id": "p21-d15-t1",
+          "label": "Kriptografi dan pertahanan siber",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-06-keamanan-informasi-cyber" }
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "focus": "SKB IT Rekayasa Perangkat Lunak",
+      "tasks": [
+        {
+          "task_id": "p21-d16-t1",
+          "label": "Agile, testing, dan arsitektur perangkat lunak",
+          "track": "skb_it",
+          "est_minutes": 40,
+          "link": { "type": "topic", "topic_id": "skb-it-04-rekayasa-perangkat-lunak" }
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "focus": "Tata Kelola TI Pemerintah & SPBE",
+      "tasks": [
+        {
+          "task_id": "p21-d17-t1",
+          "label": "Perpres SPBE dan Satu Data Indonesia",
+          "track": "skb_it",
+          "est_minutes": 45,
+          "link": { "type": "topic", "topic_id": "skb-it-10-spbe-arsitektur-pemerintah" }
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "focus": "Simulasi SKD Penuh 1",
+      "tasks": [
+        {
+          "task_id": "p21-d18-t1",
+          "label": "Simulasi CAT SKD 110 butir",
+          "track": "skd",
+          "est_minutes": 100,
+          "link": { "type": "simulation", "mode": "ujian_penuh" }
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "focus": "Analisis Hasil & Perbaikan Khusus",
+      "tasks": [
+        {
+          "task_id": "p21-d19-t1",
+          "label": "Latihan penguatan subtes terlemah",
+          "track": "skd",
+          "est_minutes": 45,
+          "link": { "type": "practice", "subtest": "tiu", "question_count": 20 }
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "focus": "Simulasi SKD Penuh 2",
+      "tasks": [
+        {
+          "task_id": "p21-d20-t1",
+          "label": "Simulasi CAT SKD penutup",
+          "track": "skd",
+          "est_minutes": 100,
+          "link": { "type": "simulation", "mode": "ujian_penuh" }
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "focus": "Konsolidasi Akhir dan Relaksasi",
+      "tasks": [
+        {
+          "task_id": "p21-d21-t1",
+          "label": "Review checklist hari-H dan dokumen",
+          "track": "umum",
+          "est_minutes": 20,
+          "link": { "type": "guide", "route": "#/panduan" }
+        }
+      ]
+    }
+  ],
+  "authored": "expanded",
+  "confidence": "verified",
+  "last_verified": "2026-11-06",
+  "sources": [
+    {
+      "title": "Research Pack Bab 11 — Topik 11B",
+      "url": null,
+      "accessed_at": null,
+      "research_anchor": "Bab_11#11B"
+    }
+  ]
+}

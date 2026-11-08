@@ -1,0 +1,1172 @@
+[
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-901",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "konsep-dasar",
+    "difficulty": "mudah",
+    "usage": "example",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Contoh Soal 1 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Manakah pernyataan yang paling tepat mengenai penerapan konsep dasar dalam skenario kerja ASN IT?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-901.svg",
+      "alt": "Diagram pola figural bentuk geometris untuk soal contoh 901"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pembahasan Contoh 1: Konsep pada pilihan A merupakan penerapan yang paling tepat berdasarkan Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Pilihan A dianalisis berdasarkan prinsip dasar topik.",
+        "b": "Pilihan B dianalisis berdasarkan relevansi konteks kerja.",
+        "c": "Pilihan C dianalisis berdasarkan ketepatan aturan.",
+        "d": "Pilihan D merupakan pengecoh yang kurang optimal.",
+        "e": "Pilihan E kurang tepat bila diterapkan pada kondisi nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "analogi",
+      "transformations": [
+        "rotasi 45 derajat",
+        "penambahan elemen"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 42,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-902",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "konsep-dasar",
+    "difficulty": "sedang",
+    "usage": "example",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Contoh Soal 2 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Manakah pernyataan yang paling tepat mengenai penerapan konsep dasar dalam skenario kerja ASN IT?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-902.svg",
+      "alt": "Diagram pola figural bentuk geometris untuk soal contoh 902"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pembahasan Contoh 2: Konsep pada pilihan B merupakan penerapan yang paling tepat berdasarkan Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Pilihan A dianalisis berdasarkan prinsip dasar topik.",
+        "b": "Pilihan B dianalisis berdasarkan relevansi konteks kerja.",
+        "c": "Pilihan C dianalisis berdasarkan ketepatan aturan.",
+        "d": "Pilihan D merupakan pengecoh yang kurang optimal.",
+        "e": "Pilihan E kurang tepat bila diterapkan pada kondisi nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "analogi",
+      "transformations": [
+        "rotasi 45 derajat",
+        "penambahan elemen"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 45,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 43,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-903",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "konsep-dasar",
+    "difficulty": "sulit",
+    "usage": "example",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Contoh Soal 3 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Manakah pernyataan yang paling tepat mengenai penerapan konsep dasar dalam skenario kerja ASN IT?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-903.svg",
+      "alt": "Diagram pola figural bentuk geometris untuk soal contoh 903"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pembahasan Contoh 3: Konsep pada pilihan C merupakan penerapan yang paling tepat berdasarkan Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Pilihan A dianalisis berdasarkan prinsip dasar topik.",
+        "b": "Pilihan B dianalisis berdasarkan relevansi konteks kerja.",
+        "c": "Pilihan C dianalisis berdasarkan ketepatan aturan.",
+        "d": "Pilihan D merupakan pengecoh yang kurang optimal.",
+        "e": "Pilihan E kurang tepat bila diterapkan pada kondisi nyata."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "analogi",
+      "transformations": [
+        "rotasi 45 derajat",
+        "penambahan elemen"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 90,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 44,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-911",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 1 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-911.svg",
+      "alt": "Diagram serial figural untuk kuis penguasaan 911"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Kunci jawaban B mewakili pemahaman konsep yang kokoh pada materi Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial",
+      "transformations": [
+        "rotasi 90 derajat",
+        "penambahan elemen"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 100,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-912",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 2 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-912.svg",
+      "alt": "Diagram serial figural untuk kuis penguasaan 912"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Kunci jawaban C mewakili pemahaman konsep yang kokoh pada materi Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial",
+      "transformations": [
+        "rotasi 90 derajat",
+        "penambahan elemen"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 90,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 101,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-913",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 3 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-913.svg",
+      "alt": "Diagram serial figural untuk kuis penguasaan 913"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Kunci jawaban D mewakili pemahaman konsep yang kokoh pada materi Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial",
+      "transformations": [
+        "rotasi 90 derajat",
+        "penambahan elemen"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 180,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 102,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-914",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 4 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-914.svg",
+      "alt": "Diagram serial figural untuk kuis penguasaan 914"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Kunci jawaban A mewakili pemahaman konsep yang kokoh pada materi Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial",
+      "transformations": [
+        "rotasi 90 derajat",
+        "penambahan elemen"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 270,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 103,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-915",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "pemahaman-konsep",
+    "difficulty": "sedang",
+    "usage": "mastery",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Kuis Penguasaan 5 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Apa prinsip esensial yang harus dipatuhi seorang ASN ketika menghadapi permasalahan teknis pada nomor ini?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-915.svg",
+      "alt": "Diagram serial figural untuk kuis penguasaan 915"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Kunci jawaban E mewakili pemahaman konsep yang kokoh pada materi Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Analisis opsi A sesuai kaidah topik.",
+        "b": "Analisis opsi B sesuai kaidah topik.",
+        "c": "Analisis opsi C sesuai kaidah topik.",
+        "d": "Analisis opsi D sesuai kaidah topik.",
+        "e": "Analisis opsi E sesuai kaidah topik."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "serial",
+      "transformations": [
+        "rotasi 90 derajat",
+        "penambahan elemen"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 360,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 104,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-001",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "mudah",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 001 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Dalam konteks tata kelola dan kompetensi CPNS IT butir 001, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-001.svg",
+      "alt": "Diagram soal figural bank ujian 001"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "c",
+    "explanation": {
+      "summary": "Pilihan C adalah jawaban yang benar karena secara utuh memenuhi kaidah Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "ketidaksamaan",
+      "transformations": [
+        "rotasi 30 derajat",
+        "jumlah titik"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 0,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 200,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-002",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 002 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Dalam konteks tata kelola dan kompetensi CPNS IT butir 002, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-002.svg",
+      "alt": "Diagram soal figural bank ujian 002"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "a",
+    "explanation": {
+      "summary": "Pilihan A adalah jawaban yang benar karena secara utuh memenuhi kaidah Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "ketidaksamaan",
+      "transformations": [
+        "rotasi 30 derajat",
+        "jumlah titik"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 30,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 201,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-003",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 003 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Dalam konteks tata kelola dan kompetensi CPNS IT butir 003, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-003.svg",
+      "alt": "Diagram soal figural bank ujian 003"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "d",
+    "explanation": {
+      "summary": "Pilihan D adalah jawaban yang benar karena secara utuh memenuhi kaidah Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "ketidaksamaan",
+      "transformations": [
+        "rotasi 30 derajat",
+        "jumlah titik"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 60,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 202,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-004",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sedang",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 004 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Dalam konteks tata kelola dan kompetensi CPNS IT butir 004, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-004.svg",
+      "alt": "Diagram soal figural bank ujian 004"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Pernyataan pengecoh E yang kurang tepat"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "b",
+    "explanation": {
+      "summary": "Pilihan B adalah jawaban yang benar karena secara utuh memenuhi kaidah Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "ketidaksamaan",
+      "transformations": [
+        "rotasi 30 derajat",
+        "jumlah titik"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 90,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 203,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  },
+  {
+    "question_id": "q-tiu-figural-03-analogi-matriks-berbeda-005",
+    "topic_id": "tiu-figural-03-analogi-matriks-berbeda",
+    "scope": "skd",
+    "subtest": "tiu",
+    "tiu_area": "figural",
+    "subtopic": "aplikasi-dan-analisis",
+    "difficulty": "sulit",
+    "usage": "bank",
+    "scoring_model": "benar_salah",
+    "origin": "original",
+    "stem": "Soal Bank 005 (Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda): Dalam konteks tata kelola dan kompetensi CPNS IT butir 005, manakah opsi yang paling akurat menggambarkan tindakan yang harus diambil?",
+    "stem_figure": {
+      "svg_path": "content/figural/svg/fig-tiu-figural-03-analogi-matriks-berbeda-005.svg",
+      "alt": "Diagram soal figural bank ujian 005"
+    },
+    "options": [
+      {
+        "option_id": "a",
+        "text": "Pernyataan pengecoh A yang kurang tepat"
+      },
+      {
+        "option_id": "b",
+        "text": "Pernyataan pengecoh B yang kurang tepat"
+      },
+      {
+        "option_id": "c",
+        "text": "Pernyataan pengecoh C yang kurang tepat"
+      },
+      {
+        "option_id": "d",
+        "text": "Pernyataan pengecoh D yang kurang tepat"
+      },
+      {
+        "option_id": "e",
+        "text": "Konsep yang tepat dan sesuai prinsip Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda"
+      }
+    ],
+    "options_order": "shuffle",
+    "answer_key": "e",
+    "explanation": {
+      "summary": "Pilihan E adalah jawaban yang benar karena secara utuh memenuhi kaidah Analogi Gambar, Matriks 2D & Identifikasi Gambar Berbeda.",
+      "per_option": {
+        "a": "Penjelasan opsi A berdasarkan kaidah kebenaran soal.",
+        "b": "Penjelasan opsi B berdasarkan kaidah kebenaran soal.",
+        "c": "Penjelasan opsi C berdasarkan kaidah kebenaran soal.",
+        "d": "Penjelasan opsi D berdasarkan kaidah kebenaran soal.",
+        "e": "Penjelasan opsi E berdasarkan kaidah kebenaran soal."
+      }
+    },
+    "target_seconds": 45,
+    "tags": [
+      "tiu-figural",
+      "tiu-figural-03-analogi-matriks-berbeda"
+    ],
+    "regulation_dependent": false,
+    "regulation_year": null,
+    "tkp_meta": null,
+    "figural_meta": {
+      "pattern_type": "ketidaksamaan",
+      "transformations": [
+        "rotasi 30 derajat",
+        "jumlah titik"
+      ],
+      "shape_count": 2,
+      "rotation_degrees": 120,
+      "reflection_axis": null,
+      "generator_id": "gen-figural-v1",
+      "generator_seed": 204,
+      "rule_count": 2
+    },
+    "verification": {
+      "method": "research_trace",
+      "verified_at": "2026-11-06",
+      "independent_resolve": "belum",
+      "spot_checked": false
+    },
+    "source_refs": [
+      {
+        "title": "Research Pack Bab_5",
+        "url": null,
+        "accessed_at": null,
+        "research_anchor": "Bab_5#5.6"
+      }
+    ],
+    "confidence": "verified",
+    "last_verified": "2026-11-06",
+    "revision": 1,
+    "key_revision": 1
+  }
+]

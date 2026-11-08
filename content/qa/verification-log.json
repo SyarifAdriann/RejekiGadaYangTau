@@ -1,0 +1,366 @@
+[
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-901",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-902",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-903",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-911",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-912",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-913",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-914",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-915",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-001",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-002",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-003",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-004",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-01-berhitung-dasar-005",
+    "topic_id": "tiu-numerik-01-berhitung-dasar",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-901",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-902",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-903",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-911",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-912",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-913",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-914",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-915",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-001",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-002",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-003",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-004",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-02-deret-angka-005",
+    "topic_id": "tiu-numerik-02-deret-angka",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-901",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-902",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-903",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-911",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-912",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-913",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-914",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-915",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-001",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-002",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-003",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-004",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-03-perbandingan-kuantitatif-005",
+    "topic_id": "tiu-numerik-03-perbandingan-kuantitatif",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-901",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-902",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-903",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-911",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-912",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-913",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-914",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-915",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-001",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-002",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-003",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-004",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  },
+  {
+    "question_id": "q-tiu-numerik-04-soal-cerita-005",
+    "topic_id": "tiu-numerik-04-soal-cerita",
+    "method": "script",
+    "solver_id": "operasi-campuran",
+    "status": "passed"
+  }
+]

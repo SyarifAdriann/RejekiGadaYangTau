@@ -1,0 +1,47 @@
+[
+  {
+    "formation_id": "seed-formasi-kemenko-ekon-prakom-2024",
+    "origin": "seed",
+    "recruitment_year": 2024,
+    "agency_name": "Kementerian Koordinator Bidang Perekonomian",
+    "position_name": "Pranata Komputer Ahli Pertama",
+    "position_level": "Ahli Pertama",
+    "education_level": "S-1",
+    "accepted_program_studies": [
+      "Teknik Informatika",
+      "Sistem Informasi",
+      "Ilmu Komputer",
+      "Teknologi Informasi"
+    ],
+    "minimum_gpa": 3.0,
+    "age_rule": "Maksimal 35 tahun pada saat pendaftaran",
+    "special_requirements": [
+      "Sertifikat keahlian di bidang TI menjadi nilai tambah"
+    ],
+    "work_unit": "Biro Perencanaan dan Informasi",
+    "placement_location": "Jakarta Pusat",
+    "vacancy_count": 3,
+    "job_description": "Melakukan kegiatan tata kelola TI, pengembangan sistem informasi, dan manajemen infrastruktur digital pemerintah.",
+    "selection_stages": [
+      "Seleksi Administrasi",
+      "Seleksi Kompetensi Dasar (SKD) CAT BKN",
+      "Seleksi Kompetensi Bidang (SKB)"
+    ],
+    "skb_components": [
+      "CAT SKB BKN (bobot 50%)",
+      "Assessment Psikologi/Wawancara (bobot 25%)",
+      "Praktik Kerja (bobot 25%)"
+    ],
+    "skb_component_weights": [0.5, 0.25, 0.25],
+    "service_commitment": "Bersedia mengabdi minimal 10 tahun dan tidak mengajukan pindah",
+    "official_announcement_url": "https://rekrutmen.ekon.go.id",
+    "announcement_date": "2024-08-19",
+    "verified_at": "2026-11-06",
+    "verification_status": "contoh_historis",
+    "weights_profile": null,
+    "worksheet_scores": null,
+    "personal_notes": "Contoh historis formasi TA 2024 dari Bab 0 §0.3.11 Research Pack.",
+    "created_at": 1730900000000,
+    "updated_at": 1730900000000
+  }
+]
