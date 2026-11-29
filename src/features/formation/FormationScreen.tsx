@@ -288,13 +288,12 @@ export function FormationScreen(): JSX.Element {
                         Status Kualifikasi ({userStudyProgram}):
                       </div>
                       <div
-                        className={`p-2.5 rounded-lg text-xs font-medium border ${
-                          matchResult.status === 'cocok_persis'
-                            ? 'bg-success/10 text-success border-success/30'
-                            : matchResult.status === 'perlu_cek_manual'
+                        className={`p-2.5 rounded-lg text-xs font-medium border ${matchResult.status === 'cocok_persis'
+                          ? 'bg-success/10 text-success border-success/30'
+                          : matchResult.status === 'perlu_cek_manual'
                             ? 'bg-warning/10 text-warning border-warning/30'
                             : 'bg-danger/10 text-danger border-danger/30'
-                        }`}
+                          }`}
                       >
                         {matchResult.status === 'cocok_persis' && '✓ Cocok Persis dengan Kualifikasi'}
                         {matchResult.status === 'perlu_cek_manual' && '⚠️ Perlu Verifikasi Manual / Rumpun Serumpun'}

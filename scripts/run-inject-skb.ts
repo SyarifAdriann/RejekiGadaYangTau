@@ -71,17 +71,17 @@ export function injectSkbBankQuestions() {
         figural_meta: null,
         verification: raw.verification
           ? {
-              method: (raw.verification.method === 'script' ? 'script' : 'research_trace') as 'script' | 'research_trace',
-              solver_id: raw.verification.solver_id ?? null,
-              params: raw.verification.params ?? null,
-              verified_at: '2026-11-08',
-            }
+            method: (raw.verification.method === 'script' ? 'script' : 'research_trace') as 'script' | 'research_trace',
+            solver_id: raw.verification.solver_id ?? null,
+            params: raw.verification.params ?? null,
+            verified_at: '2026-11-08',
+          }
           : {
-              method: 'research_trace',
-              solver_id: null,
-              params: null,
-              verified_at: '2026-11-08',
-            },
+            method: 'research_trace',
+            solver_id: null,
+            params: null,
+            verified_at: '2026-11-08',
+          },
         source_refs: raw.sources.map((s) => ({
           title: s.title,
           url: s.url,

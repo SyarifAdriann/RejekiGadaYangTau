@@ -95,7 +95,7 @@ export function matchProgramStudy(input: string, acceptedList: string[]): Progra
     // Cek token overlap & stem/prefix overlap (panjang >= 5 karakter, mis. 'komput' untuk komputasi/komputer)
     const acceptedTokens = stripDegree(acceptedNorm).split(/\s+/).filter((t) => t.length > 2);
     const acceptedSet = new Set(acceptedTokens);
-    
+
     // Cek kata identik
     let commonCount = 0;
     let hasSubstantive = false;
