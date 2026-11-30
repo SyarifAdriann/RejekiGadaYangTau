@@ -96,21 +96,15 @@ export function ConfirmDialog({
           </div>
           <div className="grid grid-cols-3 gap-2 text-center text-xs sm:text-sm">
             <div className="p-2 rounded bg-surface border border-success/30">
-              <div className="text-success font-extrabold text-lg sm:text-xl">
-                {answeredCount}
-              </div>
+              <div className="text-success font-extrabold text-lg sm:text-xl">{answeredCount}</div>
               <div className="text-muted">Terjawab</div>
             </div>
             <div className="p-2 rounded bg-surface border border-warning/30">
-              <div className="text-warning font-extrabold text-lg sm:text-xl">
-                {doubtCount}
-              </div>
+              <div className="text-warning font-extrabold text-lg sm:text-xl">{doubtCount}</div>
               <div className="text-muted">Ragu-ragu</div>
             </div>
             <div className="p-2 rounded bg-surface border border-border">
-              <div className="text-danger font-extrabold text-lg sm:text-xl">
-                {blankCount}
-              </div>
+              <div className="text-danger font-extrabold text-lg sm:text-xl">{blankCount}</div>
               <div className="text-muted">Belum Dijawab</div>
             </div>
           </div>
@@ -147,7 +141,8 @@ export function ConfirmDialog({
 
         {/* Peringatan Kritis */}
         <div className="p-3 bg-danger-bg border border-danger/30 rounded-lg text-xs text-danger font-medium leading-relaxed">
-          ⚠️ <strong>Setelah dikonfirmasi, jawaban tidak dapat diubah.</strong> Sesi ujian akan ditutup dan nilai dihitung secara permanen.
+          ⚠️ <strong>Setelah dikonfirmasi, jawaban tidak dapat diubah.</strong> Sesi ujian akan
+          ditutup dan nilai dihitung secara permanen.
         </div>
 
         {/* Aksi */}
@@ -160,11 +155,7 @@ export function ConfirmDialog({
           >
             Kembali ke Soal
           </Button>
-          <Button
-            variant="danger"
-            onClick={onConfirm}
-            id="btn-confirm-submit"
-          >
+          <Button variant="danger" onClick={onConfirm} id="btn-confirm-submit">
             Selesaikan Ujian
           </Button>
         </div>

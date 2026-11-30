@@ -41,7 +41,8 @@ export function HomeScreen(): JSX.Element {
           {profile ? `Halo, Calon ASN IT!` : 'Persiapan Lengkap Seleksi CPNS IT'}
         </h1>
         <p className="mt-2 text-sm opacity-90 max-w-xl">
-          Kuasai materi SKD (TWK, TIU, TKP) dan SKB IT dengan materi dari nol, kuis penguasaan terstruktur, dan simulasi CAT BKN.
+          Kuasai materi SKD (TWK, TIU, TKP) dan SKB IT dengan materi dari nol, kuis penguasaan
+          terstruktur, dan simulasi CAT BKN.
         </p>
 
         {profile?.target_positions && profile.target_positions.length > 0 && (
@@ -61,9 +62,13 @@ export function HomeScreen(): JSX.Element {
         <Card className="p-5 border-primary bg-primary-soft">
           <div className="flex items-center justify-between">
             <div>
-              <span className="text-xs font-semibold text-primary uppercase">Lanjutkan Belajar Terakhir</span>
+              <span className="text-xs font-semibold text-primary uppercase">
+                Lanjutkan Belajar Terakhir
+              </span>
               <h2 className="text-lg font-bold mt-1">{lastProgress.topic_id}</h2>
-              <p className="text-xs text-muted">Status: <strong className="capitalize">{lastProgress.status}</strong></p>
+              <p className="text-xs text-muted">
+                Status: <strong className="capitalize">{lastProgress.status}</strong>
+              </p>
             </div>
             <a
               href={`#/belajar/${lastProgress.module_id}/${lastProgress.topic_id}`}
@@ -86,7 +91,8 @@ export function HomeScreen(): JSX.Element {
             </div>
           </div>
           <p className="text-xs text-muted mb-4">
-            Materi konsep dari nol, fakta rumus kunci, dan kuis penguasaan untuk membuka bab berikutnya.
+            Materi konsep dari nol, fakta rumus kunci, dan kuis penguasaan untuk membuka bab
+            berikutnya.
           </p>
           <a href="#/belajar" className="text-sm font-semibold text-primary hover:underline">
             Buka Kurikulum →
@@ -102,7 +108,8 @@ export function HomeScreen(): JSX.Element {
             </div>
           </div>
           <p className="text-xs text-muted mb-4">
-            Latihan terarah per subtes atau campuran dengan pencatatan waktu dan pembahasan komprehensif.
+            Latihan terarah per subtes atau campuran dengan pencatatan waktu dan pembahasan
+            komprehensif.
           </p>
           <a href="#/latihan" className="text-sm font-semibold text-primary hover:underline">
             Mulai Latihan →
@@ -118,7 +125,8 @@ export function HomeScreen(): JSX.Element {
             </div>
           </div>
           <p className="text-xs text-muted mb-4">
-            Tryout ujian nyata dengan autosubmit, sistem navigasi CAT, dan evaluasi passing grade resmi.
+            Tryout ujian nyata dengan autosubmit, sistem navigasi CAT, dan evaluasi passing grade
+            resmi.
           </p>
           <a href="#/simulasi" className="text-sm font-semibold text-primary hover:underline">
             Lobi Simulasi →
@@ -134,7 +142,8 @@ export function HomeScreen(): JSX.Element {
             </div>
           </div>
           <p className="text-xs text-muted mb-4">
-            Alur pendaftaran SSCASN, checklist berkas administrasi dan hari-H, serta panduan ASN pasca-lulus.
+            Alur pendaftaran SSCASN, checklist berkas administrasi dan hari-H, serta panduan ASN
+            pasca-lulus.
           </p>
           <a href="#/panduan" className="text-sm font-semibold text-primary hover:underline">
             Buka Panduan →

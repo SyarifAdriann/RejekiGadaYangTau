@@ -21,20 +21,22 @@ export function AppShell({
 
   useEffect(() => {
     // Muat pengaturan tema dari IndexedDB
-    getSettings().then((settings) => {
-      if (settings?.theme) {
-        const activeTheme =
-          settings.theme === 'system'
-            ? window.matchMedia('(prefers-color-scheme: dark)').matches
-              ? 'dark'
-              : 'light'
-            : settings.theme;
-        setTheme(activeTheme);
-        document.documentElement.setAttribute('data-theme', activeTheme);
-      }
-    }).catch((e) => {
-      console.warn('Gagal memuat tema:', e);
-    });
+    getSettings()
+      .then((settings) => {
+        if (settings?.theme) {
+          const activeTheme =
+            settings.theme === 'system'
+              ? window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light'
+              : settings.theme;
+          setTheme(activeTheme);
+          document.documentElement.setAttribute('data-theme', activeTheme);
+        }
+      })
+      .catch((e) => {
+        console.warn('Gagal memuat tema:', e);
+      });
   }, []);
 
   const toggleTheme = async () => {
@@ -71,7 +73,8 @@ export function AppShell({
     else if (location.startsWith('/cadangan')) title = 'Cadangan & Pemulihan — Belajar CPNS IT';
     else if (location.startsWith('/pengaturan')) title = 'Pengaturan — Belajar CPNS IT';
     else if (location.startsWith('/tentang')) title = 'Tentang — Belajar CPNS IT';
-    else if (location.startsWith('/panduan')) title = 'Panduan Seleksi & Administrasi — Belajar CPNS IT';
+    else if (location.startsWith('/panduan'))
+      title = 'Panduan Seleksi & Administrasi — Belajar CPNS IT';
     else if (location.startsWith('/mulai')) title = 'Onboarding — Belajar CPNS IT';
     document.title = title;
 
@@ -137,9 +140,7 @@ export function AppShell({
           <ul className="sidebar-menu">
             {navLinks.map((link) => {
               const isActive =
-                link.href === '/'
-                  ? location === '/'
-                  : location.startsWith(link.href);
+                link.href === '/' ? location === '/' : location.startsWith(link.href);
               return (
                 <li key={link.href}>
                   <a
@@ -147,7 +148,9 @@ export function AppShell({
                     className={`sidebar-link ${isActive ? 'is-active' : ''}`}
                     aria-current={isActive ? 'page' : undefined}
                   >
-                    <span className="nav-icon" aria-hidden="true">{link.icon}</span>
+                    <span className="nav-icon" aria-hidden="true">
+                      {link.icon}
+                    </span>
                     <span className="nav-label">{link.label}</span>
                   </a>
                 </li>
@@ -174,7 +177,9 @@ export function AppShell({
                       className={`sidebar-link text-xs py-1.5 ${isActive ? 'is-active' : ''}`}
                       aria-current={isActive ? 'page' : undefined}
                     >
-                      <span className="nav-icon text-sm" aria-hidden="true">{item.icon}</span>
+                      <span className="nav-icon text-sm" aria-hidden="true">
+                        {item.icon}
+                      </span>
                       <span className="nav-label">{item.label}</span>
                     </a>
                   </li>
@@ -197,10 +202,7 @@ export function AppShell({
       <nav className="bottom-nav" aria-label="Navigasi Bawah Seluler">
         <div className="bottom-nav-container">
           {navLinks.map((link) => {
-            const isActive =
-              link.href === '/'
-                ? location === '/'
-                : location.startsWith(link.href);
+            const isActive = link.href === '/' ? location === '/' : location.startsWith(link.href);
             return (
               <a
                 key={link.href}
@@ -208,7 +210,9 @@ export function AppShell({
                 className={`bottom-nav-item ${isActive ? 'is-active' : ''}`}
                 aria-current={isActive ? 'page' : undefined}
               >
-                <span className="bottom-nav-icon" aria-hidden="true">{link.icon}</span>
+                <span className="bottom-nav-icon" aria-hidden="true">
+                  {link.icon}
+                </span>
                 <span className="bottom-nav-label">{link.label}</span>
               </a>
             );
@@ -218,7 +222,9 @@ export function AppShell({
             className={`bottom-nav-item ${location.startsWith('/pengaturan') ? 'is-active' : ''}`}
             aria-current={location.startsWith('/pengaturan') ? 'page' : undefined}
           >
-            <span className="bottom-nav-icon" aria-hidden="true">⚙️</span>
+            <span className="bottom-nav-icon" aria-hidden="true">
+              ⚙️
+            </span>
             <span className="bottom-nav-label">Opsi</span>
           </a>
         </div>

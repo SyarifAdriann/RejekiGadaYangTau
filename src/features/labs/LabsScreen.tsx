@@ -49,7 +49,8 @@ export function LabsScreen(): JSX.Element {
         <div>
           <h1 className="text-2xl font-bold text-text">10 Lab Praktik IT & Studi Kasus SKB</h1>
           <p className="text-sm text-muted mt-1">
-            Praktik teknis langsung untuk memperkuat kesiapan ujian praktik kerja dan wawancara teknis SKB CPNS Jalur IT.
+            Praktik teknis langsung untuk memperkuat kesiapan ujian praktik kerja dan wawancara
+            teknis SKB CPNS Jalur IT.
           </p>
         </div>
         <a href="#/skb" className="btn btn-outline text-xs">
@@ -101,10 +102,7 @@ export function LabsScreen(): JSX.Element {
                       <span className="text-xs text-muted">Belum dikerjakan</span>
                     )}
                   </div>
-                  <a
-                    href={`#/labs/${lab.lab_id}`}
-                    className="btn btn-primary text-xs py-1.5 px-3"
-                  >
+                  <a href={`#/labs/${lab.lab_id}`} className="btn btn-primary text-xs py-1.5 px-3">
                     Buka Lab →
                   </a>
                 </div>
@@ -152,10 +150,7 @@ export function LabsScreen(): JSX.Element {
                       <span className="text-xs text-muted">Belum dikerjakan</span>
                     )}
                   </div>
-                  <a
-                    href={`#/labs/${lab.lab_id}`}
-                    className="btn btn-primary text-xs py-1.5 px-3"
-                  >
+                  <a href={`#/labs/${lab.lab_id}`} className="btn btn-primary text-xs py-1.5 px-3">
                     Buka Kasus →
                   </a>
                 </div>
@@ -167,4 +162,3 @@ export function LabsScreen(): JSX.Element {
     </div>
   );
 }
-

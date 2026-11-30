@@ -61,9 +61,9 @@ describe('UT-FM-01 & UT-FM-02: Engine Pembanding Formasi & Pencocokan Prodi', ()
       const scores = {
         kesesuaian_prodi: 100, // w: 25 -> 2500
         lokasi_penempatan: 80, // w: 20 -> 1600
-        jumlah_formasi: 50,   // w: 20 -> 1000
-        jenjang_karir: 70,    // w: 15 -> 1050
-        beban_skb: 90,        // w: 20 -> 1800
+        jumlah_formasi: 50, // w: 20 -> 1000
+        jenjang_karir: 70, // w: 15 -> 1050
+        beban_skb: 90, // w: 20 -> 1800
       };
       // Total weighted: 2500 + 1600 + 1000 + 1050 + 1800 = 7950 / 100 = 79.5
       const total = calculateWorksheetScore(scores, DEFAULT_WORKSHEET_CRITERIA);
@@ -85,4 +85,3 @@ describe('UT-FM-01 & UT-FM-02: Engine Pembanding Formasi & Pencocokan Prodi', ()
     });
   });
 });
-

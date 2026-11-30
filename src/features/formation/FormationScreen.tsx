@@ -1,11 +1,7 @@
 import { JSX } from 'preact';
 import { useState, useEffect } from 'preact/hooks';
 import { contentClient } from '../../content-loader/client';
-import {
-  getAllFormations,
-  saveFormation,
-  deleteFormation,
-} from '../../data/repositories';
+import { getAllFormations, saveFormation, deleteFormation } from '../../data/repositories';
 import {
   matchProgramStudy,
   calculateWorksheetScore,
@@ -27,7 +23,9 @@ export function FormationScreen(): JSX.Element {
   const [newPosition, setNewPosition] = useState('Pranata Komputer Ahli Pertama');
   const [newLocation, setNewLocation] = useState('');
   const [newVacancy, setNewVacancy] = useState(1);
-  const [newPrograms, setNewPrograms] = useState('Teknik Informatika, Sistem Informasi, Ilmu Komputer');
+  const [newPrograms, setNewPrograms] = useState(
+    'Teknik Informatika, Sistem Informasi, Ilmu Komputer'
+  );
 
   async function loadData() {
     try {
@@ -159,9 +157,12 @@ export function FormationScreen(): JSX.Element {
     <div className="container-app py-8 space-y-6">
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-text">Lembar Kerja Pembanding Formasi CPNS (F-08)</h1>
+          <h1 className="text-2xl font-bold text-text">
+            Lembar Kerja Pembanding Formasi CPNS (F-08)
+          </h1>
           <p className="text-sm text-muted mt-1">
-            Bandingkan formasi instansi target, cocokkan kualifikasi jurusan secara otomatis, dan hitung bobot prioritas objektif.
+            Bandingkan formasi instansi target, cocokkan kualifikasi jurusan secara otomatis, dan
+            hitung bobot prioritas objektif.
           </p>
         </div>
         <div className="flex gap-2">
@@ -180,7 +181,10 @@ export function FormationScreen(): JSX.Element {
           <span>ℹ️</span> <strong>Pernyataan Kejujuran Data Formasi</strong>
         </div>
         <p className="text-muted leading-relaxed">
-          Data contoh historis bersumber dari pengumuman seleksi tahun anggaran sebelumnya (Bab 0 Research Pack). Persyaratan kualifikasi pendidikan, sertifikat, kuota, dan tahapan SKB resmi selalu merujuk pada pengumuman resmi instansi di <code>sscasn.bkn.go.id</code> pada periode aktif.
+          Data contoh historis bersumber dari pengumuman seleksi tahun anggaran sebelumnya (Bab 0
+          Research Pack). Persyaratan kualifikasi pendidikan, sertifikat, kuota, dan tahapan SKB
+          resmi selalu merujuk pada pengumuman resmi instansi di <code>sscasn.bkn.go.id</code> pada
+          periode aktif.
         </p>
       </div>
 
@@ -194,7 +198,8 @@ export function FormationScreen(): JSX.Element {
       <Card title="Pencocok Program Studi / Kualifikasi Jurusan">
         <div className="space-y-3 text-xs">
           <p className="text-muted">
-            Ketik nama program studi ijazahmu untuk melihat status kecocokan otomatis pada seluruh formasi yang tersimpan:
+            Ketik nama program studi ijazahmu untuk melihat status kecocokan otomatis pada seluruh
+            formasi yang tersimpan:
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
             <input
@@ -226,9 +231,7 @@ export function FormationScreen(): JSX.Element {
       ) : (
         <div className="space-y-4">
           <div className="flex items-center justify-between">
-            <h2 className="text-lg font-bold text-text">
-              Formasi Tersimpan ({formations.length})
-            </h2>
+            <h2 className="text-lg font-bold text-text">Formasi Tersimpan ({formations.length})</h2>
             {formations.some((f) => f.origin === 'seed') && (
               <button
                 type="button"
@@ -269,9 +272,7 @@ export function FormationScreen(): JSX.Element {
                         <span className="badge badge-sm uppercase text-[10px] font-mono">
                           {f.verification_status.replace('_', ' ')}
                         </span>
-                        <h3 className="font-bold text-base text-text mt-1">
-                          {f.position_name}
-                        </h3>
+                        <h3 className="font-bold text-base text-text mt-1">{f.position_name}</h3>
                         <p className="text-xs text-muted">{f.agency_name}</p>
                       </div>
                       <div className="text-right">
@@ -288,16 +289,20 @@ export function FormationScreen(): JSX.Element {
                         Status Kualifikasi ({userStudyProgram}):
                       </div>
                       <div
-                        className={`p-2.5 rounded-lg text-xs font-medium border ${matchResult.status === 'cocok_persis'
-                          ? 'bg-success/10 text-success border-success/30'
-                          : matchResult.status === 'perlu_cek_manual'
-                            ? 'bg-warning/10 text-warning border-warning/30'
-                            : 'bg-danger/10 text-danger border-danger/30'
-                          }`}
+                        className={`p-2.5 rounded-lg text-xs font-medium border ${
+                          matchResult.status === 'cocok_persis'
+                            ? 'bg-success/10 text-success border-success/30'
+                            : matchResult.status === 'perlu_cek_manual'
+                              ? 'bg-warning/10 text-warning border-warning/30'
+                              : 'bg-danger/10 text-danger border-danger/30'
+                        }`}
                       >
-                        {matchResult.status === 'cocok_persis' && '✓ Cocok Persis dengan Kualifikasi'}
-                        {matchResult.status === 'perlu_cek_manual' && '⚠️ Perlu Verifikasi Manual / Rumpun Serumpun'}
-                        {matchResult.status === 'tidak_ditemukan' && '✗ Tidak Ditemukan dalam Kualifikasi'}
+                        {matchResult.status === 'cocok_persis' &&
+                          '✓ Cocok Persis dengan Kualifikasi'}
+                        {matchResult.status === 'perlu_cek_manual' &&
+                          '⚠️ Perlu Verifikasi Manual / Rumpun Serumpun'}
+                        {matchResult.status === 'tidak_ditemukan' &&
+                          '✗ Tidak Ditemukan dalam Kualifikasi'}
                         <div className="text-[11px] opacity-80 mt-0.5">{matchResult.message}</div>
                       </div>
                     </div>
@@ -310,13 +315,17 @@ export function FormationScreen(): JSX.Element {
                       </div>
                       <div>
                         <span className="text-muted block text-[10px]">Alokasi Kuota</span>
-                        <span className="font-medium text-text">{f.vacancy_count ?? '-'} Formasi</span>
+                        <span className="font-medium text-text">
+                          {f.vacancy_count ?? '-'} Formasi
+                        </span>
                       </div>
                     </div>
 
                     {/* Input Lembar Kerja Pembobotan */}
                     <div className="pt-2 border-t border-border space-y-2">
-                      <div className="text-xs font-semibold text-text">Lembar Kerja Pembobotan Mandiri (0–100):</div>
+                      <div className="text-xs font-semibold text-text">
+                        Lembar Kerja Pembobotan Mandiri (0–100):
+                      </div>
                       <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs">
                         {Object.entries(scores).map(([k, val]) => (
                           <div key={k} className="p-2 rounded bg-surface-2 border border-border">

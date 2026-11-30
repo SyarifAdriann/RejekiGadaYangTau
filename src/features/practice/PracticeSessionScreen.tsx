@@ -2,7 +2,13 @@ import { JSX } from 'preact';
 import { useEffect, useState, useRef } from 'preact/hooks';
 import { contentClient } from '../../content-loader/client';
 import type { QuestionCompiled } from '../../schema/content';
-import { getSession, saveSession, saveAttempt, isBookmarked as checkIsBookmarked, toggleBookmark } from '../../data/repositories';
+import {
+  getSession,
+  saveSession,
+  saveAttempt,
+  isBookmarked as checkIsBookmarked,
+  toggleBookmark,
+} from '../../data/repositories';
 import type { Session, Attempt } from '../../schema/user-data';
 import type { OptionId } from '../../schema/enums';
 import { ContentHtml } from '../../ui/ContentHtml';
@@ -98,7 +104,8 @@ export function PracticeSessionScreen({ sessionId }: PracticeSessionScreenProps)
       selected_option_id: optId as OptionId,
       first_answered_at: curItem.first_answered_at ?? Date.now(),
       last_changed_at: Date.now(),
-      answer_changes: curItem.selected_option_id !== optId ? curItem.answer_changes + 1 : curItem.answer_changes,
+      answer_changes:
+        curItem.selected_option_id !== optId ? curItem.answer_changes + 1 : curItem.answer_changes,
       visits: curItem.visits + 1,
     };
     updatedItems[currentIndex] = updatedItem;
@@ -116,7 +123,7 @@ export function PracticeSessionScreen({ sessionId }: PracticeSessionScreenProps)
     // Simpan attempt
     const isTkp = currentQ.scoring_model === 'tkp_bobot';
     const opt = currentQ.options.find((o) => o.option_id === optId);
-    const score = isTkp ? opt?.score ?? 1 : optId === currentQ.answer_key ? 5 : 0;
+    const score = isTkp ? (opt?.score ?? 1) : optId === currentQ.answer_key ? 5 : 0;
     const isCorrect = isTkp ? score === 5 : optId === currentQ.answer_key;
     const maxScore = 5;
 
@@ -166,7 +173,11 @@ export function PracticeSessionScreen({ sessionId }: PracticeSessionScreenProps)
   };
 
   if (loading) {
-    return <div className="p-8 text-center"><p>Memuat soal latihan...</p></div>;
+    return (
+      <div className="p-8 text-center">
+        <p>Memuat soal latihan...</p>
+      </div>
+    );
   }
 
   if (!session || questions.length === 0) {
@@ -174,7 +185,9 @@ export function PracticeSessionScreen({ sessionId }: PracticeSessionScreenProps)
       <div className="p-8 text-center card">
         <h1 className="text-xl font-bold">Sesi Tidak Ditemukan</h1>
         <p className="mt-2 text-muted">Sesi latihan tidak valid atau kosong.</p>
-        <a href="#/latihan" className="btn btn-primary mt-4 inline-block">Kembali</a>
+        <a href="#/latihan" className="btn btn-primary mt-4 inline-block">
+          Kembali
+        </a>
       </div>
     );
   }
@@ -205,16 +218,18 @@ export function PracticeSessionScreen({ sessionId }: PracticeSessionScreenProps)
     return (
       <div className="practice-finish-container max-w-2xl mx-auto space-y-6 pb-12">
         <Card className="p-6 text-center border-primary bg-primary-soft">
-          <span className="text-4xl" role="img" aria-label="bendera finish">🏁</span>
+          <span className="text-4xl" role="img" aria-label="bendera finish">
+            🏁
+          </span>
           <h1 className="text-2xl font-bold mt-2">Sesi Latihan Selesai!</h1>
-          <p className="text-base text-muted mt-1">
-            Ringkasan hasil performa latihan mandirimu:
-          </p>
+          <p className="text-base text-muted mt-1">Ringkasan hasil performa latihan mandirimu:</p>
 
           <div className="grid grid-cols-3 gap-3 my-6">
             <div className="p-3 bg-white rounded border">
               <span className="text-xs text-muted block">Benar / Sempurna</span>
-              <span className="text-xl font-bold text-success">{correctCount} / {questions.length}</span>
+              <span className="text-xl font-bold text-success">
+                {correctCount} / {questions.length}
+              </span>
             </div>
             <div className="p-3 bg-white rounded border">
               <span className="text-xs text-muted block">Akurasi</span>
@@ -264,7 +279,9 @@ export function PracticeSessionScreen({ sessionId }: PracticeSessionScreenProps)
           <button
             type="button"
             onClick={() => setShowExplanation((prev) => !prev)}
-            aria-label={showExplanation ? 'Matikan pembahasan langsung' : 'Aktifkan pembahasan langsung'}
+            aria-label={
+              showExplanation ? 'Matikan pembahasan langsung' : 'Aktifkan pembahasan langsung'
+            }
             className={`btn btn-sm text-xs ${showExplanation ? 'btn-primary' : 'btn-outline'}`}
           >
             {showExplanation ? '💡 Pembahasan: ON' : '💡 Pembahasan: OFF'}
@@ -295,14 +312,14 @@ export function PracticeSessionScreen({ sessionId }: PracticeSessionScreenProps)
               type="button"
               onClick={() => {
                 setCurrentIndex(idx);
-                setSession((prev) => prev ? { ...prev, current_index: idx } : null);
+                setSession((prev) => (prev ? { ...prev, current_index: idx } : null));
               }}
               className={`w-8 h-8 rounded text-xs font-bold shrink-0 ${
                 isCurr
                   ? 'btn-primary'
                   : ans
-                  ? 'bg-primary-soft text-primary border border-primary'
-                  : 'bg-surface border'
+                    ? 'bg-primary-soft text-primary border border-primary'
+                    : 'bg-surface border'
               }`}
             >
               {idx + 1}
@@ -314,7 +331,9 @@ export function PracticeSessionScreen({ sessionId }: PracticeSessionScreenProps)
       {/* Konten Soal */}
       <Card className="p-6">
         <div className="flex items-center justify-between mb-4 text-xs text-muted">
-          <span>Tingkat: <strong className="capitalize">{currentQ.difficulty}</strong></span>
+          <span>
+            Tingkat: <strong className="capitalize">{currentQ.difficulty}</strong>
+          </span>
           <span>ID: {currentQ.question_id}</span>
         </div>
 
@@ -326,15 +345,16 @@ export function PracticeSessionScreen({ sessionId }: PracticeSessionScreenProps)
         {/* Gambar / Diagram Figural (CT-13) */}
         {currentQ.stem_figure && (
           <div className="mb-4">
-            <FigureImage
-              src={currentQ.stem_figure.svg_path}
-              alt={currentQ.stem_figure.alt}
-            />
+            <FigureImage src={currentQ.stem_figure.svg_path} alt={currentQ.stem_figure.alt} />
           </div>
         )}
 
         {/* Pilihan Opsi */}
-        <div className="options-list space-y-3" role="radiogroup" aria-label={`Pilihan jawaban nomor ${currentIndex + 1}`}>
+        <div
+          className="options-list space-y-3"
+          role="radiogroup"
+          aria-label={`Pilihan jawaban nomor ${currentIndex + 1}`}
+        >
           {currentQ.options.map((opt) => {
             const isSelected = userAns === opt.option_id;
             let optClass = 'bg-white border hover:bg-surface';
@@ -368,13 +388,18 @@ export function PracticeSessionScreen({ sessionId }: PracticeSessionScreenProps)
                 </div>
 
                 {hasAnswered && showExplanation && isTkp && opt.score && (
-                  <span className={`badge ${opt.score === 5 ? 'badge-success' : 'badge-default'} text-xs`}>
+                  <span
+                    className={`badge ${opt.score === 5 ? 'badge-success' : 'badge-default'} text-xs`}
+                  >
                     Skor: {opt.score}
                   </span>
                 )}
-                {hasAnswered && showExplanation && !isTkp && opt.option_id === currentQ.answer_key && (
-                  <span className="badge badge-success text-xs">Kunci Benar</span>
-                )}
+                {hasAnswered &&
+                  showExplanation &&
+                  !isTkp &&
+                  opt.option_id === currentQ.answer_key && (
+                    <span className="badge badge-success text-xs">Kunci Benar</span>
+                  )}
               </button>
             );
           })}
@@ -400,10 +425,14 @@ export function PracticeSessionScreen({ sessionId }: PracticeSessionScreenProps)
 
             {currentQ.explanation.steps_html && currentQ.explanation.steps_html.length > 0 && (
               <div className="steps mt-3 border-t pt-2">
-                <span className="text-xs font-semibold text-muted block mb-1">Langkah Penyelesaian:</span>
+                <span className="text-xs font-semibold text-muted block mb-1">
+                  Langkah Penyelesaian:
+                </span>
                 <ol className="list-decimal pl-5 text-xs space-y-1 text-muted">
                   {currentQ.explanation.steps_html.map((sHtml, idx) => (
-                    <li key={idx}><ContentHtml html={sHtml} /></li>
+                    <li key={idx}>
+                      <ContentHtml html={sHtml} />
+                    </li>
                   ))}
                 </ol>
               </div>
@@ -427,10 +456,7 @@ export function PracticeSessionScreen({ sessionId }: PracticeSessionScreenProps)
             Selesaikan Latihan 🏁
           </Button>
         ) : (
-          <Button
-            variant="primary"
-            onClick={() => setCurrentIndex((prev) => prev + 1)}
-          >
+          <Button variant="primary" onClick={() => setCurrentIndex((prev) => prev + 1)}>
             Berikutnya →
           </Button>
         )}

@@ -73,4 +73,3 @@ export function ensureFiguralSvg(spec: FiguralSpec): string {
 
   return `content/figural/svg/${fileName}`;
 }
-

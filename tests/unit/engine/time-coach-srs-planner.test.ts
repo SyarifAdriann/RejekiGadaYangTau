@@ -19,10 +19,7 @@ import {
   buildAdaptivePlan,
   reschedulePlan,
 } from '../../../src/engine/planner';
-import {
-  isDayActive,
-  calculateStreak,
-} from '../../../src/engine/streak';
+import { isDayActive, calculateStreak } from '../../../src/engine/streak';
 import type { Attempt, Session, SrsItem, StudyLogDay } from '../../../src/schema/user-data';
 import type { ExamProfile } from '../../../src/schema/content';
 
@@ -34,9 +31,27 @@ const mockProfile: ExamProfile = {
   origin: 'baseline',
   duration_minutes: 100,
   subtests: [
-    { subtest: 'twk', question_count: 30, scoring_model: 'benar_salah', points_per_correct: 5, max_score: 150 },
-    { subtest: 'tiu', question_count: 35, scoring_model: 'benar_salah', points_per_correct: 5, max_score: 175 },
-    { subtest: 'tkp', question_count: 45, scoring_model: 'tkp_bobot', max_points_per_question: 5, max_score: 225 },
+    {
+      subtest: 'twk',
+      question_count: 30,
+      scoring_model: 'benar_salah',
+      points_per_correct: 5,
+      max_score: 150,
+    },
+    {
+      subtest: 'tiu',
+      question_count: 35,
+      scoring_model: 'benar_salah',
+      points_per_correct: 5,
+      max_score: 175,
+    },
+    {
+      subtest: 'tkp',
+      question_count: 45,
+      scoring_model: 'tkp_bobot',
+      max_points_per_question: 5,
+      max_score: 225,
+    },
   ],
   categories: [
     {
@@ -48,9 +63,17 @@ const mockProfile: ExamProfile = {
     },
   ],
   skb_selection: { max_ratio_of_vacancy: 3, tie_break_order: ['tkp', 'tiu', 'twk'] },
-  final_score: { skd_weight: 0.4, skb_weight: 0.6, tie_break_order: ['skd_cumulative', 'tkp', 'tiu', 'twk'] },
+  final_score: {
+    skd_weight: 0.4,
+    skb_weight: 0.6,
+    tie_break_order: ['skd_cumulative', 'tkp', 'tiu', 'twk'],
+  },
   simulation_modes: {
-    mini_test: { question_count: { twk: 10, tiu: 10, tkp: 15 }, duration_minutes: 30, time_policy: 'hard' },
+    mini_test: {
+      question_count: { twk: 10, tiu: 10, tkp: 15 },
+      duration_minutes: 30,
+      time_policy: 'hard',
+    },
     diagnostik: { per_topic_questions: 2, duration_minutes: 45, time_policy: 'hard' },
   },
   sampling: {
@@ -100,9 +123,18 @@ function createMockAttempt(overrides: Partial<Attempt>): Attempt {
 describe('F8 Engine: Time Coach, SRS, Planner, & Streak', () => {
   // @ac UT-TC-01
   test('UT-TC-01: Target waktu baseline: TWK 42.76s, TIU 69.49s, TKP 50.78s', () => {
-    const twkTarget = calculateTargetSeconds({ question_id: 'q1', subtest: 'twk', difficulty: 'sedang' }, mockProfile);
-    const tiuTarget = calculateTargetSeconds({ question_id: 'q2', subtest: 'tiu', difficulty: 'sedang' }, mockProfile);
-    const tkpTarget = calculateTargetSeconds({ question_id: 'q3', subtest: 'tkp', difficulty: 'sedang' }, mockProfile);
+    const twkTarget = calculateTargetSeconds(
+      { question_id: 'q1', subtest: 'twk', difficulty: 'sedang' },
+      mockProfile
+    );
+    const tiuTarget = calculateTargetSeconds(
+      { question_id: 'q2', subtest: 'tiu', difficulty: 'sedang' },
+      mockProfile
+    );
+    const tkpTarget = calculateTargetSeconds(
+      { question_id: 'q3', subtest: 'tkp', difficulty: 'sedang' },
+      mockProfile
+    );
 
     expect(twkTarget).toBeCloseTo(42.76, 1);
     expect(tiuTarget).toBeCloseTo(69.49, 1);
@@ -111,12 +143,12 @@ describe('F8 Engine: Time Coach, SRS, Planner, & Streak', () => {
 
   // @ac UT-TC-02
   test('UT-TC-02: Klasifikasi rasio waktu (0.75, 1.15, 1.50)', () => {
-    expect(classifyTimeRatio(0.70)).toBe('cepat');
+    expect(classifyTimeRatio(0.7)).toBe('cepat');
     expect(classifyTimeRatio(0.75)).toBe('cepat');
-    expect(classifyTimeRatio(0.90)).toBe('sesuai');
+    expect(classifyTimeRatio(0.9)).toBe('sesuai');
     expect(classifyTimeRatio(1.15)).toBe('sesuai');
-    expect(classifyTimeRatio(1.20)).toBe('agak_lambat');
-    expect(classifyTimeRatio(1.50)).toBe('agak_lambat');
+    expect(classifyTimeRatio(1.2)).toBe('agak_lambat');
+    expect(classifyTimeRatio(1.5)).toBe('agak_lambat');
     expect(classifyTimeRatio(1.51)).toBe('lambat');
   });
 
@@ -248,49 +280,75 @@ describe('F8 Engine: Time Coach, SRS, Planner, & Streak', () => {
     // R-1: grades 2, 2, 2, 2 -> (2.50,1,1,0) -> (2.50,3,2,0) -> (2.50,8,3,0) -> (2.50,20,4,0)
     let item1 = createNewSrsItem('i1', 'q1', 't1', 'question', clock);
     item1 = reviewSrsItem(item1, 2, clock);
-    expect([item1.ease_factor, item1.interval_days, item1.repetitions, item1.lapses]).toEqual([2.50, 1, 1, 0]);
+    expect([item1.ease_factor, item1.interval_days, item1.repetitions, item1.lapses]).toEqual([
+      2.5, 1, 1, 0,
+    ]);
     item1 = reviewSrsItem(item1, 2, clock);
-    expect([item1.ease_factor, item1.interval_days, item1.repetitions, item1.lapses]).toEqual([2.50, 3, 2, 0]);
+    expect([item1.ease_factor, item1.interval_days, item1.repetitions, item1.lapses]).toEqual([
+      2.5, 3, 2, 0,
+    ]);
     item1 = reviewSrsItem(item1, 2, clock);
-    expect([item1.ease_factor, item1.interval_days, item1.repetitions, item1.lapses]).toEqual([2.50, 8, 3, 0]);
+    expect([item1.ease_factor, item1.interval_days, item1.repetitions, item1.lapses]).toEqual([
+      2.5, 8, 3, 0,
+    ]);
     item1 = reviewSrsItem(item1, 2, clock);
-    expect([item1.ease_factor, item1.interval_days, item1.repetitions, item1.lapses]).toEqual([2.50, 20, 4, 0]);
+    expect([item1.ease_factor, item1.interval_days, item1.repetitions, item1.lapses]).toEqual([
+      2.5, 20, 4, 0,
+    ]);
 
     // R-2: grades 3, 3, 3 -> (2.60,3,1,0) -> (2.70,6,2,0) -> (2.80,22,3,0)
     let item2 = createNewSrsItem('i2', 'q2', 't1', 'question', clock);
     item2 = reviewSrsItem(item2, 3, clock);
-    expect([item2.ease_factor, item2.interval_days, item2.repetitions, item2.lapses]).toEqual([2.60, 3, 1, 0]);
+    expect([item2.ease_factor, item2.interval_days, item2.repetitions, item2.lapses]).toEqual([
+      2.6, 3, 1, 0,
+    ]);
     item2 = reviewSrsItem(item2, 3, clock);
-    expect([item2.ease_factor, item2.interval_days, item2.repetitions, item2.lapses]).toEqual([2.70, 6, 2, 0]);
+    expect([item2.ease_factor, item2.interval_days, item2.repetitions, item2.lapses]).toEqual([
+      2.7, 6, 2, 0,
+    ]);
     item2 = reviewSrsItem(item2, 3, clock);
-    expect([item2.ease_factor, item2.interval_days, item2.repetitions, item2.lapses]).toEqual([2.80, 22, 3, 0]);
+    expect([item2.ease_factor, item2.interval_days, item2.repetitions, item2.lapses]).toEqual([
+      2.8, 22, 3, 0,
+    ]);
 
     // R-3: grades 2, 2, 0, 2, 2 -> (2.30,1,0,1) -> (2.30,1,1,1) -> (2.30,3,2,1)
     let item3 = createNewSrsItem('i3', 'q3', 't1', 'question', clock);
     item3 = reviewSrsItem(item3, 2, clock);
     item3 = reviewSrsItem(item3, 2, clock);
     item3 = reviewSrsItem(item3, 0, clock);
-    expect([item3.ease_factor, item3.interval_days, item3.repetitions, item3.lapses]).toEqual([2.30, 1, 0, 1]);
+    expect([item3.ease_factor, item3.interval_days, item3.repetitions, item3.lapses]).toEqual([
+      2.3, 1, 0, 1,
+    ]);
     item3 = reviewSrsItem(item3, 2, clock);
-    expect([item3.ease_factor, item3.interval_days, item3.repetitions, item3.lapses]).toEqual([2.30, 1, 1, 1]);
+    expect([item3.ease_factor, item3.interval_days, item3.repetitions, item3.lapses]).toEqual([
+      2.3, 1, 1, 1,
+    ]);
     item3 = reviewSrsItem(item3, 2, clock);
-    expect([item3.ease_factor, item3.interval_days, item3.repetitions, item3.lapses]).toEqual([2.30, 3, 2, 1]);
+    expect([item3.ease_factor, item3.interval_days, item3.repetitions, item3.lapses]).toEqual([
+      2.3, 3, 2, 1,
+    ]);
 
     // R-4: grades 1, 1, 1 -> (2.35,1,1,0) -> (2.20,2,2,0) -> (2.05,3,3,0)
     let item4 = createNewSrsItem('i4', 'q4', 't1', 'question', clock);
     item4 = reviewSrsItem(item4, 1, clock);
-    expect([item4.ease_factor, item4.interval_days, item4.repetitions, item4.lapses]).toEqual([2.35, 1, 1, 0]);
+    expect([item4.ease_factor, item4.interval_days, item4.repetitions, item4.lapses]).toEqual([
+      2.35, 1, 1, 0,
+    ]);
     item4 = reviewSrsItem(item4, 1, clock);
-    expect([item4.ease_factor, item4.interval_days, item4.repetitions, item4.lapses]).toEqual([2.20, 2, 2, 0]);
+    expect([item4.ease_factor, item4.interval_days, item4.repetitions, item4.lapses]).toEqual([
+      2.2, 2, 2, 0,
+    ]);
     item4 = reviewSrsItem(item4, 1, clock);
-    expect([item4.ease_factor, item4.interval_days, item4.repetitions, item4.lapses]).toEqual([2.05, 3, 3, 0]);
+    expect([item4.ease_factor, item4.interval_days, item4.repetitions, item4.lapses]).toEqual([
+      2.05, 3, 3, 0,
+    ]);
 
     // R-5: 0 x 10 -> batas bawah ease 1.30, interval selalu 1, lapses 10
     let item5 = createNewSrsItem('i5', 'q5', 't1', 'question', clock);
     for (let step = 0; step < 10; step++) {
       item5 = reviewSrsItem(item5, 0, clock);
     }
-    expect(item5.ease_factor).toBe(1.30);
+    expect(item5.ease_factor).toBe(1.3);
     expect(item5.interval_days).toBe(1);
     expect(item5.lapses).toBe(10);
   });
@@ -308,21 +366,43 @@ describe('F8 Engine: Time Coach, SRS, Planner, & Streak', () => {
     // Benar tetapi ragu -> 1
     expect(gradeFromAttempt(createMockAttempt({ correct: true, doubt: true }), 45)).toBe(1);
     // Benar tetapi lambat (> 1.5 * target) -> 1
-    expect(gradeFromAttempt(createMockAttempt({ correct: true, time_spent_ms: 70000 }), 40)).toBe(1);
+    expect(gradeFromAttempt(createMockAttempt({ correct: true, time_spent_ms: 70000 }), 40)).toBe(
+      1
+    );
     // Benar, tanpa ragu, waktu cepat (< 0.6 * target) -> 3
-    expect(gradeFromAttempt(createMockAttempt({ correct: true, doubt: false, time_spent_ms: 20000 }), 50)).toBe(3);
+    expect(
+      gradeFromAttempt(createMockAttempt({ correct: true, doubt: false, time_spent_ms: 20000 }), 50)
+    ).toBe(3);
     // Benar normal -> 2
-    expect(gradeFromAttempt(createMockAttempt({ correct: true, doubt: false, time_spent_ms: 40000 }), 50)).toBe(2);
+    expect(
+      gradeFromAttempt(createMockAttempt({ correct: true, doubt: false, time_spent_ms: 40000 }), 50)
+    ).toBe(2);
   });
 
   // @ac UT-SRS-03
   test('UT-SRS-03: Kuota baru/ulangan dan urutan antrean', () => {
     const clock = { now: () => new Date('2024-05-10T10:00:00Z').getTime() };
     const items: SrsItem[] = [
-      { ...createNewSrsItem('1', 'q1', 't1', 'question', clock), due_date: '2024-05-10', lapses: 1 },
-      { ...createNewSrsItem('2', 'q2', 't1', 'question', clock), due_date: '2024-05-09', lapses: 0 }, // lebih lama jatuh tempo
-      { ...createNewSrsItem('3', 'q3', 't1', 'question', clock), due_date: '2024-05-10', lapses: 3 }, // lapses lebih banyak
-      { ...createNewSrsItem('4', 'q4', 't1', 'question', clock), due_date: '2024-05-15', lapses: 0 }, // masa depan
+      {
+        ...createNewSrsItem('1', 'q1', 't1', 'question', clock),
+        due_date: '2024-05-10',
+        lapses: 1,
+      },
+      {
+        ...createNewSrsItem('2', 'q2', 't1', 'question', clock),
+        due_date: '2024-05-09',
+        lapses: 0,
+      }, // lebih lama jatuh tempo
+      {
+        ...createNewSrsItem('3', 'q3', 't1', 'question', clock),
+        due_date: '2024-05-10',
+        lapses: 3,
+      }, // lapses lebih banyak
+      {
+        ...createNewSrsItem('4', 'q4', 't1', 'question', clock),
+        due_date: '2024-05-15',
+        lapses: 0,
+      }, // masa depan
     ];
 
     const queue = getDueSrsQueue(items, {}, 2, clock);
@@ -430,7 +510,11 @@ describe('F8 Engine: Time Coach, SRS, Planner, & Streak', () => {
       skb_track_enabled: false,
     };
     const plan = buildAdaptivePlan(input);
-    const simTasks = plan.days.flatMap((d) => d.tasks).filter((t) => t.link.type === 'simulation' && 'mode' in t.link && t.link.mode === 'ujian_penuh');
+    const simTasks = plan.days
+      .flatMap((d) => d.tasks)
+      .filter(
+        (t) => t.link.type === 'simulation' && 'mode' in t.link && t.link.mode === 'ujian_penuh'
+      );
     expect(simTasks.length).toBeGreaterThanOrEqual(2);
   });
 
@@ -476,16 +560,44 @@ describe('F8 Engine: Time Coach, SRS, Planner, & Streak', () => {
 
   // @ac UT-ST-01
   test('UT-ST-01: Hari aktif (15 menit fokus / 10 soal dijawab / simulasi)', () => {
-    const day1: StudyLogDay = { date: '2024-06-01', focus_minutes: 15, activities: [], questions_answered: 2, pomodoros_completed: 0, rest_day: false };
+    const day1: StudyLogDay = {
+      date: '2024-06-01',
+      focus_minutes: 15,
+      activities: [],
+      questions_answered: 2,
+      pomodoros_completed: 0,
+      rest_day: false,
+    };
     expect(isDayActive(day1)).toBe(true);
 
-    const day2: StudyLogDay = { date: '2024-06-02', focus_minutes: 5, activities: [], questions_answered: 10, pomodoros_completed: 0, rest_day: false };
+    const day2: StudyLogDay = {
+      date: '2024-06-02',
+      focus_minutes: 5,
+      activities: [],
+      questions_answered: 10,
+      pomodoros_completed: 0,
+      rest_day: false,
+    };
     expect(isDayActive(day2)).toBe(true);
 
-    const day3: StudyLogDay = { date: '2024-06-03', focus_minutes: 5, activities: [{ type: 'simulation', ref: 's1', minutes: 60 }], questions_answered: 0, pomodoros_completed: 0, rest_day: false };
+    const day3: StudyLogDay = {
+      date: '2024-06-03',
+      focus_minutes: 5,
+      activities: [{ type: 'simulation', ref: 's1', minutes: 60 }],
+      questions_answered: 0,
+      pomodoros_completed: 0,
+      rest_day: false,
+    };
     expect(isDayActive(day3)).toBe(true);
 
-    const dayInactive: StudyLogDay = { date: '2024-06-04', focus_minutes: 5, activities: [], questions_answered: 5, pomodoros_completed: 0, rest_day: false };
+    const dayInactive: StudyLogDay = {
+      date: '2024-06-04',
+      focus_minutes: 5,
+      activities: [],
+      questions_answered: 5,
+      pomodoros_completed: 0,
+      rest_day: false,
+    };
     expect(isDayActive(dayInactive)).toBe(false);
   });
 
@@ -493,8 +605,22 @@ describe('F8 Engine: Time Coach, SRS, Planner, & Streak', () => {
   test('UT-ST-02: Streak aktif berakhir kemarin tetap hidup hari ini; hari libur tidak memutus', () => {
     const clock = { now: () => new Date('2024-06-03T10:00:00Z').getTime() }; // Hari ini 2024-06-03
     const logs: StudyLogDay[] = [
-      { date: '2024-06-01', focus_minutes: 20, activities: [], questions_answered: 15, pomodoros_completed: 1, rest_day: false },
-      { date: '2024-06-02', focus_minutes: 20, activities: [], questions_answered: 15, pomodoros_completed: 1, rest_day: false },
+      {
+        date: '2024-06-01',
+        focus_minutes: 20,
+        activities: [],
+        questions_answered: 15,
+        pomodoros_completed: 1,
+        rest_day: false,
+      },
+      {
+        date: '2024-06-02',
+        focus_minutes: 20,
+        activities: [],
+        questions_answered: 15,
+        pomodoros_completed: 1,
+        rest_day: false,
+      },
     ];
     // Hari ini (06-03) belum ada aktivitas, tapi kemarin aktif -> streak tetap 2
     const res = calculateStreak(logs, { streak_rest_day_enabled: true }, clock);
@@ -506,7 +632,14 @@ describe('F8 Engine: Time Coach, SRS, Planner, & Streak', () => {
   test('UT-PM-01: Pomodoro & log belajar mencatat aktivitas hari ini', () => {
     const clock = { now: () => new Date('2024-06-01T10:00:00Z').getTime() };
     const logs: StudyLogDay[] = [
-      { date: '2024-06-01', focus_minutes: 25, activities: [{ type: 'practice', ref: 'p1', minutes: 25 }], questions_answered: 12, pomodoros_completed: 1, rest_day: false },
+      {
+        date: '2024-06-01',
+        focus_minutes: 25,
+        activities: [{ type: 'practice', ref: 'p1', minutes: 25 }],
+        questions_answered: 12,
+        pomodoros_completed: 1,
+        rest_day: false,
+      },
     ];
     const res = calculateStreak(logs, { streak_rest_day_enabled: false }, clock);
     expect(res.todayActive).toBe(true);

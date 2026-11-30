@@ -1,15 +1,8 @@
 import { JSX } from 'preact';
 import { useState, useEffect } from 'preact/hooks';
-import {
-  getAllSrsItems,
-  saveSrsItem,
-  getSettings,
-} from '../../data/repositories';
+import { getAllSrsItems, saveSrsItem, getSettings } from '../../data/repositories';
 import { contentClient } from '../../content-loader/client';
-import {
-  reviewSrsItem,
-  getDueSrsQueue,
-} from '../../engine/srs';
+import { reviewSrsItem, getDueSrsQueue } from '../../engine/srs';
 import { ContentHtml } from '../../ui/ContentHtml';
 import type { SrsItem } from '../../schema/user-data';
 import type { QuestionCompiled } from '../../schema/content';
@@ -27,10 +20,7 @@ export function FlashcardScreen(): JSX.Element {
     async function loadSrs() {
       try {
         setLoading(true);
-        const [allItems, settings] = await Promise.all([
-          getAllSrsItems(),
-          getSettings(),
-        ]);
+        const [allItems, settings] = await Promise.all([getAllSrsItems(), getSettings()]);
 
         const queue = getDueSrsQueue(allItems, {}, settings.max_reviews_per_day);
         setDueQueue(queue);
@@ -127,13 +117,15 @@ export function FlashcardScreen(): JSX.Element {
         <div className="space-y-4">
           {/* Progress */}
           <div className="flex justify-between items-center text-xs text-muted">
-            <span>Kartu {currentIndex + 1} dari {dueQueue.length}</span>
+            <span>
+              Kartu {currentIndex + 1} dari {dueQueue.length}
+            </span>
             <span>Jatuh tempo: Hari ini</span>
           </div>
           <div className="w-full bg-border rounded-full h-1.5 overflow-hidden">
             <div
               className="bg-primary h-full transition-all"
-              style={{ width: `${Math.round(((currentIndex) / dueQueue.length) * 100)}%` }}
+              style={{ width: `${Math.round((currentIndex / dueQueue.length) * 100)}%` }}
             />
           </div>
 
@@ -227,7 +219,9 @@ export function FlashcardScreen(): JSX.Element {
                     className="p-3 rounded-xl bg-success/10 hover:bg-success/20 text-success text-xs font-bold border border-success/30 transition text-center"
                   >
                     <div>Mudah (3)</div>
-                    <div className="text-[10px] font-normal text-success/80 mt-0.5">Bonus interval</div>
+                    <div className="text-[10px] font-normal text-success/80 mt-0.5">
+                      Bonus interval
+                    </div>
                   </button>
                 </div>
               </div>

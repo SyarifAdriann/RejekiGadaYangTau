@@ -73,7 +73,11 @@ export function TopicReaderScreen({ moduleId, topicId }: TopicReaderScreenProps)
   };
 
   if (loading) {
-    return <div className="p-8 text-center"><p>Memuat materi topik...</p></div>;
+    return (
+      <div className="p-8 text-center">
+        <p>Memuat materi topik...</p>
+      </div>
+    );
   }
 
   if (!topic) {
@@ -81,7 +85,9 @@ export function TopicReaderScreen({ moduleId, topicId }: TopicReaderScreenProps)
       <div className="p-8 text-center">
         <h1 className="text-xl font-bold">Topik Tidak Ditemukan</h1>
         <p className="mt-2 text-muted">Topik '{topicId}' tidak ditemukan.</p>
-        <a href="#/belajar" className="btn btn-primary mt-4 inline-block">Kembali</a>
+        <a href="#/belajar" className="btn btn-primary mt-4 inline-block">
+          Kembali
+        </a>
       </div>
     );
   }
@@ -91,11 +97,21 @@ export function TopicReaderScreen({ moduleId, topicId }: TopicReaderScreenProps)
       {/* Breadcrumb */}
       <nav aria-label="Breadcrumb" className="text-sm text-muted">
         <ol className="flex items-center gap-2">
-          <li><a href="#/belajar" className="hover:underline">Kurikulum</a></li>
+          <li>
+            <a href="#/belajar" className="hover:underline">
+              Kurikulum
+            </a>
+          </li>
           <li>/</li>
-          <li><a href={`#/belajar/${moduleId}`} className="hover:underline">{moduleId}</a></li>
+          <li>
+            <a href={`#/belajar/${moduleId}`} className="hover:underline">
+              {moduleId}
+            </a>
+          </li>
           <li>/</li>
-          <li className="text-text font-medium" aria-current="page">{topic.title}</li>
+          <li className="text-text font-medium" aria-current="page">
+            {topic.title}
+          </li>
         </ol>
       </nav>
 
@@ -110,8 +126,10 @@ export function TopicReaderScreen({ moduleId, topicId }: TopicReaderScreenProps)
         <h1 className="text-3xl font-extrabold text-text">{topic.title}</h1>
         {progress && (
           <div className="text-xs font-medium text-muted">
-            Status: <span className="text-primary capitalize">{progress.status.replace('_', ' ')}</span>
-            {progress.best_mastery && ` (Skor Terbaik: ${progress.best_mastery.correct}/${progress.best_mastery.of})`}
+            Status:{' '}
+            <span className="text-primary capitalize">{progress.status.replace('_', ' ')}</span>
+            {progress.best_mastery &&
+              ` (Skor Terbaik: ${progress.best_mastery.correct}/${progress.best_mastery.of})`}
           </div>
         )}
       </header>
@@ -219,10 +237,14 @@ export function TopicReaderScreen({ moduleId, topicId }: TopicReaderScreenProps)
                       </div>
                       {ex.explanation.steps_html && ex.explanation.steps_html.length > 0 && (
                         <div className="steps-list mt-2 space-y-1">
-                          <p className="font-semibold text-xs text-muted uppercase">Langkah Pengerjaan:</p>
+                          <p className="font-semibold text-xs text-muted uppercase">
+                            Langkah Pengerjaan:
+                          </p>
                           <ol className="list-decimal pl-5 text-sm space-y-1">
                             {ex.explanation.steps_html.map((stepHtml, sIdx) => (
-                              <li key={sIdx}><ContentHtml html={stepHtml} /></li>
+                              <li key={sIdx}>
+                                <ContentHtml html={stepHtml} />
+                              </li>
                             ))}
                           </ol>
                         </div>
@@ -252,7 +274,8 @@ export function TopicReaderScreen({ moduleId, topicId }: TopicReaderScreenProps)
       <section className="component-mastery-cta card p-6 text-center bg-primary-soft border-primary">
         <h2 className="text-xl font-bold mb-2">Siap Menguji Pemahamanmu?</h2>
         <p className="text-sm text-muted max-w-lg mx-auto mb-4">
-          Kerjakan Kuis Penguasaan (5 butir soal). Dapatkan minimal 4 benar (80%) untuk membuka topik berikutnya dan menandai materi ini <strong>Dikuasai</strong>.
+          Kerjakan Kuis Penguasaan (5 butir soal). Dapatkan minimal 4 benar (80%) untuk membuka
+          topik berikutnya dan menandai materi ini <strong>Dikuasai</strong>.
         </p>
         <a
           href={`#/belajar/${moduleId}/${topicId}/kuis`}
@@ -264,14 +287,21 @@ export function TopicReaderScreen({ moduleId, topicId }: TopicReaderScreenProps)
 
       {/* Komponen 9: Sumber, Tanggal Akses, dan Keyakinan (F02-AC2) */}
       <footer className="component-sources card p-4 text-xs text-muted border">
-        <h3 className="font-semibold text-sm text-text mb-1">Sumber Referensi & Integritas Konten</h3>
+        <h3 className="font-semibold text-sm text-text mb-1">
+          Sumber Referensi & Integritas Konten
+        </h3>
         <ul className="space-y-1 list-disc pl-4">
           {topic.components.sources.map((s, idx) => (
             <li key={idx}>
               <span>{s.title}</span>
               {s.research_anchor && <span className="ml-1 text-muted">({s.research_anchor})</span>}
               {s.url && (
-                <a href={s.url} target="_blank" rel="noopener noreferrer" className="ml-1 text-primary underline">
+                <a
+                  href={s.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="ml-1 text-primary underline"
+                >
                   [Buka Sumber Resmi]
                 </a>
               )}

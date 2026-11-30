@@ -1,11 +1,13 @@
 import { defineConfig } from 'vite';
 import preact from '@preact/preset-vite';
+import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import path from 'node:path';
 
 export default defineConfig({
   base: process.env.VITE_BASE || './',
   plugins: [
+    tailwindcss(),
     preact(),
     VitePWA({
       registerType: 'prompt',
@@ -49,4 +51,3 @@ export default defineConfig({
     port: 5173,
   },
 });
-

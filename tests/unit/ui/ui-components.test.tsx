@@ -111,12 +111,7 @@ describe('F3 UI Components (CT-01, CT-06, CT-07, CT-08, CT-10, CT-11, CT-13, CT-
   it('CT-10: ChecklistItem memancarkan event saat di-toggle dan mendukung penambahan item kustom', () => {
     const handleToggle = vi.fn();
     render(
-      <ChecklistItem
-        id="item-1"
-        label="KTP Asli / e-KTP"
-        checked={false}
-        onToggle={handleToggle}
-      />
+      <ChecklistItem id="item-1" label="KTP Asli / e-KTP" checked={false} onToggle={handleToggle} />
     );
 
     const checkbox = screen.getByRole('checkbox', { name: /KTP Asli \/ e-KTP/i });
@@ -174,10 +169,7 @@ describe('F3 UI Components (CT-01, CT-06, CT-07, CT-08, CT-10, CT-11, CT-13, CT-
   // CT-13: FigureImage
   it('CT-13: FigureImage menampilkan alt dari data dan dapat diperbesar dengan dialog', () => {
     render(
-      <FigureImage
-        src="/content/c/test-fig.svg"
-        alt="Diagram rotasi 45 derajat pola bintang"
-      />
+      <FigureImage src="/content/c/test-fig.svg" alt="Diagram rotasi 45 derajat pola bintang" />
     );
 
     const img = screen.getByAltText('Diagram rotasi 45 derajat pola bintang');
@@ -203,4 +195,3 @@ describe('F3 UI Components (CT-01, CT-06, CT-07, CT-08, CT-10, CT-11, CT-13, CT-
     expect(screen.getByText('Rancangan latihan')).toBeDefined();
   });
 });
-

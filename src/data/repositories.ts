@@ -92,7 +92,9 @@ export async function getSettings(): Promise<Settings> {
 export async function saveSettings(settings: Settings): Promise<void> {
   const parsed = v.safeParse(SettingsSchema, settings);
   if (!parsed.success) {
-    throw new RepositoryValidationError(`Validasi settings gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+    throw new RepositoryValidationError(
+      `Validasi settings gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+    );
   }
   const db = await getDB();
   await db.put('settings', { key: 'app', value: parsed.output });
@@ -121,7 +123,9 @@ export async function getUserProfile(): Promise<UserProfile | null> {
 export async function saveUserProfile(profile: UserProfile): Promise<void> {
   const parsed = v.safeParse(UserProfileSchema, profile);
   if (!parsed.success) {
-    throw new RepositoryValidationError(`Validasi profile gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+    throw new RepositoryValidationError(
+      `Validasi profile gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+    );
   }
   const db = await getDB();
   await db.put('profile', { key: 'me', value: parsed.output });
@@ -145,7 +149,9 @@ export async function getAllTopicProgress(): Promise<TopicProgress[]> {
 export async function saveTopicProgress(progress: TopicProgress): Promise<void> {
   const parsed = v.safeParse(TopicProgressSchema, progress);
   if (!parsed.success) {
-    throw new RepositoryValidationError(`Validasi topic_progress gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+    throw new RepositoryValidationError(
+      `Validasi topic_progress gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+    );
   }
   const db = await getDB();
   await db.put('topic_progress', parsed.output);
@@ -166,7 +172,9 @@ export async function getAllSessions(): Promise<Session[]> {
 export async function saveSession(session: Session): Promise<void> {
   const parsed = v.safeParse(SessionSchema, session);
   if (!parsed.success) {
-    throw new RepositoryValidationError(`Validasi session gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+    throw new RepositoryValidationError(
+      `Validasi session gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+    );
   }
   const db = await getDB();
   await db.put('sessions', parsed.output);
@@ -182,7 +190,9 @@ export async function addAttempts(attempts: Attempt[]): Promise<void> {
   for (const att of attempts) {
     const parsed = v.safeParse(AttemptSchema, att);
     if (!parsed.success) {
-      throw new RepositoryValidationError(`Validasi attempt gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+      throw new RepositoryValidationError(
+        `Validasi attempt gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+      );
     }
   }
 
@@ -240,7 +250,9 @@ export async function getDueSrsItems(todayDateISO: string): Promise<SrsItem[]> {
 export async function saveSrsItem(item: SrsItem): Promise<void> {
   const parsed = v.safeParse(SrsItemSchema, item);
   if (!parsed.success) {
-    throw new RepositoryValidationError(`Validasi srs_item gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+    throw new RepositoryValidationError(
+      `Validasi srs_item gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+    );
   }
   const db = await getDB();
   await db.put('srs_items', parsed.output);
@@ -261,7 +273,9 @@ export async function getAllErrorBankItems(): Promise<ErrorBankItem[]> {
 export async function saveErrorBankItem(item: ErrorBankItem): Promise<void> {
   const parsed = v.safeParse(ErrorBankItemSchema, item);
   if (!parsed.success) {
-    throw new RepositoryValidationError(`Validasi error_bank gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+    throw new RepositoryValidationError(
+      `Validasi error_bank gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+    );
   }
   const db = await getDB();
   await db.put('error_bank', parsed.output);
@@ -276,7 +290,9 @@ export async function getAllFormations(): Promise<FormationRecord[]> {
 export async function saveFormation(formation: FormationRecord): Promise<void> {
   const parsed = v.safeParse(FormationRecordSchema, formation);
   if (!parsed.success) {
-    throw new RepositoryValidationError(`Validasi formation gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+    throw new RepositoryValidationError(
+      `Validasi formation gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+    );
   }
   const db = await getDB();
   await db.put('formations', parsed.output);
@@ -301,7 +317,9 @@ export async function getAllNotes(): Promise<NoteRecord[]> {
 export async function saveNote(note: NoteRecord): Promise<void> {
   const parsed = v.safeParse(NoteRecordSchema, note);
   if (!parsed.success) {
-    throw new RepositoryValidationError(`Validasi note gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+    throw new RepositoryValidationError(
+      `Validasi note gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+    );
   }
   const db = await getDB();
   await db.put('notes', parsed.output);
@@ -367,7 +385,9 @@ export async function getAllPlans(): Promise<PlanRecord[]> {
 export async function savePlan(plan: PlanRecord): Promise<void> {
   const parsed = v.safeParse(PlanRecordSchema, plan);
   if (!parsed.success) {
-    throw new RepositoryValidationError(`Validasi plan gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+    throw new RepositoryValidationError(
+      `Validasi plan gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+    );
   }
   const db = await getDB();
   await db.put('plans', parsed.output);
@@ -382,7 +402,9 @@ export async function getAllReports(): Promise<ReportRecord[]> {
 export async function saveReport(report: ReportRecord): Promise<void> {
   const parsed = v.safeParse(ReportRecordSchema, report);
   if (!parsed.success) {
-    throw new RepositoryValidationError(`Validasi report gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+    throw new RepositoryValidationError(
+      `Validasi report gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+    );
   }
   const db = await getDB();
   await db.put('reports', parsed.output);
@@ -403,7 +425,9 @@ export async function getAllStudyLogs(): Promise<StudyLogDay[]> {
 export async function saveStudyLog(day: StudyLogDay): Promise<void> {
   const parsed = v.safeParse(StudyLogDaySchema, day);
   if (!parsed.success) {
-    throw new RepositoryValidationError(`Validasi study_log gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+    throw new RepositoryValidationError(
+      `Validasi study_log gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+    );
   }
   const db = await getDB();
   await db.put('study_log', parsed.output);
@@ -491,18 +515,29 @@ export async function executeScoringTransaction(params: {
   topicProgressUpdates?: TopicProgress[];
   studyLogUpdate?: StudyLogDay;
 }): Promise<void> {
-  const { session, attempts, errorBankUpdates = [], srsUpdates = [], topicProgressUpdates = [], studyLogUpdate } = params;
+  const {
+    session,
+    attempts,
+    errorBankUpdates = [],
+    srsUpdates = [],
+    topicProgressUpdates = [],
+    studyLogUpdate,
+  } = params;
 
   // Validasi semua masukan sebelum memulai transaksi
   const parsedSession = v.safeParse(SessionSchema, session);
   if (!parsedSession.success) {
-    throw new RepositoryValidationError(`Validasi session pada transaksi gagal: ${parsedSession.issues.map((i) => i.message).join(', ')}`);
+    throw new RepositoryValidationError(
+      `Validasi session pada transaksi gagal: ${parsedSession.issues.map((i) => i.message).join(', ')}`
+    );
   }
 
   for (const att of attempts) {
     const parsed = v.safeParse(AttemptSchema, att);
     if (!parsed.success) {
-      throw new RepositoryValidationError(`Validasi attempt pada transaksi gagal: ${parsed.issues.map((i) => i.message).join(', ')}`);
+      throw new RepositoryValidationError(
+        `Validasi attempt pada transaksi gagal: ${parsed.issues.map((i) => i.message).join(', ')}`
+      );
     }
   }
 

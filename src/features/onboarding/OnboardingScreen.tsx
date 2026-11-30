@@ -1,7 +1,13 @@
 import { JSX } from 'preact';
 import { useState } from 'preact/hooks';
 import { useLocation } from 'wouter-preact';
-import { saveUserProfile, setMeta, saveSettings, getSettings, DEFAULT_SETTINGS } from '../../data/repositories';
+import {
+  saveUserProfile,
+  setMeta,
+  saveSettings,
+  getSettings,
+  DEFAULT_SETTINGS,
+} from '../../data/repositories';
 import type { FormationCategory, TargetPosition } from '../../schema/enums';
 import { Button } from '../../ui/Button';
 import { FormInput } from '../../ui/FormInput';
@@ -93,9 +99,12 @@ export function OnboardingScreen(): JSX.Element {
       <div className="onboarding-body">
         {step === 1 && (
           <div className="onboarding-step">
-            <h1 className="text-2xl font-bold">Selamat Datang di Belajar CPNS Mandiri (Jalur IT)</h1>
+            <h1 className="text-2xl font-bold">
+              Selamat Datang di Belajar CPNS Mandiri (Jalur IT)
+            </h1>
             <p className="mt-3 text-muted">
-              Aplikasi pendamping belajar mandiri khusus seleksi CPNS jalur IT (SKD & SKB). Dirancang 100% offline-first, tanpa login, dan privasi penuh di perambanmu.
+              Aplikasi pendamping belajar mandiri khusus seleksi CPNS jalur IT (SKD & SKB).
+              Dirancang 100% offline-first, tanpa login, dan privasi penuh di perambanmu.
             </p>
             <div className="mt-6 flex justify-end">
               <Button onClick={() => setStep(2)}>Lanjutkan</Button>
@@ -111,13 +120,24 @@ export function OnboardingScreen(): JSX.Element {
                 ⚠️ <strong>Penting untuk diketahui:</strong>
               </p>
               <ul className="text-sm mt-2 space-y-1 list-disc pl-5 text-muted">
-                <li>Materi dan soal dalam aplikasi ini adalah instrumen latihan mandiri, <strong>bukan</strong> soal asli ujian CAT BKN.</li>
-                <li>Semua simulasi dan ambang batas mengacu pada baseline KepmenPANRB No. 321/2024 dan regulasi aktif terkini.</li>
-                <li>Ketentuan untuk periode seleksi mendatang dapat disesuaikan oleh Panselnas. Selalu lakukan verifikasi di portal resmi <strong>sscasn.bkn.go.id</strong>.</li>
+                <li>
+                  Materi dan soal dalam aplikasi ini adalah instrumen latihan mandiri,{' '}
+                  <strong>bukan</strong> soal asli ujian CAT BKN.
+                </li>
+                <li>
+                  Semua simulasi dan ambang batas mengacu pada baseline KepmenPANRB No. 321/2024 dan
+                  regulasi aktif terkini.
+                </li>
+                <li>
+                  Ketentuan untuk periode seleksi mendatang dapat disesuaikan oleh Panselnas. Selalu
+                  lakukan verifikasi di portal resmi <strong>sscasn.bkn.go.id</strong>.
+                </li>
               </ul>
             </div>
             <div className="mt-6 flex justify-between">
-              <Button variant="outline" onClick={() => setStep(1)}>Kembali</Button>
+              <Button variant="outline" onClick={() => setStep(1)}>
+                Kembali
+              </Button>
               <Button onClick={() => setStep(3)}>Saya Memahami</Button>
             </div>
           </div>
@@ -127,7 +147,8 @@ export function OnboardingScreen(): JSX.Element {
           <div className="onboarding-step">
             <h1 className="text-2xl font-bold">Pilih Jabatan Target IT</h1>
             <p className="mt-2 text-sm text-muted">
-              Pilihan jabatan membantu kami memprioritaskan rekomendasi materi SKB IT yang relevan. Kamu dapat memilih lebih dari satu.
+              Pilihan jabatan membantu kami memprioritaskan rekomendasi materi SKB IT yang relevan.
+              Kamu dapat memilih lebih dari satu.
             </p>
             <div className="mt-4 space-y-2">
               {IT_TARGET_POSITIONS.map((pos) => {
@@ -146,7 +167,9 @@ export function OnboardingScreen(): JSX.Element {
               })}
             </div>
             <div className="mt-6 flex justify-between">
-              <Button variant="outline" onClick={() => setStep(2)}>Kembali</Button>
+              <Button variant="outline" onClick={() => setStep(2)}>
+                Kembali
+              </Button>
               <Button onClick={() => setStep(4)}>Lanjutkan</Button>
             </div>
           </div>
@@ -156,7 +179,8 @@ export function OnboardingScreen(): JSX.Element {
           <div className="onboarding-step">
             <h1 className="text-2xl font-bold">Jadwal & Komitmen Belajar</h1>
             <p className="mt-2 text-sm text-muted">
-              Tentukan target tanggal ujian jika sudah diumumkan, atau kosongkan untuk belajar dalam <strong>mode tanpa tenggat</strong>.
+              Tentukan target tanggal ujian jika sudah diumumkan, atau kosongkan untuk belajar dalam{' '}
+              <strong>mode tanpa tenggat</strong>.
             </p>
             <div className="mt-4 space-y-4">
               <FormInput
@@ -175,11 +199,15 @@ export function OnboardingScreen(): JSX.Element {
                 max={480}
                 value={String(dailyMinutes)}
                 helperText="Rekomendasi pemula: 60 menit per hari."
-                onChange={(e) => setDailyMinutes(parseInt((e.target as HTMLInputElement).value, 10) || 60)}
+                onChange={(e) =>
+                  setDailyMinutes(parseInt((e.target as HTMLInputElement).value, 10) || 60)
+                }
               />
             </div>
             <div className="mt-6 flex justify-between">
-              <Button variant="outline" onClick={() => setStep(3)}>Kembali</Button>
+              <Button variant="outline" onClick={() => setStep(3)}>
+                Kembali
+              </Button>
               <Button onClick={() => setStep(5)}>Lanjutkan</Button>
             </div>
           </div>

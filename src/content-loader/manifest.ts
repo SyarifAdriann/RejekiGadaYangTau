@@ -19,4 +19,3 @@ export function validateManifest(data: unknown): ContentManifest {
   }
   return parsed.output;
 }
-

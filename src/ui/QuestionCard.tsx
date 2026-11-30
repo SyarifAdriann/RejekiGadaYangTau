@@ -91,9 +91,7 @@ export function QuestionCard({
             </span>
           )}
           {showExplanations && question.difficulty && (
-            <span className="badge badge-muted text-xs capitalize">
-              {question.difficulty}
-            </span>
+            <span className="badge badge-muted text-xs capitalize">{question.difficulty}</span>
           )}
         </div>
 
@@ -176,11 +174,7 @@ export function QuestionCard({
       </div>
 
       {/* Daftar Opsi Pilihan Jawaban */}
-      <div
-        className="space-y-3"
-        role="radiogroup"
-        aria-label="Pilihan jawaban"
-      >
+      <div className="space-y-3" role="radiogroup" aria-label="Pilihan jawaban">
         {question.options.map((opt) => {
           const isSelected = selectedOptionId === opt.option_id;
           let status: 'none' | 'correct' | 'wrong' | 'best_score' = 'none';
@@ -248,15 +242,11 @@ export function QuestionCard({
             </h3>
 
             {/* CT-15: LabelChip Skor model latihan untuk TKP */}
-            {question.subtest === 'tkp' && (
-              <LabelChip kind="tkp_model" />
-            )}
+            {question.subtest === 'tkp' && <LabelChip kind="tkp_model" />}
           </div>
 
           <div className="text-sm leading-relaxed text-text space-y-2">
-            {question.explanation?.summary && (
-              <ContentHtml html={question.explanation.summary} />
-            )}
+            {question.explanation?.summary && <ContentHtml html={question.explanation.summary} />}
             {question.explanation?.steps && question.explanation.steps.length > 0 && (
               <ol className="list-decimal list-inside space-y-1 text-xs">
                 {question.explanation.steps.map((st, i) => (

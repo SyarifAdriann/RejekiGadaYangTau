@@ -116,7 +116,8 @@ export function CalculatorsScreen(): JSX.Element {
         <div>
           <h1 className="text-2xl font-bold text-text">Kalkulator Seleksi CPNS</h1>
           <p className="text-xs text-muted">
-            Hitung passing grade, simulasi kuota SKB, dan integrasi nilai akhir 40% SKD + 60% SKB dengan aritmetika integer presisi.
+            Hitung passing grade, simulasi kuota SKB, dan integrasi nilai akhir 40% SKD + 60% SKB
+            dengan aritmetika integer presisi.
           </p>
         </div>
         <ProfileBadge profileName="SKD TA 2024" isBaseline={true} year={2024} showDetails />
@@ -191,8 +192,12 @@ export function CalculatorsScreen(): JSX.Element {
               <div className="flex flex-wrap items-center justify-between gap-2 border-b pb-3">
                 <div>
                   <span className="text-xs text-muted uppercase font-bold">Total Skor SKD</span>
-                  <div className="text-3xl font-extrabold text-primary font-mono" id="calc-total-score">
-                    {skdResult.total_score} <span className="text-sm font-normal text-muted">/ {skdResult.total_max}</span>
+                  <div
+                    className="text-3xl font-extrabold text-primary font-mono"
+                    id="calc-total-score"
+                  >
+                    {skdResult.total_score}{' '}
+                    <span className="text-sm font-normal text-muted">/ {skdResult.total_max}</span>
                   </div>
                 </div>
                 <div className="text-right text-xs text-muted">
@@ -238,9 +243,14 @@ export function CalculatorsScreen(): JSX.Element {
                               {chk.key === 'cumulative' ? 'Kumulatif' : chk.key}
                             </div>
                             <div className="font-mono font-bold text-sm mt-0.5">
-                              {chk.value} <span className="text-[10px] text-muted font-normal">(&ge;{chk.threshold})</span>
+                              {chk.value}{' '}
+                              <span className="text-[10px] text-muted font-normal">
+                                (&ge;{chk.threshold})
+                              </span>
                             </div>
-                            <div className={`text-[11px] font-bold mt-0.5 ${chk.pass ? 'text-success' : 'text-danger'}`}>
+                            <div
+                              className={`text-[11px] font-bold mt-0.5 ${chk.pass ? 'text-success' : 'text-danger'}`}
+                            >
                               {chk.pass ? '✓ Lulus' : '✗ Kurang'}
                             </div>
                           </div>
@@ -249,7 +259,8 @@ export function CalculatorsScreen(): JSX.Element {
 
                       {cat.special_warning && (
                         <p className="text-[11px] text-warning-text font-medium pt-1">
-                          ⚠️ Baca definisi dan syarat kategori ini pada keputusan tahunan. Tanda &quot;—&quot; bukan izin mengabaikan ketentuan lain.
+                          ⚠️ Baca definisi dan syarat kategori ini pada keputusan tahunan. Tanda
+                          &quot;—&quot; bukan izin mengabaikan ketentuan lain.
                         </p>
                       )}
                     </div>
@@ -258,7 +269,8 @@ export function CalculatorsScreen(): JSX.Element {
               </div>
 
               <div className="p-3 bg-surface-2 rounded-lg text-xs text-muted leading-relaxed">
-                ℹ️ Memenuhi ambang batas belum menjamin kelulusan ke tahap SKB. Peserta wajib masuk dalam kuota peringkat maksimal 3 &times; jumlah kebutuhan jabatan.
+                ℹ️ Memenuhi ambang batas belum menjamin kelulusan ke tahap SKB. Peserta wajib masuk
+                dalam kuota peringkat maksimal 3 &times; jumlah kebutuhan jabatan.
               </div>
             </div>
           )}
@@ -286,7 +298,9 @@ export function CalculatorsScreen(): JSX.Element {
                 value={vacancy}
                 min={1}
                 max={100}
-                onChange={(e) => setVacancy(Math.max(1, Number((e.target as HTMLInputElement).value)))}
+                onChange={(e) =>
+                  setVacancy(Math.max(1, Number((e.target as HTMLInputElement).value)))
+                }
               />
 
               <FormSelect
@@ -306,7 +320,8 @@ export function CalculatorsScreen(): JSX.Element {
             </div>
 
             <div className="p-3 bg-primary-soft rounded-lg text-xs font-semibold text-primary">
-              Batas Peserta Berhak Ikut SKB: <strong>{quota} Peserta</strong> ({vacancy} kebutuhan &times; 3)
+              Batas Peserta Berhak Ikut SKB: <strong>{quota} Peserta</strong> ({vacancy} kebutuhan
+              &times; 3)
             </div>
           </div>
 
@@ -323,8 +338,12 @@ export function CalculatorsScreen(): JSX.Element {
 
             {/* Peringatan Nilai Seri di Batas Cutoff (SC §10.3) */}
             {rankingResult.has_tie_at_cutoff && (
-              <div className="p-3 bg-warning-bg border border-warning rounded-lg text-xs font-bold text-warning-text" id="warning-tied-at-cutoff">
-                ⚠️ Seri pada batas peringkat; aturan lanjutan tidak ada pada Research Pack—periksa ketentuan resmi.
+              <div
+                className="p-3 bg-warning-bg border border-warning rounded-lg text-xs font-bold text-warning-text"
+                id="warning-tied-at-cutoff"
+              >
+                ⚠️ Seri pada batas peringkat; aturan lanjutan tidak ada pada Research Pack—periksa
+                ketentuan resmi.
               </div>
             )}
 
@@ -347,9 +366,7 @@ export function CalculatorsScreen(): JSX.Element {
                     <tr
                       key={p.id}
                       className={`border-b transition-colors ${
-                        p.in_quota
-                          ? 'bg-success-bg/20 font-medium'
-                          : 'opacity-70'
+                        p.in_quota ? 'bg-success-bg/20 font-medium' : 'opacity-70'
                       }`}
                     >
                       <td className="py-2.5 px-3 font-mono font-bold">#{p.rank}</td>
@@ -359,7 +376,9 @@ export function CalculatorsScreen(): JSX.Element {
                       <td className="py-2.5 px-3 font-mono">{p.tkp}</td>
                       <td className="py-2.5 px-3 font-mono font-bold text-primary">{p.total}</td>
                       <td className="py-2.5 px-3">
-                        <span className={`font-bold ${p.passes_category ? 'text-success' : 'text-danger'}`}>
+                        <span
+                          className={`font-bold ${p.passes_category ? 'text-success' : 'text-danger'}`}
+                        >
                           {p.passes_category ? 'Lulus PG' : 'Gagal PG'}
                         </span>
                       </td>
@@ -466,14 +485,18 @@ export function CalculatorsScreen(): JSX.Element {
               </div>
               <div className="p-4 rounded-xl bg-primary-soft border border-primary">
                 <div className="text-xs text-primary font-bold">Nilai Akhir Total</div>
-                <div className="text-2xl font-extrabold font-mono text-primary mt-1" id="final-score-output">
+                <div
+                  className="text-2xl font-extrabold font-mono text-primary mt-1"
+                  id="final-score-output"
+                >
                   {finalCalcResult.final_score.toFixed(2)}
                 </div>
               </div>
             </div>
 
             <p className="text-xs text-muted leading-relaxed pt-2">
-              Perhitungan menggunakan aritmetika bilangan bulat berskala (centi-poin &amp; basis poin 10.000) dengan pembulatan setengah-naik ke 2 desimal sesuai standar resmi BKN.
+              Perhitungan menggunakan aritmetika bilangan bulat berskala (centi-poin &amp; basis
+              poin 10.000) dengan pembulatan setengah-naik ke 2 desimal sesuai standar resmi BKN.
             </p>
           </div>
         </div>

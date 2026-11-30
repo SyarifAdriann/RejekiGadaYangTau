@@ -48,7 +48,10 @@ export function NavGrid({
             Ragu: <strong>{doubtCount}</strong>
           </span>
           <span className="flex items-center gap-1 text-muted">
-            <span className="w-2.5 h-2.5 rounded-full bg-muted-bg border inline-block" aria-hidden="true" />
+            <span
+              className="w-2.5 h-2.5 rounded-full bg-muted-bg border inline-block"
+              aria-hidden="true"
+            />
             Kosong: <strong>{blankCount}</strong>
           </span>
         </div>
@@ -106,4 +109,3 @@ export function NavGrid({
     </nav>
   );
 }
-

@@ -3,7 +3,12 @@ import { useState, useEffect } from 'preact/hooks';
 import { contentClient } from '../../content-loader/client';
 import { selectSession } from '../../engine/selection';
 import { getAllSessions, saveSession } from '../../data/repositories';
-import type { ExamProfile, QuestionIndexEntry, SkbProfile, TopicCatalogEntry } from '../../schema/content';
+import type {
+  ExamProfile,
+  QuestionIndexEntry,
+  SkbProfile,
+  TopicCatalogEntry,
+} from '../../schema/content';
 import type { Session } from '../../schema/user-data';
 import { Button } from '../../ui/Button';
 import { Card } from '../../ui/Card';
@@ -53,9 +58,7 @@ export function SkbLobbyScreen(): JSX.Element {
         setQindex(loadedIndex);
 
         // Cari sesi SKB yang sedang berjalan
-        const running = sessions.find(
-          (s) => s.status === 'berjalan' && s.exam_kind === 'skb'
-        );
+        const running = sessions.find((s) => s.status === 'berjalan' && s.exam_kind === 'skb');
         if (running) {
           setActiveSession(running);
         }
@@ -141,7 +144,8 @@ export function SkbLobbyScreen(): JSX.Element {
         <div>
           <h1 className="text-2xl font-bold text-text">Modul SKB IT & Simulasi CAT SKB</h1>
           <p className="text-sm text-muted mt-1">
-            Persiapan Seleksi Kompetensi Bidang (SKB) Jalur IT: 12 Topik Teknis, 10 Lab Praktik, & Simulasi Ujian CAT.
+            Persiapan Seleksi Kompetensi Bidang (SKB) Jalur IT: 12 Topik Teknis, 10 Lab Praktik, &
+            Simulasi Ujian CAT.
           </p>
         </div>
         <div className="flex gap-2">
@@ -160,7 +164,10 @@ export function SkbLobbyScreen(): JSX.Element {
           <span>ℹ️</span> <strong>Pernyataan Kejujuran Format SKB</strong>
         </div>
         <p className="text-muted leading-relaxed">
-          Format SKB (komponen, durasi, dan bobot) ditentukan oleh instansi masing-masing pembuka formasi dan sangat bervariasi. Profil latihan di bawah memakai angka placeholder 50 butir / 60 menit dan bobot rancangan latihan aplikasi (asumsi A-07), bukan format resmi universal.
+          Format SKB (komponen, durasi, dan bobot) ditentukan oleh instansi masing-masing pembuka
+          formasi dan sangat bervariasi. Profil latihan di bawah memakai angka placeholder 50 butir
+          / 60 menit dan bobot rancangan latihan aplikasi (asumsi A-07), bukan format resmi
+          universal.
         </p>
       </div>
 
@@ -176,10 +183,14 @@ export function SkbLobbyScreen(): JSX.Element {
           <div>
             <h3 className="font-bold text-sm text-text">Ada Sesi Simulasi SKB Sedang Berjalan</h3>
             <p className="text-xs text-muted mt-1">
-              Kamu memiliki sesi simulasi SKB yang belum diselesaikan. Lanjutkan sesi ini untuk mencatat hasil penilaian.
+              Kamu memiliki sesi simulasi SKB yang belum diselesaikan. Lanjutkan sesi ini untuk
+              mencatat hasil penilaian.
             </p>
           </div>
-          <a href={`#/simulasi/ujian/${activeSession.session_id}`} className="btn btn-primary text-xs">
+          <a
+            href={`#/simulasi/ujian/${activeSession.session_id}`}
+            className="btn btn-primary text-xs"
+          >
             Lanjutkan Sesi SKB
           </a>
         </div>
@@ -207,17 +218,22 @@ export function SkbLobbyScreen(): JSX.Element {
 
               {activeSkbProfile && (
                 <div className="p-3 rounded-lg bg-surface-2 border border-border space-y-1.5">
-                  <div className="text-[11px] font-semibold text-muted uppercase">Rincian Komponen</div>
+                  <div className="text-[11px] font-semibold text-muted uppercase">
+                    Rincian Komponen
+                  </div>
                   <ul className="space-y-1">
                     {activeSkbProfile.components.map((c) => (
                       <li key={c.component_id} className="flex justify-between text-text">
-                        <span>{c.label} ({c.kind})</span>
+                        <span>
+                          {c.label} ({c.kind})
+                        </span>
                         <span className="font-mono font-semibold">{c.weight_in_skb * 100}%</span>
                       </li>
                     ))}
                   </ul>
                   <div className="text-[11px] text-muted pt-1 border-t border-border">
-                    Bobot Akhir: SKD {activeSkbProfile.skd_weight * 100}% + SKB {activeSkbProfile.skb_weight * 100}%
+                    Bobot Akhir: SKD {activeSkbProfile.skd_weight * 100}% + SKB{' '}
+                    {activeSkbProfile.skb_weight * 100}%
                   </div>
                 </div>
               )}
@@ -241,7 +257,8 @@ export function SkbLobbyScreen(): JSX.Element {
               >
                 <div className="font-semibold text-text">🧪 10 Lab Praktik IT & Kasus</div>
                 <div className="text-muted text-[11px] mt-0.5">
-                  Latihan teknis: SQL, subnetting, docker, REST API, Git, hardening, SPBE, SDI, & PDP.
+                  Latihan teknis: SQL, subnetting, docker, REST API, Git, hardening, SPBE, SDI, &
+                  PDP.
                 </div>
               </a>
               <a

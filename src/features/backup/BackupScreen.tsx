@@ -123,14 +123,18 @@ export function BackupScreen(): JSX.Element {
       const json = JSON.parse(text);
 
       if (!json || typeof json !== 'object' || !json.data) {
-        throw new Error('Berkas bukan format cadangan Belajar CPNS yang sah (properti data tidak ditemukan).');
+        throw new Error(
+          'Berkas bukan format cadangan Belajar CPNS yang sah (properti data tidak ditemukan).'
+        );
       }
 
       setImportPreview({
         export_version: json.export_version,
         data_schema_version: json.data_schema_version,
         content_version: json.content_version,
-        exported_at: json.exported_at ? new Date(json.exported_at).toLocaleString('id-ID') : 'Tidak diketahui',
+        exported_at: json.exported_at
+          ? new Date(json.exported_at).toLocaleString('id-ID')
+          : 'Tidak diketahui',
         sessionsCount: json.data?.sessions?.length ?? 0,
         topicsCount: json.data?.topic_progress?.length ?? 0,
         bookmarksCount: json.data?.bookmarks?.length ?? 0,
@@ -189,14 +193,20 @@ export function BackupScreen(): JSX.Element {
       <div className="space-y-1">
         <h1 className="text-2xl font-bold text-text">Cadangan & Pemulihan Data</h1>
         <p className="text-sm text-muted">
-          Aplikasi ini berjalan 100% di browser kamu tanpa server database. Cadangkan progres belajarmu secara berkala atau pindahkan ke perangkat lain.
+          Aplikasi ini berjalan 100% di browser kamu tanpa server database. Cadangkan progres
+          belajarmu secara berkala atau pindahkan ke perangkat lain.
         </p>
       </div>
 
       {/* Pengingat Ekspor Berkala (F22-AC4) */}
       {(daysSinceLastExport === null || daysSinceLastExport >= 7) && (
-        <div className="card p-5 bg-warning-bg/40 border-warning border-2 rounded-xl flex items-start gap-4" id="export-reminder-card">
-          <span className="text-2xl" aria-hidden="true">💡</span>
+        <div
+          className="card p-5 bg-warning-bg/40 border-warning border-2 rounded-xl flex items-start gap-4"
+          id="export-reminder-card"
+        >
+          <span className="text-2xl" aria-hidden="true">
+            💡
+          </span>
           <div className="space-y-1">
             <h2 className="font-bold text-base text-text">
               {daysSinceLastExport === null
@@ -204,10 +214,18 @@ export function BackupScreen(): JSX.Element {
                 : `Sudah ${daysSinceLastExport} hari sejak cadangan terakhir`}
             </h2>
             <p className="text-xs text-muted leading-relaxed">
-              Safari, iOS, atau browser lain terkadang membersihkan data situs yang jarang dibuka. Simpan cadangan ke berkas lokal untuk menghindari kehilangan riwayat pengerjaan soal dan simulasi.
+              Safari, iOS, atau browser lain terkadang membersihkan data situs yang jarang dibuka.
+              Simpan cadangan ke berkas lokal untuk menghindari kehilangan riwayat pengerjaan soal
+              dan simulasi.
             </p>
             <div className="pt-2">
-              <Button size="sm" variant="primary" onClick={handleExportData} loading={exporting} id="btn-quick-export">
+              <Button
+                size="sm"
+                variant="primary"
+                onClick={handleExportData}
+                loading={exporting}
+                id="btn-quick-export"
+              >
                 Cadangkan Sekarang &darr;
               </Button>
             </div>
@@ -231,7 +249,10 @@ export function BackupScreen(): JSX.Element {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center text-xs">
               <div className="p-3 rounded-lg bg-surface-2 border border-border">
                 <span className="text-muted">Terpakai</span>
-                <div className="font-bold text-base text-text font-mono mt-0.5" id="storage-usage-text">
+                <div
+                  className="font-bold text-base text-text font-mono mt-0.5"
+                  id="storage-usage-text"
+                >
                   {(storageInfo.usage / (1024 * 1024)).toFixed(2)} MB
                 </div>
               </div>
@@ -252,9 +273,15 @@ export function BackupScreen(): JSX.Element {
             {!storageInfo.isPersisted && (
               <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
                 <p className="text-xs text-muted">
-                  Aktifkan perlindungan penyimpanan agar browser tidak menghapus data otomatis saat penyimpanan menipis.
+                  Aktifkan perlindungan penyimpanan agar browser tidak menghapus data otomatis saat
+                  penyimpanan menipis.
                 </p>
-                <Button size="sm" variant="outline" onClick={handleRequestPersistence} id="btn-request-persistence">
+                <Button
+                  size="sm"
+                  variant="outline"
+                  onClick={handleRequestPersistence}
+                  id="btn-request-persistence"
+                >
                   Minta Perlindungan Persisten
                 </Button>
               </div>
@@ -270,12 +297,16 @@ export function BackupScreen(): JSX.Element {
         <div className="border-b pb-2">
           <h2 className="font-bold text-lg text-text">Ekspor Data (Cadangkan)</h2>
           <p className="text-xs text-muted mt-0.5">
-            Unduh seluruh riwayat belajar, sesi ujian, skor simulasi, catatan, dan pengaturan ke satu berkas JSON.
+            Unduh seluruh riwayat belajar, sesi ujian, skor simulasi, catatan, dan pengaturan ke
+            satu berkas JSON.
           </p>
         </div>
 
         {exportSuccessMsg && (
-          <div className="p-3 rounded-lg bg-success-bg border border-success/30 text-success text-xs font-semibold" id="export-success-message">
+          <div
+            className="p-3 rounded-lg bg-success-bg border border-success/30 text-success text-xs font-semibold"
+            id="export-success-message"
+          >
             ✓ {exportSuccessMsg}
           </div>
         )}
@@ -310,13 +341,19 @@ export function BackupScreen(): JSX.Element {
         </div>
 
         {importError && (
-          <div className="p-4 rounded-lg bg-danger-bg border border-danger/30 text-danger text-xs font-semibold leading-relaxed" id="import-error-message">
+          <div
+            className="p-4 rounded-lg bg-danger-bg border border-danger/30 text-danger text-xs font-semibold leading-relaxed"
+            id="import-error-message"
+          >
             ⛔ {importError}
           </div>
         )}
 
         {importSuccessMsg && (
-          <div className="p-4 rounded-lg bg-success-bg border border-success/30 text-success text-xs font-semibold" id="import-success-message">
+          <div
+            className="p-4 rounded-lg bg-success-bg border border-success/30 text-success text-xs font-semibold"
+            id="import-success-message"
+          >
             ✓ {importSuccessMsg}
           </div>
         )}
@@ -336,7 +373,10 @@ export function BackupScreen(): JSX.Element {
           </div>
 
           {importPreview && (
-            <div className="p-4 rounded-xl border border-border bg-surface-2 space-y-4" id="import-preview-box">
+            <div
+              className="p-4 rounded-xl border border-border bg-surface-2 space-y-4"
+              id="import-preview-box"
+            >
               <h3 className="font-bold text-sm text-text">Ringkasan Isi Berkas Cadangan:</h3>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
                 <div className="p-2 bg-surface rounded border border-border">
@@ -349,7 +389,9 @@ export function BackupScreen(): JSX.Element {
                 </div>
                 <div className="p-2 bg-surface rounded border border-border">
                   <span className="text-muted">Catatan & Marka</span>
-                  <div className="font-bold text-text">{importPreview.notesCount + importPreview.bookmarksCount} Butir</div>
+                  <div className="font-bold text-text">
+                    {importPreview.notesCount + importPreview.bookmarksCount} Butir
+                  </div>
                 </div>
                 <div className="p-2 bg-surface rounded border border-border">
                   <span className="text-muted">Laporan Soal</span>
@@ -358,7 +400,9 @@ export function BackupScreen(): JSX.Element {
               </div>
 
               <div className="space-y-2 pt-2 border-t border-border">
-                <span className="block text-xs font-bold text-text">Pilih Metode Impor (F22-AC3):</span>
+                <span className="block text-xs font-bold text-text">
+                  Pilih Metode Impor (F22-AC3):
+                </span>
                 <div className="space-y-2">
                   <label className="flex items-start gap-2 cursor-pointer text-xs">
                     <input
@@ -373,7 +417,8 @@ export function BackupScreen(): JSX.Element {
                     <div>
                       <strong className="text-text">Gabungkan (Merge) — Direkomendasikan</strong>
                       <p className="text-muted">
-                        Menambahkan sesi dan progres baru tanpa menghapus data lokal yang sudah ada di perangkat ini.
+                        Menambahkan sesi dan progres baru tanpa menghapus data lokal yang sudah ada
+                        di perangkat ini.
                       </p>
                     </div>
                   </label>
@@ -391,7 +436,8 @@ export function BackupScreen(): JSX.Element {
                     <div>
                       <strong className="text-danger">Ganti Semua (Replace)</strong>
                       <p className="text-muted">
-                        Mengosongkan seluruh data lokal di perangkat ini dan menggantinya dengan isi berkas cadangan.
+                        Mengosongkan seluruh data lokal di perangkat ini dan menggantinya dengan isi
+                        berkas cadangan.
                       </p>
                     </div>
                   </label>
@@ -406,7 +452,9 @@ export function BackupScreen(): JSX.Element {
                   disabled={importing}
                   id="btn-confirm-import"
                 >
-                  {importMode === 'replace' ? 'Lanjutkan & Ganti Semua Data' : 'Mulai Penggabungan Data'}
+                  {importMode === 'replace'
+                    ? 'Lanjutkan & Ganti Semua Data'
+                    : 'Mulai Penggabungan Data'}
                 </Button>
               </div>
             </div>
@@ -422,14 +470,12 @@ export function BackupScreen(): JSX.Element {
       >
         <div className="space-y-4">
           <p className="text-xs text-muted leading-relaxed">
-            Tindakan ini akan <strong>menghapus seluruh data progres</strong> dan riwayat simulasi di perangkat ini dan menggantinya dengan data dari berkas cadangan. Tindakan ini tidak dapat dibatalkan.
+            Tindakan ini akan <strong>menghapus seluruh data progres</strong> dan riwayat simulasi
+            di perangkat ini dan menggantinya dengan data dari berkas cadangan. Tindakan ini tidak
+            dapat dibatalkan.
           </p>
           <div className="flex flex-wrap items-center justify-end gap-3 pt-3 border-t">
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={() => setIsReplaceConfirmOpen(false)}
-            >
+            <Button variant="outline" size="sm" onClick={() => setIsReplaceConfirmOpen(false)}>
               Batal
             </Button>
             <Button
@@ -446,4 +492,3 @@ export function BackupScreen(): JSX.Element {
     </div>
   );
 }
-

@@ -86,9 +86,8 @@ export function CatHistoryScreen(): JSX.Element {
                 })
               : 'Waktu tidak tercatat';
 
-            const durationUsedMs = s.finished_at && s.started_at
-              ? Math.max(0, s.finished_at - s.started_at)
-              : 0;
+            const durationUsedMs =
+              s.finished_at && s.started_at ? Math.max(0, s.finished_at - s.started_at) : 0;
 
             const isPassed = s.result?.category_result?.met;
 
@@ -115,13 +114,13 @@ export function CatHistoryScreen(): JSX.Element {
                     </div>
                     {s.result?.subtest_scores && (
                       <div className="text-xs text-muted">
-                        TWK: {s.result.subtest_scores.twk?.score ?? 0} • TIU: {s.result.subtest_scores.tiu?.score ?? 0} • TKP: {s.result.subtest_scores.tkp?.score ?? 0}
+                        TWK: {s.result.subtest_scores.twk?.score ?? 0} • TIU:{' '}
+                        {s.result.subtest_scores.tiu?.score ?? 0} • TKP:{' '}
+                        {s.result.subtest_scores.tkp?.score ?? 0}
                       </div>
                     )}
                     {s.time_policy !== 'none' && durationUsedMs > 0 && (
-                      <div className="text-xs text-muted">
-                        ⏱️ {formatDuration(durationUsedMs)}
-                      </div>
+                      <div className="text-xs text-muted">⏱️ {formatDuration(durationUsedMs)}</div>
                     )}
                   </div>
                 </div>

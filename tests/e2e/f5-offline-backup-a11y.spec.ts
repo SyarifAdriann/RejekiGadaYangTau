@@ -2,7 +2,9 @@ import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
 test.describe('F5 E2E: Offline, Cadangan, Pengaturan, Tentang, dan Audit Aksesibilitas', () => {
-  test('E2E-24: Halaman Cadangan menampilkan status penyimpanan dan pengingat ekspor (F-22)', async ({ page }) => {
+  test('E2E-24: Halaman Cadangan menampilkan status penyimpanan dan pengingat ekspor (F-22)', async ({
+    page,
+  }) => {
     await page.goto('./#/cadangan');
     await expect(page.locator('h1')).toContainText('Cadangan & Pemulihan Data');
 
@@ -17,7 +19,9 @@ test.describe('F5 E2E: Offline, Cadangan, Pengaturan, Tentang, dan Audit Aksesib
     await expect(page.locator('#input-import-file')).toBeVisible();
   });
 
-  test('E2E-25: Ekspor dan Impor data pengguna (merge & replace) dengan integritas skema (F22-AC1..AC6)', async ({ page }) => {
+  test('E2E-25: Ekspor dan Impor data pengguna (merge & replace) dengan integritas skema (F22-AC1..AC6)', async ({
+    page,
+  }) => {
     await page.goto('./#/cadangan');
 
     // 1. Uji Ekspor: Pantau event download
@@ -48,7 +52,9 @@ test.describe('F5 E2E: Offline, Cadangan, Pengaturan, Tentang, dan Audit Aksesib
     await expect(page.locator('#import-success-message')).toContainText('berhasil digabungkan');
   });
 
-  test('E2E-26: Halaman Pengaturan (F-23: tema, skala font, opsi timer, dan persistensi)', async ({ page }) => {
+  test('E2E-26: Halaman Pengaturan (F-23: tema, skala font, opsi timer, dan persistensi)', async ({
+    page,
+  }) => {
     await page.goto('./#/pengaturan');
     await expect(page.locator('h1')).toContainText('Pengaturan Aplikasi');
 
@@ -77,7 +83,9 @@ test.describe('F5 E2E: Offline, Cadangan, Pengaturan, Tentang, dan Audit Aksesib
     await expect(page.locator('#settings-save-success')).toBeVisible();
   });
 
-  test('E2E-27: Halaman Tentang (F-24: versi v1.0.0-r1-app, transparansi privasi, dan pulihkan cache)', async ({ page }) => {
+  test('E2E-27: Halaman Tentang (F-24: versi v1.0.0-r1-app, transparansi privasi, dan pulihkan cache)', async ({
+    page,
+  }) => {
     await page.goto('./#/tentang');
     await expect(page.locator('h1')).toContainText('Tentang Belajar CPNS Mandiri');
 
@@ -96,7 +104,10 @@ test.describe('F5 E2E: Offline, Cadangan, Pengaturan, Tentang, dan Audit Aksesib
     await expect(page.locator('#about-status-message')).toBeVisible();
   });
 
-  test('E2E-10: PWA Offline - Halaman dan materi tetap dapat dibuka saat koneksi terputus', async ({ page, context }) => {
+  test('E2E-10: PWA Offline - Halaman dan materi tetap dapat dibuka saat koneksi terputus', async ({
+    page,
+    context,
+  }) => {
     // Muat halaman terlebih dahulu saat online
     await page.goto('./#/belajar');
     await expect(page.locator('h1')).toContainText('Kurikulum Belajar CPNS IT');
@@ -115,7 +126,9 @@ test.describe('F5 E2E: Offline, Cadangan, Pengaturan, Tentang, dan Audit Aksesib
     await context.setOffline(false);
   });
 
-  test('E2E-28: Audit Aksesibilitas WCAG 2.1 AA dengan axe-core pada seluruh layar utama', async ({ page }) => {
+  test('E2E-28: Audit Aksesibilitas WCAG 2.1 AA dengan axe-core pada seluruh layar utama', async ({
+    page,
+  }) => {
     const screens = [
       { path: './#/belajar', name: 'Kurikulum' },
       { path: './#/simulasi', name: 'Lobi Simulasi' },
@@ -144,4 +157,3 @@ test.describe('F5 E2E: Offline, Cadangan, Pengaturan, Tentang, dan Audit Aksesib
     }
   });
 });
-

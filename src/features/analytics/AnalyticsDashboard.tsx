@@ -19,7 +19,13 @@ import {
 import { estimateReadiness, ReadinessResult } from '../../engine/estimator';
 import { analyzeSessionTime, TimeCoachReport } from '../../engine/time-coach';
 import { formatLocalDateStr } from '../../engine/streak';
-import type { Session, Attempt, TopicProgress, Settings, UserProfile } from '../../schema/user-data';
+import type {
+  Session,
+  Attempt,
+  TopicProgress,
+  Settings,
+  UserProfile,
+} from '../../schema/user-data';
 import type { ExamProfile } from '../../schema/content';
 
 export function AnalyticsDashboard(): JSX.Element {
@@ -32,7 +38,10 @@ export function AnalyticsDashboard(): JSX.Element {
   const [examProfile, setExamProfile] = useState<ExamProfile | null>(null);
   const [dueSrsCount, setDueSrsCount] = useState(0);
 
-  const [weaknessData, setWeaknessData] = useState<{ ranked: WeaknessRow[]; insufficient: string[] }>({
+  const [weaknessData, setWeaknessData] = useState<{
+    ranked: WeaknessRow[];
+    insufficient: string[];
+  }>({
     ranked: [],
     insufficient: [],
   });
@@ -73,7 +82,8 @@ export function AnalyticsDashboard(): JSX.Element {
         if (activeProfile) {
           // Analitik Kelemahan
           const meta = await contentClient.getMeta();
-          const topicCatalog = (meta.topics as Array<{ topic_id: string; subtests: string[] }>) || [];
+          const topicCatalog =
+            (meta.topics as Array<{ topic_id: string; subtests: string[] }>) || [];
           const topicIds = topicCatalog.map((t) => t.topic_id);
 
           const impMap = calculateTopicImportance(
@@ -181,18 +191,30 @@ export function AnalyticsDashboard(): JSX.Element {
         <div className="p-5 rounded-2xl bg-surface border border-border space-y-3">
           <div className="flex items-center justify-between text-xs font-semibold text-muted">
             <span>PROGRES KURIKULUM</span>
-            <span>{masteredCount} / {totalTopics} Topik</span>
+            <span>
+              {masteredCount} / {totalTopics} Topik
+            </span>
           </div>
           <div className="text-2xl font-extrabold text-text">
             {masteredPct}% <span className="text-xs font-normal text-muted">dikuasai</span>
           </div>
           <div className="w-full bg-border rounded-full h-2 overflow-hidden flex">
-            <div className="bg-success h-full transition-all" style={{ width: `${masteredPct}%` }} />
-            <div className="bg-primary/40 h-full transition-all" style={{ width: `${Math.round((skippedCount / totalTopics) * 100)}%` }} />
+            <div
+              className="bg-success h-full transition-all"
+              style={{ width: `${masteredPct}%` }}
+            />
+            <div
+              className="bg-primary/40 h-full transition-all"
+              style={{ width: `${Math.round((skippedCount / totalTopics) * 100)}%` }}
+            />
           </div>
           <div className="flex justify-between text-[11px] text-muted pt-1 border-t border-border/50">
-            <span>Dikuasai murni: <strong className="text-text">{masteredPct}%</strong></span>
-            <span>Dikuasai + dilewati: <strong className="text-text">{masteredAndSkippedPct}%</strong></span>
+            <span>
+              Dikuasai murni: <strong className="text-text">{masteredPct}%</strong>
+            </span>
+            <span>
+              Dikuasai + dilewati: <strong className="text-text">{masteredAndSkippedPct}%</strong>
+            </span>
           </div>
         </div>
 
@@ -203,7 +225,8 @@ export function AnalyticsDashboard(): JSX.Element {
             <span>Profil TA {examProfile?.valid_year ?? 2024}</span>
           </div>
           <div className="text-2xl font-extrabold text-text">
-            {completedSims.length} <span className="text-xs font-normal text-muted">sesi penuh</span>
+            {completedSims.length}{' '}
+            <span className="text-xs font-normal text-muted">sesi penuh</span>
           </div>
           <p className="text-xs text-muted">
             {completedSims.length > 0
@@ -233,7 +256,10 @@ export function AnalyticsDashboard(): JSX.Element {
               : 'Selesaikan simulasi CAT untuk analisis kecepatan.'}
           </p>
           <div className="pt-1 border-t border-border/50">
-            <a href="#/bank-kesalahan" className="text-xs font-semibold text-primary hover:underline">
+            <a
+              href="#/bank-kesalahan"
+              className="text-xs font-semibold text-primary hover:underline"
+            >
               Kelola Bank Kesalahan →
             </a>
           </div>
@@ -259,16 +285,16 @@ export function AnalyticsDashboard(): JSX.Element {
                   readiness.category === 'berpeluang'
                     ? 'bg-success/15 text-success border border-success/30'
                     : readiness.category === 'mendekati'
-                    ? 'bg-warning/15 text-warning border border-warning/30'
-                    : 'bg-danger/15 text-danger border border-danger/30'
+                      ? 'bg-warning/15 text-warning border border-warning/30'
+                      : 'bg-danger/15 text-danger border border-danger/30'
                 }`}
               >
                 <span>
                   {readiness.category === 'berpeluang'
                     ? '✓ Berpeluang'
                     : readiness.category === 'mendekati'
-                    ? '⚡ Mendekati'
-                    : '⏳ Belum Siap'}
+                      ? '⚡ Mendekati'
+                      : '⏳ Belum Siap'}
                 </span>
               </div>
             )}
@@ -279,8 +305,9 @@ export function AnalyticsDashboard(): JSX.Element {
             <div className="p-4 rounded-xl bg-hover border border-border text-center space-y-2">
               <p className="text-sm font-semibold text-text">Data Belum Cukup untuk Penaksir</p>
               <p className="text-xs text-muted max-w-lg mx-auto">
-                Dibutuhkan minimal <strong>3 simulasi CAT SKD penuh</strong> yang selesai pada profil ujian yang
-                sama agar estimasi probabilitas memiliki dasar statistik yang andal.
+                Dibutuhkan minimal <strong>3 simulasi CAT SKD penuh</strong> yang selesai pada
+                profil ujian yang sama agar estimasi probabilitas memiliki dasar statistik yang
+                andal.
               </p>
               <div className="pt-2">
                 <a
@@ -296,7 +323,10 @@ export function AnalyticsDashboard(): JSX.Element {
               {/* Rincian Subtes */}
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
                 {Object.values(readiness.checks).map((chk) => (
-                  <div key={chk.key} className="p-3 rounded-xl bg-background border border-border space-y-1">
+                  <div
+                    key={chk.key}
+                    className="p-3 rounded-xl bg-background border border-border space-y-1"
+                  >
                     <div className="flex justify-between text-xs">
                       <span className="font-semibold text-text">{chk.label}</span>
                       <span className="text-muted">Ambang: {chk.threshold}</span>
@@ -391,8 +421,8 @@ export function AnalyticsDashboard(): JSX.Element {
 
           {weaknessData.insufficient.length > 0 && (
             <p className="text-[11px] text-muted">
-              {weaknessData.insufficient.length} topik masih kekurangan data latihan untuk diperingkat secara
-              adil.
+              {weaknessData.insufficient.length} topik masih kekurangan data latihan untuk
+              diperingkat secara adil.
             </p>
           )}
         </div>
@@ -407,8 +437,8 @@ export function AnalyticsDashboard(): JSX.Element {
                   trendData.slopes.total.status === 'naik'
                     ? 'bg-success/15 text-success'
                     : trendData.slopes.total.status === 'turun'
-                    ? 'bg-danger/15 text-danger'
-                    : 'bg-muted/15 text-muted'
+                      ? 'bg-danger/15 text-danger'
+                      : 'bg-muted/15 text-muted'
                 }`}
               >
                 Arah: {trendData.slopes.total.status.toUpperCase()}
@@ -436,7 +466,9 @@ export function AnalyticsDashboard(): JSX.Element {
                   </thead>
                   <tbody className="divide-y divide-border">
                     {trendData.points.slice(-5).map((pt, i) => {
-                      const ma = trendData.moving_averages.find((m) => m.session_id === pt.session_id)?.ma3;
+                      const ma = trendData.moving_averages.find(
+                        (m) => m.session_id === pt.session_id
+                      )?.ma3;
                       return (
                         <tr key={pt.session_id} className="hover:bg-hover/50">
                           <td className="py-2 font-mono text-[11px] text-muted">#{i + 1}</td>
@@ -453,9 +485,15 @@ export function AnalyticsDashboard(): JSX.Element {
               </div>
 
               <div className="grid grid-cols-3 gap-2 pt-2 border-t border-border/50 text-[11px] text-muted text-center">
-                <div>TWK: <strong className="text-text">{trendData.slopes.twk.status}</strong></div>
-                <div>TIU: <strong className="text-text">{trendData.slopes.tiu.status}</strong></div>
-                <div>TKP: <strong className="text-text">{trendData.slopes.tkp.status}</strong></div>
+                <div>
+                  TWK: <strong className="text-text">{trendData.slopes.twk.status}</strong>
+                </div>
+                <div>
+                  TIU: <strong className="text-text">{trendData.slopes.tiu.status}</strong>
+                </div>
+                <div>
+                  TKP: <strong className="text-text">{trendData.slopes.tkp.status}</strong>
+                </div>
               </div>
             </div>
           )}

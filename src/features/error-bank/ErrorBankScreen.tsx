@@ -56,7 +56,8 @@ export function ErrorBankScreen(): JSX.Element {
         <div>
           <h1 className="text-2xl font-bold text-text">Bank Kesalahan</h1>
           <p className="text-sm text-muted mt-1">
-            Daftar butir soal yang pernah dijawab salah, ragu-ragu, atau melebihi batas waktu toleransi.
+            Daftar butir soal yang pernah dijawab salah, ragu-ragu, atau melebihi batas waktu
+            toleransi.
           </p>
         </div>
         <div className="flex border border-border rounded-xl p-1 bg-surface text-xs font-semibold">
@@ -201,4 +202,3 @@ export function ErrorBankScreen(): JSX.Element {
     </div>
   );
 }
-

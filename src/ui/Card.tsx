@@ -35,4 +35,3 @@ export function Card({
     </div>
   );
 }
-

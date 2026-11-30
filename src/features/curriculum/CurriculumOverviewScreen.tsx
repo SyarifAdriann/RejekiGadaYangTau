@@ -64,7 +64,11 @@ export function CurriculumOverviewScreen(): JSX.Element {
   });
 
   if (loading) {
-    return <div className="p-8 text-center"><p>Memuat kurikulum...</p></div>;
+    return (
+      <div className="p-8 text-center">
+        <p>Memuat kurikulum...</p>
+      </div>
+    );
   }
 
   return (
@@ -122,7 +126,8 @@ export function CurriculumOverviewScreen(): JSX.Element {
                   const prevProg = prevTopic ? progressMap.get(prevTopic.topic_id) : null;
                   const isLocked =
                     prevTopic &&
-                    (!prevProg || (prevProg.status !== 'dikuasai' && prevProg.status !== 'dilewati'));
+                    (!prevProg ||
+                      (prevProg.status !== 'dikuasai' && prevProg.status !== 'dilewati'));
 
                   return (
                     <div
@@ -150,7 +155,9 @@ export function CurriculumOverviewScreen(): JSX.Element {
 
                       <div className="flex items-center gap-2">
                         {status === 'dikuasai' && <Badge variant="success">Dikuasai</Badge>}
-                        {status === 'sedang_dipelajari' && <Badge variant="info">Sedang Belajar</Badge>}
+                        {status === 'sedang_dipelajari' && (
+                          <Badge variant="info">Sedang Belajar</Badge>
+                        )}
                         {status === 'dilewati' && <Badge variant="warning">Dilewati</Badge>}
                         {status === 'belum_mulai' && <Badge variant="default">Belum Mulai</Badge>}
 

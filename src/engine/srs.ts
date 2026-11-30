@@ -61,10 +61,7 @@ export function createNewSrsItem(
 /**
  * SPEC-ANALYTICS §6.3: Pemetaan hasil jawaban ke nilai g (0..3).
  */
-export function gradeFromAttempt(
-  attempt: Attempt,
-  targetSeconds: number
-): 0 | 1 | 2 | 3 {
+export function gradeFromAttempt(attempt: Attempt, targetSeconds: number): 0 | 1 | 2 | 3 {
   const targetMs = targetSeconds * 1000;
 
   // Salah atau kosong
@@ -112,7 +109,7 @@ export function reviewSrsItem(
     case 0: // Lagi
       lapses += 1;
       rep = 0;
-      ease = Math.max(1.3, Math.round((ease - 0.20) * 100) / 100);
+      ease = Math.max(1.3, Math.round((ease - 0.2) * 100) / 100);
       interval = 1;
       state = 'ulang';
       break;
@@ -143,7 +140,7 @@ export function reviewSrsItem(
 
     case 3: // Mudah
       rep += 1;
-      ease = Math.min(2.8, Math.round((ease + 0.10) * 100) / 100);
+      ease = Math.min(2.8, Math.round((ease + 0.1) * 100) / 100);
       if (rep === 1) {
         interval = 3;
       } else if (rep === 2) {
@@ -291,12 +288,8 @@ export function updateErrorBankOnAttempt(
 /**
  * Aturan AN-05: Butir Bank Kesalahan berstatus 'dikuasai' bila correct_streak >= 3 dan srs.interval_days >= 7.
  */
-export function isErrorBankMastered(
-  errorItem: ErrorBankItem,
-  srsItem?: SrsItem | null
-): boolean {
+export function isErrorBankMastered(errorItem: ErrorBankItem, srsItem?: SrsItem | null): boolean {
   if (errorItem.correct_streak < 3) return false;
   if (!srsItem) return false;
   return srsItem.interval_days >= 7;
 }
-

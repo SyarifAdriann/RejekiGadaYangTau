@@ -13,14 +13,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'a',
       stem: 'Dalam suatu tim kerja di instansi pemerintah yang memiliki keberagaman agama, bagaimana wujud pengamalan Sila Pertama Pancasila yang paling nyata saat memasuki waktu ibadah rekan kerja?',
-      correctAnswer: 'Memberikan ruang, kesempatan, dan waktu yang memadai bagi rekan kerja untuk melaksanakan ibadah agamanya tanpa dipersulit',
+      correctAnswer:
+        'Memberikan ruang, kesempatan, dan waktu yang memadai bagi rekan kerja untuk melaksanakan ibadah agamanya tanpa dipersulit',
       distractors: [
         'Meminta rekan kerja menunda ibadah hingga seluruh target harian selesai dikerjakan',
         'Memaksakan seluruh anggota tim untuk mengikuti ritual keagamaan mayoritas di kantor',
         'Mengurangi penilaian kinerja pegawai yang izin menunaikan ibadah wajibnya',
         'Mengabaikan keberagaman dan melarang pembicaraan mengenai waktu ibadah',
       ],
-      summary: 'Sila Pertama menuntut sikap saling menghormati dan memberi kebebasan menjalankan ibadah sesuai agama masing-masing.',
+      summary:
+        'Sila Pertama menuntut sikap saling menghormati dan memberi kebebasan menjalankan ibadah sesuai agama masing-masing.',
       perOptionExp: {
         a: 'Benar. Memberikan kesempatan ibadah menghormati kebebasan beragama sesuai butir Sila Pertama.',
         b: 'Salah. Memaksa menunda ibadah melanggar hak asasi beragama.',
@@ -35,14 +37,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'b',
       stem: 'Seorang ASN melihat warga rentan yang sedang antre di loket pelayanan mengalami pingsan karena kelelahan. Sikap yang mencerminkan pengamalan Sila Kedua Pancasila adalah...',
-      correctAnswer: 'Segera menghentikan aktivitas sejenak untuk memberikan pertolongan pertama, memanggil tim medis, dan memastikan warga tersebut ditangani dengan layak',
+      correctAnswer:
+        'Segera menghentikan aktivitas sejenak untuk memberikan pertolongan pertama, memanggil tim medis, dan memastikan warga tersebut ditangani dengan layak',
       distractors: [
         'Melanjutkan pelayanan antrean berikutnya tanpa mempedulikan warga yang pingsan agar waktu tidak terbuang',
         'Meminta warga sekitar yang antre untuk menggotongnya keluar gedung tanpa pendampingan petugas',
         'Memarahi warga tersebut karena tidak sarapan sebelum datang mengantre di kantor dinas',
         'Mengambil foto insiden tersebut untuk diunggah ke status media sosial pribadi',
       ],
-      summary: 'Sila Kedua menekankan pengakuan atas martabat manusia, sikap tolong-menolong, dan empati kemanusiaan yang beradab.',
+      summary:
+        'Sila Kedua menekankan pengakuan atas martabat manusia, sikap tolong-menolong, dan empati kemanusiaan yang beradab.',
       perOptionExp: {
         a: 'Salah. Sikap dingin mengabaikan keselamatan jiwa melanggar nilai kemanusiaan.',
         b: 'Benar. Pertolongan cepat berempati merupakan perwujudan konkret Sila Kedua.',
@@ -57,14 +61,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'c',
       stem: 'Ketika terjadi perbedaan pendapat kedaerahan di antara pegawai saat penentuan lokasi bakti sosial instansi, tindakan yang paling mencerminkan Sila Ketiga Pancasila adalah...',
-      correctAnswer: 'Mengutamakan kepentingan persatuan dan kemanfaatan sosial bagi masyarakat luas di atas sentimen kedaerahan kelompok tertentu',
+      correctAnswer:
+        'Mengutamakan kepentingan persatuan dan kemanfaatan sosial bagi masyarakat luas di atas sentimen kedaerahan kelompok tertentu',
       distractors: [
         'Memaksakan bakti sosial dilaksanakan di kampung halaman pimpinan tertinggi instansi',
         'Membatalkan seluruh kegiatan bakti sosial karena tidak ada kesepakatan primordial',
         'Membagi dana kegiatan hanya kepada kelompok pegawai yang satu suku saja',
         'Membuat kubu-kubu kedaerahan di dalam lingkungan kantor dinas',
       ],
-      summary: 'Sila Ketiga menempatkan persatuan, kesatuan, serta kepentingan dan keselamatan bangsa di atas kepentingan pribadi dan golongan.',
+      summary:
+        'Sila Ketiga menempatkan persatuan, kesatuan, serta kepentingan dan keselamatan bangsa di atas kepentingan pribadi dan golongan.',
       perOptionExp: {
         a: 'Salah. Mengutamakan primordialisme pimpinan melanggar keadilan persatuan.',
         b: 'Salah. Membatalkan kegiatan merugikan masyarakat penerima manfaat.',
@@ -79,14 +85,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'd',
       stem: 'Dalam rapat penyusunan SOP layanan TI, usulan Anda tidak disetujui dan forum menyepakati usulan rekan lain secara bulat. Sikap yang sesuai dengan pengamalan Sila Keempat Pancasila adalah...',
-      correctAnswer: 'Menerima dan melaksanakan keputusan rapat bersama dengan iktikad baik dan rasa penuh tanggung jawab',
+      correctAnswer:
+        'Menerima dan melaksanakan keputusan rapat bersama dengan iktikad baik dan rasa penuh tanggung jawab',
       distractors: [
         'Melakukan boikot dan menolak mengerjakan tugas yang menjadi tanggung jawabnya',
         'Menyebarkan rumor negatif mengenai rekan yang usulannya disetujui di forum rapat',
         'Membuat SOP tandingan secara diam-diam tanpa sepengetahuan atasan',
         'Meminta forum rapat diulang hingga usulan pribadi diterima',
       ],
-      summary: 'Sila Keempat mengamanatkan musyawarah untuk mufakat dan menghormati serta menjunjung tinggi setiap keputusan yang dicapai.',
+      summary:
+        'Sila Keempat mengamanatkan musyawarah untuk mufakat dan menghormati serta menjunjung tinggi setiap keputusan yang dicapai.',
       perOptionExp: {
         a: 'Salah. Boikot melanggar etika dan kedisiplinan ASN.',
         b: 'Salah. Fitnah merusak iklim kerja organisasi.',
@@ -108,7 +116,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Ketiga (Persatuan Indonesia)',
         'Keempat (Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan)',
       ],
-      summary: 'Sila Kelima menekankan keadilan, penolakan perlakuan diskriminatif/nepotisme, serta menjaga keseimbangan antara hak dan kewajiban.',
+      summary:
+        'Sila Kelima menekankan keadilan, penolakan perlakuan diskriminatif/nepotisme, serta menjaga keseimbangan antara hak dan kewajiban.',
       perOptionExp: {
         a: 'Salah. Sila 1 fokus pada aspek religiusitas dan toleransi.',
         b: 'Salah. Sila 2 fokus pada hak asasi dan empati martabat manusiawi.',
@@ -123,14 +132,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sulit',
       keyLetter: 'a',
       stem: 'Kedudukan Pancasila sebagai "Sumber dari Segala Sumber Hukum Negara" ditegaskan dalam peraturan perundang-undangan nasional, yaitu...',
-      correctAnswer: 'Pasal 2 Undang-Undang No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan',
+      correctAnswer:
+        'Pasal 2 Undang-Undang No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan',
       distractors: [
         'Pasal 1 UUD 1945 sebelum amendemen',
         'Ketetapan MPRS No. XXV/MPRS/1966',
         'Instruksi Presiden No. 12 Tahun 1968',
         'Undang-Undang No. 5 Tahun 2014 tentang ASN',
       ],
-      summary: 'UU 12/2011 Pasal 2 secara eksplisit menetapkan Pancasila sebagai sumber dari segala sumber hukum negara Republik Indonesia.',
+      summary:
+        'UU 12/2011 Pasal 2 secara eksplisit menetapkan Pancasila sebagai sumber dari segala sumber hukum negara Republik Indonesia.',
       perOptionExp: {
         a: 'Benar. Pasal 2 UU 12/2011 mengatur Pancasila sebagai sumber segala sumber hukum negara.',
         b: 'Salah. Pasal 1 UUD 1945 mengatur bentuk negara dan kedaulatan.',
@@ -152,7 +163,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Ideologi Terbuka',
         'Moral Pembangunan',
       ],
-      summary: 'Pancasila sebagai pandangan hidup bangsa (Weltanschauung/way of life) menjadi pedoman moral dan etika perilaku warga dalam bermasyarakat.',
+      summary:
+        'Pancasila sebagai pandangan hidup bangsa (Weltanschauung/way of life) menjadi pedoman moral dan etika perilaku warga dalam bermasyarakat.',
       perOptionExp: {
         a: 'Salah. Dasar negara berfungsi sebagai landasan yuridis penyelenggaraan tata negara.',
         b: 'Benar. Pandangan hidup bangsa berfungsi sebagai pedoman perilaku harian warga negara.',
@@ -169,7 +181,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Sebagai ideologi terbuka, Pancasila memiliki tiga dimensi utama. Dimensi yang menekankan bahwa nilai-nilai dasar Pancasila bersumber dari nilai-nilai nyata yang hidup dan berkembang dalam masyarakat Indonesia disebut dimensi...',
       correctAnswer: 'Realitas',
       distractors: ['Idealisme', 'Fleksibilitas', 'Normatif', 'Teleologis'],
-      summary: 'Tiga dimensi ideologi terbuka (Koento Wibisono): 1) Dimensi Realitas (nilai berakar dari kenyataan hidup masyarakat), 2) Dimensi Idealisme (memuat harapan dan cita-cita), 3) Dimensi Fleksibilitas/Pengembangan (kemampuan berinteraksi dengan perkembangan zaman).',
+      summary:
+        'Tiga dimensi ideologi terbuka (Koento Wibisono): 1) Dimensi Realitas (nilai berakar dari kenyataan hidup masyarakat), 2) Dimensi Idealisme (memuat harapan dan cita-cita), 3) Dimensi Fleksibilitas/Pengembangan (kemampuan berinteraksi dengan perkembangan zaman).',
       perOptionExp: {
         a: 'Salah. Dimensi Idealisme memuat cita-cita masa depan bangsa.',
         b: 'Salah. Dimensi Fleksibilitas memuat keterbukaan terhadap inovasi zaman.',
@@ -195,7 +208,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Peraturan Daerah Provinsi (Perda Provinsi)',
         'Peraturan Menteri (Permen)',
       ],
-      summary: 'Hierarki Pasal 7 UU 12/2011: 1) UUD 1945, 2) TAP MPR, 3) UU/Perppu, 4) PP, 5) Perpres, 6) Perda Provinsi, 7) Perda Kab/Kota.',
+      summary:
+        'Hierarki Pasal 7 UU 12/2011: 1) UUD 1945, 2) TAP MPR, 3) UU/Perppu, 4) PP, 5) Perpres, 6) Perda Provinsi, 7) Perda Kab/Kota.',
       perOptionExp: {
         a: 'Benar. PP berada tepat di bawah UU/Perppu.',
         b: 'Salah. TAP MPR berada di atas UU/Perppu.',
@@ -217,7 +231,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Amendemen Keempat (Tahun 2002)',
         'Dekret Presiden 5 Juli 1959',
       ],
-      summary: 'Amendemen Ketiga (2001) mengesahkan pembentukan DPD (Pasal 22C-22D), Mahkamah Konstitusi (Pasal 24C), dan Komisi Yudisial (Pasal 24B).',
+      summary:
+        'Amendemen Ketiga (2001) mengesahkan pembentukan DPD (Pasal 22C-22D), Mahkamah Konstitusi (Pasal 24C), dan Komisi Yudisial (Pasal 24B).',
       perOptionExp: {
         a: 'Salah. Amendemen I (1999) membatasi masa jabatan presiden dan wewenang legislasi DPR.',
         b: 'Benar. Amendemen III (2001) melahirkan lembaga MK, KY, dan DPD.',
@@ -239,7 +254,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Ketetapan MPR',
         'Keputusan Bersama Menteri Keuangan dan PPN',
       ],
-      summary: 'Pasal 23 ayat (1) UUD 1945 menyatakan: "Anggaran pendapatan dan belanja negara sebagai wujud dari pengelolaan keuangan negara ditetapkan setiap tahun dengan undang-undang dan dilaksanakan secara terbuka dan bertanggung jawab untuk sebesar-besar kemakmuran rakyat."',
+      summary:
+        'Pasal 23 ayat (1) UUD 1945 menyatakan: "Anggaran pendapatan dan belanja negara sebagai wujud dari pengelolaan keuangan negara ditetapkan setiap tahun dengan undang-undang dan dilaksanakan secara terbuka dan bertanggung jawab untuk sebesar-besar kemakmuran rakyat."',
       perOptionExp: {
         a: 'Salah. APBN tidak ditetapkan dengan PP.',
         b: 'Salah. Perpres bukan bentuk hukum penetapan APBN tahunan.',
@@ -254,14 +270,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sulit',
       keyLetter: 'd',
       stem: 'Dalam melakukan perubahan (amendemen) UUD 1945, Panitia Ad Hoc MPR menyepakati lima kesepakatan dasar. Manakah yang BUKAN merupakan kesepakatan dasar amendemen UUD 1945?',
-      correctAnswer: 'Mengubah bentuk Negara Kesatuan Republik Indonesia menjadi Negara Federasi Serikat',
+      correctAnswer:
+        'Mengubah bentuk Negara Kesatuan Republik Indonesia menjadi Negara Federasi Serikat',
       distractors: [
         'Tidak mengubah Pembukaan UUD 1945',
         'Tetap mempertahankan Negara Kesatuan Republik Indonesia (NKRI)',
         'Mempertegas sistem pemerintahan presidensial',
         'Memasukkan hal-hal normatif yang ada dalam Penjelasan ke dalam pasal-pasal',
       ],
-      summary: 'Lima kesepakatan dasar amendemen: 1) Tidak mengubah Pembukaan UUD 1945, 2) Mempertahankan NKRI, 3) Mempertegas sistem presidensial, 4) Meniadakan Penjelasan dan memindahkan hal normatif ke pasal, 5) Perubahan secara adendum.',
+      summary:
+        'Lima kesepakatan dasar amendemen: 1) Tidak mengubah Pembukaan UUD 1945, 2) Mempertahankan NKRI, 3) Mempertegas sistem presidensial, 4) Meniadakan Penjelasan dan memindahkan hal normatif ke pasal, 5) Perubahan secara adendum.',
       perOptionExp: {
         a: 'Salah. Tidak mengubah Pembukaan adalah kesepakatan sah.',
         b: 'Salah. Mempertahankan NKRI adalah komitmen mutlak.',
@@ -278,7 +296,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Hak setiap orang untuk berkomunikasi dan memperoleh informasi untuk mengembangkan pribadi dan lingkungan sosialnya, serta hak untuk mencari, memperoleh, memiliki, menyimpan, mengolah, dan menyampaikan informasi diatur dalam UUD 1945 Pasal...',
       correctAnswer: 'Pasal 28F',
       distractors: ['Pasal 28A', 'Pasal 28B', 'Pasal 28C', 'Pasal 28D'],
-      summary: 'Pasal 28F UUD 1945 mengatur hak atas kebebasan informasi dan komunikasi, yang menjadi fondasi hukum keterbukaan informasi publik dan teknologi informatika.',
+      summary:
+        'Pasal 28F UUD 1945 mengatur hak atas kebebasan informasi dan komunikasi, yang menjadi fondasi hukum keterbukaan informasi publik dan teknologi informatika.',
       perOptionExp: {
         a: 'Salah. Pasal 28A mengatur hak untuk hidup dan mempertahankan kehidupan.',
         b: 'Salah. Pasal 28B mengatur hak membentuk keluarga dan hak kelangsungan anak.',
@@ -295,7 +314,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Berdasarkan Pasal 31 ayat (4) UUD 1945 hasil amendemen keempat, negara memprioritaskan anggaran pendidikan sekurang-kurangnya berapa persen dari APBN dan APBD untuk memenuhi kebutuhan penyelenggaraan pendidikan nasional?',
       correctAnswer: '20 persen',
       distractors: ['10 persen', '15 persen', '25 persen', '30 persen'],
-      summary: 'Pasal 31 ayat (4) UUD 1945 menetapkan alokasi anggaran pendidikan sekurang-kurangnya 20% dari APBN serta APBD.',
+      summary:
+        'Pasal 31 ayat (4) UUD 1945 menetapkan alokasi anggaran pendidikan sekurang-kurangnya 20% dari APBN serta APBD.',
       perOptionExp: {
         a: 'Benar. Alokasi wajib (mandatory spending) pendidikan adalah minimal 20%.',
         b: 'Salah. 10% sebelumnya merupakan mandatory spending kesehatan.',
@@ -317,7 +337,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Mata uang rupiah sebagai lambang moneter',
         'Wewenang Dewan Perwakilan Rakyat',
       ],
-      summary: 'Pasal 37 ayat (5) menyatakan tegas: "Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan."',
+      summary:
+        'Pasal 37 ayat (5) menyatakan tegas: "Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan."',
       perOptionExp: {
         a: 'Salah. Masa jabatan presiden dapat diubah melalui prosedur amendemen standar.',
         b: 'Benar. Pasal 37 ayat (5) melarang pengubahan bentuk NKRI secara absolut.',
@@ -339,7 +360,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Pengadilan Tinggi Tata Usaha Negara',
         'Kejaksaan Agung',
       ],
-      summary: 'Pasal 7B ayat (1) UUD 1945 menetapkan Mahkamah Konstitusi wajib memeriksa, mengadili, dan memutus dengan seadil-adilnya pendapat DPR mengenai dugaan pelanggaran Presiden.',
+      summary:
+        'Pasal 7B ayat (1) UUD 1945 menetapkan Mahkamah Konstitusi wajib memeriksa, mengadili, dan memutus dengan seadil-adilnya pendapat DPR mengenai dugaan pelanggaran Presiden.',
       perOptionExp: {
         a: 'Salah. MA mengadili perkara kasasi dan uji materiil di bawah undang-undang.',
         b: 'Salah. KY mengawasi perilaku etika hakim.',
@@ -358,14 +380,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'a',
       stem: 'Berdasarkan Pasal 24C ayat (1) UUD 1945, manakah di bawah ini yang BUKAN merupakan wewenang Mahkamah Konstitusi (MK)?',
-      correctAnswer: 'Menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang',
+      correctAnswer:
+        'Menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang',
       distractors: [
         'Menguji undang-undang terhadap Undang-Undang Dasar',
         'Memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh UUD',
         'Memutus pembubaran partai politik',
         'Memutus perselisihan tentang hasil pemilihan umum',
       ],
-      summary: 'Menguji peraturan di bawah UU terhadap UU adalah wewenang Mahkamah Agung (Pasal 24A). Empat wewenang MK (Pasal 24C) adalah uji UU thd UUD, sengketa kewenangan lembaga negara, pembubaran parpol, dan perselisihan hasil pemilu.',
+      summary:
+        'Menguji peraturan di bawah UU terhadap UU adalah wewenang Mahkamah Agung (Pasal 24A). Empat wewenang MK (Pasal 24C) adalah uji UU thd UUD, sengketa kewenangan lembaga negara, pembubaran parpol, dan perselisihan hasil pemilu.',
       perOptionExp: {
         a: 'Benar. Pengujian peraturan di bawah UU terhadap UU adalah ranah Mahkamah Agung (MA).',
         b: 'Salah. Uji UU terhadap UUD adalah wewenang MK.',
@@ -380,14 +404,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'b',
       stem: 'Sesuai dengan ketentuan Pasal 22D UUD 1945, bidang legislasi yang menjadi kewenangan Dewan Perwakilan Daerah (DPD) untuk ikut membahas rancangan undang-undang adalah hal-hal yang berkaitan dengan...',
-      correctAnswer: 'Otonomi daerah, hubungan pusat dan daerah, pembentukan dan pemekaran serta penggabungan daerah, dan pengelolaan sumber daya alam',
+      correctAnswer:
+        'Otonomi daerah, hubungan pusat dan daerah, pembentukan dan pemekaran serta penggabungan daerah, dan pengelolaan sumber daya alam',
       distractors: [
         'Hubungan luar negeri, pertahanan negara, dan pengesahan perjanjian internasional militer',
         'Pengangkatan duta besar, konsul, dan pemberian grasi serta rehabilitasi',
         'Pengangkatan hakim agung dan penetapan ketua Mahkamah Konstitusi',
         'Penyusunan kurikulum pendidikan nasional dan penetapan upah minimum regional',
       ],
-      summary: 'Pasal 22D UUD 1945 membatasi kewenangan legislasi DPD pada isu kedaerahan: otonomi, pemekaran, perimbangan keuangan pusat-daerah, dan sumber daya ekonomi daerah.',
+      summary:
+        'Pasal 22D UUD 1945 membatasi kewenangan legislasi DPD pada isu kedaerahan: otonomi, pemekaran, perimbangan keuangan pusat-daerah, dan sumber daya ekonomi daerah.',
       perOptionExp: {
         a: 'Salah. Hubungan luar negeri dan pertahanan adalah urusan mutlak pemerintah pusat dan DPR.',
         b: 'Benar. DPD berwenang pada isu otonomi daerah dan perimbangan pusat-daerah sesuai Pasal 22D.',
@@ -409,7 +435,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Kementerian Keuangan untuk dilakukan audit ulang',
         'Lembaga swadaya masyarakat pemerhati anti korupsi',
       ],
-      summary: 'Pasal 23E ayat (2) UUD 1945 menyatakan hasil pemeriksaan BPK diserahkan kepada DPR, DPD, dan DPRD sesuai kewenangannya untuk ditindaklanjuti.',
+      summary:
+        'Pasal 23E ayat (2) UUD 1945 menyatakan hasil pemeriksaan BPK diserahkan kepada DPR, DPD, dan DPRD sesuai kewenangannya untuk ditindaklanjuti.',
       perOptionExp: {
         a: 'Salah. BPK tidak menyerahkan hasil pemeriksaan utama kepada Presiden untuk disahkan.',
         b: 'Salah. Penyerahan ke APH dilakukan jika ditemukan unsur pidana investigatif, bukan laporan umum tahunan.',
@@ -424,14 +451,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'd',
       stem: 'Berdasarkan Pasal 24B ayat (1) UUD 1945, wewenang utama Komisi Yudisial (KY) adalah mengusulkan pengangkatan...',
-      correctAnswer: 'Hakim Agung dan menjaga serta menegakkan kehormatan, keluhuran martabat, serta perilaku hakim',
+      correctAnswer:
+        'Hakim Agung dan menjaga serta menegakkan kehormatan, keluhuran martabat, serta perilaku hakim',
       distractors: [
         'Hakim Konstitusi dan menetapkan vonis hukuman mati perkara korupsi',
         'Jaksa Agung dan memimpin penyidikan tindak pidana khusus',
         'Kapolri dan mengoordinasikan operasi keamanan dalam negeri',
         'Menteri Hukum dan HAM serta memantau lapas terpadu',
       ],
-      summary: 'Pasal 24B ayat (1) UUD 1945 menetapkan Komisi Yudisial berwenang mengusulkan pengangkatan hakim agung serta menjaga keluhuran martabat hakim.',
+      summary:
+        'Pasal 24B ayat (1) UUD 1945 menetapkan Komisi Yudisial berwenang mengusulkan pengangkatan hakim agung serta menjaga keluhuran martabat hakim.',
       perOptionExp: {
         a: 'Salah. Hakim Konstitusi diusulkan masing-masing 3 orang oleh MA, DPR, dan Presiden.',
         b: 'Salah. Jaksa Agung diangkat oleh Presiden.',
@@ -446,14 +475,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'e',
       stem: 'Salah satu ciri utama sistem pemerintahan presidensial yang dianut oleh Republik Indonesia pasca-amendemen UUD 1945 adalah...',
-      correctAnswer: 'Presiden berkedudukan sebagai kepala negara sekaligus kepala pemerintahan, dan menteri-menteri bertanggung jawab langsung kepada Presiden bukan kepada parlemen',
+      correctAnswer:
+        'Presiden berkedudukan sebagai kepala negara sekaligus kepala pemerintahan, dan menteri-menteri bertanggung jawab langsung kepada Presiden bukan kepada parlemen',
       distractors: [
         'Presiden dapat membekukan dan/atau membubarkan Dewan Perwakilan Rakyat setiap saat',
         'Perdana Menteri memimpin jalannya kabinet dan dapat dijatuhkan oleh mosi tidak percaya parlemen',
         'Masa jabatan Presiden tidak terbatas selama didukung oleh koalisi mayoritas legislatif',
         'Menteri kabinet diangkat dan diberhentikan oleh Ketua Mahkamah Agung',
       ],
-      summary: 'Sistem presidensial memadukan kepala negara dan kepala pemerintahan pada Presiden, menteri diangkat dan bertanggung jawab kepada Presiden (Pasal 17), serta Presiden tidak dapat membubarkan DPR (Pasal 7C).',
+      summary:
+        'Sistem presidensial memadukan kepala negara dan kepala pemerintahan pada Presiden, menteri diangkat dan bertanggung jawab kepada Presiden (Pasal 17), serta Presiden tidak dapat membubarkan DPR (Pasal 7C).',
       perOptionExp: {
         a: 'Salah. Pasal 7C menegaskan Presiden tidak dapat membekukan dan/atau membubarkan DPR.',
         b: 'Salah. Sistem parlementer yang menggunakan perdana menteri dan mosi tidak percaya.',
@@ -469,8 +500,14 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       keyLetter: 'a',
       stem: 'Dalam memberikan amnesti dan abolisi, Presiden Republik Indonesia wajib memperhatikan pertimbangan dari lembaga negara...',
       correctAnswer: 'Dewan Perwakilan Rakyat (DPR)',
-      distractors: ['Mahkamah Agung (MA)', 'Mahkamah Konstitusi (MK)', 'Komisi Yudisial (KY)', 'Kejaksaan Agung'],
-      summary: 'Pasal 14 ayat (1) UUD 1945: Grasi dan rehabilitasi memerlukan pertimbangan MA. Pasal 14 ayat (2): Amnesti dan abolisi memerlukan pertimbangan DPR.',
+      distractors: [
+        'Mahkamah Agung (MA)',
+        'Mahkamah Konstitusi (MK)',
+        'Komisi Yudisial (KY)',
+        'Kejaksaan Agung',
+      ],
+      summary:
+        'Pasal 14 ayat (1) UUD 1945: Grasi dan rehabilitasi memerlukan pertimbangan MA. Pasal 14 ayat (2): Amnesti dan abolisi memerlukan pertimbangan DPR.',
       perOptionExp: {
         a: 'Benar. Pasal 14 ayat (2) menyatakan Presiden memberi amnesti dan abolisi dengan memperhatikan pertimbangan DPR.',
         b: 'Salah. MA memberikan pertimbangan untuk Grasi dan Rehabilitasi (Pasal 14 ayat 1).',
@@ -492,7 +529,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Perencanaan, pelaksanaan, dan pelaporan',
         'Regulasi, sertifikasi, dan standardisasi',
       ],
-      summary: 'Tiga fungsi konstitusional DPR (Pasal 20A ayat 1): fungsi legislasi (membentuk UU), fungsi anggaran (membahas APBN), dan fungsi pengawasan (mengawasi eksekutif).',
+      summary:
+        'Tiga fungsi konstitusional DPR (Pasal 20A ayat 1): fungsi legislasi (membentuk UU), fungsi anggaran (membahas APBN), dan fungsi pengawasan (mengawasi eksekutif).',
       perOptionExp: {
         a: 'Salah. Ini adalah pemisahan trias politica cabang kekuasaan negara.',
         b: 'Benar. Tiga fungsi DPR adalah legislasi, anggaran, dan pengawasan.',
@@ -509,7 +547,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Hak DPR untuk melakukan penyelidikan terhadap pelaksanaan suatu undang-undang dan/atau kebijakan pemerintah yang berkaitan dengan hal penting, strategis, dan berdampak luas yang diduga bertentangan dengan peraturan perundang-undangan disebut hak...',
       correctAnswer: 'Angket',
       distractors: ['Interpelasi', 'Menyatakan pendapat', 'Imunitas', 'Protokoler'],
-      summary: 'Hak DPR: 1) Hak Interpelasi (meminta keterangan), 2) Hak Angket (penyelidikan pelaksanaan UU/kebijakan), 3) Hak Menyatakan Pendapat.',
+      summary:
+        'Hak DPR: 1) Hak Interpelasi (meminta keterangan), 2) Hak Angket (penyelidikan pelaksanaan UU/kebijakan), 3) Hak Menyatakan Pendapat.',
       perOptionExp: {
         a: 'Salah. Interpelasi adalah hak meminta keterangan kepada pemerintah.',
         b: 'Salah. Menyatakan pendapat adalah hak lanjutan atas kebijakan atau dugaan pelanggaran.',
@@ -530,7 +569,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Penyerahan urusan pemerintahan oleh pemerintah pusat kepada daerah otonom berdasarkan asas otonomi daerah disebut asas...',
       correctAnswer: 'Desentralisasi',
       distractors: ['Dekonsentrasi', 'Tugas Pembantuan', 'Sentralisasi', 'Akreditasi'],
-      summary: 'Desentralisasi adalah penyerahan wewenang pemerintahan oleh Pemerintah Pusat kepada daerah otonom untuk mengatur dan mengurus urusan pemerintahan.',
+      summary:
+        'Desentralisasi adalah penyerahan wewenang pemerintahan oleh Pemerintah Pusat kepada daerah otonom untuk mengatur dan mengurus urusan pemerintahan.',
       perOptionExp: {
         a: 'Benar. Desentralisasi adalah penyerahan urusan ke daerah otonom.',
         b: 'Salah. Dekonsentrasi adalah pelimpahan wewenang kepada gubernur sebagai wakil pemerintah pusat di wilayah wilayah.',
@@ -547,7 +587,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Pelimpahan sebagian urusan pemerintahan yang menjadi kewenangan pemerintah pusat kepada gubernur sebagai wakil pemerintah pusat di wilayah provinsi dinamakan asas...',
       correctAnswer: 'Dekonsentrasi',
       distractors: ['Desentralisasi', 'Tugas Pembantuan', 'Deregulasi', 'Privatisasi'],
-      summary: 'Dekonsentrasi adalah pelimpahan wewenang dari pusat kepada pejabat/instansi vertikal atau gubernur selaku wakil pemerintah pusat di daerah.',
+      summary:
+        'Dekonsentrasi adalah pelimpahan wewenang dari pusat kepada pejabat/instansi vertikal atau gubernur selaku wakil pemerintah pusat di daerah.',
       perOptionExp: {
         a: 'Salah. Desentralisasi melimpahkan urusan ke daerah otonom mandiri.',
         b: 'Benar. Dekonsentrasi adalah pelimpahan ke wakil pemerintah pusat (Gubernur).',
@@ -562,14 +603,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'c',
       stem: 'Berdasarkan UU No. 23 Tahun 2014 tentang Pemerintahan Daerah, manakah bidang urusan di bawah ini yang merupakan Urusan Pemerintahan Absolut yang sepenuhnya tetap menjadi kewenangan Pemerintah Pusat dan TIDAK diserahkan ke daerah?',
-      correctAnswer: 'Politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama',
+      correctAnswer:
+        'Politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama',
       distractors: [
         'Pendidikan, kesehatan, pekerjaan umum, perumahan rakyat, dan ketenteraman umum',
         'Pariwisata, pertanian, kelautan dan perikanan, perdagangan, dan perindustrian',
         'Pengelolaan sampah, tata ruang kota, dan perpustakaan daerah',
         'Penetapan trayek angkutan kota dan retribusi pasar tradisional',
       ],
-      summary: 'Pasal 10 UU 23/2014 menetapkan 6 urusan pemerintahan absolut: politik luar negeri, pertahanan, keamanan, yustisi, moneter & fiskal nasional, dan agama.',
+      summary:
+        'Pasal 10 UU 23/2014 menetapkan 6 urusan pemerintahan absolut: politik luar negeri, pertahanan, keamanan, yustisi, moneter & fiskal nasional, dan agama.',
       perOptionExp: {
         a: 'Salah. Ini adalah urusan wajib pelayanan dasar pemerintah daerah.',
         b: 'Salah. Ini adalah urusan pemerintahan pilihan yang dapat dikelola daerah.',
@@ -584,14 +627,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'd',
       stem: 'Deklarasi Djuanda yang dicetuskan pada tanggal 13 Desember 1957 memiliki arti yang sangat monumental bagi kedaulatan wilayah NKRI karena...',
-      correctAnswer: 'Menyatakan bahwa laut di antara dan di dalam kepulauan Indonesia adalah satu kesatuan utuh wilayah kedaulatan NKRI, bukan laut bebas internasional',
+      correctAnswer:
+        'Menyatakan bahwa laut di antara dan di dalam kepulauan Indonesia adalah satu kesatuan utuh wilayah kedaulatan NKRI, bukan laut bebas internasional',
       distractors: [
         'Menyerahkan pengelolaan selat-selat strategis kepada pengawasan bersama PBB',
         'Membagi wilayah perairan Indonesia menjadi wilayah persemakmuran dagang',
         'Menetapkan mata uang tunggal rupiah untuk transaksi pelayaran internasional',
         'Membubarkan armada angkatan laut Belanda di Papua Barat secara sepihak',
       ],
-      summary: 'Deklarasi Djuanda mengubah konsep batas laut warisan kolonial (3 mil dari garis pantai) menjadi konsep negara kepulauan (archipelagic state) yang menyatukan daratan dan perairan kepulauan nusantara.',
+      summary:
+        'Deklarasi Djuanda mengubah konsep batas laut warisan kolonial (3 mil dari garis pantai) menjadi konsep negara kepulauan (archipelagic state) yang menyatukan daratan dan perairan kepulauan nusantara.',
       perOptionExp: {
         a: 'Salah. Indonesia justru menegakkan kedaulatan mandiri atas perairan kepulauan.',
         b: 'Salah. Deklarasi Djuanda menolak fragmentasi laut Indonesia.',
@@ -613,7 +658,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         '24 mil laut diukur dari garis batas laut wilayah',
         '350 mil laut diukur dari palung laut terdalam',
       ],
-      summary: 'UNCLOS 1982: Laut Teritorial = 12 mil laut, Zona Tambahan = 24 mil laut, Zona Ekonomi Eksklusif (ZEE) = 200 mil laut dari garis pangkal.',
+      summary:
+        'UNCLOS 1982: Laut Teritorial = 12 mil laut, Zona Tambahan = 24 mil laut, Zona Ekonomi Eksklusif (ZEE) = 200 mil laut dari garis pangkal.',
       perOptionExp: {
         a: 'Salah. 3 mil laut adalah batas teritorial lama ordonansi kolonial Belanda 1939.',
         b: 'Salah. 12 mil laut adalah batas Laut Teritorial Indonesia.',
@@ -635,7 +681,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Provinsi Jawa Timur dan Provinsi Kalimantan Barat',
         'Provinsi Sulawesi Selatan dan Provinsi Maluku',
       ],
-      summary: 'Daerah berstatus istimewa/khusus dengan UU tersendiri: DIY (UU 13/2012), Aceh (UU 11/2006), DKI Jakarta (UU 2/2024), dan Papua (UU 2/2021).',
+      summary:
+        'Daerah berstatus istimewa/khusus dengan UU tersendiri: DIY (UU 13/2012), Aceh (UU 11/2006), DKI Jakarta (UU 2/2024), dan Papua (UU 2/2021).',
       perOptionExp: {
         a: 'Benar. Papua memiliki Otonomi Khusus (Otsus) dan DIY memiliki status Keistimewaan.',
         b: 'Salah. Jawa Barat dan Bali berstatus daerah otonom provinsi reguler.',
@@ -657,7 +704,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Dana Penyesuaian Moneter',
         'Dana Hibah Darurat PBB',
       ],
-      summary: 'Hubungan keuangan pusat-daerah: DAU untuk pemerataan kemampuan keuangan umum, DBH dari bagi hasil pajak/SDA, dan DAK untuk mendanai kegiatan fisik/nonfisik khusus prioritas nasional.',
+      summary:
+        'Hubungan keuangan pusat-daerah: DAU untuk pemerataan kemampuan keuangan umum, DBH dari bagi hasil pajak/SDA, dan DAK untuk mendanai kegiatan fisik/nonfisik khusus prioritas nasional.',
       perOptionExp: {
         a: 'Salah. DAU bersifat block grant untuk pemerataan belanja umum daerah tanpa keterikatan proyek tertentu.',
         b: 'Benar. DAK dialokasikan untuk mendanai program khusus prioritas nasional.',
@@ -674,7 +722,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Empat tujuan nasional Negara Kesatuan Republik Indonesia tercantum secara tegas dalam naskah Pembukaan UUD 1945 alinea ke-...',
       correctAnswer: 'Keempat',
       distractors: ['Pertama', 'Kedua', 'Ketiga', 'Kelima'],
-      summary: 'Pembukaan alinea IV: melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia.',
+      summary:
+        'Pembukaan alinea IV: melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia.',
       perOptionExp: {
         a: 'Salah. Alinea I memuat hak kemerdekaan dan anti-penjajahan.',
         b: 'Salah. Alinea II memuat perjuangan kemerdekaan menuju negara merdeka, bersatu, berdaulat, adil, makmur.',
@@ -695,7 +744,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Semboyan "Bhinneka Tunggal Ika" pertama kali dipopulerkan dari karya sastra Jawa Kuno, yaitu Kakawin Sutasoma yang dikarang oleh pujangga termasyhur Kerajaan Majapahit bernama...',
       correctAnswer: 'Mpu Tantular',
       distractors: ['Mpu Prapanca', 'Mpu Sedah', 'Mpu Panuluh', 'Mpu Gandring'],
-      summary: 'Kutipan "Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa" terdapat pada Pupuh 139 bait 5 Kakawin Sutasoma karangan Mpu Tantular pada masa pemerintahan Raja Hayam Wuruk.',
+      summary:
+        'Kutipan "Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa" terdapat pada Pupuh 139 bait 5 Kakawin Sutasoma karangan Mpu Tantular pada masa pemerintahan Raja Hayam Wuruk.',
       perOptionExp: {
         a: 'Benar. Mpu Tantular mengarang Kakawin Sutasoma yang memuat semboyan Bhinneka Tunggal Ika.',
         b: 'Salah. Mpu Prapanca mengarang Kitab Negarakertagama.',
@@ -717,7 +767,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Undang-Undang No. 23 Tahun 2014',
         'Undang-Undang No. 30 Tahun 2014',
       ],
-      summary: 'UU No. 24 Tahun 2009 mengatur Bendera Sang Merah Putih, Bahasa Indonesia, Lambang Garuda Pancasila, dan Lagu Kebangsaan Indonesia Raya.',
+      summary:
+        'UU No. 24 Tahun 2009 mengatur Bendera Sang Merah Putih, Bahasa Indonesia, Lambang Garuda Pancasila, dan Lagu Kebangsaan Indonesia Raya.',
       perOptionExp: {
         a: 'Salah. UU 12/2011 mengatur pembentukan peraturan perundang-undangan.',
         b: 'Benar. UU 24/2009 adalah undang-undang khusus lambang dan identitas kehormatan negara.',
@@ -739,7 +790,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Jumlah sila dalam dasar negara Pancasila (5)',
         'Jumlah provinsi awal pada saat proklamasi kemerdekaan',
       ],
-      summary: 'Konfigurasi helai bulu Garuda: 17 helai pada masing-masing sayap, 8 helai pada ekor, 19 helai di bawah perisai/pangkal ekor, dan 45 helai pada leher, melambangkan 17-8-1945.',
+      summary:
+        'Konfigurasi helai bulu Garuda: 17 helai pada masing-masing sayap, 8 helai pada ekor, 19 helai di bawah perisai/pangkal ekor, dan 45 helai pada leher, melambangkan 17-8-1945.',
       perOptionExp: {
         a: 'Salah. 17 helai bulu sayap melambangkan tanggal 17.',
         b: 'Salah. 45 helai bulu leher melambangkan tahun 1945.',
@@ -756,7 +808,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Tokoh nasional yang memimpin perancangan awal bentuk fisik Lambang Negara Garuda Pancasila yang kemudian disempurnakan oleh Presiden Soekarno adalah...',
       correctAnswer: 'Sultan Hamid II',
       distractors: ['Mohammad Yamin', 'Ki Hajar Dewantara', 'Raden Saleh', 'Soepomo'],
-      summary: 'Sultan Hamid II (Syarif Abdul Hamid Alkadrie) adalah ketua panitia teknis lambang negara yang merancang sketsa awal Garuda Pancasila pada masa RIS.',
+      summary:
+        'Sultan Hamid II (Syarif Abdul Hamid Alkadrie) adalah ketua panitia teknis lambang negara yang merancang sketsa awal Garuda Pancasila pada masa RIS.',
       perOptionExp: {
         a: 'Salah. Mohammad Yamin adalah anggota panitia yang mengusulkan ornamen sejarah.',
         b: 'Salah. Ki Hajar Dewantara memberi masukan filosofis pendidikan kebangsaan.',
@@ -778,7 +831,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Tut Wuri Handayani',
         'Jalesveva Jayamahe',
       ],
-      summary: 'Kedua cakar Garuda mencengkeram pita putih bertuliskan huruf latin semboyan resmi negara "Bhinneka Tunggal Ika".',
+      summary:
+        'Kedua cakar Garuda mencengkeram pita putih bertuliskan huruf latin semboyan resmi negara "Bhinneka Tunggal Ika".',
       perOptionExp: {
         a: 'Salah. Bukan semboyan lambang negara.',
         b: 'Salah. Semboyan tidak resmi.',
@@ -793,14 +847,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'a',
       stem: 'Berdasarkan UU No. 24 Tahun 2009, tindakan manakah di bawah ini yang secara tegas DILARANG terhadap Lambang Negara Garuda Pancasila?',
-      correctAnswer: 'Mencoret, menulisi, menggambari, atau membuat rusak Lambang Negara dengan maksud menodai, menghina, atau merendahkan kehormatannya',
+      correctAnswer:
+        'Mencoret, menulisi, menggambari, atau membuat rusak Lambang Negara dengan maksud menodai, menghina, atau merendahkan kehormatannya',
       distractors: [
         'Memasang Lambang Negara di ruang kerja dinas kepala kantor pemerintah',
         'Memasang Lambang Negara di gedung sidang pengadilan negeri',
         'Menyematkan Lambang Negara pada ijazah resmi perguruan tinggi negeri',
         'Menggunakan Lambang Negara pada stempel dinas instansi kementerian',
       ],
-      summary: 'Pasal 67 UU 24/2009 memuat larangan perusakan, penodaan, penghinaan, atau penggunaan lambang negara untuk kepentingan komersial reklame yang merendahkan martabat negara.',
+      summary:
+        'Pasal 67 UU 24/2009 memuat larangan perusakan, penodaan, penghinaan, atau penggunaan lambang negara untuk kepentingan komersial reklame yang merendahkan martabat negara.',
       perOptionExp: {
         a: 'Benar. Menodai atau merusak lambang negara adalah tindak pidana larangan UU 24/2009.',
         b: 'Salah. Ruang kerja dinas justru diwajibkan memasang lambang negara.',
@@ -822,7 +878,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Proklamasi Kemerdekaan tanggal 17 Agustus 1945 di Pegangsaan Timur',
         'Sidang Pertama BPUPKI tanggal 29 Mei 1945',
       ],
-      summary: 'Lagu Indonesia Raya diperdengarkan pertama kali oleh W.R. Supratman saat malam penutupan Kongres Pemuda II pada 28 Oktober 1928 yang melahirkan Sumpah Pemuda.',
+      summary:
+        'Lagu Indonesia Raya diperdengarkan pertama kali oleh W.R. Supratman saat malam penutupan Kongres Pemuda II pada 28 Oktober 1928 yang melahirkan Sumpah Pemuda.',
       perOptionExp: {
         a: 'Salah. 1908 adalah kelahiran organisasi Budi Utomo.',
         b: 'Benar. Diperdengarkan pertama kali pada Kongres Pemuda II 28 Oktober 1928.',
@@ -844,7 +901,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Pancasila, Manifesto Politik, Tritura, dan Deklarasi Djuanda',
         'UUD 1945, Bhinneka Tunggal Ika, Sumpah Pemuda, dan Konferensi Asia Afrika',
       ],
-      summary: 'Empat pilar/konsensus dasar konsensus kebangsaan Indonesia: Pancasila (ideologi), UUD 1945 (konstitusi), NKRI (bentuk negara), dan Bhinneka Tunggal Ika (semboyan perekat keragaman).',
+      summary:
+        'Empat pilar/konsensus dasar konsensus kebangsaan Indonesia: Pancasila (ideologi), UUD 1945 (konstitusi), NKRI (bentuk negara), dan Bhinneka Tunggal Ika (semboyan perekat keragaman).',
       perOptionExp: {
         a: 'Salah. GBHN dan Orde Baru adalah instrumen era lama.',
         b: 'Salah. Piagam PBB bukan konsensus internal kebangsaan Indonesia.',
@@ -864,8 +922,14 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       keyLetter: 'a',
       stem: 'Kewajiban dan hak setiap warga negara untuk ikut serta dalam upaya pembelaan negara secara konstitusional ditegaskan dalam UUD 1945 Pasal...',
       correctAnswer: 'Pasal 27 ayat (3)',
-      distractors: ['Pasal 27 ayat (1)', 'Pasal 27 ayat (2)', 'Pasal 29 ayat (2)', 'Pasal 31 ayat (1)'],
-      summary: 'Pasal 27 ayat (3) UUD 1945 menyatakan: "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara."',
+      distractors: [
+        'Pasal 27 ayat (1)',
+        'Pasal 27 ayat (2)',
+        'Pasal 29 ayat (2)',
+        'Pasal 31 ayat (1)',
+      ],
+      summary:
+        'Pasal 27 ayat (3) UUD 1945 menyatakan: "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara."',
       perOptionExp: {
         a: 'Benar. Pasal 27 ayat (3) mengatur hak dan kewajiban bela negara.',
         b: 'Salah. Pasal 27 ayat (1) mengatur persamaan kedudukan di dalam hukum dan pemerintahan.',
@@ -887,7 +951,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Organisasi kemasyarakatan sebagai komponen komando bersenjata mandiri',
         'Pemerintah daerah sebagai pemegang komando operasi perang kedaerahan',
       ],
-      summary: 'Pasal 30 ayat (2) UUD 1945: TNI dan POLRI adalah kekuatan utama, sedangkan rakyat berperan sebagai kekuatan pendukung.',
+      summary:
+        'Pasal 30 ayat (2) UUD 1945: TNI dan POLRI adalah kekuatan utama, sedangkan rakyat berperan sebagai kekuatan pendukung.',
       perOptionExp: {
         a: 'Salah. Militer asing dilarang menguasai sishankamrata.',
         b: 'Benar. TNI dan POLRI sebagai kekuatan utama, rakyat sebagai kekuatan pendukung.',
@@ -909,7 +974,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Setia pada Pancasila sebagai ideologi negara',
         'Rela berkorban untuk bangsa dan negara',
       ],
-      summary: 'Lima Nilai Dasar Bela Negara (UU 23/2019): 1) Cinta tanah air, 2) Sadar berbangsa dan bernegara, 3) Setia pada Pancasila, 4) Rela berkorban untuk bangsa dan negara, 5) Kemampuan awal bela negara.',
+      summary:
+        'Lima Nilai Dasar Bela Negara (UU 23/2019): 1) Cinta tanah air, 2) Sadar berbangsa dan bernegara, 3) Setia pada Pancasila, 4) Rela berkorban untuk bangsa dan negara, 5) Kemampuan awal bela negara.',
       perOptionExp: {
         a: 'Salah. Cinta tanah air adalah nilai dasar pertama.',
         b: 'Salah. Sadar berbangsa dan bernegara adalah nilai dasar kedua.',
@@ -924,14 +990,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'd',
       stem: 'Sebagai seorang ASN di bidang Teknologi Informasi (Pranata Komputer), bentuk perwujudan aksi bela negara non-militer yang paling profesional dan berdampak langsung pada ketahanan negara adalah...',
-      correctAnswer: 'Mengamankan sistem informasi publik instansi dari ancaman peretasan siber dan memastikan kelangsungan layanan digital warga tetap andal',
+      correctAnswer:
+        'Mengamankan sistem informasi publik instansi dari ancaman peretasan siber dan memastikan kelangsungan layanan digital warga tetap andal',
       distractors: [
         'Mengikuti latihan fisik baris-berbaris setiap hari dan meninggalkan meja operasional server',
         'Menyebarkan informasi rahasia kementerian ke forum daring internasional',
         'Membeli perangkat keras impor ilegal tanpa dokumen kepabeanan dinas',
         'Membuat aplikasi peretasan untuk menyerang situs web instansi pemerintah lain',
       ],
-      summary: 'Bela negara profesional dilakukan sesuai bidang keahlian (profesi). Bagi ASN IT, membentengi kedaulatan data dan infrastruktur siber negara adalah tugas bela negara utama.',
+      summary:
+        'Bela negara profesional dilakukan sesuai bidang keahlian (profesi). Bagi ASN IT, membentengi kedaulatan data dan infrastruktur siber negara adalah tugas bela negara utama.',
       perOptionExp: {
         a: 'Salah. Mengabaikan tanggung jawab fungsional server demi latihan fisik tidak profesional.',
         b: 'Salah. Membocorkan data rahasia adalah pengkhianatan terhadap negara.',
@@ -953,7 +1021,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Satuan Pengamanan Swakarsa',
         'Laskar Perjuangan Sipil',
       ],
-      summary: 'Sistem pertahanan Indonesia membagi sumber daya pertahanan: Komponen Utama (TNI), Komponen Cadangan (warga/sumber daya terlatih siap mobilisasi), dan Komponen Pendukung.',
+      summary:
+        'Sistem pertahanan Indonesia membagi sumber daya pertahanan: Komponen Utama (TNI), Komponen Cadangan (warga/sumber daya terlatih siap mobilisasi), dan Komponen Pendukung.',
       perOptionExp: {
         a: 'Salah. Komponen utama adalah TNI.',
         b: 'Salah. Komponen pendukung tidak dimobilisasi sebagai pasukan tempur bersenjata langsung.',
@@ -975,7 +1044,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Ancaman Bencana Alam Geologis',
         'Ancaman Inflasi Musiman',
       ],
-      summary: 'Doktrin pertahanan modern mendefinisikan Ancaman Hibrida sebagai kombinasi taktik militer, teknologi siber, perang informasi, dan tekanan diplomatik/ekonomi non-linier.',
+      summary:
+        'Doktrin pertahanan modern mendefinisikan Ancaman Hibrida sebagai kombinasi taktik militer, teknologi siber, perang informasi, dan tekanan diplomatik/ekonomi non-linier.',
       perOptionExp: {
         a: 'Benar. Ancaman hibrida memadukan instrumen militer dan non-militer canggih secara terpadu.',
         b: 'Salah. Agresi murni hanya mengandalkan kekuatan militer konvensional bersenjata.',
@@ -990,14 +1060,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'b',
       stem: 'Hari Bela Negara di Indonesia diperingati setiap tanggal 19 Desember untuk mengenang peristiwa sejarah penting, yaitu...',
-      correctAnswer: 'Pembentukan Pemerintah Darurat Republik Indonesia (PDRI) oleh Sjafruddin Prawiranegara di Sumatera Barat pada tahun 1948',
+      correctAnswer:
+        'Pembentukan Pemerintah Darurat Republik Indonesia (PDRI) oleh Sjafruddin Prawiranegara di Sumatera Barat pada tahun 1948',
       distractors: [
         'Pertempuran 10 November 1945 di Surabaya',
         'Serangan Umum 1 Maret 1949 di Yogyakarta',
         'Peristiwa Bandung Lautan Api pada Maret 1946',
         'Proklamasi Kemerdekaan 17 Agustus 1945 di Jakarta',
       ],
-      summary: 'Keppres No. 28 Tahun 2006 menetapkan 19 Desember sebagai Hari Bela Negara mengenang deklarasi PDRI tahun 1948 saat Agresi Militer Belanda II ketika pimpinan negara ditawan.',
+      summary:
+        'Keppres No. 28 Tahun 2006 menetapkan 19 Desember sebagai Hari Bela Negara mengenang deklarasi PDRI tahun 1948 saat Agresi Militer Belanda II ketika pimpinan negara ditawan.',
       perOptionExp: {
         a: 'Salah. 10 November diperingati sebagai Hari Pahlawan.',
         b: 'Benar. 19 Desember adalah peringatan berdirinya PDRI di Bukittinggi menjaga eksistensi RI.',
@@ -1012,14 +1084,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'c',
       stem: 'Salah satu indikator nilai dasar "Memiliki Kemampuan Awal Bela Negara" secara psikis dan fisik dalam kehidupan aparatur sipil negara adalah...',
-      correctAnswer: 'Senantiasa menjaga kesehatan jasmani dan rohani, berintegritas moral tinggi, serta memiliki kecerdasan emosional dan spiritual',
+      correctAnswer:
+        'Senantiasa menjaga kesehatan jasmani dan rohani, berintegritas moral tinggi, serta memiliki kecerdasan emosional dan spiritual',
       distractors: [
         'Memiliki senjata api laras panjang pribadi tanpa izin resmi',
         'Memiliki kekebalan fisik mistis dan menolak pemeriksaan kesehatan medis',
         'Menyendiri dari interaksi sosial dan menolak bekerja sama dengan tim dinas',
         'Mengutamakan olahraga binaraga dan menolak menyelesaikan tugas administrasi kantor',
       ],
-      summary: 'Kemampuan awal bela negara mencakup aspek psikis (integritas, kecerdasan spiritual, ketabahan mental) dan aspek fisik (kebugaran jasmani dan pola hidup sehat).',
+      summary:
+        'Kemampuan awal bela negara mencakup aspek psikis (integritas, kecerdasan spiritual, ketabahan mental) dan aspek fisik (kebugaran jasmani dan pola hidup sehat).',
       perOptionExp: {
         a: 'Salah. Senjata api tanpa izin adalah tindak pidana kepemilikan senjata ilegal.',
         b: 'Salah. Keyakinan mistis bukan indikator kesiapan fisik ilmiah.',
@@ -1038,14 +1112,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'a',
       stem: 'Nasionalisme yang sehat dan dianut oleh bangsa Indonesia adalah nasionalisme yang berasaskan kemanusiaan universal, bukan nasionalisme sempit (chauvinisme). Apa ciri utama dari chauvinisme yang harus dihindari?',
-      correctAnswer: 'Rasa cinta tanah air yang berlebihan dengan memandang rendah dan menghina bangsa-bangsa lain di dunia',
+      correctAnswer:
+        'Rasa cinta tanah air yang berlebihan dengan memandang rendah dan menghina bangsa-bangsa lain di dunia',
       distractors: [
         'Rasa bangga menggunakan produk buatan usaha mikro dan kecil dalam negeri',
         'Kesediaan menghormati bendera dan lagu kebangsaan negara sahabat',
         'Kemampuan berdiplomasi dalam forum kerja sama multilateral internasional',
         'Keinginan memajukan kebudayaan daerah agar dikenal di tingkat dunia',
       ],
-      summary: 'Chauvinisme adalah nasionalisme sempit yang mengagung-agungkan bangsa sendiri secara membabi-buta sembari merendahkan bangsa lain.',
+      summary:
+        'Chauvinisme adalah nasionalisme sempit yang mengagung-agungkan bangsa sendiri secara membabi-buta sembari merendahkan bangsa lain.',
       perOptionExp: {
         a: 'Benar. Chauvinisme memandang ras/bangsa sendiri superior dan menghina bangsa lain.',
         b: 'Salah. Membeli produk lokal adalah nasionalisme positif.',
@@ -1060,14 +1136,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'b',
       stem: 'Meskipun saling terkait erat, konsep nasionalisme dan patriotisme memiliki fokus penekanan yang berbeda. Perbedaan mendasar di antara keduanya adalah...',
-      correctAnswer: 'Nasionalisme menekankan pada kesadaran identitas dan rasa cinta terhadap bangsa, sedangkan patriotisme menekankan pada sikap rela berkorban demi membela tanah air',
+      correctAnswer:
+        'Nasionalisme menekankan pada kesadaran identitas dan rasa cinta terhadap bangsa, sedangkan patriotisme menekankan pada sikap rela berkorban demi membela tanah air',
       distractors: [
         'Nasionalisme hanya dimiliki oleh warga sipil, sedangkan patriotisme hanya berlaku untuk anggota militer',
         'Nasionalisme bersifat destruktif kedaerahan, sedangkan patriotisme bersifat global tanpa batas negara',
         'Nasionalisme diwajibkan hanya pada saat perang, sedangkan patriotisme diterapkan hanya di masa damai',
         'Nasionalisme berkaitan dengan pengelolaan uang negara, sedangkan patriotisme berkaitan dengan olahraga',
       ],
-      summary: 'Nasionalisme adalah paham kebangsaan dan rasa cinta tanah air, sedangkan patriotisme (jiwa patriot) adalah kesediaan berkorban jiwa raga demi kejayaan dan keselamatan tanah air.',
+      summary:
+        'Nasionalisme adalah paham kebangsaan dan rasa cinta tanah air, sedangkan patriotisme (jiwa patriot) adalah kesediaan berkorban jiwa raga demi kejayaan dan keselamatan tanah air.',
       perOptionExp: {
         a: 'Salah. Keduanya berlaku untuk seluruh warga negara tanpa membedakan profesi.',
         b: 'Benar. Nasionalisme berfokus pada paham identitas cinta bangsa; patriotisme berfokus pada kerelaan berkorban.',
@@ -1082,14 +1160,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'c',
       stem: 'Pencetus konsep nasionalisme modern Ernest Renan menyatakan bahwa syarat utama terbentuknya suatu bangsa (nation) adalah...',
-      correctAnswer: 'Adanya kehendak bersama untuk bersatu (le desir d\'etre ensemble) yang didorong oleh kesamaan riwayat penderitaan di masa lalu',
+      correctAnswer:
+        "Adanya kehendak bersama untuk bersatu (le desir d'etre ensemble) yang didorong oleh kesamaan riwayat penderitaan di masa lalu",
       distractors: [
         'Persamaan ras fisik, warna kulit, dan garis keturunan darah leluhur',
         'Persamaan keyakinan agama mutlak dan bahasa ibu tunggal',
         'Penguasaan wilayah geografis benua yang luas oleh satu dinasti kerajaan',
         'Kepemilikan cadangan kekayaan tambang emas yang melimpah',
       ],
-      summary: 'Ernest Renan (1882) menegaskan bangsa bukan semata faktor ras, bahasa, atau batas alam, melainkan solidaritas moral besar yang lahir dari kesadaran sejarah bersama dan kehendak untuk hidup bersatu.',
+      summary:
+        'Ernest Renan (1882) menegaskan bangsa bukan semata faktor ras, bahasa, atau batas alam, melainkan solidaritas moral besar yang lahir dari kesadaran sejarah bersama dan kehendak untuk hidup bersatu.',
       perOptionExp: {
         a: 'Salah. Renan menolak penentuan bangsa berdasarkan batas ras biologis.',
         b: 'Salah. Renan menolak kriteria agama tunggal sebagai pembentuk bangsa.',
@@ -1104,14 +1184,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'd',
       stem: 'Organisasi politik pertama di Hindia Belanda yang secara tegas memproklamirkan tujuan kemerdekaan Indonesia dan memperkenalkan konsep nasionalisme Hindia tanpa memandang perbedaan etnis (Indische Partij) didirikan oleh Tiga Serangkai, yaitu...',
-      correctAnswer: 'Douwes Dekker (Danudirja Setiabudi), Tjipto Mangoenkoesoemo, dan Suwardi Suryaningrat (Ki Hajar Dewantara)',
+      correctAnswer:
+        'Douwes Dekker (Danudirja Setiabudi), Tjipto Mangoenkoesoemo, dan Suwardi Suryaningrat (Ki Hajar Dewantara)',
       distractors: [
         'Soekarno, Mohammad Hatta, dan Sutan Sjahrir',
         'Budi Utomo, H.O.S. Tjokroaminoto, dan Agus Salim',
-        'K.H. Ahmad Dahlan, K.H. Hasyim Asy\'ari, dan Buya Hamka',
+        "K.H. Ahmad Dahlan, K.H. Hasyim Asy'ari, dan Buya Hamka",
         'Wahidin Sudirohusodo, Soetomo, dan Gunawan Mangunkusumo',
       ],
-      summary: 'Indische Partij (1912) didirikan oleh Tiga Serangkai: E.F.E. Douwes Dekker, dr. Tjipto Mangoenkoesoemo, dan R.M. Suwardi Suryaningrat.',
+      summary:
+        'Indische Partij (1912) didirikan oleh Tiga Serangkai: E.F.E. Douwes Dekker, dr. Tjipto Mangoenkoesoemo, dan R.M. Suwardi Suryaningrat.',
       perOptionExp: {
         a: 'Salah. Soekarno-Hatta-Sjahrir adalah tokoh pergerakan PNI dan era kemerdekaan 1945.',
         b: 'Salah. H.O.S. Tjokroaminoto adalah pemimpin Sarekat Islam.',
@@ -1126,14 +1208,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'e',
       stem: 'Sebagai aparatur sipil negara, wujud nyata pengamalan nasionalisme ekonomi dalam penyelenggaraan pengadaan barang dan jasa pemerintah adalah...',
-      correctAnswer: 'Memprioritaskan belanja produk yang memiliki sertifikasi Tingkat Komponen Dalam Negeri (TKDN) tinggi guna mendukung industri nasional',
+      correctAnswer:
+        'Memprioritaskan belanja produk yang memiliki sertifikasi Tingkat Komponen Dalam Negeri (TKDN) tinggi guna mendukung industri nasional',
       distractors: [
         'Mengutamakan pengadaan barang impor bermerek mewah untuk meningkatkan gengsi instansi',
         'Memanipulasi dokumen sertifikat asal barang agar produk asing terlihat seperti buatan lokal',
         'Menghindari penggunaan software buatan anak bangsa karena menganggapnya pasti bermutu rendah',
         'Menyalurkan seluruh alokasi anggaran belanja ke perusahaan milik keluarga sendiri',
       ],
-      summary: 'Instruksi Presiden No. 2 Tahun 2022 mewajibkan percepatan peningkatan penggunaan produk dalam negeri (P3DN) dan bobot TKDN dalam pengadaan pemerintah.',
+      summary:
+        'Instruksi Presiden No. 2 Tahun 2022 mewajibkan percepatan peningkatan penggunaan produk dalam negeri (P3DN) dan bobot TKDN dalam pengadaan pemerintah.',
       perOptionExp: {
         a: 'Salah. Mengutamakan barang impor mewah pemborosan devisa negara.',
         b: 'Salah. Pemalsuan dokumen adalah tindak pidana korupsi pengadaan.',
@@ -1148,14 +1232,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'a',
       stem: 'Pembangunan karakter bangsa (nation and character building) yang digagas para pendiri negara bertujuan membentuk generasi bangsa yang memiliki ciri khas kepribadian...',
-      correctAnswer: 'Berakhlak mulia, beretos kerja keras, bergotong-royong, dan mandiri tanpa kehilangan akar budaya luhur nusantara',
+      correctAnswer:
+        'Berakhlak mulia, beretos kerja keras, bergotong-royong, dan mandiri tanpa kehilangan akar budaya luhur nusantara',
       distractors: [
         'Meniru secara membabi buta seluruh gaya hidup budaya asing tanpa seleksi nilai',
         'Menolak mempelajari teknologi modern karena dianggap merusak tradisi kuno',
         'Mengutamakan kepentingan materialistik pribadi di atas nasib sesama warga',
         'Memusuhi segala bentuk diplomasi dan perdagangan dengan dunia luar',
       ],
-      summary: 'Karakter bangsa Indonesia memadukan nilai keluhuran budaya spiritual, kerja keras, gotong royong, dan adaptif terhadap kemajuan iptek global.',
+      summary:
+        'Karakter bangsa Indonesia memadukan nilai keluhuran budaya spiritual, kerja keras, gotong royong, dan adaptif terhadap kemajuan iptek global.',
       perOptionExp: {
         a: 'Benar. Karakter bangsa yang kuat berakar pada moral luhur, etos kerja, dan gotong royong.',
         b: 'Salah. Meniru budaya asing secara buta mengikis identitas kepribadian nasional.',
@@ -1170,14 +1256,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'b',
       stem: 'Dalam era keterbukaan informasi dan perang asimetris saat ini, tindakan seorang ASN muda yang paling mencerminkan jiwa patriotisme adalah...',
-      correctAnswer: 'Menolak menyebarkan berita bohong (hoaks) bernuansa SARA dan aktif mengedukasi masyarakat dengan informasi resmi yang mencerahkan',
+      correctAnswer:
+        'Menolak menyebarkan berita bohong (hoaks) bernuansa SARA dan aktif mengedukasi masyarakat dengan informasi resmi yang mencerahkan',
       distractors: [
         'Ikut memviralkan isu perpecahan antarsuku agar mendapatkan lonjakan pengikut di media sosial',
         'Membuat akun anonim untuk menghujat kebijakan pemerintah daerah di dunia maya',
         'Menghabiskan jam dinas untuk bermain game online demi mengejar prestasi esports pribadi',
         'Menjual data kependudukan dinas ke platform gelap demi keuntungan finansial cepat',
       ],
-      summary: 'Patriotisme digital diwujudkan dengan menjaga kedamaian ruang siber, memerangi hoaks pemecah belah, dan menyajikan informasi benar bagi publik.',
+      summary:
+        'Patriotisme digital diwujudkan dengan menjaga kedamaian ruang siber, memerangi hoaks pemecah belah, dan menyajikan informasi benar bagi publik.',
       perOptionExp: {
         a: 'Salah. Menyebarkan hoaks merusak persatuan dan melanggar hukum ITE.',
         b: 'Benar. Menolak hoaks dan menjaga harmoni sosial adalah patriotisme era digital.',
@@ -1192,14 +1280,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'c',
       stem: 'Tiga ikrar bersejarah dalam Sumpah Pemuda 28 Oktober 1928 memuat tekad pemuda Indonesia untuk mengakui...',
-      correctAnswer: 'Satu tumpah darah yang satu (tanah air Indonesia), satu bangsa (bangsa Indonesia), dan menjunjung bahasa persatuan (bahasa Indonesia)',
+      correctAnswer:
+        'Satu tumpah darah yang satu (tanah air Indonesia), satu bangsa (bangsa Indonesia), dan menjunjung bahasa persatuan (bahasa Indonesia)',
       distractors: [
         'Satu agama yang seragam, satu mata uang tunggal, dan satu bendera persemakmuran',
         'Satu kebudayaan etnis tunggal, satu wilayah jajahan, dan satu sistem pendidikan militer',
         'Satu partai politik tunggal, satu federasi serikat, dan satu lambang kedaulatan kerajaan',
         'Satu parlemen rakyat, satu hukum adat Jawa, dan satu kedaulatan laut bebas',
       ],
-      summary: 'Tiga butir Sumpah Pemuda 1928: 1) Bertumpah darah yang satu, tanah Indonesia; 2) Berbangsa yang satu, bangsa Indonesia; 3) Menjunjung bahasa persatuan, bahasa Indonesia.',
+      summary:
+        'Tiga butir Sumpah Pemuda 1928: 1) Bertumpah darah yang satu, tanah Indonesia; 2) Berbangsa yang satu, bangsa Indonesia; 3) Menjunjung bahasa persatuan, bahasa Indonesia.',
       perOptionExp: {
         a: 'Salah. Indonesia mengakui keberagaman agama, bukan pemaksaan satu agama.',
         b: 'Salah. Keragaman budaya dihormati dalam bingkai Bhinneka Tunggal Ika.',
@@ -1219,8 +1309,14 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       keyLetter: 'a',
       stem: 'Tanggal berdirinya organisasi Budi Utomo pada 20 Mei 1908 oleh para mahasiswa STOVIA di Batavia hingga kini diperingati oleh bangsa Indonesia sebagai...',
       correctAnswer: 'Hari Kebangkitan Nasional',
-      distractors: ['Hari Sumpah Pemuda', 'Hari Pahlawan', 'Hari Lahir Pancasila', 'Hari Kemerdekaan'],
-      summary: 'Budi Utomo didirikan 20 Mei 1908 diinisiasi oleh dr. Wahidin Soedirohoesodo dan Soetomo, menjadi tonggak Kebangkitan Nasional modern.',
+      distractors: [
+        'Hari Sumpah Pemuda',
+        'Hari Pahlawan',
+        'Hari Lahir Pancasila',
+        'Hari Kemerdekaan',
+      ],
+      summary:
+        'Budi Utomo didirikan 20 Mei 1908 diinisiasi oleh dr. Wahidin Soedirohoesodo dan Soetomo, menjadi tonggak Kebangkitan Nasional modern.',
       perOptionExp: {
         a: 'Benar. 20 Mei diperingati sebagai Hari Kebangkitan Nasional.',
         b: 'Salah. Hari Sumpah Pemuda diperingati setiap 28 Oktober.',
@@ -1242,7 +1338,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Pemilihan Presiden dan Wakil Presiden Republik Indonesia pertama',
         'Pembentukan Komite Nasional Indonesia Pusat (KNIP)',
       ],
-      summary: 'Sidang Pertama BPUPKI (29 Mei - 1 Juni 1945) mendengarkan usulan dasar negara dari Mohammad Yamin, Soepomo, dan Ir. Soekarno (yang menyampaikan pidato Lahirnya Pancasila pada 1 Juni).',
+      summary:
+        'Sidang Pertama BPUPKI (29 Mei - 1 Juni 1945) mendengarkan usulan dasar negara dari Mohammad Yamin, Soepomo, dan Ir. Soekarno (yang menyampaikan pidato Lahirnya Pancasila pada 1 Juni).',
       perOptionExp: {
         a: 'Salah. Naskah proklamasi dirumuskan pada malam 16-17 Agustus 1945 di rumah Laksamana Maeda.',
         b: 'Benar. Sidang I BPUPKI khusus membahas dasar negara Republik Indonesia.',
@@ -1257,14 +1354,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'c',
       stem: 'Pada tanggal 18 Agustus 1945, terjadi perubahan penting pada kalimat sila pertama naskah Piagam Jakarta dari "Ketuhanan dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya" menjadi "Ketuhanan Yang Maha Esa". Perubahan historis ini dipelopori oleh...',
-      correctAnswer: 'Mohammad Hatta setelah menerima aspirasi dari perwakilan warga dan tokoh Indonesia bagian timur demi menjaga persatuan bangsa',
+      correctAnswer:
+        'Mohammad Hatta setelah menerima aspirasi dari perwakilan warga dan tokoh Indonesia bagian timur demi menjaga persatuan bangsa',
       distractors: [
         'Jenderal Mallaby dari pihak Sekutu yang mengancam akan membombardir Jakarta',
         'Pemerintah Militer Jepang yang ingin mempertahankan kekuasaan jajahannya',
         'Gubernur Jenderal Van Mook melalui perundingan rahasia Linggarjati',
         'Menteri Luar Negeri Amerika Serikat melalui siaran radio internasional',
       ],
-      summary: 'Bung Hatta memprakarsai musyawarah kilat sebelum sidang PPKI 18 Agustus 1945 bersama tokoh Islam (Ki Bagus Hadikusumo, Wahid Hasyim, Kasman Singodimedjo, Teuku M. Hasan) mengganti tujuh kata demi keutuhan NKRI.',
+      summary:
+        'Bung Hatta memprakarsai musyawarah kilat sebelum sidang PPKI 18 Agustus 1945 bersama tokoh Islam (Ki Bagus Hadikusumo, Wahid Hasyim, Kasman Singodimedjo, Teuku M. Hasan) mengganti tujuh kata demi keutuhan NKRI.',
       perOptionExp: {
         a: 'Salah. Sekutu tidak terlibat dalam perumusan mukadimah konstitusi.',
         b: 'Salah. Jepang telah menyerah tanpa syarat kepada Sekutu pada 15 Agustus 1945.',
@@ -1279,14 +1378,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'd',
       stem: 'Latar belakang utama terjadinya Peristiwa Rengasdengklok pada tanggal 16 Agustus 1945 di mana para pemuda membawa Soekarno dan Hatta keluar kota adalah...',
-      correctAnswer: 'Perbedaan pandangan antara golongan pemuda dan golongan tua mengenai waktu dan tata cara proklamasi kemerdekaan tanpa campur tangan janji Jepang',
+      correctAnswer:
+        'Perbedaan pandangan antara golongan pemuda dan golongan tua mengenai waktu dan tata cara proklamasi kemerdekaan tanpa campur tangan janji Jepang',
       distractors: [
         'Penyelamatan pimpinan negara dari ancaman serangan udara tentara Sekutu',
         'Upaya menyusun teks pembukaan UUD di tempat persembunyian bawah tanah',
         'Perayaan kemenangan militer Indonesia atas pasukan kolonial Belanda',
         'Rencana pembentukan pasukan tentara reguler bersenjata di Karawang',
       ],
-      summary: 'Golongan pemuda (Wikana, Sukarni, Chaerul Saleh) mendesak proklamasi segera diumumkan tanpa menunggu sidang PPKI yang dianggap bentukan Jepang.',
+      summary:
+        'Golongan pemuda (Wikana, Sukarni, Chaerul Saleh) mendesak proklamasi segera diumumkan tanpa menunggu sidang PPKI yang dianggap bentukan Jepang.',
       perOptionExp: {
         a: 'Salah. Bukan karena ancaman serangan udara Sekutu di Jakarta.',
         b: 'Salah. Pembukaan UUD telah dirancang di BPUPKI sebelumnya.',
@@ -1301,14 +1402,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'e',
       stem: 'Salah satu dampak politik yang sangat merugikan posisi wilayah kedaulatan Republik Indonesia akibat ditandatanganinya Perjanjian Renville pada Januari 1948 adalah...',
-      correctAnswer: 'Wilayah de facto Indonesia semakin menyempit dan pasukan TNI harus ditarik mundur (hijrah) dari daerah kantong gerilya di Jawa Barat dan Jawa Timur ke wilayah Yogyakarta',
+      correctAnswer:
+        'Wilayah de facto Indonesia semakin menyempit dan pasukan TNI harus ditarik mundur (hijrah) dari daerah kantong gerilya di Jawa Barat dan Jawa Timur ke wilayah Yogyakarta',
       distractors: [
         'Indonesia kehilangan kedaulatan atas seluruh pulau Sumatera secara permanen',
         'Belanda secara sukarela menyerahkan seluruh wilayah Irian Barat kepada Indonesia',
         'Ibu kota Republik Indonesia dipindahkan ke Bukittinggi oleh pihak Belanda',
         'Tentara Sekutu menduduki seluruh pelabuhan ekspor Indonesia tanpa syarat',
       ],
-      summary: 'Perjanjian Renville menetapkan Garis Van Mook yang memotong wilayah RI, memaksa Divisi Siliwangi hijrah (long march) dari Jawa Barat ke Yogyakarta.',
+      summary:
+        'Perjanjian Renville menetapkan Garis Van Mook yang memotong wilayah RI, memaksa Divisi Siliwangi hijrah (long march) dari Jawa Barat ke Yogyakarta.',
       perOptionExp: {
         a: 'Salah. Sumatera tetap memiliki wilayah kantong pertahanan RI.',
         b: 'Salah. Belanda menolak menyerahkan Irian Barat hingga tahun 1962.',
@@ -1323,14 +1426,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sulit',
       keyLetter: 'a',
       stem: 'Hasil utama Konferensi Meja Bundar (KMB) di Den Haag pada akhir tahun 1949 yang ditandatangani oleh delegasi Indonesia di bawah pimpinan Mohammad Hatta adalah...',
-      correctAnswer: 'Belanda mengakui kedaulatan penuh Republik Indonesia Serikat (RIS) sebagai negara merdeka dan berdaulat tanpa syarat',
+      correctAnswer:
+        'Belanda mengakui kedaulatan penuh Republik Indonesia Serikat (RIS) sebagai negara merdeka dan berdaulat tanpa syarat',
       distractors: [
         'Belanda tetap menjajah wilayah Indonesia selama masa transisi 20 tahun ke depan',
         'Indonesia dibubarkan dan diubah menjadi koloni protektorat persemakmuran Inggris',
         'Penyerahan langsung wilayah Papua Barat kepada kedaulatan RI saat hari penandatanganan KMB',
         'Pembentukan pangkalan militer permanen tentara kerajaan Belanda di Jawa Tengah',
       ],
-      summary: 'KMB (23 Agustus - 2 November 1949) menghasilkan penyerahan/pengakuan kedaulatan kepada RIS pada 27 Desember 1949, dengan masalah Irian Barat ditunda pembahasannya satu tahun kemudian.',
+      summary:
+        'KMB (23 Agustus - 2 November 1949) menghasilkan penyerahan/pengakuan kedaulatan kepada RIS pada 27 Desember 1949, dengan masalah Irian Barat ditunda pembahasannya satu tahun kemudian.',
       perOptionExp: {
         a: 'Benar. Inti KMB adalah pengakuan kedaulatan Belanda kepada RIS.',
         b: 'Salah. Belanda resmi melepaskan kekuasaan kolonialnya di Indonesia.',
@@ -1350,9 +1455,10 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Dekret Presiden 5 Juli 1959',
         'Supersemar 11 Maret 1966',
         'Maklumat Pemerintah 3 November 1945',
-        'Resolusi Jihad K.H. Hasyim Asy\'ari',
+        "Resolusi Jihad K.H. Hasyim Asy'ari",
       ],
-      summary: 'Mosi Integral Natsir yang disampaikan pada 3 April 1950 di parlemen RIS berhasil menyatukan kembali negara-negara bagian boneka bentukan Belanda ke dalam NKRI pada 17 Agustus 1950.',
+      summary:
+        'Mosi Integral Natsir yang disampaikan pada 3 April 1950 di parlemen RIS berhasil menyatukan kembali negara-negara bagian boneka bentukan Belanda ke dalam NKRI pada 17 Agustus 1950.',
       perOptionExp: {
         a: 'Salah. Dekret Presiden 1959 membubarkan Konstituante dan kembali ke UUD 1945.',
         b: 'Benar. Mosi Integral Natsir adalah landasan politik pembubaran RIS kembali ke NKRI.',
@@ -1374,7 +1480,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Konferensi Tingkat Tinggi APEC tahun 1994 di Bogor',
         'KTT G20 tahun 2022 di Bali',
       ],
-      summary: 'KAA 18-24 April 1955 di Gedung Merdeka Bandung diprakarsai Indonesia, melahirkan Dasasila Bandung dan menginspirasi kemerdekaan bangsa-bangsa Asia dan Afrika.',
+      summary:
+        'KAA 18-24 April 1955 di Gedung Merdeka Bandung diprakarsai Indonesia, melahirkan Dasasila Bandung dan menginspirasi kemerdekaan bangsa-bangsa Asia dan Afrika.',
       perOptionExp: {
         a: 'Salah. KTT Non-Blok I Beograd adalah kelanjutan dari semangat KAA.',
         b: 'Salah. Deklarasi Bangkok 1967 melahirkan organisasi regional ASEAN.',
@@ -1393,14 +1500,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'a',
       stem: 'Berdasarkan Pedoman Umum Ejaan Bahasa Indonesia (EYD Edisi V), penulisan huruf kapital yang BENAR terdapat pada kalimat...',
-      correctAnswer: 'Presiden Republik Indonesia Joko Widodo meresmikan proyek infrastruktur Pusat Data Nasional kemarin.',
+      correctAnswer:
+        'Presiden Republik Indonesia Joko Widodo meresmikan proyek infrastruktur Pusat Data Nasional kemarin.',
       distractors: [
         'Banyak turis asing yang berlibur ke Pulau Bali untuk menikmati Tari kecak.',
         'Kami membeli jeruk Bali dan pisang Ambon di pasar tradisional terdekat.',
         'Ayah membaca Surat Kabar Kompas sambil meminum secangkir Teh hangat.',
         'Semua peserta seleksi cpns wajib membawa kartu tanda peserta ujian.',
       ],
-      summary: 'Nama jabatan yang diikuti nama orang resmi ditulis kapital: Presiden Republik Indonesia Joko Widodo. Nama jenis buah tidak dikapitalisasi (jeruk bali, pisang ambon). Nama tarian tradisional kata tari dan jenis tidak dikapitalisasi kecuali nama diri.',
+      summary:
+        'Nama jabatan yang diikuti nama orang resmi ditulis kapital: Presiden Republik Indonesia Joko Widodo. Nama jenis buah tidak dikapitalisasi (jeruk bali, pisang ambon). Nama tarian tradisional kata tari dan jenis tidak dikapitalisasi kecuali nama diri.',
       perOptionExp: {
         a: 'Benar. Jabatan yang melekat pada nama diri ditulis dengan huruf kapital.',
         b: 'Salah. Tari kecak seharusnya tari kecak (bukan huruf kapital).',
@@ -1422,7 +1531,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'subUnsur, pascaSarjana, antarKota, dan tunaWisma',
         'sub_unsur, pasca_sarjana, antar_kota, dan tuna_wisma',
       ],
-      summary: 'Bentuk terikat (sub-, pasca-, antar-, tuna-, pra-, multi-, dsb.) ditulis serangkai langsung dengan kata dasar yang mengikutinya tanpa spasi atau tanda hubung.',
+      summary:
+        'Bentuk terikat (sub-, pasca-, antar-, tuna-, pra-, multi-, dsb.) ditulis serangkai langsung dengan kata dasar yang mengikutinya tanpa spasi atau tanda hubung.',
       perOptionExp: {
         a: 'Salah. Dipisah dengan spasi melanggar kaidah bentuk terikat.',
         b: 'Benar. Bentuk terikat wajib ditulis serangkai: pascasarjana, antarkota, subunsur.',
@@ -1437,14 +1547,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'c',
       stem: 'Kalimat berikut yang memenuhi syarat sebagai KALIMAT EFEKTIF adalah...',
-      correctAnswer: 'Panitia mengumumkan bahwa pelaksanaan ujian SKD CPNS akan dimulai tepat pukul 08.00 WIB.',
+      correctAnswer:
+        'Panitia mengumumkan bahwa pelaksanaan ujian SKD CPNS akan dimulai tepat pukul 08.00 WIB.',
       distractors: [
         'Bagi para peserta ujian yang membawa tas harap dititipkan di loker tempat penitipan barang.',
         'Untuk mempersingkat waktu, marilah kita segera memulai acara pembukaan ini.',
         'Dalam rapat itu membicarakan tentang peningkatan mutu pelayanan publik kantor dinas.',
         'Meskipun menghadapi kendala teknis jaringan, tetapi sistem aplikasi tetap berhasil dipulihkan.',
       ],
-      summary: 'Kalimat efektif harus memiliki subjek yang jelas, tidak ambigu, tidak mubazir kata (pleonasme), dan tidak menggunakan konjungsi ganda (meskipun... tetapi...).',
+      summary:
+        'Kalimat efektif harus memiliki subjek yang jelas, tidak ambigu, tidak mubazir kata (pleonasme), dan tidak menggunakan konjungsi ganda (meskipun... tetapi...).',
       perOptionExp: {
         a: 'Salah. Subjek tidak jelas karena diawali preposisi "Bagi", dan kata "para peserta" mubazir.',
         b: 'Salah. "Mempersingkat waktu" tidak logis (waktu tidak dapat dipersingkat, melainkan menghemat waktu).',
@@ -1466,7 +1578,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'kwitansi, jadwal, kwalitas, karir, dan autentik',
         'kuitansi, jadwal, kualitas, karir, dan otentik',
       ],
-      summary: 'Bentuk baku menurut KBBI: kuitansi (bukan kwitansi), jadwal (bukan jadual), kualitas (bukan kwalitas), karier (bukan karir), autentik (bukan otentik).',
+      summary:
+        'Bentuk baku menurut KBBI: kuitansi (bukan kwitansi), jadwal (bukan jadual), kualitas (bukan kwalitas), karier (bukan karir), autentik (bukan otentik).',
       perOptionExp: {
         a: 'Salah. Kwitansi, jadual, kwalitas, karir, otentik adalah bentuk tidak baku.',
         b: 'Salah. Jadual dan otentik tidak baku.',
@@ -1481,14 +1594,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'e',
       stem: 'Penggunaan tanda titik koma (;) yang BENAR menurut kaidah EYD terdapat pada kalimat...',
-      correctAnswer: 'Hari sudah larut malam; para staf teknologi informasi masih tekun memantau pemulihan server.',
+      correctAnswer:
+        'Hari sudah larut malam; para staf teknologi informasi masih tekun memantau pemulihan server.',
       distractors: [
         'Ibu membeli perlengkapan dapur; seperti wajan, panci, dan spatula.',
         'Jika tugas ini selesai; kami akan segera menyerahkannya kepada atasan.',
         'Semua peserta ujian hadir; kecuali peserta nomor antrean sembilan.',
         'Rapat ditunda; karena pimpinan dinas mendadak ada tugas ke luar kota.',
       ],
-      summary: 'Tanda titik koma (;) digunakan sebagai pengganti konjungsi untuk memisahkan bagian kalimat yang sejenis dan setara dalam kalimat majemuk setara.',
+      summary:
+        'Tanda titik koma (;) digunakan sebagai pengganti konjungsi untuk memisahkan bagian kalimat yang sejenis dan setara dalam kalimat majemuk setara.',
       perOptionExp: {
         a: 'Salah. Tidak boleh ditaruh sebelum kata perincian "seperti".',
         b: 'Salah. Anak kalimat di awal dipisahkan tanda koma, bukan titik koma.',
@@ -1503,14 +1618,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sulit',
       keyLetter: 'a',
       stem: 'Dalam tata naskah dinas resmi instansi pemerintah, penulisan alamat tujuan surat yang BENAR sesuai kaidah bahasa Indonesia adalah...',
-      correctAnswer: 'Yth. Kepala Badan Kepegawaian Negara\nJalan Mayor Jenderal Sutoyo No. 12\nJakarta Timur',
+      correctAnswer:
+        'Yth. Kepala Badan Kepegawaian Negara\nJalan Mayor Jenderal Sutoyo No. 12\nJakarta Timur',
       distractors: [
         'Kepada Yth. Bapak Kepala Badan Kepegawaian Negara\nJl. Mayjen Sutoyo No. 12\nJakarta Timur',
         'Kepada Yth. Kepala BKN\nJln. Mayjen Sutoyo 12\nJakarta Timur.',
         'Yth: Kepala Badan Kepegawaian Negara\nJalan Mayjen. Sutoyo No 12\nJakarta Timur',
         'Kepada: Yth. Kepala BKN Pusat\nDi Tempat',
       ],
-      summary: 'Kaidah alamat surat dinas: 1) Tidak menggunakan kata "Kepada", 2) Tidak menggunakan kata sapaan "Bapak/Ibu" jika diikuti nama jabatan, 3) Kata "Jalan" tidak disingkat "Jl./Jln.", 4) Tanpa tanda titik dua (:) setelah Yth, 5) Di akhir baris tidak diberi tanda titik.',
+      summary:
+        'Kaidah alamat surat dinas: 1) Tidak menggunakan kata "Kepada", 2) Tidak menggunakan kata sapaan "Bapak/Ibu" jika diikuti nama jabatan, 3) Kata "Jalan" tidak disingkat "Jl./Jln.", 4) Tanpa tanda titik dua (:) setelah Yth, 5) Di akhir baris tidak diberi tanda titik.',
       perOptionExp: {
         a: 'Benar. Sesuai seluruh kaidah tata naskah dinas baku.',
         b: 'Salah. Pemborosan "Kepada Yth", singkatan "Jl.", dan penambahan sapaan "Bapak".',
@@ -1525,14 +1642,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'b',
       stem: 'Kalimat manakah di bawah ini yang menggunakan kata bermakna DENOTASI (makna sebenarnya)?',
-      correctAnswer: 'Petugas kebersihan memotong dahan pohon yang patah dan menutupi jalan masuk kantor dinas.',
+      correctAnswer:
+        'Petugas kebersihan memotong dahan pohon yang patah dan menutupi jalan masuk kantor dinas.',
       distractors: [
         'Pejabat korup itu akhirnya harus merasakan pahitnya meja hijau pengadilan tipikor.',
         'Karyawan teladan tersebut menjadi anak emas pimpinan karena dedikasinya yang tinggi.',
         'Sikapnya yang tinggi hati membuat rekan kerjanya merasa enggan untuk berdiskusi.',
         'Kabar angin mengenai mutasi pejabat struktural itu meresahkan pegawai kantor.',
       ],
-      summary: 'Denotasi adalah makna lugas sebenarnya sesuai arti leksikal tanpa kiasan. Memotong dahan pohon bermakna harfiah tindakan fisik.',
+      summary:
+        'Denotasi adalah makna lugas sebenarnya sesuai arti leksikal tanpa kiasan. Memotong dahan pohon bermakna harfiah tindakan fisik.',
       perOptionExp: {
         a: 'Salah. "Meja hijau" adalah konotasi pengadilan peradilan.',
         b: 'Benar. "Memotong dahan pohon" adalah makna fisik denotatif sebenarnya.',
@@ -1554,7 +1673,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'standarisasi, efektivitas, sinkronisasi, dan hierarki',
         'standarisasi, efektivitas, sinkronisir, dan hierarkis',
       ],
-      summary: 'Penyerapan baku: standardization -> standardisasi (bukan standarisasi), effectiveness -> efektivitas (bukan efektifitas), synchronization -> sinkronisasi, hierarchy -> hierarki (bukan hirarki).',
+      summary:
+        'Penyerapan baku: standardization -> standardisasi (bukan standarisasi), effectiveness -> efektivitas (bukan efektifitas), synchronization -> sinkronisasi, hierarchy -> hierarki (bukan hirarki).',
       perOptionExp: {
         a: 'Salah. Standarisasi, efektifitas, hirarki adalah bentuk tidak baku.',
         b: 'Salah. Efektifitas dan hirarki tidak baku.',
@@ -1580,7 +1700,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Jujur, Berani, dan Adil',
         'Peduli, Ramah, dan Sabar',
       ],
-      summary: 'Tiga rumpun 9 Nilai Integritas KPK: 1) Rumpun Inti (Jujur, Disiplin, Tanggung Jawab), 2) Rumpun Etos Kerja (Mandiri, Kerja Keras, Sederhana), 3) Rumpun Sikap (Berani, Peduli, Adil).',
+      summary:
+        'Tiga rumpun 9 Nilai Integritas KPK: 1) Rumpun Inti (Jujur, Disiplin, Tanggung Jawab), 2) Rumpun Etos Kerja (Mandiri, Kerja Keras, Sederhana), 3) Rumpun Sikap (Berani, Peduli, Adil).',
       perOptionExp: {
         a: 'Benar. Rumpun Etos Kerja terdiri atas Mandiri, Kerja Keras, dan Sederhana.',
         b: 'Salah. Rumpun Inti terdiri dari Jujur, Disiplin, dan Tanggung Jawab.',
@@ -1595,14 +1716,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'b',
       stem: 'Berdasarkan Pasal 12B UU No. 20 Tahun 2001 tentang Pemberantasan Tindak Pidana Korupsi, apa yang dimaksud dengan Gratifikasi yang wajib dilaporkan oleh pegawai negeri atau penyelenggara negara?',
-      correctAnswer: 'Pemberian dalam arti luas, meliputi pemberian uang, barang, rabat (diskon), komisi, pinjaman tanpa bunga, tiket perjalanan, fasilitas penginapan, dan fasilitas lainnya',
+      correctAnswer:
+        'Pemberian dalam arti luas, meliputi pemberian uang, barang, rabat (diskon), komisi, pinjaman tanpa bunga, tiket perjalanan, fasilitas penginapan, dan fasilitas lainnya',
       distractors: [
         'Gaji pokok bulanan dan tunjangan kinerja resmi yang ditransfer oleh bendahara dinas',
         'Hadiah ulang tahun dari anak kandung yang dibeli menggunakan uang tabungan pribadinya',
         'Ganti rugi uang perjalanan dinas resmi yang telah diverifikasi sesuai bukti riil kuitansi',
         'Pemberian honor narasumber yang telah dipotong pajak sesuai pagu anggaran resmi DIPA',
       ],
-      summary: 'Pasal 12B UU 20/2001 mendefinisikan gratifikasi dalam arti luas yang berhubungan dengan jabatan dan berlawanan dengan kewajiban atau tugas penerima.',
+      summary:
+        'Pasal 12B UU 20/2001 mendefinisikan gratifikasi dalam arti luas yang berhubungan dengan jabatan dan berlawanan dengan kewajiban atau tugas penerima.',
       perOptionExp: {
         a: 'Salah. Gaji dan tukin adalah hak kedinasan yang sah.',
         b: 'Benar. Gratifikasi didefinisikan secara komprehensif dalam arti luas mencakup uang, fasilitas, dan komisi.',
@@ -1624,7 +1747,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         '60 hari kalender terhitung sejak akhir tahun anggaran',
         '90 hari kerja setelah proyek selesai dikerjakan',
       ],
-      summary: 'Pasal 12C UU 20/2001 menyatakan ketentuan pidana gratifikasi tidak berlaku jika penerima melaporkan gratifikasi kepada KPK paling lambat 30 hari kerja.',
+      summary:
+        'Pasal 12C UU 20/2001 menyatakan ketentuan pidana gratifikasi tidak berlaku jika penerima melaporkan gratifikasi kepada KPK paling lambat 30 hari kerja.',
       perOptionExp: {
         a: 'Salah. Batas 7 hari adalah batas pelaporan internal UPG instansi di beberapa kementerian.',
         b: 'Salah. Batas undang-undang adalah 30 hari kerja, bukan 14 hari kalender.',
@@ -1646,7 +1770,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Penyalahgunaan kendaraan dinas untuk belanja akhir pekan',
         'Kegagalan mencapai target kinerja tahunan organisasi',
       ],
-      summary: 'Tujuh tipologi korupsi: 1) Merugikan keuangan negara, 2) Suap-menyuap, 3) Penggelapan dalam jabatan, 4) Pemerasan, 5) Perbuatan curang, 6) Benturan kepentingan dalam pengadaan, 7) Gratifikasi.',
+      summary:
+        'Tujuh tipologi korupsi: 1) Merugikan keuangan negara, 2) Suap-menyuap, 3) Penggelapan dalam jabatan, 4) Pemerasan, 5) Perbuatan curang, 6) Benturan kepentingan dalam pengadaan, 7) Gratifikasi.',
       perOptionExp: {
         a: 'Salah. Keterlambatan adalah pelanggaran disiplin kerja PNS (PP 94/2021).',
         b: 'Salah. Seragam kerja adalah tata tertib kantor dinas.',
@@ -1668,7 +1793,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Unit Pengendalian Gratifikasi (UPG)',
         'Zona Integritas Wilayah Bebas dari Korupsi (WBK)',
       ],
-      summary: 'Whistleblowing System (WBS) adalah sarana pelaporan dugaan tindak pidana korupsi oleh pegawai internal dengan jaminan perlindungan identitas saksi pelapor.',
+      summary:
+        'Whistleblowing System (WBS) adalah sarana pelaporan dugaan tindak pidana korupsi oleh pegawai internal dengan jaminan perlindungan identitas saksi pelapor.',
       perOptionExp: {
         a: 'Salah. SPIP adalah sistem manajemen pengendalian risiko operasional pemerintah.',
         b: 'Salah. LHKPN adalah laporan kepemilikan aset pejabat publik.',
@@ -1690,7 +1816,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Pemberian subsidi keluarga kurang mampu',
         'Solidaritas kekeluargaan yang dibenarkan adat',
       ],
-      summary: 'Benturan kepentingan terjadi ketika seorang pejabat publik memiliki kepentingan pribadi/keluarga yang mempengaruhi netralitas dan kualitas keputusannya.',
+      summary:
+        'Benturan kepentingan terjadi ketika seorang pejabat publik memiliki kepentingan pribadi/keluarga yang mempengaruhi netralitas dan kualitas keputusannya.',
       perOptionExp: {
         a: 'Benar. Menunjuk usaha keluarga sendiri adalah bentuk benturan kepentingan dalam pengadaan.',
         b: 'Salah. Penunjukan langsung keluarga bukan kekhilafan, melainkan kesengajaan nepotisme.',
@@ -1705,14 +1832,16 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'b',
       stem: 'Penyelenggara negara dan pejabat strategis wajib melaporkan harta kekayaannya secara berkala melalui instrumen e-LHKPN ke Komisi Pemberantasan Korupsi dengan tujuan...',
-      correctAnswer: 'Menjamin transparansi kepemilikan aset, mencegah perolehan kekayaan tidak sah (illicit enrichment), dan menegakkan akuntabilitas publik',
+      correctAnswer:
+        'Menjamin transparansi kepemilikan aset, mencegah perolehan kekayaan tidak sah (illicit enrichment), dan menegakkan akuntabilitas publik',
       distractors: [
         'Menentukan besaran pajak penghasilan yang akan disita langsung oleh KPK',
         'Memamerkan prestasi kesuksesan finansial pejabat kepada khalayak umum',
         'Menyeleksi pejabat yang berhak mendapatkan tambahan modal pinjaman bank pemerintah',
         'Mengurangi jumlah kepemilikan tabungan pribadi pejabat menjadi nol rupiah',
       ],
-      summary: 'LHKPN adalah instrumen transparansi untuk mengawasi kejujuran dan integritas perolehan kekayaan pejabat negara agar terhindar dari tindak pidana korupsi.',
+      summary:
+        'LHKPN adalah instrumen transparansi untuk mengawasi kejujuran dan integritas perolehan kekayaan pejabat negara agar terhindar dari tindak pidana korupsi.',
       perOptionExp: {
         a: 'Salah. KPK bukan lembaga pemungut pajak negara (itu wewenang Ditjen Pajak).',
         b: 'Benar. LHKPN bertujuan menegakkan transparansi dan mencegah penumpukan kekayaan haram.',
@@ -1734,7 +1863,8 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Pemberian honorarium tambahan non-tata usaha',
         'Pembatasan akses informasi publik bagi wartawan',
       ],
-      summary: 'Enam area perubahan Zona Integritas: 1) Manajemen Perubahan, 2) Penataan Tatalaksana, 3) Penataan Sistem Manajemen SDM, 4) Penguatan Akuntabilitas Kinerja, 5) Penguatan Pengawasan, 6) Peningkatan Kualitas Pelayanan Publik.',
+      summary:
+        'Enam area perubahan Zona Integritas: 1) Manajemen Perubahan, 2) Penataan Tatalaksana, 3) Penataan Sistem Manajemen SDM, 4) Penguatan Akuntabilitas Kinerja, 5) Penguatan Pengawasan, 6) Peningkatan Kualitas Pelayanan Publik.',
       perOptionExp: {
         a: 'Salah. ZI justru membatasi kekuasaan absolut pimpinan dengan transparansi.',
         b: 'Salah. Seluruh belanja wajib dipertanggungjawabkan.',
@@ -1746,4 +1876,3 @@ export const TWK_PART4_QUESTIONS: Record<string, RawQuestionItem[]> = {
     },
   ],
 };
-

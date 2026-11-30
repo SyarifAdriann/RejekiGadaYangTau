@@ -7,11 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import * as v from 'valibot';
-import {
-  QuestionSource,
-  QuestionSourceSchema,
-  QuestionOption,
-} from '../src/schema/content';
+import { QuestionSource, QuestionSourceSchema, QuestionOption } from '../src/schema/content';
 import { NUMERIC_SOLVERS } from './verify/solvers';
 import { ensureFiguralSvg } from './gen-figural';
 
@@ -153,7 +149,9 @@ export function runGenerateFull() {
 
     saveQuestions(topicId, kept);
     const bankCount = kept.filter((q) => q.usage === 'bank' && q.confidence === 'verified').length;
-    console.log(`[run-generate-full] ✓ Topik ${topicId}: total ${kept.length} soal (${bankCount} bank verified)`);
+    console.log(
+      `[run-generate-full] ✓ Topik ${topicId}: total ${kept.length} soal (${bankCount} bank verified)`
+    );
   }
 
   // 2. TIU Verbal (tiu-verbal-01 s.d. 04) -> Target: 25 bank per topik (5 awal + 20 baru)
@@ -241,7 +239,9 @@ export function runGenerateFull() {
 
     saveQuestions(topicId, kept);
     const bankCount = kept.filter((q) => q.usage === 'bank' && q.confidence === 'verified').length;
-    console.log(`[run-generate-full] ✓ Topik ${topicId}: total ${kept.length} soal (${bankCount} bank verified)`);
+    console.log(
+      `[run-generate-full] ✓ Topik ${topicId}: total ${kept.length} soal (${bankCount} bank verified)`
+    );
   }
 
   // 3. TIU Numerik (tiu-numerik-01 s.d. 04) -> Target: 30 bank per topik (5 awal + 25 baru)
@@ -296,7 +296,8 @@ export function runGenerateFull() {
         if (o.option_id === sp.keyLetter) {
           perOptionExp[o.option_id] = `Nilai ${o.value} adalah hasil perhitungan eksak yang benar.`;
         } else {
-          perOptionExp[o.option_id] = `Nilai ${o.value} merupakan pengecoh dari kesalahan langkah kalkulasi.`;
+          perOptionExp[o.option_id] =
+            `Nilai ${o.value} merupakan pengecoh dari kesalahan langkah kalkulasi.`;
         }
       });
 
@@ -355,7 +356,9 @@ export function runGenerateFull() {
 
     saveQuestions(topicId, kept);
     const bankCount = kept.filter((q) => q.usage === 'bank' && q.confidence === 'verified').length;
-    console.log(`[run-generate-full] ✓ Topik ${topicId}: total ${kept.length} soal (${bankCount} bank verified)`);
+    console.log(
+      `[run-generate-full] ✓ Topik ${topicId}: total ${kept.length} soal (${bankCount} bank verified)`
+    );
   }
 
   // 4. TIU Figural (tiu-figural-01 s.d. 03) -> Target: 15 bank per topik (5 awal + 10 baru)
@@ -447,7 +450,9 @@ export function runGenerateFull() {
 
     saveQuestions(topicId, kept);
     const bankCount = kept.filter((q) => q.usage === 'bank' && q.confidence === 'verified').length;
-    console.log(`[run-generate-full] ✓ Topik ${topicId}: total ${kept.length} soal (${bankCount} bank verified)`);
+    console.log(
+      `[run-generate-full] ✓ Topik ${topicId}: total ${kept.length} soal (${bankCount} bank verified)`
+    );
   }
 
   // 5. TKP (tkp-01 s.d. tkp-04) -> Target: 65 bank per topik (5 awal + 60 baru)
@@ -524,7 +529,9 @@ export function runGenerateFull() {
 
     saveQuestions(topicId, kept);
     const bankCount = kept.filter((q) => q.usage === 'bank' && q.confidence === 'verified').length;
-    console.log(`[run-generate-full] ✓ Topik ${topicId}: total ${kept.length} soal (${bankCount} bank verified)`);
+    console.log(
+      `[run-generate-full] ✓ Topik ${topicId}: total ${kept.length} soal (${bankCount} bank verified)`
+    );
   }
 
   // 6. SKB IT (skb-it-01 s.d. 12) -> Target: 21 bank per topik (5 awal + 13 F7 + 3 Part 4)
@@ -574,7 +581,10 @@ export function runGenerateFull() {
         },
         target_seconds: 60,
         tags: ['skb', 'skb-it', raw.topic_id],
-        regulation_dependent: raw.topic_id.includes('spbe') || raw.topic_id.includes('satu-data') || raw.topic_id.includes('uu-ite'),
+        regulation_dependent:
+          raw.topic_id.includes('spbe') ||
+          raw.topic_id.includes('satu-data') ||
+          raw.topic_id.includes('uu-ite'),
         regulation_year: 2024,
         tkp_meta: null,
         figural_meta: null,
@@ -604,13 +614,22 @@ export function runGenerateFull() {
     }
 
     saveQuestions(topicId, questions);
-    const bankCount = questions.filter((q) => q.usage === 'bank' && q.confidence === 'verified').length;
-    console.log(`[run-generate-full] ✓ Topik ${topicId}: total ${questions.length} soal (${bankCount} bank verified, +${addedForTopic} baru)`);
+    const bankCount = questions.filter(
+      (q) => q.usage === 'bank' && q.confidence === 'verified'
+    ).length;
+    console.log(
+      `[run-generate-full] ✓ Topik ${topicId}: total ${questions.length} soal (${bankCount} bank verified, +${addedForTopic} baru)`
+    );
   }
 
-  console.log(`\n[run-generate-full] SELESAI. Total ${totalAdded} butir soal baru berhasil diinjeksikan.`);
+  console.log(
+    `\n[run-generate-full] SELESAI. Total ${totalAdded} butir soal baru berhasil diinjeksikan.`
+  );
 }
 
-if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith('run-generate-full.ts')) {
+if (
+  import.meta.url === `file://${process.argv[1]}` ||
+  process.argv[1]?.endsWith('run-generate-full.ts')
+) {
   runGenerateFull();
 }

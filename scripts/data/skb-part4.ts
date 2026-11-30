@@ -15,15 +15,25 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Dalam penanganan tabrakan hash (collision resolution) pada Hash Table menggunakan teknik Linear Probing, jika fungsi hash h(k) = k mod 7 menghasilkan indeks yang sudah terisi, apa yang dilakukan algoritma selanjutnya?',
       options: [
-        { option_id: 'a', text: 'Memeriksa slot berikutnya secara sekuensial (indeks + 1) mod 7 hingga menemukan slot kosong' },
-        { option_id: 'b', text: 'Membuat linked list baru di slot indeks yang sama untuk menyimpan elemen bertabrakan' },
+        {
+          option_id: 'a',
+          text: 'Memeriksa slot berikutnya secara sekuensial (indeks + 1) mod 7 hingga menemukan slot kosong',
+        },
+        {
+          option_id: 'b',
+          text: 'Membuat linked list baru di slot indeks yang sama untuk menyimpan elemen bertabrakan',
+        },
         { option_id: 'c', text: 'Menghitung ulang hash dengan fungsi hash sekunder h2(k)' },
-        { option_id: 'd', text: 'Melakukan rehash seluruh tabel dengan menggandakan kapasitas tabel saat itu juga' },
+        {
+          option_id: 'd',
+          text: 'Melakukan rehash seluruh tabel dengan menggandakan kapasitas tabel saat itu juga',
+        },
         { option_id: 'e', text: 'Menolak elemen baru dan melempar eksepsi OverflowError' },
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Linear probing adalah teknik open addressing yang memeriksa sel berikutnya secara berurutan (i + 1, i + 2, ...) modulo kapasitas tabel hingga menemukan sel kosong.',
+        summary:
+          'Linear probing adalah teknik open addressing yang memeriksa sel berikutnya secara berurutan (i + 1, i + 2, ...) modulo kapasitas tabel hingga menemukan sel kosong.',
         per_option: {
           a: 'Benar. Definisi linear probing adalah inspeksi sekuensial modulo ukuran tabel.',
           b: 'Salah. Ini adalah teknik separate chaining, bukan linear probing.',
@@ -32,7 +42,9 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Open addressing tetap mencari slot kosong selama tabel belum penuh.',
         },
       },
-      sources: [{ title: 'Introduction to Algorithms (Cormen)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Introduction to Algorithms (Cormen)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-01-015',
@@ -49,7 +61,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Singleton pattern memastikan suatu kelas hanya memiliki satu instance tunggal dan menyediakan titik akses global ke instance tersebut.',
+        summary:
+          'Singleton pattern memastikan suatu kelas hanya memiliki satu instance tunggal dan menyediakan titik akses global ke instance tersebut.',
         per_option: {
           a: 'Salah. Observer adalah behavioral pattern untuk notifikasi event antar-objek.',
           b: 'Benar. Singleton adalah creational pattern untuk membatasi instansiasi tepat satu objek tunggal.',
@@ -58,7 +71,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Strategy adalah behavioral pattern untuk menukar algoritma secara dinamis.',
         },
       },
-      sources: [{ title: 'Design Patterns: Elements of Reusable Object-Oriented Software', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Design Patterns: Elements of Reusable Object-Oriented Software',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-01-016',
@@ -75,7 +94,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Algoritma Bellman-Ford mampu menangani graf dengan bobot sisi negatif serta dapat mendeteksi siklus negatif (negative weight cycle), sedangkan Dijkstra hanya bekerja pada bobot non-negatif.',
+        summary:
+          'Algoritma Bellman-Ford mampu menangani graf dengan bobot sisi negatif serta dapat mendeteksi siklus negatif (negative weight cycle), sedangkan Dijkstra hanya bekerja pada bobot non-negatif.',
         per_option: {
           a: 'Salah. Dijkstra gagal menghasilkan jalur optimal jika ada bobot negatif.',
           b: 'Salah. Prim adalah algoritma minimum spanning tree, bukan shortest path.',
@@ -84,7 +104,9 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. BFS standar hanya mencari jarak terpendek pada graf tak berbobot (unweighted).',
         },
       },
-      sources: [{ title: 'Algorithm Design (Kleinberg & Tardos)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Algorithm Design (Kleinberg & Tardos)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
   ],
 
@@ -97,15 +119,28 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Sebuah relasi tabel berada dalam Bentuk Normal Ketiga (3NF) jika memenuhi syarat Bentuk Normal Kedua (2NF) dan...',
       options: [
-        { option_id: 'a', text: 'Semua atribut non-kunci tidak memiliki ketergantungan transitif terhadap primary key' },
-        { option_id: 'b', text: 'Semua atribut bernilai atomik dan tidak ada kelompok berulang (repeating groups)' },
-        { option_id: 'c', text: 'Tidak ada ketergantungan parsial antara atribut non-kunci terhadap sebagian composite key' },
-        { option_id: 'd', text: 'Setiap determinan fungsional merupakan superkey kandidat secara mutlak (BCNF)' },
+        {
+          option_id: 'a',
+          text: 'Semua atribut non-kunci tidak memiliki ketergantungan transitif terhadap primary key',
+        },
+        {
+          option_id: 'b',
+          text: 'Semua atribut bernilai atomik dan tidak ada kelompok berulang (repeating groups)',
+        },
+        {
+          option_id: 'c',
+          text: 'Tidak ada ketergantungan parsial antara atribut non-kunci terhadap sebagian composite key',
+        },
+        {
+          option_id: 'd',
+          text: 'Setiap determinan fungsional merupakan superkey kandidat secara mutlak (BCNF)',
+        },
         { option_id: 'e', text: 'Tabel tidak memiliki relasi foreign key ke tabel master lain' },
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Syarat 3NF adalah memenuhi 2NF dan tidak ada ketergantungan transitif (transitive dependency) di mana atribut non-kunci bergantung pada atribut non-kunci lainnya.',
+        summary:
+          'Syarat 3NF adalah memenuhi 2NF dan tidak ada ketergantungan transitif (transitive dependency) di mana atribut non-kunci bergantung pada atribut non-kunci lainnya.',
         per_option: {
           a: 'Benar. Penghapusan ketergantungan transitif adalah kriteria inti 3NF.',
           b: 'Salah. Ini adalah syarat Bentuk Normal Pertama (1NF).',
@@ -114,7 +149,9 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Foreign key justru diperlukan untuk menjaga integritas referensial antar tabel ternormalisasi.',
         },
       },
-      sources: [{ title: 'Database System Concepts (Silberschatz)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Database System Concepts (Silberschatz)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-02-015',
@@ -123,15 +160,31 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sulit',
       stem: 'Dalam SQL:2003 window function, apa perbedaan mendasar antara fungsi RANK() dan DENSE_RANK() ketika terdapat baris-baris data dengan nilai pemeringkatan yang bernilai sama (tie)?',
       options: [
-        { option_id: 'a', text: 'RANK() memberikan nomor acak, sedangkan DENSE_RANK() mengurutkan berdasarkan nama kolom' },
-        { option_id: 'b', text: 'RANK() melompati nomor urut berikutnya setelah nilai kembar, sedangkan DENSE_RANK() tidak melompati nomor' },
-        { option_id: 'c', text: 'DENSE_RANK() hanya bisa digunakan pada kolom bertipe data numerik integer murni' },
-        { option_id: 'd', text: 'RANK() memerlukan klausa ORDER BY, sedangkan DENSE_RANK() melarang klausa ORDER BY' },
-        { option_id: 'e', text: 'Keduanya menghasilkan luaran yang identik tanpa ada perbedaan algoritma' },
+        {
+          option_id: 'a',
+          text: 'RANK() memberikan nomor acak, sedangkan DENSE_RANK() mengurutkan berdasarkan nama kolom',
+        },
+        {
+          option_id: 'b',
+          text: 'RANK() melompati nomor urut berikutnya setelah nilai kembar, sedangkan DENSE_RANK() tidak melompati nomor',
+        },
+        {
+          option_id: 'c',
+          text: 'DENSE_RANK() hanya bisa digunakan pada kolom bertipe data numerik integer murni',
+        },
+        {
+          option_id: 'd',
+          text: 'RANK() memerlukan klausa ORDER BY, sedangkan DENSE_RANK() melarang klausa ORDER BY',
+        },
+        {
+          option_id: 'e',
+          text: 'Keduanya menghasilkan luaran yang identik tanpa ada perbedaan algoritma',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Jika ada dua nilai sama di peringkat 1, RANK() akan memberi peringkat 1, 1, lalu melompat ke 3. Sementara DENSE_RANK() memberi 1, 1, lalu melanjutkan ke 2 tanpa jeda lompatan.',
+        summary:
+          'Jika ada dua nilai sama di peringkat 1, RANK() akan memberi peringkat 1, 1, lalu melompat ke 3. Sementara DENSE_RANK() memberi 1, 1, lalu melanjutkan ke 2 tanpa jeda lompatan.',
         per_option: {
           a: 'Salah. Pemeringkatan window function deterministik sesuai ORDER BY.',
           b: 'Benar. RANK() meninggalkan celah/gap setelah tie (1,1,3), sedangkan DENSE_RANK() padat tanpa celah (1,1,2).',
@@ -140,7 +193,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Keduanya memiliki perilaku penanganan celah pemeringkatan yang berbeda.',
         },
       },
-      sources: [{ title: 'SQL-99 / SQL-2003 Standard Specifications', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'SQL-99 / SQL-2003 Standard Specifications',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-02-016',
@@ -157,7 +216,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Durability (Daya Tahan) memastikan bahwa begitu transaksi berhasil di-commit, seluruh perubahannya dicatat ke media penyimpanan persisten (seperti Write-Ahead Log/WAL) dan tidak akan hilang meski sistem mati tiba-tiba.',
+        summary:
+          'Durability (Daya Tahan) memastikan bahwa begitu transaksi berhasil di-commit, seluruh perubahannya dicatat ke media penyimpanan persisten (seperti Write-Ahead Log/WAL) dan tidak akan hilang meski sistem mati tiba-tiba.',
         per_option: {
           a: 'Salah. Atomicity menjamin transaksi bersifat all-or-nothing.',
           b: 'Salah. Consistency menjamin transaksi membawa basis data dari satu status valid ke status valid lainnya.',
@@ -166,7 +226,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Availability adalah komponen teorema CAP, bukan pilar transaksi ACID.',
         },
       },
-      sources: [{ title: 'Principles of Transaction Processing (Bernstein & Newcomer)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Principles of Transaction Processing (Bernstein & Newcomer)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 
@@ -187,7 +253,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'BVA menguji tepat pada batas (boundary), tepat di bawah batas (boundary - 1), dan tepat di atas batas (boundary + 1). Untuk rentang 18..35, himpunan ujinya adalah 17, 18, 19 dan 34, 35, 36.',
+        summary:
+          'BVA menguji tepat pada batas (boundary), tepat di bawah batas (boundary - 1), dan tepat di atas batas (boundary + 1). Untuk rentang 18..35, himpunan ujinya adalah 17, 18, 19 dan 34, 35, 36.',
         per_option: {
           a: 'Benar. Kombinasi 17 (invalid bawah), 18 (valid boundary), 19 (valid), serta 34 (valid), 35 (valid boundary), 36 (invalid atas) mewakili BVA 3-titik.',
           b: 'Salah. 0 dan 100 adalah nilai ekstrem jauh, bukan nilai batas ketat.',
@@ -196,7 +263,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Nilai -1 terlalu jauh dan tidak menguji batas atas.',
         },
       },
-      sources: [{ title: 'Software Testing: A Craftsman’s Approach (Jorgensen)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Software Testing: A Craftsman’s Approach (Jorgensen)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-03-015',
@@ -213,7 +286,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Lifeline direpresentasikan sebagai garis vertikal putus-putus yang menunjukkan keberadaan atau daur hidup suatu partisipan/objek dalam diagram sekuens.',
+        summary:
+          'Lifeline direpresentasikan sebagai garis vertikal putus-putus yang menunjukkan keberadaan atau daur hidup suatu partisipan/objek dalam diagram sekuens.',
         per_option: {
           a: 'Salah. Activation bar adalah kotak tipis pada lifeline yang menunjukkan waktu objek aktif mengeksekusi aksi.',
           b: 'Benar. Lifeline adalah garis putus-putus vertikal representasi waktu hidup objek.',
@@ -231,15 +305,31 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sulit',
       stem: 'Prinsip "L" dalam panduan desain berorientasi objek SOLID merujuk pada Liskov Substitution Principle (LSP). Apa intisari pernyataan aturan LSP tersebut?',
       options: [
-        { option_id: 'a', text: 'Setiap modul perangkat lunak harus terbuka untuk modifikasi langsung dan tertutup untuk ekstensi' },
-        { option_id: 'b', text: 'Objek dari superclass harus dapat digantikan oleh objek dari subclass-nya tanpa mengubah kebenaran logis jalannya program' },
-        { option_id: 'c', text: 'Klien tidak boleh dipaksa bergantung pada antarmuka (interface) yang tidak mereka gunakan' },
-        { option_id: 'd', text: 'Modul tingkat tinggi harus bergantung langsung pada detail implementasi modul tingkat rendah' },
-        { option_id: 'e', text: 'Satu kelas hanya boleh memiliki paling banyak satu atribut publik dan satu metode privat' },
+        {
+          option_id: 'a',
+          text: 'Setiap modul perangkat lunak harus terbuka untuk modifikasi langsung dan tertutup untuk ekstensi',
+        },
+        {
+          option_id: 'b',
+          text: 'Objek dari superclass harus dapat digantikan oleh objek dari subclass-nya tanpa mengubah kebenaran logis jalannya program',
+        },
+        {
+          option_id: 'c',
+          text: 'Klien tidak boleh dipaksa bergantung pada antarmuka (interface) yang tidak mereka gunakan',
+        },
+        {
+          option_id: 'd',
+          text: 'Modul tingkat tinggi harus bergantung langsung pada detail implementasi modul tingkat rendah',
+        },
+        {
+          option_id: 'e',
+          text: 'Satu kelas hanya boleh memiliki paling banyak satu atribut publik dan satu metode privat',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Liskov Substitution Principle menyatakan bahwa jika S adalah subtipe dari T, maka objek bertipe T dapat digantikan dengan objek bertipe S tanpa mengubah properti kebenaran program.',
+        summary:
+          'Liskov Substitution Principle menyatakan bahwa jika S adalah subtipe dari T, maka objek bertipe T dapat digantikan dengan objek bertipe S tanpa mengubah properti kebenaran program.',
         per_option: {
           a: 'Salah. Open/Closed Principle menyatakan terbuka untuk ekstensi, tertutup untuk modifikasi.',
           b: 'Benar. Subtipe harus dapat menggantikan supertipe tanpa merusak perilaku sistem.',
@@ -248,7 +338,9 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Ini bukan prinsip rekayasa perangkat lunak yang sah.',
         },
       },
-      sources: [{ title: 'Clean Architecture (Robert C. Martin)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Clean Architecture (Robert C. Martin)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
   ],
 
@@ -269,7 +361,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Klien mengirim SYN, server membalas dengan SYN-ACK, dan klien mengonfirmasi dengan ACK sebelum data aplikasi dapat dikirimkan.',
+        summary:
+          'Klien mengirim SYN, server membalas dengan SYN-ACK, dan klien mengonfirmasi dengan ACK sebelum data aplikasi dapat dikirimkan.',
         per_option: {
           a: 'Benar. Urutan 3-way handshake TCP adalah SYN, SYN-ACK, lalu ACK.',
           b: 'Salah. ACK tidak dikirim pertama kali.',
@@ -295,7 +388,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Thrashing terjadi saat memori fisik tidak cukup menampung working set dari proses yang aktif, sehingga OS terus-menerus mengalami page fault dan paging.',
+        summary:
+          'Thrashing terjadi saat memori fisik tidak cukup menampung working set dari proses yang aktif, sehingga OS terus-menerus mengalami page fault dan paging.',
         per_option: {
           a: 'Salah. Deadlock adalah kondisi saling tunggu sumber daya tanpa ada kemajuan.',
           b: 'Benar. Thrashing adalah kondisi sibuk swap/paging akibat overcommitment RAM.',
@@ -304,7 +398,9 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Spooling adalah antrean penyimpanan sementara tugas I/O (seperti print spooler).',
         },
       },
-      sources: [{ title: 'Operating System Concepts (Silberschatz)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Operating System Concepts (Silberschatz)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-04-016',
@@ -321,7 +417,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'OSPF adalah link-state routing protocol yang menjalankan algoritma Dijkstra SPF dan mendesain topologi jaringan berskala besar ke dalam hierarki area dengan Area 0 sebagai inti backbone.',
+        summary:
+          'OSPF adalah link-state routing protocol yang menjalankan algoritma Dijkstra SPF dan mendesain topologi jaringan berskala besar ke dalam hierarki area dengan Area 0 sebagai inti backbone.',
         per_option: {
           a: 'Salah. RIPv2 adalah distance-vector protocol berbasis hop count (maksimum 15 hop).',
           b: 'Salah. BGP adalah path-vector protocol yang digunakan untuk routing antar Autonomous System (inter-domain).',
@@ -351,7 +448,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Pengirim mengenkripsi hash dokumen dengan private key miliknya sendiri. Penerima memverifikasi keabsahan tanda tangan menggunakan public key pengirim.',
+        summary:
+          'Pengirim mengenkripsi hash dokumen dengan private key miliknya sendiri. Penerima memverifikasi keabsahan tanda tangan menggunakan public key pengirim.',
         per_option: {
           a: 'Benar. Digital signature dibuat menggunakan private key pengirim sehingga hanya pengirim sah yang bisa menghasilkannya.',
           b: 'Salah. Public key pengirim digunakan penerima untuk memverifikasi signature.',
@@ -360,7 +458,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Kunci CA menandatangani sertifikat digital X.509, bukan dokumen transaksi pengguna.',
         },
       },
-      sources: [{ title: 'Cryptography and Network Security (Stallings)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Cryptography and Network Security (Stallings)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-05-015',
@@ -377,7 +481,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Cross-Site Scripting (XSS) terjadi ketika input pengguna yang tidak disanitasi dirender langsung ke halaman web, memungkinkan injeksi skrip berbahaya pada browser korban.',
+        summary:
+          'Cross-Site Scripting (XSS) terjadi ketika input pengguna yang tidak disanitasi dirender langsung ke halaman web, memungkinkan injeksi skrip berbahaya pada browser korban.',
         per_option: {
           a: 'Salah. SQL Injection menargetkan basis data di server melalui sintaks SQL.',
           b: 'Benar. XSS mengeksekusi skrip berbahaya di peramban pengguna lain.',
@@ -395,15 +500,28 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sulit',
       stem: 'Berdasarkan standar manajemen insiden keamanan informasi NIST SP 800-61 Rev. 2, apa tahapan yang harus segera dilakukan setelah insiden keamanan berhasil dideteksi dan dianalisis tingkat keparahannya?',
       options: [
-        { option_id: 'a', text: 'Penetapan Lingkup & Penahanan (Containment), Eradikasi, dan Pemulihan (Recovery)' },
-        { option_id: 'b', text: 'Evaluasi Pasca Insiden (Post-Incident Activity) dan penulisan laporan penutupan' },
+        {
+          option_id: 'a',
+          text: 'Penetapan Lingkup & Penahanan (Containment), Eradikasi, dan Pemulihan (Recovery)',
+        },
+        {
+          option_id: 'b',
+          text: 'Evaluasi Pasca Insiden (Post-Incident Activity) dan penulisan laporan penutupan',
+        },
         { option_id: 'c', text: 'Penyusunan Kebijakan Kemanan Baru dan pengadaan alat monitoring' },
-        { option_id: 'd', text: 'Menghapus seluruh rekaman log server untuk menghilangkan jejak penyerang' },
-        { option_id: 'e', text: 'Menyerahkan penanganan insiden sepenuhnya kepada penyedia cloud pihak ketiga tanpa dokumentasi' },
+        {
+          option_id: 'd',
+          text: 'Menghapus seluruh rekaman log server untuk menghilangkan jejak penyerang',
+        },
+        {
+          option_id: 'e',
+          text: 'Menyerahkan penanganan insiden sepenuhnya kepada penyedia cloud pihak ketiga tanpa dokumentasi',
+        },
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Siklus hidup insiden NIST SP 800-61 terdiri dari: 1) Preparation, 2) Detection & Analysis, 3) Containment, Eradication & Recovery, 4) Post-Incident Activity.',
+        summary:
+          'Siklus hidup insiden NIST SP 800-61 terdiri dari: 1) Preparation, 2) Detection & Analysis, 3) Containment, Eradication & Recovery, 4) Post-Incident Activity.',
         per_option: {
           a: 'Benar. Tahap Containment, Eradication, dan Recovery adalah langkah operasional langsung pasca deteksi.',
           b: 'Salah. Post-incident activity dilakukan setelah sistem berhasil dipulihkan secara penuh.',
@@ -412,7 +530,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Prosedur CSIRT melarang pengabaian dokumentasi dan pelimpahan tanpa kendali.',
         },
       },
-      sources: [{ title: 'NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'NIST SP 800-61 Rev. 2 Computer Security Incident Handling Guide',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 
@@ -425,15 +549,28 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'mudah',
       stem: 'Dalam model Shared Responsibility Model pada layanan Infrastructure as a Service (IaaS), tanggung jawab manakah yang menjadi kewajiban mutlak pengguna (konsumen cloud), bukan penyedia cloud?',
       options: [
-        { option_id: 'a', text: 'Pengelolaan keamanan fisik pusat data (data center physical security)' },
-        { option_id: 'b', text: 'Patching keamanan sistem operasi tamu (guest OS), aplikasi, dan konfigurasi firewall virtual' },
-        { option_id: 'c', text: 'Pemeliharaan perangkat keras server fisik dan kabel jaringan data center' },
+        {
+          option_id: 'a',
+          text: 'Pengelolaan keamanan fisik pusat data (data center physical security)',
+        },
+        {
+          option_id: 'b',
+          text: 'Patching keamanan sistem operasi tamu (guest OS), aplikasi, dan konfigurasi firewall virtual',
+        },
+        {
+          option_id: 'c',
+          text: 'Pemeliharaan perangkat keras server fisik dan kabel jaringan data center',
+        },
         { option_id: 'd', text: 'Pembaruan firmware hypervisor fisik infrastruktur' },
-        { option_id: 'e', text: 'Pengelolaan pasokan daya cadangan genset dan pendingin ruangan gedung' },
+        {
+          option_id: 'e',
+          text: 'Pengelolaan pasokan daya cadangan genset dan pendingin ruangan gedung',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Pada IaaS, penyedia bertanggung jawab atas keamanan fisik data center, server, dan hypervisor ("security of the cloud"), sedangkan pengguna bertanggung jawab atas guest OS, konfigurasi jaringan virtual, dan data ("security in the cloud").',
+        summary:
+          'Pada IaaS, penyedia bertanggung jawab atas keamanan fisik data center, server, dan hypervisor ("security of the cloud"), sedangkan pengguna bertanggung jawab atas guest OS, konfigurasi jaringan virtual, dan data ("security in the cloud").',
         per_option: {
           a: 'Salah. Keamanan fisik fasilitas data center adalah tanggung jawab mutlak cloud provider.',
           b: 'Benar. Patching OS tamu, aplikasi, dan firewall virtual adalah tanggung jawab pengguna pada model IaaS.',
@@ -442,7 +579,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Infrastruktur kelistrikan dan pendinginan adalah kewajiban provider.',
         },
       },
-      sources: [{ title: 'Cloud Security Alliance (CSA) Security Guidance v4.0', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Cloud Security Alliance (CSA) Security Guidance v4.0',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-06-015',
@@ -451,15 +594,31 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Apa perbedaan arsitektural utama antara kontainerisasi (seperti Docker) dibandingkan mesin virtual tradisional (Virtual Machine berbasis Hypervisor)?',
       options: [
-        { option_id: 'a', text: 'Kontainer berbagi kernel sistem operasi host yang sama dan mengisolasi ruang pengguna (user space)' },
-        { option_id: 'b', text: 'Kontainer memerlukan sistem operasi tamu (guest OS) lengkap berukuran gigabyte di setiap instansi' },
-        { option_id: 'c', text: 'Mesin virtual memiliki waktu booting yang jauh lebih cepat dalam hitungan milidetik' },
-        { option_id: 'd', text: 'Kontainer hanya dapat dijalankan di atas perangkat keras bare-metal tanpa sistem operasi' },
-        { option_id: 'e', text: 'Mesin virtual tidak menggunakan hypervisor untuk alokasi memori dan CPU' },
+        {
+          option_id: 'a',
+          text: 'Kontainer berbagi kernel sistem operasi host yang sama dan mengisolasi ruang pengguna (user space)',
+        },
+        {
+          option_id: 'b',
+          text: 'Kontainer memerlukan sistem operasi tamu (guest OS) lengkap berukuran gigabyte di setiap instansi',
+        },
+        {
+          option_id: 'c',
+          text: 'Mesin virtual memiliki waktu booting yang jauh lebih cepat dalam hitungan milidetik',
+        },
+        {
+          option_id: 'd',
+          text: 'Kontainer hanya dapat dijalankan di atas perangkat keras bare-metal tanpa sistem operasi',
+        },
+        {
+          option_id: 'e',
+          text: 'Mesin virtual tidak menggunakan hypervisor untuk alokasi memori dan CPU',
+        },
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Kontainer berbagi host OS kernel dan memanfaatkan fitur kernel Linux seperti cgroups dan namespaces untuk isolasi proses, sehingga sangat ringan dan cepat dibandingkan VM yang membawa OS tamu mandiri.',
+        summary:
+          'Kontainer berbagi host OS kernel dan memanfaatkan fitur kernel Linux seperti cgroups dan namespaces untuk isolasi proses, sehingga sangat ringan dan cepat dibandingkan VM yang membawa OS tamu mandiri.',
         per_option: {
           a: 'Benar. Kontainer berbagi kernel host OS sehingga ringan dan efisien.',
           b: 'Salah. VM yang memerlukan guest OS lengkap, bukan kontainer.',
@@ -468,7 +627,9 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. VM mutlak membutuhkan hypervisor (Type-1 atau Type-2).',
         },
       },
-      sources: [{ title: 'Docker Deep Dive (Nigel Poulton)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Docker Deep Dive (Nigel Poulton)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-06-016',
@@ -477,15 +638,28 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sulit',
       stem: 'Dalam perancangan sistem cloud tangguh (disaster recovery), istilah Recovery Time Objective (RTO) mengacu pada...',
       options: [
-        { option_id: 'a', text: 'Jumlah toleransi kehilangan data maksimum yang dapat diterima dalam hitungan satuan waktu' },
-        { option_id: 'b', text: 'Target durasi waktu maksimum yang diizinkan untuk memulihkan layanan kembali operasional setelah insiden bencana' },
-        { option_id: 'c', text: 'Biaya operasional bulanan yang dikeluarkan untuk menyewa server replikasi data' },
+        {
+          option_id: 'a',
+          text: 'Jumlah toleransi kehilangan data maksimum yang dapat diterima dalam hitungan satuan waktu',
+        },
+        {
+          option_id: 'b',
+          text: 'Target durasi waktu maksimum yang diizinkan untuk memulihkan layanan kembali operasional setelah insiden bencana',
+        },
+        {
+          option_id: 'c',
+          text: 'Biaya operasional bulanan yang dikeluarkan untuk menyewa server replikasi data',
+        },
         { option_id: 'd', text: 'Frekuensi penjadwalan pencadangan data otomatis per 24 jam' },
-        { option_id: 'e', text: 'Tingkat utilisasi CPU rata-rata pada kluster sebelum autoscaling dipicu' },
+        {
+          option_id: 'e',
+          text: 'Tingkat utilisasi CPU rata-rata pada kluster sebelum autoscaling dipicu',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'RTO adalah target durasi waktu pemulihan sistem sejak insiden terjadi hingga layanan kembali online. RPO (Recovery Point Objective) adalah toleransi batas kehilangan data.',
+        summary:
+          'RTO adalah target durasi waktu pemulihan sistem sejak insiden terjadi hingga layanan kembali online. RPO (Recovery Point Objective) adalah toleransi batas kehilangan data.',
         per_option: {
           a: 'Salah. Ini adalah definisi Recovery Point Objective (RPO).',
           b: 'Benar. RTO adalah durasi waktu maksimal sistem harus pulih dan berjalan kembali.',
@@ -494,7 +668,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Ini adalah metrik auto-scaling threshold.',
         },
       },
-      sources: [{ title: 'AWS Well-Architected Framework - Reliability Pillar', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'AWS Well-Architected Framework - Reliability Pillar',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 
@@ -515,7 +695,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Akurasi sangat menyesatkan pada kelas timpang, karena model bodoh yang selalu memprediksi "sah" akan secara otomatis mendapat akurasi 99,5% tanpa pernah mendeteksi satu pun kasus fraud.',
+        summary:
+          'Akurasi sangat menyesatkan pada kelas timpang, karena model bodoh yang selalu memprediksi "sah" akan secara otomatis mendapat akurasi 99,5% tanpa pernah mendeteksi satu pun kasus fraud.',
         per_option: {
           a: 'Benar. Accuracy paradox membuat model nir-manfaat tampak berkinerja sempurna pada data imbalanced.',
           b: 'Salah. Precision fokus pada seberapa tepat prediksi kelas positif.',
@@ -524,7 +705,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. AUC-ROC mengukur kemampuan diskriminasi model lintas ambang probabilitas.',
         },
       },
-      sources: [{ title: 'Hands-On Machine Learning with Scikit-Learn (Geron)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Hands-On Machine Learning with Scikit-Learn (Geron)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-07-015',
@@ -541,7 +728,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Fact table berada di tengah star schema, memuat pengukuran numerik kuantitatif (fakta) dan foreign keys yang merujuk ke tabel dimensi di sekelilingnya.',
+        summary:
+          'Fact table berada di tengah star schema, memuat pengukuran numerik kuantitatif (fakta) dan foreign keys yang merujuk ke tabel dimensi di sekelilingnya.',
         per_option: {
           a: 'Benar. Fact table adalah inti dari pemodelan dimensional yang menyimpan metrik bisnis.',
           b: 'Salah. Dimension table mengelilingi fact table dan menyimpan atribut kontekstual (siapa, kapan, di mana).',
@@ -550,7 +738,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Aggregate view adalah objek kueri turunan yang diringkas.',
         },
       },
-      sources: [{ title: 'The Data Warehouse Toolkit (Ralph Kimball)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'The Data Warehouse Toolkit (Ralph Kimball)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-07-016',
@@ -567,7 +761,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Lasso (Least Absolute Shrinkage and Selection Operator) menggunakan penalti L1 yang memaksa koefisien fitur yang tidak signifikan menjadi tepat nol, berfungsi sekaligus sebagai seleksi fitur otomatis.',
+        summary:
+          'Lasso (Least Absolute Shrinkage and Selection Operator) menggunakan penalti L1 yang memaksa koefisien fitur yang tidak signifikan menjadi tepat nol, berfungsi sekaligus sebagai seleksi fitur otomatis.',
         per_option: {
           a: 'Salah. Ridge menggunakan penalti kuadrat L2 yang mengecilkan koefisien mendekati nol tetapi jarang menjadikannya tepat nol.',
           b: 'Benar. Lasso menggunakan penalti absolut L1 dan menghasilkan model jarang (sparse).',
@@ -576,7 +771,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. K-Means adalah algoritma clustering tanpa supervisi.',
         },
       },
-      sources: [{ title: 'The Elements of Statistical Learning (Hastie et al.)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'The Elements of Statistical Learning (Hastie et al.)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 
@@ -597,7 +798,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Product Owner bertanggung jawab memaksimalkan nilai bisnis produk dan menjadi pemilik tunggal yang memprioritaskan item pada Product Backlog.',
+        summary:
+          'Product Owner bertanggung jawab memaksimalkan nilai bisnis produk dan menjadi pemilik tunggal yang memprioritaskan item pada Product Backlog.',
         per_option: {
           a: 'Salah. Scrum Master memfasilitasi proses Scrum dan menghilangkan hambatan (impediments).',
           b: 'Benar. Product Owner bertanggung jawab atas nilai produk dan prioritas backlog.',
@@ -606,7 +808,9 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Scrum tidak mengenal hierarki QA lead terpisah dalam tim Scrum.',
         },
       },
-      sources: [{ title: 'The Scrum Guide (Schwaber & Sutherland)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'The Scrum Guide (Schwaber & Sutherland)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-08-015',
@@ -615,15 +819,28 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Dalam manajemen proyek menggunakan metode Critical Path Method (CPM), apa konsekuensi langsung jika salah satu aktivitas yang berada pada jalur kritis (critical path) mengalami keterlambatan durasi pelaksanaan?',
       options: [
-        { option_id: 'a', text: 'Total durasi penyelesaian proyek secara keseluruhan akan ikut mengalami keterlambatan secara langsung' },
-        { option_id: 'b', text: 'Aktivitas tersebut dapat ditunda menggunakan nilai float (slack) positif tanpa mengubah jadwal akhir' },
-        { option_id: 'c', text: 'Anggaran proyek otomatis bertambah dua kali lipat tanpa perlu persetujuan perubahan' },
-        { option_id: 'd', text: 'Seluruh aktivitas lain yang tidak di jalur kritis otomatis dibatalkan' },
+        {
+          option_id: 'a',
+          text: 'Total durasi penyelesaian proyek secara keseluruhan akan ikut mengalami keterlambatan secara langsung',
+        },
+        {
+          option_id: 'b',
+          text: 'Aktivitas tersebut dapat ditunda menggunakan nilai float (slack) positif tanpa mengubah jadwal akhir',
+        },
+        {
+          option_id: 'c',
+          text: 'Anggaran proyek otomatis bertambah dua kali lipat tanpa perlu persetujuan perubahan',
+        },
+        {
+          option_id: 'd',
+          text: 'Seluruh aktivitas lain yang tidak di jalur kritis otomatis dibatalkan',
+        },
         { option_id: 'e', text: 'Tidak ada pengaruh apa pun terhadap tanggal serah terima proyek' },
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Jalur kritis adalah rangkaian aktivitas terpanjang dengan total float bernilai nol (zero slack). Keterlambatan apa pun pada aktivitas jalur kritis akan menunda tanggal penyelesaian akhir proyek.',
+        summary:
+          'Jalur kritis adalah rangkaian aktivitas terpanjang dengan total float bernilai nol (zero slack). Keterlambatan apa pun pada aktivitas jalur kritis akan menunda tanggal penyelesaian akhir proyek.',
         per_option: {
           a: 'Benar. Karena float = 0, keterlambatan pada jalur kritis langsung menggeser jadwal akhir proyek.',
           b: 'Salah. Aktivitas jalur kritis memiliki zero float, tidak memiliki float positif.',
@@ -649,7 +866,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'COBIT 2019 membedakan Tata Kelola (Governance) yang memuat domain EDM (Evaluate, Direct, Monitor) dengan Manajemen yang terdiri dari APO, BAI, DSS, dan MEA.',
+        summary:
+          'COBIT 2019 membedakan Tata Kelola (Governance) yang memuat domain EDM (Evaluate, Direct, Monitor) dengan Manajemen yang terdiri dari APO, BAI, DSS, dan MEA.',
         per_option: {
           a: 'Benar. EDM adalah satu-satunya domain Governance murni dalam COBIT 2019.',
           b: 'Salah. APO adalah domain manajemen perancangan strategi.',
@@ -658,7 +876,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. MEA adalah domain manajemen pemantauan internal operasional.',
         },
       },
-      sources: [{ title: 'COBIT 2019 Framework: Governance and Management Objectives (ISACA)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'COBIT 2019 Framework: Governance and Management Objectives (ISACA)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 
@@ -672,14 +896,24 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       stem: 'Sesuai dengan Peraturan Presiden No. 95 Tahun 2018 tentang SPBE, Arsitektur SPBE Nasional disusun ke dalam berapa domain utama tata kelola dan keterpaduan layanan digital pemerintah?',
       options: [
         { option_id: 'a', text: '3 domain (Infrastruktur, Aplikasi, Data)' },
-        { option_id: 'b', text: '6 domain (Proses Bisnis, Data dan Informasi, Layanan SPBE, Aplikasi SPBE, Infrastruktur SPBE, dan Keamanan SPBE)' },
-        { option_id: 'c', text: '8 domain (Kepemimpinan, Regulasi, Anggaran, Pegawai, Hardware, Software, Jaringan, Evaluasi)' },
+        {
+          option_id: 'b',
+          text: '6 domain (Proses Bisnis, Data dan Informasi, Layanan SPBE, Aplikasi SPBE, Infrastruktur SPBE, dan Keamanan SPBE)',
+        },
+        {
+          option_id: 'c',
+          text: '8 domain (Kepemimpinan, Regulasi, Anggaran, Pegawai, Hardware, Software, Jaringan, Evaluasi)',
+        },
         { option_id: 'd', text: '4 domain (Front-Office, Back-Office, Middleware, Database)' },
-        { option_id: 'e', text: '5 domain (Perencanaan, Pengadaan, Penerapan, Audit, Pengakhiran)' },
+        {
+          option_id: 'e',
+          text: '5 domain (Perencanaan, Pengadaan, Penerapan, Audit, Pengakhiran)',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Perpres 95/2018 menetapkan 6 domain Arsitektur SPBE: 1) Domain Proses Bisnis, 2) Domain Data dan Informasi, 3) Domain Layanan SPBE, 4) Domain Aplikasi SPBE, 5) Domain Infrastruktur SPBE, dan 6) Domain Keamanan SPBE.',
+        summary:
+          'Perpres 95/2018 menetapkan 6 domain Arsitektur SPBE: 1) Domain Proses Bisnis, 2) Domain Data dan Informasi, 3) Domain Layanan SPBE, 4) Domain Aplikasi SPBE, 5) Domain Infrastruktur SPBE, dan 6) Domain Keamanan SPBE.',
         per_option: {
           a: 'Salah. Terlalu sempit dan mengabaikan proses bisnis, layanan, serta keamanan.',
           b: 'Benar. Enam domain Arsitektur SPBE sesuai Pasal 10 Perpres 95/2018.',
@@ -688,7 +922,9 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Ini tahapan siklus proyek, bukan domain arsitektur.',
         },
       },
-      sources: [{ title: 'Perpres No. 95 Tahun 2018 tentang SPBE', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Perpres No. 95 Tahun 2018 tentang SPBE', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-09-015',
@@ -705,7 +941,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Pusat Data Nasional (PDN) adalah infrastruktur SPBE yang digunakan untuk penempatan sistem elektronik dan data bersama instansi pusat dan daerah.',
+        summary:
+          'Pusat Data Nasional (PDN) adalah infrastruktur SPBE yang digunakan untuk penempatan sistem elektronik dan data bersama instansi pusat dan daerah.',
         per_option: {
           a: 'Benar. Pusat Data Nasional adalah infrastruktur bersama sesuai amanat Perpres 95/2018 dan Perpres 132/2022.',
           b: 'Salah. SIE adalah jenis aplikasi analitik pimpinan.',
@@ -714,7 +951,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Pembangunan server mandiri justru dibatasi demi efisiensi dan interoperabilitas terpusat.',
         },
       },
-      sources: [{ title: 'Perpres No. 132 Tahun 2022 tentang Arsitektur SPBE Nasional', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Perpres No. 132 Tahun 2022 tentang Arsitektur SPBE Nasional',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-09-016',
@@ -731,7 +974,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Predikat indeks evaluasi SPBE KemenPANRB: Kurang (< 1,80), Cukup (1,80 - 2,59), Baik (2,60 - 3,49), Sangat Baik (3,50 - 4,19), dan Memuaskan (4,20 - 5,00).',
+        summary:
+          'Predikat indeks evaluasi SPBE KemenPANRB: Kurang (< 1,80), Cukup (1,80 - 2,59), Baik (2,60 - 3,49), Sangat Baik (3,50 - 4,19), dan Memuaskan (4,20 - 5,00).',
         per_option: {
           a: 'Salah. Predikat untuk rentang 1,80 - 2,59 adalah "Cukup".',
           b: 'Salah. Predikat untuk rentang 2,60 - 3,49 adalah "Baik".',
@@ -740,7 +984,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Nilai < 1,80 berpredikat "Kurang".',
         },
       },
-      sources: [{ title: 'PermenPANRB No. 59 Tahun 2020 tentang Pedoman Evaluasi SPBE', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'PermenPANRB No. 59 Tahun 2020 tentang Pedoman Evaluasi SPBE',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 
@@ -755,13 +1005,23 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       options: [
         { option_id: 'a', text: 'Data yang dihasilkan harus memenuhi Standar Data' },
         { option_id: 'b', text: 'Data yang dihasilkan harus memiliki Metadata' },
-        { option_id: 'c', text: 'Data yang dihasilkan harus memenuhi kaidah Interoperabilitas Data' },
-        { option_id: 'd', text: 'Data yang dihasilkan harus menggunakan Kode Referensi dan/atau Data Induk' },
-        { option_id: 'e', text: 'Data yang dihasilkan harus dimonitisasi untuk menghasilkan Penerimaan Negara Bukan Pajak (PNBP)' },
+        {
+          option_id: 'c',
+          text: 'Data yang dihasilkan harus memenuhi kaidah Interoperabilitas Data',
+        },
+        {
+          option_id: 'd',
+          text: 'Data yang dihasilkan harus menggunakan Kode Referensi dan/atau Data Induk',
+        },
+        {
+          option_id: 'e',
+          text: 'Data yang dihasilkan harus dimonitisasi untuk menghasilkan Penerimaan Negara Bukan Pajak (PNBP)',
+        },
       ],
       answer_key: 'e',
       explanation: {
-        summary: 'Empat prinsip Satu Data Indonesia (Pasal 5 Perpres 39/2019) adalah: 1) Standar Data, 2) Metadata, 3) Interoperabilitas Data, dan 4) Kode Referensi dan/atau Data Induk.',
+        summary:
+          'Empat prinsip Satu Data Indonesia (Pasal 5 Perpres 39/2019) adalah: 1) Standar Data, 2) Metadata, 3) Interoperabilitas Data, dan 4) Kode Referensi dan/atau Data Induk.',
         per_option: {
           a: 'Salah. Standar data adalah prinsip sah SDI.',
           b: 'Salah. Metadata adalah prinsip sah SDI.',
@@ -770,7 +1030,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Benar. SDI ditujukan untuk keterpaduan perencanaan pembangunan negara, bukan monetisasi komersial PNBP.',
         },
       },
-      sources: [{ title: 'Perpres No. 39 Tahun 2019 tentang Satu Data Indonesia', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Perpres No. 39 Tahun 2019 tentang Satu Data Indonesia',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-10-015',
@@ -787,7 +1053,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Produsen Data adalah unit kerja/instansi yang menghasilkan data. Walidata bertugas mengumpulkan, memeriksa kepatuhan standar, dan mengelola data yang dihasilkan oleh Produsen Data.',
+        summary:
+          'Produsen Data adalah unit kerja/instansi yang menghasilkan data. Walidata bertugas mengumpulkan, memeriksa kepatuhan standar, dan mengelola data yang dihasilkan oleh Produsen Data.',
         per_option: {
           a: 'Salah. Walidata memeriksa dan mengelola data dari produsen (misal Diskominfo di daerah).',
           b: 'Benar. Produsen Data adalah instansi pembuat/penghasil data.',
@@ -796,7 +1063,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Konsumen data publik adalah pengguna data hilir.',
         },
       },
-      sources: [{ title: 'Perpres No. 39 Tahun 2019 tentang Satu Data Indonesia', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Perpres No. 39 Tahun 2019 tentang Satu Data Indonesia',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-10-016',
@@ -805,15 +1078,25 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sulit',
       stem: 'Untuk memenuhi prinsip Interoperabilitas Data dalam SPBE dan Satu Data Indonesia, pertukaran data antar-layanan elektronik pemerintah diwajibkan menggunakan standar antarmuka...',
       options: [
-        { option_id: 'a', text: 'File dokumen terenkripsi biner proprietary yang dibuka manual oleh operator' },
-        { option_id: 'b', text: 'Application Programming Interface (API) terbuka dengan format data standar yang dapat dibaca mesin (machine-readable) seperti JSON atau XML' },
-        { option_id: 'c', text: 'Pencetakan berkas fisik kertas yang dipindai (scan) menjadi PDF gambar statis' },
+        {
+          option_id: 'a',
+          text: 'File dokumen terenkripsi biner proprietary yang dibuka manual oleh operator',
+        },
+        {
+          option_id: 'b',
+          text: 'Application Programming Interface (API) terbuka dengan format data standar yang dapat dibaca mesin (machine-readable) seperti JSON atau XML',
+        },
+        {
+          option_id: 'c',
+          text: 'Pencetakan berkas fisik kertas yang dipindai (scan) menjadi PDF gambar statis',
+        },
         { option_id: 'd', text: 'Pengiriman hard disk eksternal fisik melalui kurir resmi dinas' },
         { option_id: 'e', text: 'Penyalinan tabel manual antar monitor operator loket' },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Interoperabilitas mensyaratkan data dapat dibagi pakaikan secara otomatis antar sistem melalui API dengan format standar terbaca mesin (machine-readable data exchange).',
+        summary:
+          'Interoperabilitas mensyaratkan data dapat dibagi pakaikan secara otomatis antar sistem melalui API dengan format standar terbaca mesin (machine-readable data exchange).',
         per_option: {
           a: 'Salah. Format tertutup/proprietary menghambat keterpaduan sistem.',
           b: 'Benar. API terbuka dengan format JSON/XML machine-readable adalah standar interoperabilitas SPBE.',
@@ -822,7 +1105,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Entry manual melanggar otomasi pertukaran data sistemik.',
         },
       },
-      sources: [{ title: 'Perpres No. 95 Tahun 2018 & Perpres No. 39 Tahun 2019', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Perpres No. 95 Tahun 2018 & Perpres No. 39 Tahun 2019',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 
@@ -836,14 +1125,21 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       stem: 'Berdasarkan Undang-Undang No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP), dasar pemrosesan data pribadi yang paling lazim digunakan dalam penyelenggaraan pelayanan publik oleh instansi pemerintah adalah...',
       options: [
         { option_id: 'a', text: 'Persetujuan komersial yang dibeli dari pihak ketiga' },
-        { option_id: 'b', text: 'Pemenuhan kewajiban hukum dari Pengendali Data Pribadi sesuai dengan ketentuan peraturan perundang-undangan' },
-        { option_id: 'c', text: 'Kepentingan pribadi pimpinan instansi tanpa dasar peraturan formal' },
+        {
+          option_id: 'b',
+          text: 'Pemenuhan kewajiban hukum dari Pengendali Data Pribadi sesuai dengan ketentuan peraturan perundang-undangan',
+        },
+        {
+          option_id: 'c',
+          text: 'Kepentingan pribadi pimpinan instansi tanpa dasar peraturan formal',
+        },
         { option_id: 'd', text: 'Pemuatan otomatis di media sosial untuk transparansi mutlak' },
         { option_id: 'e', text: 'Asas praduga bersalah dalam penyelidikan administratif' },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Pasal 20 UU PDP menyatakan pemrosesan data pribadi didasarkan pada: persetujuan yang sah, pemenuhan kewajiban perjanjian, pemenuhan kewajiban hukum pengendali data, pelindungan kepentingan vital, atau pelaksanaan tugas kewenangan berdasarkan UU.',
+        summary:
+          'Pasal 20 UU PDP menyatakan pemrosesan data pribadi didasarkan pada: persetujuan yang sah, pemenuhan kewajiban perjanjian, pemenuhan kewajiban hukum pengendali data, pelindungan kepentingan vital, atau pelaksanaan tugas kewenangan berdasarkan UU.',
         per_option: {
           a: 'Salah. Jual beli persetujuan pihak ketiga dilarang keras.',
           b: 'Benar. Instansi pemerintah memproses data warga atas dasar pemenuhan kewajiban hukum dan wewenang undang-undang.',
@@ -852,7 +1148,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Bukan dasar hukum pemrosesan data.',
         },
       },
-      sources: [{ title: 'UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-11-015',
@@ -861,15 +1163,31 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'mudah',
       stem: 'Manakah di bawah ini yang merupakan hak konstitusional Subjek Data Pribadi sebagaimana diatur secara tegas dalam Bab IV UU Pelindungan Data Pribadi (UU PDP)?',
       options: [
-        { option_id: 'a', text: 'Hak untuk meminta ganti rugi materiil tanpa batas atas setiap jenis kueri data' },
-        { option_id: 'b', text: 'Hak untuk mendapatkan informasi mengenai kejelasan identitas pengendali, dasar kepentingan hukum, dan tujuan permintaan data pribadi' },
-        { option_id: 'c', text: 'Hak untuk menghapus data rekam jejak vonis pidana di database pengadilan secara sepihak' },
-        { option_id: 'd', text: 'Hak untuk mematikan jaringan telekomunikasi nasional jika datanya dicatat dinas kependudukan' },
-        { option_id: 'e', text: 'Hak untuk menjual data pribadi rekan kerja kepada biro riset asing' },
+        {
+          option_id: 'a',
+          text: 'Hak untuk meminta ganti rugi materiil tanpa batas atas setiap jenis kueri data',
+        },
+        {
+          option_id: 'b',
+          text: 'Hak untuk mendapatkan informasi mengenai kejelasan identitas pengendali, dasar kepentingan hukum, dan tujuan permintaan data pribadi',
+        },
+        {
+          option_id: 'c',
+          text: 'Hak untuk menghapus data rekam jejak vonis pidana di database pengadilan secara sepihak',
+        },
+        {
+          option_id: 'd',
+          text: 'Hak untuk mematikan jaringan telekomunikasi nasional jika datanya dicatat dinas kependudukan',
+        },
+        {
+          option_id: 'e',
+          text: 'Hak untuk menjual data pribadi rekan kerja kepada biro riset asing',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Pasal 5 UU PDP menjamin hak subjek data untuk mendapatkan informasi mengenai tujuan pemrosesan, akuntabilitas pengendali data, dan kejelasan dasar hukum.',
+        summary:
+          'Pasal 5 UU PDP menjamin hak subjek data untuk mendapatkan informasi mengenai tujuan pemrosesan, akuntabilitas pengendali data, dan kejelasan dasar hukum.',
         per_option: {
           a: 'Salah. Ganti rugi diatur sesuai mekanisme gugatan hukum yang proporsional.',
           b: 'Benar. Hak mendapatkan transparansi informasi pemrosesan dijamin dalam Pasal 5 UU PDP.',
@@ -878,7 +1196,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Menjual data orang lain adalah tindak pidana PDP.',
         },
       },
-      sources: [{ title: 'UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-11-016',
@@ -895,7 +1219,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Pasal 31 UU ITE mengatur larangan intersepsi/penyadapan tanpa hak terhadap informasi atau dokumen elektronik. Pasal 30 mengatur illegal access, Pasal 33 perusakan sistem, dan Pasal 35 manipulasi data.',
+        summary:
+          'Pasal 31 UU ITE mengatur larangan intersepsi/penyadapan tanpa hak terhadap informasi atau dokumen elektronik. Pasal 30 mengatur illegal access, Pasal 33 perusakan sistem, dan Pasal 35 manipulasi data.',
         per_option: {
           a: 'Salah. Pasal 27 mengatur muatan penghinaan/pencemaran nama baik dan kesusilaan.',
           b: 'Salah. Pasal 30 mengatur akses ilegal (illegal access) ke komputer orang lain.',
@@ -904,7 +1229,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Pasal 35 mengatur pemalsuan/manipulasi dokumen elektronik agar dianggap otentik.',
         },
       },
-      sources: [{ title: 'UU No. 1 Tahun 2024 tentang Perubahan Kedua UU ITE', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'UU No. 1 Tahun 2024 tentang Perubahan Kedua UU ITE',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 
@@ -925,7 +1256,8 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Metode STAR adalah teknik wawancara terstruktur yang terdiri dari Situation (konteks masalah), Task (tanggung jawab kandidat), Action (langkah nyata yang diambil), dan Result (hasil terukur yang dicapai).',
+        summary:
+          'Metode STAR adalah teknik wawancara terstruktur yang terdiri dari Situation (konteks masalah), Task (tanggung jawab kandidat), Action (langkah nyata yang diambil), dan Result (hasil terukur yang dicapai).',
         per_option: {
           a: 'Benar. STAR = Situation, Task, Action, Result.',
           b: 'Salah. Bukan kepanjangan dari metode behavioral STAR.',
@@ -934,7 +1266,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Ini istilah pengujian perangkat lunak.',
         },
       },
-      sources: [{ title: 'Behavioral Interviewing Guidelines (OPM / BKN)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Behavioral Interviewing Guidelines (OPM / BKN)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-12-015',
@@ -943,15 +1281,31 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Ketika mempresentasikan proyek sistem informasi pada uji portofolio praktik kerja, praktik terbaik manakah yang menunjukkan profesionalisme dan pemahaman tata kelola rekayasa perangkat lunak modern?',
       options: [
-        { option_id: 'a', text: 'Hanya menunjukkan antarmuka visual tanpa dapat menjelaskan arsitektur database, diagram alur, dan riwayat commit version control' },
-        { option_id: 'b', text: 'Menyertakan dokumentasi arsitektur sistem, skema database, instruksi instalasi (README), unit test otomatis, serta penjelasan keputusan teknologi yang diambil' },
-        { option_id: 'c', text: 'Menolak memperlihatkan source code karena mengklaim seluruh baris kode adalah hak cipta mutlak pribadi yang rahasia' },
-        { option_id: 'd', text: 'Menjelaskan bahwa aplikasi dibuat tanpa pengujian bug karena keterbatasan waktu pembuatan' },
-        { option_id: 'e', text: 'Menyalin kode utuh dari internet tanpa mencantumkan referensi dan atribusi lisensi terbuka' },
+        {
+          option_id: 'a',
+          text: 'Hanya menunjukkan antarmuka visual tanpa dapat menjelaskan arsitektur database, diagram alur, dan riwayat commit version control',
+        },
+        {
+          option_id: 'b',
+          text: 'Menyertakan dokumentasi arsitektur sistem, skema database, instruksi instalasi (README), unit test otomatis, serta penjelasan keputusan teknologi yang diambil',
+        },
+        {
+          option_id: 'c',
+          text: 'Menolak memperlihatkan source code karena mengklaim seluruh baris kode adalah hak cipta mutlak pribadi yang rahasia',
+        },
+        {
+          option_id: 'd',
+          text: 'Menjelaskan bahwa aplikasi dibuat tanpa pengujian bug karena keterbatasan waktu pembuatan',
+        },
+        {
+          option_id: 'e',
+          text: 'Menyalin kode utuh dari internet tanpa mencantumkan referensi dan atribusi lisensi terbuka',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Portofolio IT yang unggul mencakup penjelasan end-to-end: arsitektur, basis data, dokumentasi penggelaran, testing, dan pertimbangan trade-off teknis.',
+        summary:
+          'Portofolio IT yang unggul mencakup penjelasan end-to-end: arsitektur, basis data, dokumentasi penggelaran, testing, dan pertimbangan trade-off teknis.',
         per_option: {
           a: 'Salah. Portofolio tanpa pemahaman arsitektur dinilai dangkal oleh asesor teknis.',
           b: 'Benar. Dokumentasi arsitektur, testing, dan transparansi keputusan teknis adalah standar profesionalisme.',
@@ -960,7 +1314,9 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Plagiarisme kode melanggar etika dan integritas seleksi ASN.',
         },
       },
-      sources: [{ title: 'Pedoman Penilaian Uji Praktik Kerja BKN', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Pedoman Penilaian Uji Praktik Kerja BKN', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-12-016',
@@ -969,15 +1325,31 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sulit',
       stem: 'Seorang Pranata Komputer menemukan celah kerentanan keamanan kritis pada aplikasi sistem penggajian instansi saat melakukan uji penetrasi mandiri. Berdasarkan kode etik ASN BerAKHLAK dan standar tata kelola TI, tindakan yang paling tepat adalah...',
       options: [
-        { option_id: 'a', text: 'Mempublikasikan celah tersebut di media sosial pribadi agar pimpinan instansi cepat merespons' },
-        { option_id: 'b', text: 'Mengeksploitasi celah tersebut untuk mengubah data gaji pribadi sebagai bukti kelayakan temuan' },
-        { option_id: 'c', text: 'Menyusun laporan teknis kerentanan (vulnerability report) secara rahasia dan komprehensif lengkap dengan bukti konsep dan rekomendasi perbaikan, lalu menyerahkannya langsung kepada ketua tim keamanan informasi instansi' },
-        { option_id: 'd', text: 'Mengabaikan temuan tersebut karena tugas pengujian aplikasi penggajian bukan merupakan tupoksi divisi kerjanya' },
-        { option_id: 'e', text: 'Menjual informasi celah tersebut kepada pihak ketiga untuk memperoleh kompensasi bug bounty komersial' },
+        {
+          option_id: 'a',
+          text: 'Mempublikasikan celah tersebut di media sosial pribadi agar pimpinan instansi cepat merespons',
+        },
+        {
+          option_id: 'b',
+          text: 'Mengeksploitasi celah tersebut untuk mengubah data gaji pribadi sebagai bukti kelayakan temuan',
+        },
+        {
+          option_id: 'c',
+          text: 'Menyusun laporan teknis kerentanan (vulnerability report) secara rahasia dan komprehensif lengkap dengan bukti konsep dan rekomendasi perbaikan, lalu menyerahkannya langsung kepada ketua tim keamanan informasi instansi',
+        },
+        {
+          option_id: 'd',
+          text: 'Mengabaikan temuan tersebut karena tugas pengujian aplikasi penggajian bukan merupakan tupoksi divisi kerjanya',
+        },
+        {
+          option_id: 'e',
+          text: 'Menjual informasi celah tersebut kepada pihak ketiga untuk memperoleh kompensasi bug bounty komersial',
+        },
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Etika responsible disclosure mewajibkan pelaporan celah keamanan secara internal, rahasia, dan bertanggung jawab disertai analisis mitigasi tanpa mengeksploitasi data dinas.',
+        summary:
+          'Etika responsible disclosure mewajibkan pelaporan celah keamanan secara internal, rahasia, dan bertanggung jawab disertai analisis mitigasi tanpa mengeksploitasi data dinas.',
         per_option: {
           a: 'Salah. Menyingkap celah ke publik sebelum ada perbaikan membahayakan keamanan data negara (zero-day risk).',
           b: 'Salah. Mengubah data dinas tanpa izin merupakan tindak pidana kejahatan siber.',
@@ -986,8 +1358,13 @@ export const SKB_PART4_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah. Menjual kerentanan data dinas adalah pelanggaran sumpah jabatan dan kejahatan siber.',
         },
       },
-      sources: [{ title: 'Kode Etik Jabatan Fungsional Pranata Komputer (BPS & BKN)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Kode Etik Jabatan Fungsional Pranata Komputer (BPS & BKN)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 };
-

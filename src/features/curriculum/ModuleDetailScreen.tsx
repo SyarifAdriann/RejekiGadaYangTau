@@ -34,7 +34,11 @@ export function ModuleDetailScreen({ moduleId }: ModuleDetailScreenProps): JSX.E
   }, [moduleId]);
 
   if (loading) {
-    return <div className="p-8 text-center"><p>Memuat modul...</p></div>;
+    return (
+      <div className="p-8 text-center">
+        <p>Memuat modul...</p>
+      </div>
+    );
   }
 
   if (!moduleData) {
@@ -42,7 +46,9 @@ export function ModuleDetailScreen({ moduleId }: ModuleDetailScreenProps): JSX.E
       <div className="p-8 text-center">
         <h1 className="text-xl font-bold">Modul Tidak Ditemukan</h1>
         <p className="mt-2 text-muted">Modul dengan ID '{moduleId}' tidak tersedia.</p>
-        <a href="#/belajar" className="btn btn-primary mt-4 inline-block">Kembali ke Kurikulum</a>
+        <a href="#/belajar" className="btn btn-primary mt-4 inline-block">
+          Kembali ke Kurikulum
+        </a>
       </div>
     );
   }
@@ -50,7 +56,9 @@ export function ModuleDetailScreen({ moduleId }: ModuleDetailScreenProps): JSX.E
   return (
     <div className="module-detail-container space-y-6">
       <div className="breadcrumb text-sm text-muted">
-        <a href="#/belajar" className="hover:underline">Kurikulum</a>
+        <a href="#/belajar" className="hover:underline">
+          Kurikulum
+        </a>
         <span className="mx-2">/</span>
         <span className="text-text font-medium">{moduleData.title}</span>
       </div>
@@ -74,11 +82,16 @@ export function ModuleDetailScreen({ moduleId }: ModuleDetailScreenProps): JSX.E
             <Card key={t.topic_id} className="p-4">
               <span className="text-xs text-muted font-medium">Topik {idx + 1}</span>
               <h3 className="font-semibold text-base mt-1">
-                <a href={`#/belajar/${moduleData.module_id}/${t.topic_id}`} className="hover:text-primary">
+                <a
+                  href={`#/belajar/${moduleData.module_id}/${t.topic_id}`}
+                  className="hover:text-primary"
+                >
                   {t.title}
                 </a>
               </h3>
-              <p className="text-xs text-muted mt-2">⏱️ {t.est_minutes} menit estimasi baca & kuis</p>
+              <p className="text-xs text-muted mt-2">
+                ⏱️ {t.est_minutes} menit estimasi baca & kuis
+              </p>
             </Card>
           ))}
         </div>
@@ -95,17 +108,20 @@ export function ModuleDetailScreen({ moduleId }: ModuleDetailScreenProps): JSX.E
         </p>
         <ul className="mt-3 space-y-2 text-sm list-disc pl-5 text-muted">
           <li>
-            <strong>Ambang Batas & Kuota:</strong> Ketentuan resmi kelulusan mengacu pada KepmenPANRB No. 321/2024. Regulasi formasi khusus dan passing grade periode seleksi baru wajib diverifikasi langsung di pengumuman instansi.
+            <strong>Ambang Batas & Kuota:</strong> Ketentuan resmi kelulusan mengacu pada
+            KepmenPANRB No. 321/2024. Regulasi formasi khusus dan passing grade periode seleksi baru
+            wajib diverifikasi langsung di pengumuman instansi.
           </li>
           <li>
-            <strong>Verifikasi Akreditasi:</strong> Pastikan program studi dan perguruan tinggi telah terakreditasi BAN-PT pada saat kelulusan ijazahmu.
+            <strong>Verifikasi Akreditasi:</strong> Pastikan program studi dan perguruan tinggi
+            telah terakreditasi BAN-PT pada saat kelulusan ijazahmu.
           </li>
           <li>
-            <strong>Linearitas Kualifikasi IT:</strong> Pastikan nama program studi pada ijazah tepat sesuai dengan nomenklatur kualifikasi pendidikan formasi yang dibuka di SSCASN.
+            <strong>Linearitas Kualifikasi IT:</strong> Pastikan nama program studi pada ijazah
+            tepat sesuai dengan nomenklatur kualifikasi pendidikan formasi yang dibuka di SSCASN.
           </li>
         </ul>
       </section>
     </div>
   );
 }
-

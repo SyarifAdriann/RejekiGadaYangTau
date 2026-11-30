@@ -38,17 +38,40 @@ export function ExamProfileScreen(): JSX.Element {
           origin: 'baseline',
           duration_minutes: 100,
           subtests: [
-            { subtest: 'twk', question_count: 30, scoring_model: 'benar_salah', points_per_correct: 5, max_score: 150 },
-            { subtest: 'tiu', question_count: 35, scoring_model: 'benar_salah', points_per_correct: 5, max_score: 175 },
-            { subtest: 'tkp', question_count: 45, scoring_model: 'tkp_bobot', max_points_per_question: 5, max_score: 225 },
+            {
+              subtest: 'twk',
+              question_count: 30,
+              scoring_model: 'benar_salah',
+              points_per_correct: 5,
+              max_score: 150,
+            },
+            {
+              subtest: 'tiu',
+              question_count: 35,
+              scoring_model: 'benar_salah',
+              points_per_correct: 5,
+              max_score: 175,
+            },
+            {
+              subtest: 'tkp',
+              question_count: 45,
+              scoring_model: 'tkp_bobot',
+              max_points_per_question: 5,
+              max_score: 225,
+            },
           ],
           categories: [],
-          final_score: { skd_weight: 0.4, skb_weight: 0.6, tie_break_order: ['skd_cumulative', 'tkp', 'tiu', 'twk', 'ipk', 'usia_tertinggi'] },
+          final_score: {
+            skd_weight: 0.4,
+            skb_weight: 0.6,
+            tie_break_order: ['skd_cumulative', 'tkp', 'tiu', 'twk', 'ipk', 'usia_tertinggi'],
+          },
         };
 
         setBaselineProfile(base as ExamProfile);
 
-        const currentActive = customs.find((c) => c.exam_profile_id === settings.default_exam_profile_id) || base;
+        const currentActive =
+          customs.find((c) => c.exam_profile_id === settings.default_exam_profile_id) || base;
         setActiveProfile(JSON.parse(JSON.stringify(currentActive)));
       } catch (err) {
         console.error('Gagal memuat profil ujian:', err);
@@ -120,10 +143,15 @@ export function ExamProfileScreen(): JSX.Element {
         <div>
           <h1 className="text-2xl font-bold text-text">Info Regulasi &amp; Profil Ujian</h1>
           <p className="text-xs text-muted">
-            Format ujian, durasi, komposisi soal, dan passing grade resmi CPNS (KepmenPANRB No. 321/2024).
+            Format ujian, durasi, komposisi soal, dan passing grade resmi CPNS (KepmenPANRB No.
+            321/2024).
           </p>
         </div>
-        <ProfileBadge profileName={activeProfile.title} isBaseline={!isUserCustom} year={activeProfile.valid_year} />
+        <ProfileBadge
+          profileName={activeProfile.title}
+          isBaseline={!isUserCustom}
+          year={activeProfile.valid_year}
+        />
       </div>
 
       <FreshnessBanner />
@@ -140,17 +168,27 @@ export function ExamProfileScreen(): JSX.Element {
           <div>
             <h2 className="font-bold text-lg text-text">{activeProfile.title}</h2>
             <div className="text-xs text-muted flex items-center gap-2 mt-1">
-              <span>Tahun Valid: <strong>{activeProfile.valid_year}</strong></span>
+              <span>
+                Tahun Valid: <strong>{activeProfile.valid_year}</strong>
+              </span>
               <span>•</span>
-              <span>Asal: <strong className="capitalize">{activeProfile.origin}</strong></span>
+              <span>
+                Asal: <strong className="capitalize">{activeProfile.origin}</strong>
+              </span>
               <span>•</span>
-              <span>Durasi: <strong>{activeProfile.duration_minutes} Menit</strong></span>
+              <span>
+                Durasi: <strong>{activeProfile.duration_minutes} Menit</strong>
+              </span>
             </div>
           </div>
 
           <div className="flex items-center gap-2">
             {!isEditing && !isUserCustom && (
-              <Button variant="secondary" onClick={handleDuplicateToCustom} id="btn-duplicate-profile">
+              <Button
+                variant="secondary"
+                onClick={handleDuplicateToCustom}
+                id="btn-duplicate-profile"
+              >
                 Duplikasi &amp; Ubah Profil
               </Button>
             )}
@@ -208,7 +246,10 @@ export function ExamProfileScreen(): JSX.Element {
                     max={100}
                     onChange={(e) => {
                       const count = Number((e.target as HTMLInputElement).value);
-                      const point = st.scoring_model === 'benar_salah' ? (st.points_per_correct ?? 5) : (st.max_points_per_question ?? 5);
+                      const point =
+                        st.scoring_model === 'benar_salah'
+                          ? (st.points_per_correct ?? 5)
+                          : (st.max_points_per_question ?? 5);
                       const updated = [...activeProfile.subtests];
                       updated[idx] = { ...st, question_count: count, max_score: count * point };
                       setActiveProfile({ ...activeProfile, subtests: updated });
@@ -262,7 +303,8 @@ export function ExamProfileScreen(): JSX.Element {
             </div>
 
             <div className="p-3 bg-surface-2 rounded-lg text-xs text-muted leading-relaxed">
-              Sesi ujian yang telah dikerjakan sebelumnya tetap menggunakan snapshot profil saat sesi tersebut dibuat (ARCHITECTURE §8.1).
+              Sesi ujian yang telah dikerjakan sebelumnya tetap menggunakan snapshot profil saat
+              sesi tersebut dibuat (ARCHITECTURE §8.1).
             </div>
           </div>
         )}

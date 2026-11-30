@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-11-08",
+  "checked_at": "2026-11-30",
   "checked_by": "agent",
   "sources_checked": [
     {
       "name": "SSCASN",
       "url": "https://sscasn.bkn.go.id/",
-      "accessed_at": "2026-11-08",
+      "accessed_at": "2026-11-30",
       "finding": "Baseline TA 2024 (KepmenPANRB 321/2024); belum ada pengumuman seleksi atau PermenPANRB/KepmenPANRB baru untuk periode 2026."
     },
     {
       "name": "BKN",
       "url": "https://www.bkn.go.id/",
-      "accessed_at": "2026-11-08",
+      "accessed_at": "2026-11-30",
       "finding": "Informasi resmi pengadaan CASN masih berpedoman pada KepmenPANRB No. 321 Tahun 2024 untuk SKD CAT."
     }
   ],
@@ -19,4 +19,3 @@
   "changes": [],
   "notes": "Pemeriksaan berkala kesegaran regulasi resmi sesuai CONTENT-PIPELINE §8.6."
 }
-

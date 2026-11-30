@@ -1,5 +1,10 @@
 import type { Difficulty, OptionId, Subtest } from '../schema/enums';
-import type { ExamProfile, QuestionIndexEntry, SkbProfile, TopicCatalogEntry } from '../schema/content';
+import type {
+  ExamProfile,
+  QuestionIndexEntry,
+  SkbProfile,
+  TopicCatalogEntry,
+} from '../schema/content';
 import { BankInsufficientError, selectSession } from './selection';
 
 export interface LimitingCell {
@@ -78,7 +83,8 @@ export function computeBankCapacity(
 
   // Subtes SKB IT
   const skbEligible = bankPool.filter((q) => q.scope === 'skb_it').length;
-  const skbNeed = skb_profile?.components.find((c) => c.kind === 'cat_skb')?.cat?.question_count ?? 100;
+  const skbNeed =
+    skb_profile?.components.find((c) => c.kind === 'cat_skb')?.cat?.question_count ?? 100;
   per_subtest.skb_it = {
     eligible: skbEligible,
     need_per_session: skbNeed,

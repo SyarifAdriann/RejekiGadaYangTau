@@ -1,7 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { computeBankCapacity } from '../src/engine/bank-capacity';
-import type { ExamProfile, QuestionSource, SkbProfile, TopicCatalogEntry } from '../src/schema/content';
+import type {
+  ExamProfile,
+  QuestionSource,
+  SkbProfile,
+  TopicCatalogEntry,
+} from '../src/schema/content';
 
 export interface Gap {
   gap_id: string;
@@ -34,12 +39,14 @@ export interface GapsReport {
   gaps: Gap[];
 }
 
-export function checkBankReadiness(options?: {
-  tier?: 'r1' | 'full';
-  strictFreshness?: boolean;
-}): { pass: boolean; report: GapsReport } {
+export function checkBankReadiness(options?: { tier?: 'r1' | 'full'; strictFreshness?: boolean }): {
+  pass: boolean;
+  report: GapsReport;
+} {
   const args = process.argv.slice(2);
-  const tier = options?.tier ?? (args.includes('--tier') ? (args[args.indexOf('--tier') + 1] as 'r1' | 'full') : 'r1');
+  const tier =
+    options?.tier ??
+    (args.includes('--tier') ? (args[args.indexOf('--tier') + 1] as 'r1' | 'full') : 'r1');
   const strictFreshness = options?.strictFreshness ?? args.includes('--strict-freshness');
 
   console.log(`\n======================================================`);
@@ -65,7 +72,8 @@ export function checkBankReadiness(options?: {
       need: 1,
       reason: 'Berkas content/qa/freshness-recheck.json belum ada.',
       priority: 2,
-      how_to_fix: 'Jalankan prosedur cek ulang ke sumber resmi sesuai CONTENT-PIPELINE §8.6 dan buat rekaman.',
+      how_to_fix:
+        'Jalankan prosedur cek ulang ke sumber resmi sesuai CONTENT-PIPELINE §8.6 dan buat rekaman.',
     });
   } else {
     try {
@@ -83,7 +91,8 @@ export function checkBankReadiness(options?: {
           need: maxDays,
           reason: `Rekaman kesegaran (${Math.floor(diffDays)} hari) melewati batas ${maxDays} hari.`,
           priority: 2,
-          how_to_fix: 'Periksa ulang ke sscasn.bkn.go.id dan perbarui tanggal checked_at pada freshness-recheck.json.',
+          how_to_fix:
+            'Periksa ulang ke sscasn.bkn.go.id dan perbarui tanggal checked_at pada freshness-recheck.json.',
         });
       }
       if (recheck.result === 'ada_perubahan') {
@@ -94,7 +103,8 @@ export function checkBankReadiness(options?: {
           need: 1,
           reason: 'Terdapat perubahan regulasi resmi yang belum ditangani.',
           priority: 1,
-          how_to_fix: 'Tangani perubahan dengan profil baru dan revisi soal terdampak sesuai CONTENT-PIPELINE §8.6.',
+          how_to_fix:
+            'Tangani perubahan dengan profil baru dan revisi soal terdampak sesuai CONTENT-PIPELINE §8.6.',
         });
       }
     } catch {
@@ -170,11 +180,22 @@ export function checkBankReadiness(options?: {
 
   // 3. Hitung kapasitas bank jika profil tersedia
   if (examProfile) {
-    const capacityReport = computeBankCapacity(eligibleQuestions, topicsCatalog, examProfile, skbProfile);
+    const capacityReport = computeBankCapacity(
+      eligibleQuestions,
+      topicsCatalog,
+      examProfile,
+      skbProfile
+    );
     const distinctSessions = capacityReport.per_mode.ujian_penuh.max_distinct_sessions;
-    console.log(`[bank:check] Kapasitas simulasi SKD penuh: ${distinctSessions} sesi (Target: ${requiredCapacity})`);
-    console.log(`[bank:check] Kapasitas mini test: ${capacityReport.per_mode.mini_test.max_distinct_sessions} sesi`);
-    console.log(`[bank:check] Kapasitas diagnostik: ${capacityReport.per_mode.diagnostik.max_distinct_sessions} sesi`);
+    console.log(
+      `[bank:check] Kapasitas simulasi SKD penuh: ${distinctSessions} sesi (Target: ${requiredCapacity})`
+    );
+    console.log(
+      `[bank:check] Kapasitas mini test: ${capacityReport.per_mode.mini_test.max_distinct_sessions} sesi`
+    );
+    console.log(
+      `[bank:check] Kapasitas diagnostik: ${capacityReport.per_mode.diagnostik.max_distinct_sessions} sesi`
+    );
 
     if (skbProfile && capacityReport.per_mode.skb_cat) {
       const skbSessions = capacityReport.per_mode.skb_cat.max_distinct_sessions;
@@ -241,7 +262,8 @@ export function checkBankReadiness(options?: {
   for (const topic of topicsCatalog) {
     if (topic.scope === 'skd' || (tier === 'full' && topic.scope === 'skb_it')) {
       const topicBank = eligibleQuestions.filter((q) => q.topic_id === topic.topic_id);
-      const targetCount = tier === 'full' ? topic.question_targets.total : topic.question_targets.min_mvp;
+      const targetCount =
+        tier === 'full' ? topic.question_targets.total : topic.question_targets.min_mvp;
       if (topicBank.length < targetCount) {
         gaps.push({
           gap_id: `g-topik-${topic.topic_id}`,
@@ -274,7 +296,8 @@ export function checkBankReadiness(options?: {
             need: 180,
             reason: `Soal ${q.question_id} (${q.topic_id}) bergantung regulasi tetapi belum diperiksa dalam 180 hari (${Math.floor(days)} hari).`,
             priority: 2,
-            how_to_fix: 'Periksa kesesuaian soal dengan regulasi aktif terbaru dan perbarui tanggal last_verified.',
+            how_to_fix:
+              'Periksa kesesuaian soal dengan regulasi aktif terbaru dan perbarui tanggal last_verified.',
           });
         }
       }
@@ -351,7 +374,9 @@ export function checkBankReadiness(options?: {
   if (pass) {
     console.log(`[bank:check] HASIL: LOLOS SEMUA KRITERIA KESIAPAN BANK.`);
   } else {
-    console.log(`[bank:check] HASIL: GAGAL (${gaps.length} gaps ditemukan). Lihat content/qa/gaps.json`);
+    console.log(
+      `[bank:check] HASIL: GAGAL (${gaps.length} gaps ditemukan). Lihat content/qa/gaps.json`
+    );
   }
 
   return { pass, report: gapsReport };

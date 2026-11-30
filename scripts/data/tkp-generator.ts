@@ -176,7 +176,8 @@ export function generateTkp02Scenarios(): RawTkpItem[] {
       opt2: 'Meminta bantuan pihak vendor swasta untuk berbicara kepada pimpinan agar Anda tidak disalahkan',
       opt1: 'Mengabaikan instruksi pimpinan dan berpura-pura lupa saat ditanya perkembangan fitur tersebut',
       best: 'Komunikasi asertif solutif yang menjembatani bahasa teknis dengan kepentingan strategis pimpinan',
-      weaker: 'Menuruti risiko fatal secara buta atau menolak secara arogan tanpa solusi alternatif',
+      weaker:
+        'Menuruti risiko fatal secara buta atau menolak secara arogan tanpa solusi alternatif',
       stakeholder: 'Pimpinan instansi',
       diff: 'sedang' as const,
     },
@@ -377,7 +378,8 @@ export function generateTkp04Scenarios(): RawTkpItem[] {
       opt2: 'Membagikan kembali video tersebut ke grup lain untuk menanyakan pendapat orang lain apakah konten itu benar',
       opt1: 'Mendukung postingan tersebut dengan memberi komentar persetujuan dan tanda jempol di grup',
       best: 'Ketegasan menolak radikalisme, memegang teguh sumpah ASN setia Pancasila, dan lapor jalur resmi',
-      weaker: 'Membiarkan paham intoleran menyebar atau mendukung ideologi yang bertentangan dengan konstitusi',
+      weaker:
+        'Membiarkan paham intoleran menyebar atau mendukung ideologi yang bertentangan dengan konstitusi',
       stakeholder: 'Keutuhan bangsa dan konstitusi NKRI',
       diff: 'sulit' as const,
     },
@@ -403,7 +405,8 @@ export function generateTkp04Scenarios(): RawTkpItem[] {
       opt2: 'Menceritakan keteledoran rekan tersebut kepada teman-teman di kantor untuk bahan lelucon',
       opt1: 'Membiarkannya saja karena hal itu merupakan tanggung jawab pribadi rekan tersebut dan bukan tugas Anda',
       best: 'Kecepatan mitigasi kebocoran kredensial vital dan kepatuhan prosedur keamanan siber instansi',
-      weaker: 'Menunda mitigasi hingga celah dieksploitasi oleh pihak luar yang tidak bertanggung jawab',
+      weaker:
+        'Menunda mitigasi hingga celah dieksploitasi oleh pihak luar yang tidak bertanggung jawab',
       stakeholder: 'Keamanan informasi negara',
       diff: 'sulit' as const,
     },
@@ -416,7 +419,8 @@ export function generateTkp04Scenarios(): RawTkpItem[] {
       opt2: 'Menyalahkan tim tester yang dianggap terlalu lambat melaporkan daftar bug kepada pengembang',
       opt1: 'Menonaktifkan fitur verifikasi tersebut secara diam-diam sehingga berkas langsung lolos tanpa disaring',
       best: 'Tanggung jawab penuh atas kualitas kode, integritas penyelesaian target, dan transparansi progres',
-      weaker: 'Merilis sistem cacat berisiko tinggi atau memanipulasi fitur demi mengejar formalitas',
+      weaker:
+        'Merilis sistem cacat berisiko tinggi atau memanipulasi fitur demi mengejar formalitas',
       stakeholder: 'Tim pengembang dan instansi pengguna',
       diff: 'sedang' as const,
     },
@@ -442,7 +446,8 @@ export function generateTkp04Scenarios(): RawTkpItem[] {
       opt2: 'Berpura-pura mematikan firewall di hadapan atasan namun sebenarnya tidak melakukan apa-apa',
       opt1: 'Mematikan seluruh sistem proteksi dan membiarkan server terbuka tanpa pengawasan sama sekali',
       best: 'Integritas mematuhi SOP keamanan dengan edukasi solutif dan diplomatis kepada pimpinan',
-      weaker: 'Kepatuhan buta pada instruksi yang membahayakan aset negara atau perlawanan kasar nir-etika',
+      weaker:
+        'Kepatuhan buta pada instruksi yang membahayakan aset negara atau perlawanan kasar nir-etika',
       stakeholder: 'Infrastruktur keamanan informasi dinas',
       diff: 'sulit' as const,
     },
@@ -468,7 +473,8 @@ export function generateTkp04Scenarios(): RawTkpItem[] {
       },
       summary: `Pembahasan Kasus ${qNum}: Menjaga integritas rahasia dinas, menolak paham radikal/intoleran, dan dedikasi profesional waktu kerja adalah pilar ASN BerAKHLAK.`,
       tkpMeta: {
-        competency: i % 2 === 0 ? 'profesionalisme_konflik_kepentingan' : 'tik_keamanan_antiradikalisme',
+        competency:
+          i % 2 === 0 ? 'profesionalisme_konflik_kepentingan' : 'tik_keamanan_antiradikalisme',
         stakeholder: base.stakeholder,
         risk_level: i % 3 === 0 ? 'tinggi' : i % 2 === 0 ? 'sedang' : 'rendah',
         authority_boundary: 'Kode etik dan integritas aparatur sipil negara',
@@ -482,4 +488,3 @@ export function generateTkp04Scenarios(): RawTkpItem[] {
 
   return items;
 }
-

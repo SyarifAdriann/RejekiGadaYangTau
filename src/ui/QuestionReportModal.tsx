@@ -59,7 +59,10 @@ export function QuestionReportModal({
     >
       <div className="bg-surface border rounded-xl max-w-md w-full p-6 shadow-2xl space-y-4 animate-scale-up">
         <div className="flex items-center justify-between border-b pb-3">
-          <h2 id="report-modal-title" className="text-lg font-bold text-text flex items-center gap-2">
+          <h2
+            id="report-modal-title"
+            className="text-lg font-bold text-text flex items-center gap-2"
+          >
             <span>⚠️</span> Laporkan Soal
           </h2>
           <button
@@ -102,9 +105,7 @@ export function QuestionReportModal({
               { label: 'Fakta Regulasi Kedaluwarsa', value: 'fakta_kedaluwarsa' },
               { label: 'Lainnya', value: 'lainnya' },
             ]}
-            onChange={(e) =>
-              setReason((e.target as HTMLSelectElement).value as ReportReason)
-            }
+            onChange={(e) => setReason((e.target as HTMLSelectElement).value as ReportReason)}
           />
 
           <div className="space-y-1">
@@ -124,19 +125,10 @@ export function QuestionReportModal({
           </div>
 
           <div className="flex items-center justify-end gap-2 pt-2 border-t">
-            <Button
-              type="button"
-              variant="outline"
-              onClick={onClose}
-              disabled={submitting}
-            >
+            <Button type="button" variant="outline" onClick={onClose} disabled={submitting}>
               Batal
             </Button>
-            <Button
-              type="submit"
-              variant="primary"
-              disabled={submitting}
-            >
+            <Button type="submit" variant="primary" disabled={submitting}>
               {submitting ? 'Menyimpan...' : 'Kirim Laporan'}
             </Button>
           </div>

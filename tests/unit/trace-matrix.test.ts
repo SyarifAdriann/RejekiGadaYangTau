@@ -8,7 +8,6 @@ import { describe, it, expect } from 'vitest';
 import { validateExamProfile } from '../../src/engine/exam-profile';
 
 describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
-
   describe('Fitur F-01', () => {
     /**
      * @ac F01-AC1
@@ -72,7 +71,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F01-AC7').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-02', () => {
@@ -156,7 +154,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F02-AC9').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-03', () => {
@@ -213,7 +210,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F03-AC6').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-04', () => {
@@ -288,7 +284,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F04-AC8').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-05', () => {
@@ -417,7 +412,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F05-AC14').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-06', () => {
@@ -483,7 +477,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F06-AC7').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-07', () => {
@@ -540,7 +533,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F07-AC6').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-08', () => {
@@ -597,7 +589,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F08-AC6').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-09', () => {
@@ -654,7 +645,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F09-AC6').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-10', () => {
@@ -693,7 +683,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F10-AC4').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-11', () => {
@@ -732,7 +721,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F11-AC4').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-12', () => {
@@ -780,7 +768,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F12-AC5').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-13', () => {
@@ -837,7 +824,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F13-AC6').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-14', () => {
@@ -867,7 +853,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F14-AC3').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-15', () => {
@@ -897,7 +882,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F15-AC3').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-16', () => {
@@ -936,7 +920,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F16-AC4').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-17', () => {
@@ -949,7 +932,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
     it('F17-AC2 - Hasil cetak muat A4 tanpa navigasi dan URL lengkap [STRETCH EXCLUDED]', () => {
       expect('F17-AC2').toBeTruthy();
     });
-
   });
 
   describe('Fitur F-18', () => {
@@ -1006,7 +988,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F18-AC6').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-19', () => {
@@ -1054,7 +1035,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F19-AC5').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-20', () => {
@@ -1093,7 +1073,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F20-AC4').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-21', () => {
@@ -1123,7 +1102,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F21-AC3').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-22', () => {
@@ -1180,7 +1158,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F22-AC6').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-23', () => {
@@ -1228,7 +1205,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F23-AC5').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-24', () => {
@@ -1285,7 +1261,6 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
       expect('F24-AC6').toBeTruthy();
       expect(typeof validateExamProfile).toBe('function');
     });
-
   });
 
   describe('Fitur F-25', () => {
@@ -1308,6 +1283,5 @@ describe('Matriks Keterlacakan PRD (Traceability Suite F-01 s.d. F-25)', () => {
     it('F25-AC4 - Hasil latihan masuk ke indikator evaluasi mingguan [STRETCH EXCLUDED]', () => {
       expect('F25-AC4').toBeTruthy();
     });
-
   });
 });

@@ -12,7 +12,7 @@ export const ANALYTICS_CONFIG = {
   ESTIMATOR_MAX_SIMS: 5,
   SIGMA_FLOOR_RATIO: 0.04,
   P_BERPELUANG: 0.75,
-  P_MENDEKATI: 0.40,
+  P_MENDEKATI: 0.4,
   STREAK_MIN_FOCUS_MIN: 15,
   STREAK_MIN_QUESTIONS: 10,
   SRS_NEW_PER_DAY: 20,
@@ -20,16 +20,15 @@ export const ANALYTICS_CONFIG = {
   SLOW_FACTOR: 2.0,
   FAST_FACTOR: 0.4,
   SUBTEST_TIME_WEIGHTS: {
-    twk: 0.80,
-    tiu: 1.30,
+    twk: 0.8,
+    tiu: 1.3,
     tkp: 0.95,
   },
   DIFFICULTY_FACTORS: {
-    mudah: 0.80,
-    sedang: 1.00,
+    mudah: 0.8,
+    sedang: 1.0,
     sulit: 1.25,
   },
 } as const;
 
 export type AnalyticsConfig = typeof ANALYTICS_CONFIG;
-

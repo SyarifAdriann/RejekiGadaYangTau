@@ -108,7 +108,11 @@ describe('F1 Engine: CAT State Machine Reducer (UT-CAT-*)', () => {
     let state = createMockSession();
 
     // 1. Pilih opsi 'a' pertama kali
-    let res = reduce(state, { type: 'SELECT_OPTION', payload: { index: 0, option_id: 'a' } }, clock);
+    let res = reduce(
+      state,
+      { type: 'SELECT_OPTION', payload: { index: 0, option_id: 'a' } },
+      clock
+    );
     state = res.state;
     expect(state.items[0].selected_option_id).toBe('a');
     expect(state.items[0].answer_changes).toBe(0); // Jawaban pertama bukan 'perubahan'
@@ -127,14 +131,26 @@ describe('F1 Engine: CAT State Machine Reducer (UT-CAT-*)', () => {
 
     // S-04: Ubah lagi hingga total 4 perubahan (5 kali memilih)
     res = reduce(state, { type: 'SELECT_OPTION', payload: { index: 0, option_id: 'c' } }, clock);
-    res = reduce(res.state, { type: 'SELECT_OPTION', payload: { index: 0, option_id: 'd' } }, clock);
-    res = reduce(res.state, { type: 'SELECT_OPTION', payload: { index: 0, option_id: 'e' } }, clock);
+    res = reduce(
+      res.state,
+      { type: 'SELECT_OPTION', payload: { index: 0, option_id: 'd' } },
+      clock
+    );
+    res = reduce(
+      res.state,
+      { type: 'SELECT_OPTION', payload: { index: 0, option_id: 'e' } },
+      clock
+    );
     expect(res.state.items[0].answer_changes).toBe(4);
     expect(res.state.items[0].selected_option_id).toBe('e');
 
     // Menolak opsi di luar option_order (SC-08)
     expect(() =>
-      reduce(state, { type: 'SELECT_OPTION', payload: { index: 0, option_id: 'z' as unknown as OptionId } }, clock)
+      reduce(
+        state,
+        { type: 'SELECT_OPTION', payload: { index: 0, option_id: 'z' as unknown as OptionId } },
+        clock
+      )
     ).toThrow(SessionActionError);
   });
 
@@ -265,7 +281,10 @@ describe('F1 Engine: CAT State Machine Reducer (UT-CAT-*)', () => {
 
   it('UT-CAT-12: Reducer murni: aksi sama + keadaan sama => hasil sama persis', () => {
     const state = createMockSession();
-    const action = { type: 'SELECT_OPTION' as const, payload: { index: 1, option_id: 'b' as const } };
+    const action = {
+      type: 'SELECT_OPTION' as const,
+      payload: { index: 1, option_id: 'b' as const },
+    };
 
     const r1 = reduce(state, action, clock);
     const r2 = reduce(state, action, clock);
@@ -301,12 +320,20 @@ describe('F1 Engine: CAT State Machine Reducer (UT-CAT-*)', () => {
     expect(cancelRes.effects).toHaveLength(0);
 
     // TICK sebelum deadline -> no-op
-    const tickNormal = reduce(state, { type: 'TICK', payload: { now: state.deadline_at! - 1000 } }, clock);
+    const tickNormal = reduce(
+      state,
+      { type: 'TICK', payload: { now: state.deadline_at! - 1000 } },
+      clock
+    );
     expect(tickNormal.state.status).toBe('berjalan');
     expect(tickNormal.effects).toHaveLength(0);
 
     // TICK saat melewati deadline -> expire autosubmit
-    const tickExpired = reduce(state, { type: 'TICK', payload: { now: state.deadline_at! + 100 } }, clock);
+    const tickExpired = reduce(
+      state,
+      { type: 'TICK', payload: { now: state.deadline_at! + 100 } },
+      clock
+    );
     expect(tickExpired.state.status).toBe('selesai');
     expect(tickExpired.state.finish_reason).toBe('autosubmit_waktu_habis');
     expect(tickExpired.effects).toContainEqual({

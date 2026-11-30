@@ -39,7 +39,12 @@ export function FormSelect({
     <div className={`form-group ${error ? 'has-error' : ''} ${className}`.trim()}>
       <label htmlFor={id} className="form-label">
         {label}
-        {required && <span className="text-danger" aria-hidden="true"> *</span>}
+        {required && (
+          <span className="text-danger" aria-hidden="true">
+            {' '}
+            *
+          </span>
+        )}
       </label>
       <select
         id={id}

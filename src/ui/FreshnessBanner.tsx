@@ -31,7 +31,8 @@ export function FreshnessBanner({
       </div>
 
       <p className="text-muted leading-relaxed">
-        Seluruh materi, format ujian, dan kalkulator ambang batas mengacu pada regulasi pengadaan CPNS resmi. Pastikan selalu memantau pengumuman terbaru di portal resmi BKN.
+        Seluruh materi, format ujian, dan kalkulator ambang batas mengacu pada regulasi pengadaan
+        CPNS resmi. Pastikan selalu memantau pengumuman terbaru di portal resmi BKN.
       </p>
 
       <div className="flex flex-wrap items-center gap-3 pt-1 text-[11px]">
@@ -66,4 +67,3 @@ export function FreshnessBanner({
     </div>
   );
 }
-

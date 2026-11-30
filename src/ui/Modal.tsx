@@ -47,12 +47,7 @@ export function Modal({
           <h2 id="modal-heading" className="modal-title font-semibold">
             {title}
           </h2>
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label="Tutup dialog"
-            className="btn-icon"
-          >
+          <button type="button" onClick={onClose} aria-label="Tutup dialog" className="btn-icon">
             ✕
           </button>
         </div>
@@ -61,4 +56,3 @@ export function Modal({
     </div>
   );
 }
-

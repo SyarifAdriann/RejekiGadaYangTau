@@ -8,12 +8,7 @@ import {
   groupSearchResultsByModule,
   SearchHitItem,
 } from '../../engine/search-helper';
-import {
-  getAllBookmarks,
-  toggleBookmark,
-  getAllNotes,
-  deleteNote,
-} from '../../data/repositories';
+import { getAllBookmarks, toggleBookmark, getAllNotes, deleteNote } from '../../data/repositories';
 import type { BookmarkRecord, NoteRecord } from '../../schema/user-data';
 import { Button } from '../../ui/Button';
 import { ContentHtml } from '../../ui/ContentHtml';
@@ -25,6 +20,7 @@ export function SearchScreen(): JSX.Element {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<SearchHitItem[]>([]);
   const [searching, setSearching] = useState(false);
+  const [isIndexLoaded, setIsIndexLoaded] = useState(false);
   const miniSearchRef = useRef<MiniSearch | null>(null);
 
   // Data tersimpan
@@ -47,6 +43,7 @@ export function SearchScreen(): JSX.Element {
           },
         });
         miniSearchRef.current = ms;
+        setIsIndexLoaded(true);
       } catch (err) {
         console.warn('Gagal memuat MiniSearch offline index:', err);
       }
@@ -115,7 +112,7 @@ export function SearchScreen(): JSX.Element {
     } finally {
       setSearching(false);
     }
-  }, [query]);
+  }, [query, isIndexLoaded]);
 
   const handleRemoveBookmark = async (b: BookmarkRecord) => {
     await toggleBookmark(b.type, b.id);
@@ -135,7 +132,8 @@ export function SearchScreen(): JSX.Element {
         <div>
           <h1 className="text-2xl font-bold text-text">Pencarian & Konten Tersimpan (F-16)</h1>
           <p className="text-sm text-muted mt-1">
-            Cari materi, bank soal, lab praktik, dan regulasi secara instan 100% offline di perangkatmu.
+            Cari materi, bank soal, lab praktik, dan regulasi secara instan 100% offline di
+            perangkatmu.
           </p>
         </div>
       </div>
@@ -196,7 +194,8 @@ export function SearchScreen(): JSX.Element {
             <div className="p-8 text-center text-muted">Mencari di indeks offline...</div>
           ) : query.trim().length >= 2 && results.length === 0 ? (
             <div className="card p-8 text-center text-muted">
-              Tidak ditemukan hasil untuk kata kunci "<strong>{query}</strong>". Coba istilah atau singkatan lain.
+              Tidak ditemukan hasil untuk kata kunci "<strong>{query}</strong>". Coba istilah atau
+              singkatan lain.
             </div>
           ) : results.length > 0 ? (
             <div className="space-y-6">
@@ -245,7 +244,8 @@ export function SearchScreen(): JSX.Element {
             </div>
           ) : (
             <div className="p-8 text-center text-muted text-xs">
-              Masukkan minimal 2 karakter untuk mencari materi secara offline di seluruh modul, soal, lab, dan glosarium.
+              Masukkan minimal 2 karakter untuk mencari materi secara offline di seluruh modul,
+              soal, lab, dan glosarium.
             </div>
           )}
         </div>
@@ -258,7 +258,8 @@ export function SearchScreen(): JSX.Element {
             <div className="p-8 text-center text-muted">Memuat bookmark...</div>
           ) : bookmarks.length === 0 ? (
             <div className="card p-8 text-center text-muted text-xs">
-              Kamu belum menyimpan bookmark apa pun. Klik ikon bookmark pada halaman materi atau soal untuk menyimpannya di sini.
+              Kamu belum menyimpan bookmark apa pun. Klik ikon bookmark pada halaman materi atau
+              soal untuk menyimpannya di sini.
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -268,9 +269,7 @@ export function SearchScreen(): JSX.Element {
                   className="card p-4 bg-surface border border-border rounded-xl flex items-center justify-between"
                 >
                   <div>
-                    <span className="badge badge-sm uppercase text-[10px] font-mono">
-                      {b.type}
-                    </span>
+                    <span className="badge badge-sm uppercase text-[10px] font-mono">{b.type}</span>
                     <h3 className="font-semibold text-sm text-text mt-1">{b.id}</h3>
                     <span className="text-[10px] text-muted">
                       Disimpan: {new Date(b.created_at).toLocaleDateString('id-ID')}
@@ -297,7 +296,8 @@ export function SearchScreen(): JSX.Element {
             <div className="p-8 text-center text-muted">Memuat catatan...</div>
           ) : notes.length === 0 ? (
             <div className="card p-8 text-center text-muted text-xs">
-              Belum ada catatan belajar pribadi. Kamu dapat menulis catatan saat mempelajari topik materi.
+              Belum ada catatan belajar pribadi. Kamu dapat menulis catatan saat mempelajari topik
+              materi.
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

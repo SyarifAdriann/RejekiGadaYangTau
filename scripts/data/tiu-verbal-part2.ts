@@ -15,7 +15,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Sinonim dari kata DEFISIT adalah...',
       correctAnswer: 'Kekurangan',
       distractors: ['Kelebihan', 'Keuntungan', 'Pemerataan', 'Kestabilan'],
-      summary: 'Menurut KBBI, defisit berarti kekurangan (dalam anggaran belanja atau kas keuangan).',
+      summary:
+        'Menurut KBBI, defisit berarti kekurangan (dalam anggaran belanja atau kas keuangan).',
       perOptionExp: {
         a: 'Benar. Sinonim defisit adalah kekurangan.',
         b: 'Salah. Kelebihan adalah antonim defisit (surplus).',
@@ -32,7 +33,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Antonim dari kata SPORADIS adalah...',
       correctAnswer: 'Kerap / Teratur',
       distractors: ['Jarang', 'Kadang-kadang', 'Menular', 'Terpencil'],
-      summary: 'Sporadis bermakna keadaan yang tidak tentu atau jarang terjadi; antonimnya adalah kerap, berkala, atau teratur.',
+      summary:
+        'Sporadis bermakna keadaan yang tidak tentu atau jarang terjadi; antonimnya adalah kerap, berkala, atau teratur.',
       perOptionExp: {
         a: 'Salah. Jarang adalah sinonim sporadis.',
         b: 'Benar. Kerap atau teratur adalah lawan kata dari sporadis.',
@@ -49,7 +51,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Sinonim dari kata ABRASI adalah...',
       correctAnswer: 'Pengikisan',
       distractors: ['Pengurukan', 'Penimbunan', 'Pengendapan', 'Pembakaran'],
-      summary: 'Abrasi dalam KBBI adalah proses pengikisan batuan atau pesisir pantai oleh air, ombak, atau angin.',
+      summary:
+        'Abrasi dalam KBBI adalah proses pengikisan batuan atau pesisir pantai oleh air, ombak, atau angin.',
       perOptionExp: {
         a: 'Salah. Pengurukan adalah penimbunan tanah.',
         b: 'Salah. Penimbunan adalah akumulasi material.',
@@ -66,7 +69,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Antonim dari kata PROGRESIF adalah...',
       correctAnswer: 'Regresif',
       distractors: ['Aktif', 'Dinamis', 'Revolusioner', 'Visioner'],
-      summary: 'Progresif bermakna ke arah kemajuan; antonimnya adalah regresif (ke arah kemunduran) atau konservatif.',
+      summary:
+        'Progresif bermakna ke arah kemajuan; antonimnya adalah regresif (ke arah kemunduran) atau konservatif.',
       perOptionExp: {
         a: 'Salah. Aktif bukan lawan kata langsung.',
         b: 'Salah. Dinamis adalah karakteristik perkembangan sejalan.',
@@ -83,7 +87,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Sinonim yang paling tepat untuk kata TANGIBEL adalah...',
       correctAnswer: 'Berwujud nyata',
       distractors: ['Khayalan semu', 'Tidak teraba', 'Berbentuk gas', 'Hanya berupa konsep'],
-      summary: 'Tangibel (tangible) berarti dapat diraba, dilihat, atau dirasakan secara fisik (berwujud nyata).',
+      summary:
+        'Tangibel (tangible) berarti dapat diraba, dilihat, atau dirasakan secara fisik (berwujud nyata).',
       perOptionExp: {
         a: 'Salah. Khayalan semu adalah ilusi.',
         b: 'Salah. Tidak teraba adalah intangibel.',
@@ -100,7 +105,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Antonim dari kata HETEROGEN adalah...',
       correctAnswer: 'Homogen',
       distractors: ['Campuran', 'Majemuk', 'Beragam', 'Bervariasi'],
-      summary: 'Heterogen berarti beraneka ragam atau tersusun atas unsur yang berbeda; antonimnya adalah homogen (serba sama).',
+      summary:
+        'Heterogen berarti beraneka ragam atau tersusun atas unsur yang berbeda; antonimnya adalah homogen (serba sama).',
       perOptionExp: {
         a: 'Benar. Homogen (seragam/sejenis) adalah lawan kata dari heterogen.',
         b: 'Salah. Campuran adalah karakteristik heterogenitas.',
@@ -116,8 +122,14 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       keyLetter: 'b',
       stem: 'Sinonim dari kata AMBIGU adalah...',
       correctAnswer: 'Bermakna ganda',
-      distractors: ['Jelas dan tegas', 'Bermakna tunggal', 'Sangat rahasia', 'Tanpa arti sama sekali'],
-      summary: 'Ambigu dalam KBBI bermakna mempunyai lebih dari satu arti atau bermakna ganda sehingga menimbulkan keraguan.',
+      distractors: [
+        'Jelas dan tegas',
+        'Bermakna tunggal',
+        'Sangat rahasia',
+        'Tanpa arti sama sekali',
+      ],
+      summary:
+        'Ambigu dalam KBBI bermakna mempunyai lebih dari satu arti atau bermakna ganda sehingga menimbulkan keraguan.',
       perOptionExp: {
         a: 'Salah. Jelas dan tegas adalah antonim ambigu (gamblang).',
         b: 'Benar. Ambigu bersinonim dengan bermakna ganda / taksa.',
@@ -134,7 +146,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Antonim dari kata STABIL adalah...',
       correctAnswer: 'Labil',
       distractors: ['Kukuh', 'Kuat', 'Konstan', 'Tetap'],
-      summary: 'Stabil bermakna mantap, kokoh, atau tidak mudah bergoyang; antonimnya adalah labil (mudah berubah atau goyah).',
+      summary:
+        'Stabil bermakna mantap, kokoh, atau tidak mudah bergoyang; antonimnya adalah labil (mudah berubah atau goyah).',
       perOptionExp: {
         a: 'Salah. Kukuh adalah sinonim stabil.',
         b: 'Salah. Kuat berkaitan dengan daya tahan.',
@@ -151,7 +164,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Sinonim dari kata AKUNTABILITAS adalah...',
       correctAnswer: 'Pertanggungjawaban',
       distractors: ['Kemampuan', 'Keberhasilan', 'Kewenangan', 'Kedudukan'],
-      summary: 'Akuntabilitas adalah keadaan untuk dipertanggungjawabkan atau pertanggungjawaban dalam pelaksanaan tugas publik.',
+      summary:
+        'Akuntabilitas adalah keadaan untuk dipertanggungjawabkan atau pertanggungjawaban dalam pelaksanaan tugas publik.',
       perOptionExp: {
         a: 'Salah. Kemampuan adalah kapabilitas/kompetensi.',
         b: 'Salah. Keberhasilan adalah pencapaian efektivitas.',
@@ -168,7 +182,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Antonim dari kata PARADOKS adalah...',
       correctAnswer: 'Selaras / Koheren',
       distractors: ['Pertentangan nyata', 'Ironi', 'Kontradiksi', 'Antitesis'],
-      summary: 'Paradoks adalah pernyataan yang seolah-olah bertentangan dengan kenyataan umum; lawannya adalah pernyataan yang selaras, konsisten, atau koheren.',
+      summary:
+        'Paradoks adalah pernyataan yang seolah-olah bertentangan dengan kenyataan umum; lawannya adalah pernyataan yang selaras, konsisten, atau koheren.',
       perOptionExp: {
         a: 'Salah. Pertentangan nyata adalah makna paradoks.',
         b: 'Salah. Ironi memiliki nuansa pertentangan makna serupa.',
@@ -189,7 +204,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'ANEMOMETER : ANGIN = HIGROMETER : ...',
       correctAnswer: 'Kelembapan udara',
       distractors: ['Curah hujan', 'Tinggi gelombang', 'Suhu udara', 'Tekanan udara'],
-      summary: 'Anemometer adalah alat pengukur kecepatan angin, sebagaimana Higrometer adalah alat pengukur kelembapan udara.',
+      summary:
+        'Anemometer adalah alat pengukur kecepatan angin, sebagaimana Higrometer adalah alat pengukur kelembapan udara.',
       perOptionExp: {
         a: 'Benar. Higrometer berfungsi mengukur kelembapan udara.',
         b: 'Salah. Curah hujan diukur dengan penakar hujan (ombrometer).',
@@ -206,7 +222,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'KEMARAU : KEKERINGAN = HUJAN LEBAT : ...',
       correctAnswer: 'Banjir',
       distractors: ['Tanah longsor', 'Pelangi', 'Mendung', 'Panen'],
-      summary: 'Hubungan sebab-akibat langsung: Kemarau panjang menyebabkan kekeringan, sebagaimana hujan lebat terus-menerus menyebabkan banjir.',
+      summary:
+        'Hubungan sebab-akibat langsung: Kemarau panjang menyebabkan kekeringan, sebagaimana hujan lebat terus-menerus menyebabkan banjir.',
       perOptionExp: {
         a: 'Salah. Tanah longsor membutuhkan kontur miring dan erosi, bukan akibat tunggal air tergenang.',
         b: 'Benar. Hujan lebat berlebih berakibat langsung pada banjir.',
@@ -223,7 +240,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'BENGKEL : MEKANIK = RUMAH SAKIT : ...',
       correctAnswer: 'Dokter',
       distractors: ['Pasien', 'Obat', 'Ambulans', 'Stetoskop'],
-      summary: 'Hubungan tempat kerja dan profesi utama yang menjalankan keahlian di sana: Bengkel adalah tempat kerja Mekanik, sebagaimana Rumah Sakit adalah tempat kerja Dokter.',
+      summary:
+        'Hubungan tempat kerja dan profesi utama yang menjalankan keahlian di sana: Bengkel adalah tempat kerja Mekanik, sebagaimana Rumah Sakit adalah tempat kerja Dokter.',
       perOptionExp: {
         a: 'Salah. Pasien adalah pihak yang dilayani, bukan profesi pekerja.',
         b: 'Salah. Obat adalah sarana medis.',
@@ -240,7 +258,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'BAB : BUKU = BAIT : ...',
       correctAnswer: 'Puisi',
       distractors: ['Lagu', 'Prosa', 'Kamus', 'Pena'],
-      summary: 'Hubungan bagian dari keseluruhan: Bab adalah kesatuan bagian dari Buku, sebagaimana Bait adalah kesatuan bagian dari Puisi.',
+      summary:
+        'Hubungan bagian dari keseluruhan: Bab adalah kesatuan bagian dari Buku, sebagaimana Bait adalah kesatuan bagian dari Puisi.',
       perOptionExp: {
         a: 'Salah. Lagu lazimnya tersusun atas bait dan lirik nada, namun puisi secara spesifik terdiri dari bait secara literer.',
         b: 'Salah. Prosa tersusun atas paragraf.',
@@ -257,7 +276,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'SEJUK : DINGIN = HANGAT : ...',
       correctAnswer: 'Panas',
       distractors: ['Mendidih', 'Terbakar', 'Beku', 'Redup'],
-      summary: 'Hubungan peningkatan gradasi suhu: Sejuk meningkat intensitasnya menjadi Dingin, sebagaimana Hangat meningkat intensitasnya menjadi Panas.',
+      summary:
+        'Hubungan peningkatan gradasi suhu: Sejuk meningkat intensitasnya menjadi Dingin, sebagaimana Hangat meningkat intensitasnya menjadi Panas.',
       perOptionExp: {
         a: 'Salah. Mendidih adalah fase perubahan zat cair ekstrem.',
         b: 'Salah. Terbakar adalah reaksi kimia pembakaran.',
@@ -274,7 +294,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'KAYU : MEJA = GANDUM : ...',
       correctAnswer: 'Roti',
       distractors: ['Padi', 'Sawah', 'Tepung', 'Oven'],
-      summary: 'Hubungan bahan baku utama dan produk jadi: Kayu diolah menjadi Meja, sebagaimana Gandum diolah menjadi Roti.',
+      summary:
+        'Hubungan bahan baku utama dan produk jadi: Kayu diolah menjadi Meja, sebagaimana Gandum diolah menjadi Roti.',
       perOptionExp: {
         a: 'Benar. Gandum adalah bahan baku pembuatan roti.',
         b: 'Salah. Padi adalah tanaman pangan lain.',
@@ -291,7 +312,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'NAKHODA : KAPAL = MASINIS : ...',
       correctAnswer: 'Kereta api',
       distractors: ['Pesawat terbang', 'Bus kota', 'Sepeda motor', 'Pelabuhan'],
-      summary: 'Hubungan profesi pengemudi dan kendaraan yang dikemudikan: Nakhoda mengemudikan Kapal, sebagaimana Masinis mengemudikan Kereta api.',
+      summary:
+        'Hubungan profesi pengemudi dan kendaraan yang dikemudikan: Nakhoda mengemudikan Kapal, sebagaimana Masinis mengemudikan Kereta api.',
       perOptionExp: {
         a: 'Salah. Pesawat diterbangkan oleh pilot.',
         b: 'Benar. Masinis adalah profesi pengemudi kereta api.',
@@ -308,7 +330,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'ORNITOLOGI : BURUNG = ENTOMOLOGI : ...',
       correctAnswer: 'Serangga',
       distractors: ['Ikan', 'Tanaman', 'Reptil', 'Bakteri'],
-      summary: 'Hubungan cabang ilmu biologi dan objek kajiannya: Ornitologi mempelajari Burung, sebagaimana Entomologi mempelajari Serangga.',
+      summary:
+        'Hubungan cabang ilmu biologi dan objek kajiannya: Ornitologi mempelajari Burung, sebagaimana Entomologi mempelajari Serangga.',
       perOptionExp: {
         a: 'Salah. Ikan dipelajari dalam iktiologi.',
         b: 'Salah. Tanaman dipelajari dalam botani.',
@@ -325,7 +348,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'BELAJAR : PANDAI = MENABUNG : ...',
       correctAnswer: 'Kaya / Sejahtera',
       distractors: ['Bekerja', 'Belanja', 'Hutang', 'Rugi'],
-      summary: 'Hubungan usaha yang konsisten dengan hasil yang dicapai: Belajar membawa kepandaian, sebagaimana Menabung membawa kekayaan/kesejahteraan.',
+      summary:
+        'Hubungan usaha yang konsisten dengan hasil yang dicapai: Belajar membawa kepandaian, sebagaimana Menabung membawa kekayaan/kesejahteraan.',
       perOptionExp: {
         a: 'Salah. Bekerja adalah aktivitas usaha lain.',
         b: 'Salah. Belanja adalah konsumsi.',
@@ -342,7 +366,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'SINGA : KEBERANIAN = MERPATI : ...',
       correctAnswer: 'Perdamaian',
       distractors: ['Kecepatan', 'Kelicikan', 'Ketakutan', 'Kekuatan'],
-      summary: 'Hubungan simbolik lambang fauna: Singa melambangkan keberanian, sedangkan Merpati putih secara universal melambangkan perdamaian.',
+      summary:
+        'Hubungan simbolik lambang fauna: Singa melambangkan keberanian, sedangkan Merpati putih secara universal melambangkan perdamaian.',
       perOptionExp: {
         a: 'Salah. Kecepatan lazim disimbolkan oleh citah atau rajawali.',
         b: 'Salah. Kelicikan lazim disimbolkan oleh kancil atau serigala.',
@@ -361,14 +386,16 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'a',
       stem: 'Bacalah teks berikut:\n"Transformasi digital pada sektor layanan publik di Indonesia terus diakselerasi melalui implementasi Sistem Pemerintahan Berbasis Elektronik (SPBE). Digitalisasi ini tidak hanya memangkas birokrasi yang berbelit-belit, tetapi juga meningkatkan transparansi anggaran dan mempercepat penyelesaian urusan perizinan masyarakat secara daring."\n\nIde pokok paragraf di atas adalah...',
-      correctAnswer: 'Akselerasi transformasi digital melalui SPBE meningkatkan efisiensi dan transparansi layanan publik',
+      correctAnswer:
+        'Akselerasi transformasi digital melalui SPBE meningkatkan efisiensi dan transparansi layanan publik',
       distractors: [
         'Birokrasi di Indonesia selama ini selalu berbelit-belit tanpa solusi',
         'Anggaran pemerintah banyak terbuang pada pengadaan server aplikasi',
         'Masyarakat enggan mengurus perizinan jika tidak dilakukan secara tatap muka langsung',
         'Sistem pemerintahan elektronik hanya diterapkan pada bidang perpajakan nasional',
       ],
-      summary: 'Ide pokok mencakup gagasan sentral paragraf: integrasi SPBE untuk memangkas birokrasi, menaikkan transparansi, dan mempercepat izin.',
+      summary:
+        'Ide pokok mencakup gagasan sentral paragraf: integrasi SPBE untuk memangkas birokrasi, menaikkan transparansi, dan mempercepat izin.',
       perOptionExp: {
         a: 'Benar. Pernyataan ini merangkum gagasan utama seluruh kalimat teks.',
         b: 'Salah. Terlalu generalisir negatif dan bukan ide sentral akselerasi SPBE.',
@@ -383,14 +410,16 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'b',
       stem: 'Bacalah teks berikut:\n"Pemerintah kota mewajibkan seluruh pengelola gedung bertingkat memasang instalasi pemanen air hujan (rainwater harvesting). Kebijakan ini diambil setelah data dinas lingkungan hidup mencatat penurunan muka air tanah yang mengkhawatirkan akibat eksploitasi sumur bor dalam selama lima tahun terakhir."\n\nKesimpulan tersirat dari kutipan teks tersebut adalah...',
-      correctAnswer: 'Pemanenan air hujan bertujuan mengurangi ketergantungan pada air tanah demi menjaga kestabilan lingkungan perkotaan',
+      correctAnswer:
+        'Pemanenan air hujan bertujuan mengurangi ketergantungan pada air tanah demi menjaga kestabilan lingkungan perkotaan',
       distractors: [
         'Pengelola gedung bertingkat dilarang sama sekali menggunakan air bersih untuk operasional toilet',
         'Penurunan muka air tanah disebabkan oleh tingginya curah hujan tahunan di kota tersebut',
         'Instalasi pemanen air hujan akan menghapuskan seluruh sistem drainase kota yang ada',
         'Dinas lingkungan hidup menyita seluruh sumur bor yang beroperasi tanpa kompromi',
       ],
-      summary: 'Kausalitas tersirat: instalasi pemanen air hujan adalah intervensi mitigasi untuk mengurangi eksploitasi air tanah yang memicu penurunan muka tanah.',
+      summary:
+        'Kausalitas tersirat: instalasi pemanen air hujan adalah intervensi mitigasi untuk mengurangi eksploitasi air tanah yang memicu penurunan muka tanah.',
       perOptionExp: {
         a: 'Salah. Gedung tidak dilarang memakai air bersih, melainkan diwajibkan konservasi.',
         b: 'Benar. Solusi pemanenan air hujan menyasar akar masalah penurunan muka tanah.',
@@ -405,14 +434,16 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'c',
       stem: 'Kalimat manakah di bawah ini yang merupakan kalimat FAKTA, bukan opini?',
-      correctAnswer: 'Berdasarkan KepmenPANRB No. 321 Tahun 2024, durasi pengerjaan tes SKD CPNS formasi umum adalah 100 menit',
+      correctAnswer:
+        'Berdasarkan KepmenPANRB No. 321 Tahun 2024, durasi pengerjaan tes SKD CPNS formasi umum adalah 100 menit',
       distractors: [
         'Ujian CAT CPNS tahun ini dirasakan jauh lebih sulit dibandingkan tahun-tahun sebelumnya',
         'Soal Tes Karakteristik Pribadi adalah materi yang paling membingungkan bagi pelamar umum',
         'Belajar materi CPNS sebaiknya dilakukan pada malam hari agar suasana tenang dan fokus',
         'Formasi Pranata Komputer diperkirakan akan menjadi formasi paling populer di instansi pusat',
       ],
-      summary: 'Fakta adalah pernyataan objektif yang dapat diverifikasi kebenarannya melalui dokumen regulasi resmi yang sah, bukan estimasi atau perasaan subjektif.',
+      summary:
+        'Fakta adalah pernyataan objektif yang dapat diverifikasi kebenarannya melalui dokumen regulasi resmi yang sah, bukan estimasi atau perasaan subjektif.',
       perOptionExp: {
         a: 'Salah. Kata "dirasakan jauh lebih sulit" adalah impresi opini subjektif.',
         b: 'Salah. Kata "paling membingungkan" adalah opini subjektif peserta.',
@@ -427,14 +458,16 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'd',
       stem: 'Bacalah teks berikut:\n"Meningkatnya serangan ransomware pada institusi pemerintah daerah menuntut penguatan protokol pencadangan data mandiri. Setiap dinas wajib menerapkan aturan 3-2-1 backup: tiga salinan data, disimpan pada dua jenis media berbeda, dengan salah satu salinan berada di lokasi terpisah (offsite). Langkah preventif ini terbukti mampu memulihkan layanan dinas dalam hitungan jam tanpa harus membayar tebusan pemeras."\n\nTujuan utama penulis dalam teks di atas adalah...',
-      correctAnswer: 'Mengedukasi instansi tentang pentingnya penerapan strategi backup 3-2-1 untuk memitigasi serangan ransomware',
+      correctAnswer:
+        'Mengedukasi instansi tentang pentingnya penerapan strategi backup 3-2-1 untuk memitigasi serangan ransomware',
       distractors: [
         'Mempromosikan penyedia layanan cloud komersial tertentu kepada dinas pemerintah',
         'Mengumumkan bahwa seluruh sistem pemerintah daerah telah lumpuh total secara permanen',
         'Menyalahkan aparat penegak hukum atas merebaknya kejahatan siber internasional',
         'Menjelaskan cara kerja teknis bahasa pemrograman malware ransomware secara mendalam',
       ],
-      summary: 'Tujuan teks adalah memberikan edukasi dan dorongan preventif kepada dinas mengenai metode pencadangan data 3-2-1.',
+      summary:
+        'Tujuan teks adalah memberikan edukasi dan dorongan preventif kepada dinas mengenai metode pencadangan data 3-2-1.',
       perOptionExp: {
         a: 'Salah. Teks tidak menyebut merek komersial tertentu.',
         b: 'Salah. Teks tidak menyatakan kelumpuhan permanen, melainkan langkah mitigasi.',
@@ -449,14 +482,16 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sulit',
       keyLetter: 'e',
       stem: 'Sebuah dinas menyatakan: "Penerapan absensi presensi berbasis pengenalan wajah (facial recognition) berhasil menurunkan tingkat keterlambatan pegawai dinas hingga 85% dalam satu bulan, membuktikan bahwa teknologi ini meningkatkan dedikasi dan produktivitas kerja pegawai secara signifikan."\n\nPernyataan manakah yang paling MELEMAHKAN kesimpulan dinas tersebut?',
-      correctAnswer: 'Meskipun hadir tepat waktu untuk pemindaian wajah di gerbang kantor, sebagian besar pegawai kemudian meninggalkan meja kerja untuk urusan pribadi tanpa menyelesaikan tugas dinas',
+      correctAnswer:
+        'Meskipun hadir tepat waktu untuk pemindaian wajah di gerbang kantor, sebagian besar pegawai kemudian meninggalkan meja kerja untuk urusan pribadi tanpa menyelesaikan tugas dinas',
       distractors: [
         'Aplikasi facial recognition dibeli dengan anggaran belanja dinas tahun sebelumnya',
         'Kamera pemindai wajah memerlukan penerangan lampu yang cukup saat pagi hari mendung',
         'Beberapa pegawai memakai kacamata saat proses pemindaian wajah berlangsung',
         'Pegawai merasa antrean mesin presensi bergerak lebih cepat dibanding menggunakan sidik jari',
       ],
-      summary: 'Memperlemah argumen: membuktikan bahwa penurunan keterlambatan presensi fisik tidak berkorelasi dengan peningkatan produktivitas kerja sesungguhnya (tugas tidak diselesaikan).',
+      summary:
+        'Memperlemah argumen: membuktikan bahwa penurunan keterlambatan presensi fisik tidak berkorelasi dengan peningkatan produktivitas kerja sesungguhnya (tugas tidak diselesaikan).',
       perOptionExp: {
         a: 'Salah. Asal anggaran tidak relevan dengan validitas korelasi produktivitas.',
         b: 'Salah. Masalah teknis pencahayaan minor tidak membantah argumen esensi produktivitas.',
@@ -471,14 +506,16 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'a',
       stem: 'Dalam kalimat "Pemerintah berupaya memangkas mata rantai distribusi pangan yang panjang guna menekan laju inflasi", frasa MATA RANTAI DISTRIBUSI bermakna...',
-      correctAnswer: 'Rangkaian tahapan perantara perpindahan barang dari produsen hingga sampai ke konsumen akhir',
+      correctAnswer:
+        'Rangkaian tahapan perantara perpindahan barang dari produsen hingga sampai ke konsumen akhir',
       distractors: [
         'Rantai besi yang digunakan untuk mengikat barang logistik di atas truk angkutan',
         'Perjanjian rahasia kartel pasar gelap yang melanggar hukum persaingan usaha',
         'Daftar harga komoditas pokok yang dicatat harian oleh pengelola pasar induk',
         'Stasiun pengisian bahan bakar umum yang berada di sepanjang jalan pantura',
       ],
-      summary: 'Mata rantai distribusi adalah metafora ekonomi yang merujuk pada urutan saluran dan perantara perdagangan.',
+      summary:
+        'Mata rantai distribusi adalah metafora ekonomi yang merujuk pada urutan saluran dan perantara perdagangan.',
       perOptionExp: {
         a: 'Benar. Makna istilah adalah rangkaian saluran perantara logistik dagang.',
         b: 'Salah. Ini arti harfiah benda fisik rantai besi.',
@@ -493,14 +530,16 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'b',
       stem: 'Kalimat manakah di bawah ini yang merupakan kalimat TIDAK EFEKTIF karena pemborosan kata (pleonasme)?',
-      correctAnswer: 'Para peserta-peserta ujian CPNS saling tolong-menolong satu sama lain saat proses verifikasi berkas',
+      correctAnswer:
+        'Para peserta-peserta ujian CPNS saling tolong-menolong satu sama lain saat proses verifikasi berkas',
       distractors: [
         'Peserta ujian CPNS saling membantu saat proses verifikasi berkas berlangsung',
         'Para peserta ujian CPNS tolong-menolong saat proses verifikasi berkas berlangsung',
         'Seluruh peserta ujian hadir tepat waktu di ruang tunggu seleksi',
         'Panitia memverifikasi dokumen persyaratan pelamar dengan cermat',
       ],
-      summary: 'Kalimat b pleonasme ganda: "para" sudah jamak lalu diulang "peserta-peserta", dan "saling" diikuti bentuk ulang "tolong-menolong" serta "satu sama lain".',
+      summary:
+        'Kalimat b pleonasme ganda: "para" sudah jamak lalu diulang "peserta-peserta", dan "saling" diikuti bentuk ulang "tolong-menolong" serta "satu sama lain".',
       perOptionExp: {
         a: 'Kalimat efektif dan lugas.',
         b: 'Benar. Pilihan B tidak efektif karena pleonasme jamak ("para peserta-peserta") dan reduplikasi resiprokal berlebih ("saling tolong-menolong satu sama lain").',
@@ -515,14 +554,16 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sulit',
       keyLetter: 'c',
       stem: 'Seorang analis kebijakan menyatakan: "Untuk mengurangi polusi udara perkotaan secara drastis, pemerintah harus memberlakukan tarif pajak kendaraan bermotor konvensional sebesar 50% sehingga warga beralih menggunakan transportasi umum massal."\n\nAsumsi tersembunyi yang MENDASARI argumen analis di atas adalah...',
-      correctAnswer: 'Kapasitas, jangkauan rute, dan keandalan armada transportasi umum massal sudah memadai untuk menampung lonjakan perpindahan penumpang',
+      correctAnswer:
+        'Kapasitas, jangkauan rute, dan keandalan armada transportasi umum massal sudah memadai untuk menampung lonjakan perpindahan penumpang',
       distractors: [
         'Seluruh warga kota memiliki anggaran cadangan untuk membeli kendaraan listrik impor',
         'Polusi udara di perkotaan 100% hanya disebabkan oleh kendaraan roda dua bermesin 2-tak',
         'Pemerintah berencana menghapuskan seluruh jalan protokol di pusat perkotaan',
         'Warga perkotaan lebih memilih berjalan kaki puluhan kilometer dibanding membayar tiket bus',
       ],
-      summary: 'Asumsi yang mendasari kebijakan peralihan paksa: sarana transportasi massal alternatif diasumsikan telah tersedia dan andal menampung masyarakat.',
+      summary:
+        'Asumsi yang mendasari kebijakan peralihan paksa: sarana transportasi massal alternatif diasumsikan telah tersedia dan andal menampung masyarakat.',
       perOptionExp: {
         a: 'Salah. Analis menyarankan peralihan ke transportasi umum, bukan membeli kendaraan listrik pribadi.',
         b: 'Salah. Bukan asumsi yang diperlukan untuk efektivitas peralihan moda.',
@@ -537,14 +578,16 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'd',
       stem: 'Jika Paragraf 1 memaparkan bahaya kebocoran data pribadi akibat phishing, dan Paragraf 2 memaparkan langkah-langkah teknis penggunaan autentikasi dua faktor (2FA) dan kebiasaan memverifikasi tautan surel, hubungan isi antar-paragraf tersebut adalah...',
-      correctAnswer: 'Paragraf 2 menyajikan solusi preventif atas permasalahan ancaman siber yang dipaparkan pada Paragraf 1',
+      correctAnswer:
+        'Paragraf 2 menyajikan solusi preventif atas permasalahan ancaman siber yang dipaparkan pada Paragraf 1',
       distractors: [
         'Paragraf 2 membantah seluruh temuan data yang disampaikan pada Paragraf 1',
         'Paragraf 2 mengulang kembali contoh-contoh kasus phishing tanpa memberikan hal baru',
         'Paragraf 2 memaparkan dampak kerugian ekonomi makro dari kasus peretasan perbankan',
         'Paragraf 2 menyajikan analisis historis asal-usul ditemukannya teknologi internet',
       ],
-      summary: 'Hubungan problem-solution: Paragraf 1 mengangkat permasalahan ancaman phishing, Paragraf 2 menghadirkan solusi mitigasi 2FA.',
+      summary:
+        'Hubungan problem-solution: Paragraf 1 mengangkat permasalahan ancaman phishing, Paragraf 2 menghadirkan solusi mitigasi 2FA.',
       perOptionExp: {
         a: 'Salah. Paragraf 2 tidak membantah bahaya phishing.',
         b: 'Salah. 2FA adalah solusi aktif, bukan sekadar pengulangan contoh.',
@@ -559,14 +602,16 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'mudah',
       keyLetter: 'e',
       stem: 'Bacalah teks berikut:\n"Padi di sawah mengering karena saluran irigasi tertutup lumpur. Tanaman jagung di ladang layu sebelum mengeluarkan tongkol buah. Sumur-sumur warga di pedesaan mulai mengeluarkan air keruh berpasir. Oleh karena itu, pasokan air untuk pertanian dan rumah tangga di desa tersebut berada dalam kondisi kritis."\n\nPenalaran paragraf di atas berpola...',
-      correctAnswer: 'Induktif (dari penjelasan bukti-bukti khusus menuju kesimpulan umum di akhir kalimat)',
+      correctAnswer:
+        'Induktif (dari penjelasan bukti-bukti khusus menuju kesimpulan umum di akhir kalimat)',
       distractors: [
         'Deduktif (kesimpulan umum di awal kalimat diikuti perincian khusus)',
         'Campuran (kesimpulan di awal dan diulang di akhir paragraf)',
         'Deskriptif murni tanpa simpulan logis',
         'Naratif kronologis fiksi dongeng',
       ],
-      summary: 'Paragraf induktif meletakkan premis-premis khusus berupa fakta-fakta lapangan terlebih dahulu, lalu diakhiri oleh kalimat konklusi umum yang ditandai kata penghubung "Oleh karena itu".',
+      summary:
+        'Paragraf induktif meletakkan premis-premis khusus berupa fakta-fakta lapangan terlebih dahulu, lalu diakhiri oleh kalimat konklusi umum yang ditandai kata penghubung "Oleh karena itu".',
       perOptionExp: {
         a: 'Salah. Deduktif menaruh kalimat utama di awal paragraf.',
         b: 'Salah. Campuran memiliki gagasan utama di awal dan ditegaskan kembali di akhir.',
@@ -592,7 +637,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Sebagian pranata komputer di dinas ini tidak perlu menaati peraturan kedinasan',
         'Tidak ada pranata komputer yang menjadi pegawai negeri sipil',
       ],
-      summary: 'Aturan silogisme universal positif + partikular positif = partikular positif: Sebagian pranata komputer yang berstatus PNS wajib menaati kode etik ASN.',
+      summary:
+        'Aturan silogisme universal positif + partikular positif = partikular positif: Sebagian pranata komputer yang berstatus PNS wajib menaati kode etik ASN.',
       perOptionExp: {
         a: 'Benar. Mengikuti kaidah premis partikular ("sebagian").',
         b: 'Salah. Menggeneralisir "semua" padahal premis 2 hanya partikular.',
@@ -614,7 +660,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Pelamar A harus mengulang ujian SKD pada sesi berikutnya',
         'Pelamar A belum memenuhi syarat mengikuti tahapan lanjutan',
       ],
-      summary: 'Modus Ponens (p -> q, p, maka q): Pelamar A memenuhi kedua syarat antecedent (p), sehingga berhak mengikuti tes SKB (q).',
+      summary:
+        'Modus Ponens (p -> q, p, maka q): Pelamar A memenuhi kedua syarat antecedent (p), sehingga berhak mengikuti tes SKB (q).',
       perOptionExp: {
         a: 'Salah. Lulus SKD mengantarkan ke SKB, belum lulus final CPNS.',
         b: 'Benar. Karena masuk peringkat 2 (kuota 3x formasi = 3 orang), pelamar A berhak ikut SKB.',
@@ -636,7 +683,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Semua server basis data tidak memiliki firewall',
         'Port server X terbuka lebar untuk semua akses pengguna',
       ],
-      summary: 'Modus Tollens (p -> q, ~q, maka ~p): Mengingat firewall tidak aktif (~q), maka server X tidak terhubung ke jaringan publik (~p).',
+      summary:
+        'Modus Tollens (p -> q, ~q, maka ~p): Mengingat firewall tidak aktif (~q), maka server X tidak terhubung ke jaringan publik (~p).',
       perOptionExp: {
         a: 'Salah. Spekulasi yang tidak dapat ditarik dari premis formal.',
         b: 'Salah. Menolak konsekuen (~q) menegasikan anteseden (~p), bukan sebaliknya.',
@@ -651,14 +699,16 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sedang',
       keyLetter: 'd',
       stem: 'Premis 1: Jika jaringan internet kantor stabil, maka pembaruan repositori kode berjalan lancar.\nPremis 2: Jika pembaruan repositori kode berjalan lancar, maka deployment aplikasi selesai tepat waktu.\n\nKesimpulan yang sah dari kedua premis adalah...',
-      correctAnswer: 'Jika jaringan internet kantor stabil, maka deployment aplikasi selesai tepat waktu',
+      correctAnswer:
+        'Jika jaringan internet kantor stabil, maka deployment aplikasi selesai tepat waktu',
       distractors: [
         'Jika deployment aplikasi selesai tepat waktu, maka internet kantor pasti stabil',
         'Deployment aplikasi selesai tepat waktu meskipun jaringan internet padam total',
         'Pembaruan repositori kode tidak berpengaruh pada jadwal deployment aplikasi',
         'Jaringan internet kantor selalu stabil setiap hari kerja',
       ],
-      summary: 'Silogisme Hipotetis (p -> q, q -> r, maka p -> r): Jika internet stabil, maka deployment selesai tepat waktu.',
+      summary:
+        'Silogisme Hipotetis (p -> q, q -> r, maka p -> r): Jika internet stabil, maka deployment selesai tepat waktu.',
       perOptionExp: {
         a: 'Salah. Kekeliruan membalik implikasi (affirming the consequent).',
         b: 'Salah. Bertentangan dengan rantai sebab-akibat.',
@@ -675,7 +725,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Lima orang calon ASN (A, B, C, D, E) duduk berderet menghadap panggung tes:\n1. B duduk tepat di sebelah kanan A.\n2. C duduk di antara B dan D.\n3. E duduk di ujung paling kiri barisan.\n\nSiapakah yang duduk di posisi tepat di tengah-tengah barisan (posisi ke-3 dari kiri)?',
       correctAnswer: 'B',
       distractors: ['A', 'C', 'D', 'E'],
-      summary: 'Analisis posisi barisan dari kiri ke kanan: E di ujung paling kiri (1: E). B di sebelah kanan A, dan C di antara B dan D. Maka urutan lengkap: E, A, B, C, D. Posisi ke-3 di tengah adalah B.',
+      summary:
+        'Analisis posisi barisan dari kiri ke kanan: E di ujung paling kiri (1: E). B di sebelah kanan A, dan C di antara B dan D. Maka urutan lengkap: E, A, B, C, D. Posisi ke-3 di tengah adalah B.',
       perOptionExp: {
         a: 'A berada di posisi ke-2 dari kiri.',
         b: 'C berada di posisi ke-4 dari kiri.',
@@ -697,7 +748,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Dokumen Z boleh diunggah ke media sosial pribadi jika akun dikunci privat',
         'Sebagian dokumen rahasia negara boleh difoto tanpa batasan',
       ],
-      summary: 'Universal negatif (Semua A bukan B, x adalah A, maka x bukan B): Dokumen Z mutlak tidak boleh difoto dengan gawai pribadi.',
+      summary:
+        'Universal negatif (Semua A bukan B, x adalah A, maka x bukan B): Dokumen Z mutlak tidak boleh difoto dengan gawai pribadi.',
       perOptionExp: {
         a: 'Benar. Konsekuensi logis langsung dari premis universal negatif.',
         b: 'Salah. Pengecualian izin lisan bertentangan dengan premis 1.',
@@ -714,7 +766,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       stem: 'Empat analis TI (P, Q, R, S) dijadwalkan piket malam dari Senin hingga Kamis (satu orang per hari):\n- P piket pada hari sebelum R piket.\n- Q piket pada hari Kamis.\n- S tidak piket pada hari Senin.\n\nSiapakah yang bertugas piket pada hari Senin?',
       correctAnswer: 'P',
       distractors: ['Q', 'R', 'S', 'Tidak dapat ditentukan'],
-      summary: 'Hari: Sen, Sel, Rab, Kam. Q piket Kamis. P sebelum R (harus 2 hari berurutan: Sen-Sel atau Sel-Rab). S tidak piket Senin. Jika P-R di Sel-Rab, maka Senin harus diisi S (kontradiksi syarat S bukan Senin). Maka P-R harus di Sen-Sel, dan S di Rabu. Jadi, Senin adalah P.',
+      summary:
+        'Hari: Sen, Sel, Rab, Kam. Q piket Kamis. P sebelum R (harus 2 hari berurutan: Sen-Sel atau Sel-Rab). S tidak piket Senin. Jika P-R di Sel-Rab, maka Senin harus diisi S (kontradiksi syarat S bukan Senin). Maka P-R harus di Sen-Sel, dan S di Rabu. Jadi, Senin adalah P.',
       perOptionExp: {
         a: 'Q bertugas pada hari Kamis sesuai premis langsung.',
         b: 'Benar. P harus bertugas pada hari Senin agar S tidak bertugas di hari Senin dan P sebelum R.',
@@ -736,7 +789,8 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
         'Aplikasi pelayanan publik di-hosting di komputer jinjing pengembang',
         'Pusat Data Nasional menolak melayani hosting instansi tersebut',
       ],
-      summary: 'Silogisme Disjungtif (p v q, ~q, maka p): Karena opsi cloud lokal dinegasikan, maka opsi yang tersisa (PDN) wajib bernilai benar.',
+      summary:
+        'Silogisme Disjungtif (p v q, ~q, maka p): Karena opsi cloud lokal dinegasikan, maka opsi yang tersisa (PDN) wajib bernilai benar.',
       perOptionExp: {
         a: 'Salah. Pilihan disjungsi menjamin minimal salah satu opsi terealisasi.',
         b: 'Salah. Membawa opsi luar yang melanggar premis.',
@@ -752,13 +806,9 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       keyLetter: 'd',
       stem: 'Hasil simulasi tryout menunjukkan:\n- Nilai TWK Budi lebih tinggi daripada nilai TWK Candra.\n- Nilai TWK Anton lebih rendah daripada nilai TWK Candra.\n- Nilai TWK Dedi lebih tinggi daripada nilai TWK Budi.\n\nSiapakah peserta yang memperoleh nilai TWK tertinggi dan terendah secara berturut-turut?',
       correctAnswer: 'Dedi dan Anton',
-      distractors: [
-        'Budi dan Anton',
-        'Dedi dan Candra',
-        'Candra dan Anton',
-        'Budi dan Candra',
-      ],
-      summary: 'Urutan pemeringkatan nilai dari tertinggi ke terendah: Dedi > Budi > Candra > Anton. Nilai tertinggi adalah Dedi, dan nilai terendah adalah Anton.',
+      distractors: ['Budi dan Anton', 'Dedi dan Candra', 'Candra dan Anton', 'Budi dan Candra'],
+      summary:
+        'Urutan pemeringkatan nilai dari tertinggi ke terendah: Dedi > Budi > Candra > Anton. Nilai tertinggi adalah Dedi, dan nilai terendah adalah Anton.',
       perOptionExp: {
         a: 'Budi berada di posisi kedua di bawah Dedi.',
         b: 'Candra berada di posisi ketiga, bukan terendah.',
@@ -773,14 +823,16 @@ export const TIU_VERBAL_PART2_QUESTIONS: Record<string, RawQuestionItem[]> = {
       difficulty: 'sulit',
       keyLetter: 'e',
       stem: 'Seorang peserta berargumen: "Program aplikasi sistem kepegawaian ini pasti sangat buruk dan penuh celah keamanan karena programmer yang membuatnya masih berusia muda dan baru lulus kuliah tahun ini."\n\nArgumen di atas mengandung cacat logika (logical fallacy) jenis...',
-      correctAnswer: 'Argumentum ad Hominem (menyerang karakteristik pribadi pembuat, bukan menilai kualitas kode dan arsitektur aplikasinya)',
+      correctAnswer:
+        'Argumentum ad Hominem (menyerang karakteristik pribadi pembuat, bukan menilai kualitas kode dan arsitektur aplikasinya)',
       distractors: [
         'Strawman Fallacy (memanipulasi argumen lawan menjadi karikatur lemah)',
         'False Dilemma (mempersempit pilihan seolah hanya ada dua kubu ekstrem)',
         'Appeal to Authority (membenarkan argumen hanya karena perkataan tokoh terkenal)',
         'Post Hoc Ergo Propter Hoc (menganggap urutan waktu kejadian sebagai hubungan sebab-akibat)',
       ],
-      summary: 'Ad Hominem adalah sesat pikir yang menyerang pribadi, usia, atau latar belakang individu pembuat, bukan menguji validitas karya atau klaim teknisnya.',
+      summary:
+        'Ad Hominem adalah sesat pikir yang menyerang pribadi, usia, atau latar belakang individu pembuat, bukan menguji validitas karya atau klaim teknisnya.',
       perOptionExp: {
         a: 'Salah. Strawman menyerang argumen yang didistorsi.',
         b: 'Salah. False dilemma memaksakan dikotomi hitam-putih.',

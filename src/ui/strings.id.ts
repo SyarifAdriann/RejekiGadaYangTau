@@ -127,4 +127,3 @@ export function t(key: StringKey, params?: Record<string, string | number>): str
   }
   return text;
 }
-

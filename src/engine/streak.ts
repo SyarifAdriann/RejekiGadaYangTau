@@ -34,10 +34,7 @@ export function addDaysStr(dateStr: string, days: number): string {
  * (c) satu simulasi selesai
  * (d) satu topik berstatus dikuasai
  */
-export function isDayActive(
-  dayLog: StudyLogDay | undefined,
-  config = ANALYTICS_CONFIG
-): boolean {
+export function isDayActive(dayLog: StudyLogDay | undefined, config = ANALYTICS_CONFIG): boolean {
   if (!dayLog) return false;
   if (dayLog.focus_minutes >= config.STREAK_MIN_FOCUS_MIN) return true;
   if (dayLog.questions_answered >= config.STREAK_MIN_QUESTIONS) return true;

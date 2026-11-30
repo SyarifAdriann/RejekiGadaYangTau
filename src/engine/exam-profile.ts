@@ -1,11 +1,5 @@
-import type {
-  ExamProfile,
-  FormationCategoryRule,
-} from '../schema/content';
-import type {
-  CategoryResult,
-  SessionResult,
-} from '../schema/user-data';
+import type { ExamProfile, FormationCategoryRule } from '../schema/content';
+import type { CategoryResult, SessionResult } from '../schema/user-data';
 
 export class ConfigError extends Error {
   constructor(message: string) {
@@ -45,7 +39,8 @@ export function validateExamProfile(profile: ExamProfile): { valid: boolean; err
   }
 
   // 3. Bobot SKD + SKB harus bernilai 1.0
-  const totalWeight = Math.round((profile.final_score.skd_weight + profile.final_score.skb_weight) * 1000) / 1000;
+  const totalWeight =
+    Math.round((profile.final_score.skd_weight + profile.final_score.skb_weight) * 1000) / 1000;
   if (Math.abs(totalWeight - 1.0) > 0.001) {
     errors.push(`Jumlah bobot SKD dan SKB harus 1.0 (didapat: ${totalWeight}).`);
   }
@@ -126,4 +121,3 @@ export function evaluateCategory(
     special_warning: rule.special_warning,
   };
 }
-

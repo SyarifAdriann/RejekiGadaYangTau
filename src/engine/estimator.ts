@@ -66,7 +66,7 @@ export type ReadinessResult = ReadinessAvailable | ReadinessInsufficient;
 export function estimateReadiness(
   sessions: Session[],
   profile: ExamProfile,
-  category: typeof FormationCategoryEnum[number] = 'umum',
+  category: (typeof FormationCategoryEnum)[number] = 'umum',
   config = ANALYTICS_CONFIG
 ): ReadinessResult {
   // 1. Filter simulasi penuh yang selesai dengan exam_profile_id yang sama
@@ -93,9 +93,8 @@ export function estimateReadiness(
   const n = recent.length;
 
   // Aturan passing grade untuk kategori formasi
-  const catRule = profile.categories.find(
-    (r) => r.formation_category === category
-  ) || profile.categories[0];
+  const catRule =
+    profile.categories.find((r) => r.formation_category === category) || profile.categories[0];
 
   const checksToPerform: Array<{
     key: 'twk' | 'tiu' | 'tkp' | 'cumulative';
@@ -218,4 +217,3 @@ export function estimateReadiness(
     disclaimer,
   };
 }
-

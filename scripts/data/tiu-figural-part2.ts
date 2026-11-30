@@ -13,14 +13,16 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
       difficulty: 'mudah',
       keyLetter: 'a',
       stem: 'Perhatikan gambar bentuk geometris stimulus. Manakah gambar pilihan yang merupakan hasil rotasi tepat 90 derajat berlawanan arah jarum jam?',
-      correctAnswer: 'Bentuk persegi berputar 90 derajat berlawanan jarum jam dengan letak titik sudut yang konsisten',
+      correctAnswer:
+        'Bentuk persegi berputar 90 derajat berlawanan jarum jam dengan letak titik sudut yang konsisten',
       distractors: [
         'Bentuk persegi yang berputar 90 derajat searah jarum jam',
         'Bentuk persegi yang mengalami pencerminan vertikal',
         'Bentuk persegi yang mengecil tanpa rotasi',
         'Bentuk segitiga dengan ukuran berbeda',
       ],
-      summary: 'Rotasi 90 derajat counter-clockwise memindahkan elemen kuadran ke arah berlawanan jarum jam secara presisi.',
+      summary:
+        'Rotasi 90 derajat counter-clockwise memindahkan elemen kuadran ke arah berlawanan jarum jam secara presisi.',
       perOptionExp: {
         a: 'Pilihan A menunjukkan posisi rotasi 90 derajat counter-clockwise yang tepat.',
         b: 'Pilihan B adalah rotasi searah jarum jam.',
@@ -53,14 +55,16 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
       difficulty: 'sedang',
       keyLetter: 'b',
       stem: 'Manakah bentuk pilihan yang merupakan hasil pencerminan terhadap sumbu cermin horizontal (garis datar) dari gambar stimulus?',
-      correctAnswer: 'Bentuk segitiga terbalik dengan puncak mengarah ke bawah secara simetris cermin',
+      correctAnswer:
+        'Bentuk segitiga terbalik dengan puncak mengarah ke bawah secara simetris cermin',
       distractors: [
         'Bentuk segitiga yang puncaknya tetap mengarah ke atas tanpa perubahan posisi',
         'Bentuk segitiga yang bergeser ke kanan tanpa pencerminan',
         'Bentuk lingkaran solid dengan garis vertikal',
         'Bentuk segitiga yang berputar 45 derajat miring',
       ],
-      summary: 'Pencerminan sumbu horizontal membalikkan posisi atas menjadi bawah dan bawah menjadi atas.',
+      summary:
+        'Pencerminan sumbu horizontal membalikkan posisi atas menjadi bawah dan bawah menjadi atas.',
       perOptionExp: {
         a: 'Pilihan A tidak mengalami pembalikan sumbu.',
         b: 'Pilihan B membalikkan posisi vertikal atas-bawah secara tepat dan simetris.',
@@ -93,14 +97,16 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
       difficulty: 'sedang',
       keyLetter: 'c',
       stem: 'Jika bentuk bintang stimulus diputar sebesar 135 derajat searah jarum jam, bentuk manakah pada pilihan jawaban yang tepat?',
-      correctAnswer: 'Bentuk bintang yang puncaknya berputar 135 derajat searah jarum jam dengan orientasi elemen akurat',
+      correctAnswer:
+        'Bentuk bintang yang puncaknya berputar 135 derajat searah jarum jam dengan orientasi elemen akurat',
       distractors: [
         'Bentuk bintang yang hanya berputar 45 derajat',
         'Bentuk bintang yang berputar 180 derajat terbalik penuh',
         'Bentuk bintang yang berputar berlawanan jarum jam',
         'Bentuk bintang yang terdistorsi jumlah sudutnya',
       ],
-      summary: 'Rotasi 135 derajat (90 + 45 derajat) memindahkan posisi sumbu utama ke diagonal kuadran kedua.',
+      summary:
+        'Rotasi 135 derajat (90 + 45 derajat) memindahkan posisi sumbu utama ke diagonal kuadran kedua.',
       perOptionExp: {
         a: 'Pilihan A sudut putarannya kurang 90 derajat.',
         b: 'Pilihan B mengalami rotasi 180 derajat penuh.',
@@ -133,14 +139,16 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
       difficulty: 'sulit',
       keyLetter: 'd',
       stem: 'Bentuk stimulus dikenai dua aturan transformasi berurutan: dicerminkan terhadap sumbu vertikal, kemudian diputar 90 derajat searah jarum jam. Manakah pilihan yang merepresentasikan bentuk akhir?',
-      correctAnswer: 'Bentuk palang dengan posisi titik elemen yang telah dicerminkan vertikal lalu diputar 90 derajat searah jarum jam',
+      correctAnswer:
+        'Bentuk palang dengan posisi titik elemen yang telah dicerminkan vertikal lalu diputar 90 derajat searah jarum jam',
       distractors: [
         'Bentuk palang yang hanya dicerminkan tanpa mengalami rotasi',
         'Bentuk palang yang hanya diputar tanpa mengalami pencerminan',
         'Bentuk lingkaran yang tidak memiliki lengan palang',
         'Bentuk palang dengan pengurangan jumlah elemen aksen',
       ],
-      summary: 'Transformasi komposit (rule_count = 2) memadukan refleksi sumbu vertikal dan rotasi 90 derajat.',
+      summary:
+        'Transformasi komposit (rule_count = 2) memadukan refleksi sumbu vertikal dan rotasi 90 derajat.',
       perOptionExp: {
         a: 'Pilihan A mengabaikan aturan kedua (rotasi).',
         b: 'Pilihan B mengabaikan aturan pertama (refleksi).',
@@ -173,7 +181,8 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
       difficulty: 'sulit',
       keyLetter: 'e',
       stem: 'Bentuk stimulus dicerminkan terhadap garis cermin diagonal miring (garis y = x). Manakah pilihan yang menunjukkan hasil pencerminan diagonal tersebut?',
-      correctAnswer: 'Bentuk bangun yang elemen koordinat horizontal dan vertikalnya bertukar posisi secara simetris diagonal',
+      correctAnswer:
+        'Bentuk bangun yang elemen koordinat horizontal dan vertikalnya bertukar posisi secara simetris diagonal',
       distractors: [
         'Bentuk bangun yang posisinya tetap tidak berubah sama sekali',
         'Bentuk bangun yang hanya dibalik atas-bawah secara horizontal murni',
@@ -213,14 +222,16 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
       difficulty: 'mudah',
       keyLetter: 'a',
       stem: 'Manakah gambar pilihan yang identik dengan memutar stimulus sebesar 270 derajat searah jarum jam?',
-      correctAnswer: 'Bentuk geometris yang berputar 270 derajat searah jarum jam (ekuivalen 90 derajat berlawanan jarum jam)',
+      correctAnswer:
+        'Bentuk geometris yang berputar 270 derajat searah jarum jam (ekuivalen 90 derajat berlawanan jarum jam)',
       distractors: [
         'Bentuk geometris yang berputar 90 derajat searah jarum jam',
         'Bentuk geometris yang tidak berputar',
         'Bentuk geometris yang berputar 180 derajat',
         'Bentuk geometris yang membesar 2 kali lipat',
       ],
-      summary: 'Rotasi 270 derajat searah jarum jam menghasilkan orientasi geometris yang ekuivalen dengan rotasi 90 derajat counter-clockwise.',
+      summary:
+        'Rotasi 270 derajat searah jarum jam menghasilkan orientasi geometris yang ekuivalen dengan rotasi 90 derajat counter-clockwise.',
       perOptionExp: {
         a: 'Pilihan A menunjukkan posisi rotasi 270 derajat searah jarum jam yang tepat.',
         b: 'Pilihan B adalah rotasi 90 derajat.',
@@ -264,7 +275,8 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
         'Bentuk yang tetap di posisi 90 derajat',
         'Bentuk yang berputar berlawanan jarum jam',
       ],
-      summary: 'Pola aritmetika sudut konstan: pertambahan rotasi +30 derajat pada setiap langkah (30, 60, 90, maka berikutnya 120 derajat).',
+      summary:
+        'Pola aritmetika sudut konstan: pertambahan rotasi +30 derajat pada setiap langkah (30, 60, 90, maka berikutnya 120 derajat).',
       perOptionExp: {
         a: 'Pilihan A melompati interval pola sudut.',
         b: 'Pilihan B melanjutkan pertambahan +30 derajat secara tepat (120 derajat).',
@@ -304,7 +316,8 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
         'Bentuk yang mengecil menjadi titik',
         'Bentuk yang hilang menjadi ruang kosong',
       ],
-      summary: 'Siklus modular berulang periode 3: 1=Solid, 2=None, 3=Striped, 4=Solid, 5=None, maka 6=Striped.',
+      summary:
+        'Siklus modular berulang periode 3: 1=Solid, 2=None, 3=Striped, 4=Solid, 5=None, maka 6=Striped.',
       perOptionExp: {
         a: 'Pilihan A adalah elemen periode ke-1 dan ke-4.',
         b: 'Pilihan B adalah elemen periode ke-2 dan ke-5.',
@@ -344,7 +357,8 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
         'Bentuk lingkaran dengan 3 titik aksen',
         'Bentuk segi empat dengan 1 titik aksen',
       ],
-      summary: 'Aturan serial ganda: jumlah sisi n + 1 (5 -> 6 sisi heksagon) dan jumlah titik k - 1 (2 -> 1 titik).',
+      summary:
+        'Aturan serial ganda: jumlah sisi n + 1 (5 -> 6 sisi heksagon) dan jumlah titik k - 1 (2 -> 1 titik).',
       perOptionExp: {
         a: 'Pilihan A tidak menambah sisi poligon.',
         b: 'Pilihan B melompati pertambahan sisi dan titik langsung habis.',
@@ -378,13 +392,9 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
       keyLetter: 'a',
       stem: 'Sebuah serial pola titik pada gambar mengikuti barisan: 1 titik, 1 titik, 2 titik, 3 titik, 5 titik. Jumlah titik pada gambar serial keenam adalah...',
       correctAnswer: '8 titik elemen yang terdistribusi secara simetris',
-      distractors: [
-        '6 titik elemen',
-        '7 titik elemen',
-        '10 titik elemen',
-        '4 titik elemen',
-      ],
-      summary: 'Pola deret Fibonacci: setiap suku berikutnya adalah penjumlahan dua suku sebelumnya: 3 + 5 = 8 titik.',
+      distractors: ['6 titik elemen', '7 titik elemen', '10 titik elemen', '4 titik elemen'],
+      summary:
+        'Pola deret Fibonacci: setiap suku berikutnya adalah penjumlahan dua suku sebelumnya: 3 + 5 = 8 titik.',
       perOptionExp: {
         a: 'Pilihan A adalah suku ke-6 deret Fibonacci (3 + 5 = 8 titik).',
         b: 'Pilihan B mengasumsikan pertambahan +1 biasa.',
@@ -424,7 +434,8 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
         'Berpindah ke titik tengah persegi',
         'Keluar dari batas bidang persegi',
       ],
-      summary: 'Pergerakan translasi siklik searah jarum jam sepanjang sudut poligon: kiri atas -> kanan atas -> kanan bawah -> kiri bawah.',
+      summary:
+        'Pergerakan translasi siklik searah jarum jam sepanjang sudut poligon: kiri atas -> kanan atas -> kanan bawah -> kiri bawah.',
       perOptionExp: {
         a: 'Pilihan A melompati langkah ke-4.',
         b: 'Pilihan B adalah posisi keempat dari siklus edar (kiri bawah).',
@@ -508,7 +519,8 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
         'Persegi besar yang berisi 3 titik',
         'Segitiga besar tanpa titik sama sekali',
       ],
-      summary: 'Aturan analogi rasio pembagian dua (k / 2): 4 titik menjadi 2 titik, sehingga 6 titik menjadi 3 titik dengan mempertahankan bentuk wadah luar.',
+      summary:
+        'Aturan analogi rasio pembagian dua (k / 2): 4 titik menjadi 2 titik, sehingga 6 titik menjadi 3 titik dengan mempertahankan bentuk wadah luar.',
       perOptionExp: {
         a: 'Pilihan A membagi dua jumlah titik (6 / 2 = 3) dan mempertahankan bentuk segitiga luar.',
         b: 'Pilihan B hanya mengurangi satu titik (bukan rasio bagi 2).',
@@ -548,7 +560,8 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
         'Bentuk segitiga sama sisi yang memiliki 3 sumbu simetri lipat',
         'Bentuk bintang beraturan yang memiliki 5 sumbu simetri lipat',
       ],
-      summary: 'Uji ketidaksamaan (odd one out): trapesium sembarang adalah satu-satunya bentuk asimetris tanpa sumbu simetri lipat.',
+      summary:
+        'Uji ketidaksamaan (odd one out): trapesium sembarang adalah satu-satunya bentuk asimetris tanpa sumbu simetri lipat.',
       perOptionExp: {
         a: 'Persegi memiliki 4 sumbu simetri lipat sempurna.',
         b: 'Pilihan B adalah bangun asimetris tanpa simetri lipat (jawaban benar untuk kelompok ketidaksamaan).',
@@ -621,14 +634,16 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
       difficulty: 'sulit',
       keyLetter: 'd',
       stem: 'Pada matriks gambar 3x3, garis elemen sel kolom 3 merupakan hasil operasi Exclusive-OR (XOR) antara kolom 1 dan kolom 2 (garis yang sama di kedua sel saling menghilangkan, garis yang hanya ada di salah satu sel dipertahankan). Jika sel (2,1) memiliki garis horizontal dan vertikal, serta sel (2,2) memiliki garis vertikal saja, maka sel (2,3) adalah...',
-      correctAnswer: 'Bentuk yang hanya memiliki garis horizontal murni (garis vertikal terhapus karena kembar)',
+      correctAnswer:
+        'Bentuk yang hanya memiliki garis horizontal murni (garis vertikal terhapus karena kembar)',
       distractors: [
         'Bentuk yang tetap memiliki garis horizontal dan vertikal',
         'Bentuk yang hanya memiliki garis vertikal saja',
         'Bentuk yang kosong tanpa garis sama sekali',
         'Bentuk yang memiliki dua garis diagonal silang',
       ],
-      summary: 'Operasi logika visual XOR: garis yang sama pada kedua sel saling meniadakan, garis yang berbeda dipertahankan.',
+      summary:
+        'Operasi logika visual XOR: garis yang sama pada kedua sel saling meniadakan, garis yang berbeda dipertahankan.',
       perOptionExp: {
         a: 'Pilihan A tidak menerapkan operasi peniadaan garis kembar.',
         b: 'Pilihan B salah mempertahankan garis yang bertabrakan.',
@@ -668,7 +683,8 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
         'Segi tujuh (7 sudut)',
         'Bintang (5 sudut)',
       ],
-      summary: 'Klasifikasi ketidaksamaan paritas: persegi memiliki 4 sudut (genap), sedangkan seluruh bentuk lainnya bersudut ganjil (3, 5, 7).',
+      summary:
+        'Klasifikasi ketidaksamaan paritas: persegi memiliki 4 sudut (genap), sedangkan seluruh bentuk lainnya bersudut ganjil (3, 5, 7).',
       perOptionExp: {
         a: 'Segitiga bersudut ganjil (3).',
         b: 'Segi lima bersudut ganjil (5).',
@@ -701,14 +717,16 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
       difficulty: 'sulit',
       keyLetter: 'a',
       stem: 'Analogi: Poligon A solid menghadap atas dihubungkan dengan Poligon A transparan berputar 180 derajat (terbalik ke bawah). Jika Poligon B adalah Bintang solid menghadap atas, maka bentuk pasangannya adalah...',
-      correctAnswer: 'Bintang transparan (none fill) yang posisinya berputar 180 derajat terbalik ke bawah',
+      correctAnswer:
+        'Bintang transparan (none fill) yang posisinya berputar 180 derajat terbalik ke bawah',
       distractors: [
         'Bintang solid yang tetap menghadap ke atas',
         'Bintang transparan yang tetap menghadap ke atas tanpa rotasi',
         'Bintang solid yang berputar 90 derajat ke kanan',
         'Persegi transparan yang menghadap ke bawah',
       ],
-      summary: 'Dua aturan analogi simultan: pembalikan arah rotasi 180 derajat dan inversi arsiran dari solid menjadi transparan.',
+      summary:
+        'Dua aturan analogi simultan: pembalikan arah rotasi 180 derajat dan inversi arsiran dari solid menjadi transparan.',
       perOptionExp: {
         a: 'Pilihan A memenuhi kedua aturan transformasi analogi: inversi arsiran (solid -> none) dan rotasi 180 derajat.',
         b: 'Pilihan B tidak melakukan inversi maupun rotasi.',
@@ -738,4 +756,3 @@ export const TIU_FIGURAL_PART2_SPECS: Record<string, RawFiguralQuestionSpec[]> =
     },
   ],
 };
-

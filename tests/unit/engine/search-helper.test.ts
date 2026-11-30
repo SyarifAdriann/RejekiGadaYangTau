@@ -19,7 +19,8 @@ describe('UT-SRCH-01 & UT-SRCH-02: Search Helper & Normalisasi', () => {
     });
 
     it('menghasilkan snippet dengan highlight yang relevan', () => {
-      const text = 'Sistem Pemerintahan Berbasis Elektronik atau SPBE bertujuan mewujudkan tata kelola pemerintahan yang bersih.';
+      const text =
+        'Sistem Pemerintahan Berbasis Elektronik atau SPBE bertujuan mewujudkan tata kelola pemerintahan yang bersih.';
       const snippet = highlightSnippet(text, 'SPBE tata kelola', 50);
       expect(snippet.toLowerCase()).toContain('spbe');
     });
@@ -51,4 +52,3 @@ describe('UT-SRCH-01 & UT-SRCH-02: Search Helper & Normalisasi', () => {
     });
   });
 });
-

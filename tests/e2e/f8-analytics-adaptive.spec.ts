@@ -1,7 +1,9 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('F8 E2E: Dasbor Analitik, Penaksir Kesiapan, Rencana Belajar, Ulangan SRS & Bank Kesalahan', () => {
-  test('E2E-18: Dasbor Analitik, Progres Kurikulum, Penaksir Kesiapan & Label Kejujuran (F-09, F-10, F-11)', async ({ page }) => {
+  test('E2E-18: Dasbor Analitik, Progres Kurikulum, Penaksir Kesiapan & Label Kejujuran (F-09, F-10, F-11)', async ({
+    page,
+  }) => {
     // 1. Masuk ke Dasbor Analitik
     await page.goto('./#/analitik');
     await expect(page.locator('h1')).toContainText('Dasbor Analitik & Kemajuan');
@@ -29,7 +31,9 @@ test.describe('F8 E2E: Dasbor Analitik, Penaksir Kesiapan, Rencana Belajar, Ulan
     await expect(page.locator('text=Tren Skor Simulasi')).toBeVisible();
   });
 
-  test('E2E-19: Rencana Belajar Adaptif, Streak, Centang Tugas, & Susun Ulang (F-13, F-14)', async ({ page }) => {
+  test('E2E-19: Rencana Belajar Adaptif, Streak, Centang Tugas, & Susun Ulang (F-13, F-14)', async ({
+    page,
+  }) => {
     // 1. Masuk ke Rencana Belajar
     await page.goto('./#/rencana');
     await expect(page.locator('h1')).toContainText('Rencana Belajar Adaptif');
@@ -63,7 +67,9 @@ test.describe('F8 E2E: Dasbor Analitik, Penaksir Kesiapan, Rencana Belajar, Ulan
     await expect(page.locator('h1')).toContainText('Ulangan Harian (Spaced Repetition)');
 
     // Jika antrean kosong, tampilan selesai ditampilkan
-    const finishOrCard = page.locator('text=Selesai untuk Hari Ini!').or(page.locator('#btn-grade-0'));
+    const finishOrCard = page
+      .locator('text=Selesai untuk Hari Ini!')
+      .or(page.locator('#btn-grade-0'));
     await expect(finishOrCard.first()).toBeVisible();
 
     // 2. Masuk ke Layar Bank Kesalahan

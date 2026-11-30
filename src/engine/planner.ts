@@ -54,10 +54,10 @@ export function instantiateTemplate(
     templateId === 'plan-30-hari'
       ? 30
       : templateId === 'plan-21-hari'
-      ? 21
-      : templateId === 'plan-14-hari'
-      ? 14
-      : 7;
+        ? 21
+        : templateId === 'plan-14-hari'
+          ? 14
+          : 7;
 
   const days: PlanDay[] = [];
 
@@ -114,7 +114,12 @@ export function instantiateTemplate(
         label: `Pendalaman Materi & Latihan Mandiri Hari ${dayNum}`,
         track: 'skd',
         est_minutes: 60,
-        link: { type: 'practice', subtest: 'twk', topic_id: 'twk-nasionalisme', question_count: 10 },
+        link: {
+          type: 'practice',
+          subtest: 'twk',
+          topic_id: 'twk-nasionalisme',
+          question_count: 10,
+        },
         done: false,
         done_at: null,
       });
@@ -262,7 +267,12 @@ export function buildAdaptivePlan(
         label: `Fokus Penguatan Kelemahan: Topik Prioritas`,
         track,
         est_minutes: Math.min(capacity, 30),
-        link: { type: 'practice', subtest: track === 'skb_it' ? 'skb_it' : 'tiu', topic_id: topWeakness, question_count: 10 },
+        link: {
+          type: 'practice',
+          subtest: track === 'skb_it' ? 'skb_it' : 'tiu',
+          topic_id: topWeakness,
+          question_count: 10,
+        },
         done: false,
         done_at: null,
       });
@@ -328,7 +338,10 @@ export function reschedulePlan(
     ...plan.adaptation_log,
     {
       at: clock.now(),
-      reason: missedCount > 0 ? `${missedCount} tugas terlewat sebelum ${today}` : 'Penyesuaian jadwal mandiri',
+      reason:
+        missedCount > 0
+          ? `${missedCount} tugas terlewat sebelum ${today}`
+          : 'Penyesuaian jadwal mandiri',
       summary: `Rencana disusun ulang mulai tanggal ${today} dengan alokasi harian ${input.daily_minutes} menit.`,
     },
   ];

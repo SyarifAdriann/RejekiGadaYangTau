@@ -100,15 +100,15 @@ export function calculateRawAccuracy(attempts: Attempt[]): number | null {
 export function calculateTopicImportance(
   topicCounts: { twk: number; tiu: number; tkp: number; skb?: number },
   profileQuestions: { twk: number; tiu: number; tkp: number; total: number },
-  skdWeight = 0.40,
+  skdWeight = 0.4,
   skbTrackEnabled = false
 ): Record<string, number> {
   const result: Record<string, number> = {};
   const totalQ = profileQuestions.total > 0 ? profileQuestions.total : 1;
 
-  const twkShare = topicCounts.twk > 0 ? (profileQuestions.twk / topicCounts.twk) / totalQ : 0;
-  const tiuShare = topicCounts.tiu > 0 ? (profileQuestions.tiu / topicCounts.tiu) / totalQ : 0;
-  const tkpShare = topicCounts.tkp > 0 ? (profileQuestions.tkp / topicCounts.tkp) / totalQ : 0;
+  const twkShare = topicCounts.twk > 0 ? profileQuestions.twk / topicCounts.twk / totalQ : 0;
+  const tiuShare = topicCounts.tiu > 0 ? profileQuestions.tiu / topicCounts.tiu / totalQ : 0;
+  const tkpShare = topicCounts.tkp > 0 ? profileQuestions.tkp / topicCounts.tkp / totalQ : 0;
 
   const baseScale = skbTrackEnabled ? skdWeight : 1.0;
 
@@ -152,7 +152,7 @@ export function rankWeakness(
 
   for (const tid of topicIds) {
     const accResult = topicAccuracy(attempts, tid, clock, config);
-    const imp = importanceMap[tid] ?? (1 / (topicIds.length || 1));
+    const imp = importanceMap[tid] ?? 1 / (topicIds.length || 1);
 
     if (!accResult.cukup_data) {
       insufficient.push(tid);
@@ -208,10 +208,7 @@ export interface TrendSeries {
 /**
  * SPEC-ANALYTICS §2.7: Analisis tren simulasi penuh dengan profil yang sama.
  */
-export function calculateTrend(
-  sessions: Session[],
-  profileId: string
-): TrendSeries {
+export function calculateTrend(sessions: Session[], profileId: string): TrendSeries {
   // Hanya simulasi penuh yang selesai dengan profil ujian yang sama
   const filtered = sessions
     .filter(
@@ -238,7 +235,8 @@ export function calculateTrend(
     if (i < 2) {
       moving_averages.push({ session_id: points[i].session_id, ma3: points[i].total_score });
     } else {
-      const avg = (points[i - 2].total_score + points[i - 1].total_score + points[i].total_score) / 3;
+      const avg =
+        (points[i - 2].total_score + points[i - 1].total_score + points[i].total_score) / 3;
       moving_averages.push({ session_id: points[i].session_id, ma3: Math.round(avg * 10) / 10 });
     }
   }
@@ -277,11 +275,22 @@ export function calculateTrend(
     points,
     moving_averages,
     slopes: {
-      total: calcLinearSlope(lastSims.map((p) => p.total_score), 550),
-      twk: calcLinearSlope(lastSims.map((p) => p.twk_score), 150),
-      tiu: calcLinearSlope(lastSims.map((p) => p.tiu_score), 175),
-      tkp: calcLinearSlope(lastSims.map((p) => p.tkp_score), 225),
+      total: calcLinearSlope(
+        lastSims.map((p) => p.total_score),
+        550
+      ),
+      twk: calcLinearSlope(
+        lastSims.map((p) => p.twk_score),
+        150
+      ),
+      tiu: calcLinearSlope(
+        lastSims.map((p) => p.tiu_score),
+        175
+      ),
+      tkp: calcLinearSlope(
+        lastSims.map((p) => p.tkp_score),
+        225
+      ),
     },
   };
 }
-

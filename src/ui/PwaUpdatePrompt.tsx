@@ -14,7 +14,8 @@ export function PwaUpdatePrompt(): JSX.Element | null {
       try {
         const sessions = await getAllSessions();
         const active = sessions.some(
-          (s) => s.status === 'berjalan' && ['ujian_penuh', 'mini_test', 'diagnostik'].includes(s.mode)
+          (s) =>
+            s.status === 'berjalan' && ['ujian_penuh', 'mini_test', 'diagnostik'].includes(s.mode)
         );
         setIsExamActive(active);
       } catch {
@@ -64,17 +65,25 @@ export function PwaUpdatePrompt(): JSX.Element | null {
       id="pwa-update-prompt"
     >
       <div className="flex items-start gap-3">
-        <span className="text-xl" aria-hidden="true">🚀</span>
+        <span className="text-xl" aria-hidden="true">
+          🚀
+        </span>
         <div className="space-y-0.5">
           <h2 className="font-bold text-xs text-text">Pembaruan Aplikasi Tersedia</h2>
           <p className="text-[11px] text-muted leading-relaxed">
-            Versi terbaru Belajar CPNS IT siap dipasang. Perbarui sekarang untuk fitur dan perbaikan terkini.
+            Versi terbaru Belajar CPNS IT siap dipasang. Perbarui sekarang untuk fitur dan perbaikan
+            terkini.
           </p>
         </div>
       </div>
 
       <div className="flex items-center justify-end gap-2 pt-1 border-t border-border">
-        <Button size="sm" variant="ghost" onClick={() => setNeedRefresh(false)} id="btn-pwa-dismiss">
+        <Button
+          size="sm"
+          variant="ghost"
+          onClick={() => setNeedRefresh(false)}
+          id="btn-pwa-dismiss"
+        >
           Nanti Saja
         </Button>
         <Button size="sm" variant="primary" onClick={handleUpdate} id="btn-pwa-update">
@@ -84,4 +93,3 @@ export function PwaUpdatePrompt(): JSX.Element | null {
     </div>
   );
 }
-

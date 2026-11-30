@@ -45,24 +45,51 @@ export function CatLobbyScreen(): JSX.Element {
           origin: 'baseline',
           duration_minutes: 100,
           subtests: [
-            { subtest: 'twk', question_count: 30, scoring_model: 'benar_salah', points_per_correct: 5, max_score: 150 },
-            { subtest: 'tiu', question_count: 35, scoring_model: 'benar_salah', points_per_correct: 5, max_score: 175 },
-            { subtest: 'tkp', question_count: 45, scoring_model: 'tkp_bobot', max_points_per_question: 5, max_score: 225 },
+            {
+              subtest: 'twk',
+              question_count: 30,
+              scoring_model: 'benar_salah',
+              points_per_correct: 5,
+              max_score: 150,
+            },
+            {
+              subtest: 'tiu',
+              question_count: 35,
+              scoring_model: 'benar_salah',
+              points_per_correct: 5,
+              max_score: 175,
+            },
+            {
+              subtest: 'tkp',
+              question_count: 45,
+              scoring_model: 'tkp_bobot',
+              max_points_per_question: 5,
+              max_score: 225,
+            },
           ],
           categories: [],
-          final_score: { skd_weight: 0.4, skb_weight: 0.6, tie_break_order: ['skd_cumulative', 'tkp', 'tiu', 'twk', 'ipk', 'usia_tertinggi'] },
+          final_score: {
+            skd_weight: 0.4,
+            skb_weight: 0.6,
+            tie_break_order: ['skd_cumulative', 'tkp', 'tiu', 'twk', 'ipk', 'usia_tertinggi'],
+          },
         };
 
         setQindex(loadedIndex);
         setExamProfile(profile as ExamProfile);
 
         // Hitung kapasitas bank bersama (SC-05)
-        const cap = computeBankCapacity(loadedIndex, loadedTopics as unknown as TopicCatalogEntry[], profile as ExamProfile);
+        const cap = computeBankCapacity(
+          loadedIndex,
+          loadedTopics as unknown as TopicCatalogEntry[],
+          profile as ExamProfile
+        );
         setCapacity(cap);
 
         // Cari sesi aktif yang sedang berjalan (SC-11)
         const running = sessions.find(
-          (s) => s.status === 'berjalan' && ['ujian_penuh', 'mini_test', 'diagnostik'].includes(s.mode)
+          (s) =>
+            s.status === 'berjalan' && ['ujian_penuh', 'mini_test', 'diagnostik'].includes(s.mode)
         );
         if (running) {
           setActiveSession(running);
@@ -89,8 +116,8 @@ export function CatLobbyScreen(): JSX.Element {
         mode === 'ujian_penuh'
           ? capacity.per_mode.ujian_penuh
           : mode === 'mini_test'
-          ? capacity.per_mode.mini_test
-          : capacity.per_mode.diagnostik;
+            ? capacity.per_mode.mini_test
+            : capacity.per_mode.diagnostik;
 
       if (modeCap.max_distinct_sessions === 0) {
         throw new Error(
@@ -160,8 +187,8 @@ export function CatLobbyScreen(): JSX.Element {
     mode === 'ujian_penuh'
       ? capacity?.per_mode.ujian_penuh
       : mode === 'mini_test'
-      ? capacity?.per_mode.mini_test
-      : capacity?.per_mode.diagnostik;
+        ? capacity?.per_mode.mini_test
+        : capacity?.per_mode.diagnostik;
 
   const isBankInsufficient = !currentModeCap || currentModeCap.max_distinct_sessions === 0;
 
@@ -174,7 +201,8 @@ export function CatLobbyScreen(): JSX.Element {
           <ProfileBadge profileName="SKD TA 2024" isBaseline={true} year={2024} showDetails />
         </div>
         <p className="text-sm text-muted">
-          Simulasi terstruktur CAT BKN dengan penghitung waktu akurat, evaluasi passing grade otomatis, dan navigasi standar ujian.
+          Simulasi terstruktur CAT BKN dengan penghitung waktu akurat, evaluasi passing grade
+          otomatis, dan navigasi standar ujian.
         </p>
       </div>
 
@@ -184,11 +212,14 @@ export function CatLobbyScreen(): JSX.Element {
       {activeSession && (
         <div className="card p-5 bg-warning-bg/40 border-warning border-2 rounded-xl space-y-3 animate-fade-in">
           <div className="flex items-start gap-3">
-            <span className="text-2xl" aria-hidden="true">⚠️</span>
+            <span className="text-2xl" aria-hidden="true">
+              ⚠️
+            </span>
             <div className="space-y-1">
               <h2 className="font-bold text-base text-text">Sesi Simulasi Sedang Berjalan</h2>
               <p className="text-xs text-muted">
-                Kamu memiliki sesi simulasi <strong>{activeSession.mode}</strong> ({activeSession.items.length} soal) yang belum selesai.
+                Kamu memiliki sesi simulasi <strong>{activeSession.mode}</strong> (
+                {activeSession.items.length} soal) yang belum selesai.
               </p>
             </div>
           </div>
@@ -266,16 +297,15 @@ export function CatLobbyScreen(): JSX.Element {
           </div>
 
           <p className="text-xs text-muted">
-            Bank siap untuk <strong>{capacity.per_mode.ujian_penuh.max_distinct_sessions}</strong> simulasi penuh tanpa soal berulang.
+            Bank siap untuk <strong>{capacity.per_mode.ujian_penuh.max_distinct_sessions}</strong>{' '}
+            simulasi penuh tanpa soal berulang.
           </p>
         </div>
       )}
 
       {/* Form Konfigurasi Simulasi Baru */}
       <div className="card p-6 space-y-6">
-        <h2 className="font-bold text-lg text-text border-b pb-3">
-          Mulai Simulasi Baru
-        </h2>
+        <h2 className="font-bold text-lg text-text border-b pb-3">Mulai Simulasi Baru</h2>
 
         {error && (
           <div className="p-4 rounded-lg bg-danger-bg border border-danger/30 text-danger text-xs font-semibold">
@@ -316,7 +346,9 @@ export function CatLobbyScreen(): JSX.Element {
                     { label: 'Putra/Putri Kalimantan', value: 'kalimantan' },
                   ]
             }
-            onChange={(e) => setCategory((e.target as HTMLSelectElement).value as FormationCategory)}
+            onChange={(e) =>
+              setCategory((e.target as HTMLSelectElement).value as FormationCategory)
+            }
           />
 
           <FormSelect
@@ -327,7 +359,9 @@ export function CatLobbyScreen(): JSX.Element {
               { label: 'Acak Opsi (Standar CAT BKN)', value: 'shuffle' },
               { label: 'Sesuai Urutan Sumber', value: 'fixed' },
             ]}
-            onChange={(e) => setOptionsOrder((e.target as HTMLSelectElement).value as 'shuffle' | 'fixed')}
+            onChange={(e) =>
+              setOptionsOrder((e.target as HTMLSelectElement).value as 'shuffle' | 'fixed')
+            }
           />
         </div>
 
@@ -338,12 +372,14 @@ export function CatLobbyScreen(): JSX.Element {
               <span>⛔ Kapasitas Bank Belum Mencukupi untuk Mode Ini</span>
             </div>
             <p className="text-xs text-danger leading-relaxed">
-              Jumlah soal terverifikasi yang memenuhi kriteria masih kurang dari kebutuhan paket simulasi. Rincian sel pembatas:
+              Jumlah soal terverifikasi yang memenuhi kriteria masih kurang dari kebutuhan paket
+              simulasi. Rincian sel pembatas:
             </p>
             <ul className="text-xs text-danger list-disc list-inside space-y-1">
               {currentModeCap?.limiting.map((cell, idx) => (
                 <li key={idx}>
-                  Subtes <strong>{cell.subtest.toUpperCase()}</strong>: tersedia {cell.have} butir, dibutuhkan {cell.need_per_session} butir.
+                  Subtes <strong>{cell.subtest.toUpperCase()}</strong>: tersedia {cell.have} butir,
+                  dibutuhkan {cell.need_per_session} butir.
                 </li>
               ))}
             </ul>

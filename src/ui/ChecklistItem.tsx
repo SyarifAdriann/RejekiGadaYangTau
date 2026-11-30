@@ -48,4 +48,3 @@ export function ChecklistItem({
     </div>
   );
 }
-

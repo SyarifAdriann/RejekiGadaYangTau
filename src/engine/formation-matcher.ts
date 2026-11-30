@@ -35,7 +35,8 @@ export function normalizeProgramStudy(input: string): string {
  * - 'tidak_ditemukan': jika tidak ada kesamaan signifikan.
  */
 export function matchProgramStudy(input: string, acceptedList: string[]): ProgramStudyMatchResult {
-  const DISCLAIMER = 'Selalu verifikasi kualifikasi pendidikan pada pengumuman resmi instansi bersangkutan.';
+  const DISCLAIMER =
+    'Selalu verifikasi kualifikasi pendidikan pada pengumuman resmi instansi bersangkutan.';
 
   if (!input || !acceptedList || acceptedList.length === 0) {
     return {
@@ -80,7 +81,16 @@ export function matchProgramStudy(input: string, acceptedList: string[]): Progra
   }
 
   // 3. Cek perlu cek manual (token overlap / kemiripan sebagian)
-  const GENERIC_PREFIXES = new Set(['ilmu', 'teknik', 'rekayasa', 'sains', 'manajemen', 'pendidikan', 'ahli', 'terapan']);
+  const GENERIC_PREFIXES = new Set([
+    'ilmu',
+    'teknik',
+    'rekayasa',
+    'sains',
+    'manajemen',
+    'pendidikan',
+    'ahli',
+    'terapan',
+  ]);
   const inputTokens = inputNoDegree.split(/\s+/).filter((t) => t.length > 2);
   let bestManualMatch: string | undefined;
 
@@ -93,7 +103,9 @@ export function matchProgramStudy(input: string, acceptedList: string[]): Progra
     }
 
     // Cek token overlap & stem/prefix overlap (panjang >= 5 karakter, mis. 'komput' untuk komputasi/komputer)
-    const acceptedTokens = stripDegree(acceptedNorm).split(/\s+/).filter((t) => t.length > 2);
+    const acceptedTokens = stripDegree(acceptedNorm)
+      .split(/\s+/)
+      .filter((t) => t.length > 2);
     const acceptedSet = new Set(acceptedTokens);
 
     // Cek kata identik
@@ -122,7 +134,7 @@ export function matchProgramStudy(input: string, acceptedList: string[]): Progra
       }
     }
 
-    if (hasSubstantive && (commonCount >= 1)) {
+    if (hasSubstantive && commonCount >= 1) {
       bestManualMatch = accepted;
       break;
     }

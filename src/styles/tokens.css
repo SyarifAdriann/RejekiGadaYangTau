@@ -1,133 +1,143 @@
 /* ==========================================================================
    Design Tokens - Belajar CPNS Mandiri (Jalur IT)
+   Apple Design Philosophy (Human Interface Guidelines / HIG)
    Rasio kontras dihitung dengan rumus luminans relatif WCAG 2.x.
    Syarat: teks >= 4.5:1; komponen UI dan batas fungsional >= 3:1 (UX-01).
    ========================================================================== */
 
 :root,
 :root[data-theme='light'] {
-  /* Latar & Permukaan */
-  --bg: #ffffff;
-  --surface: #f6f7f9;
-  --surface-2: #edeff3;
+  /* Latar & Permukaan Apple (Light Mode) */
+  --bg: #f5f5f7;
+  --surface: #ffffff;
+  --surface-2: #e8e8ed;
 
-  /* Teks (kontras terhadap --bg: #ffffff) */
-  --text: #14181f; /* Rasio: 17.79:1 */
-  --text-2: #404856; /* Rasio: 9.21:1 */
-  --text-muted: #586070; /* Rasio: 6.32:1 di --bg, 5.90:1 di --surface */
+  /* Teks SF Pro (kontras terhadap --surface & --bg) */
+  --text: #1d1d1f;
+  --text-2: #424245;
+  --text-muted: #57575c;
 
-  /* Merek & Aksi Utama */
-  --primary: #1b4fd8; /* Rasio: 6.65:1 di --bg, 6.21:1 di --surface */
-  --on-primary: #ffffff; /* Rasio: 6.65:1 di --primary */
-  --primary-soft: #e6edfc; /* teks --primary di atasnya rasio 5.67:1 */
+  /* Merek & Aksi Utama (Apple System Blue) */
+  --primary: #0066cc;
+  --on-primary: #ffffff;
+  --primary-soft: #e8f2ff;
 
-  /* Semantik: Sukses */
-  --success: #0b6b3a; /* Rasio: 6.61:1 di --bg */
-  --success-bg: #e3f4ea; /* Rasio: 5.79:1 teks di atasnya */
+  /* Semantik Apple HIG */
+  --success: #1d7c4d;
+  --success-bg: #eaf6ef;
 
-  /* Semantik: Peringatan */
-  --warning: #8a4b00; /* Rasio: 6.80:1 di --bg */
-  --warning-bg: #fff1db; /* Rasio: 6.11:1 teks di atasnya */
+  --warning: #8a4b00;
+  --warning-bg: #fff2df;
 
-  /* Semantik: Bahaya / Galat */
-  --danger: #b3261e; /* Rasio: 6.54:1 di --bg */
-  --danger-bg: #fde7e5; /* Rasio: 5.52:1 teks di atasnya */
+  --danger: #b3261e;
+  --danger-bg: #fde8e7;
 
-  /* Semantik: Informasi */
-  --info: #0b5cad; /* Rasio: 6.67:1 di --bg */
-  --info-bg: #e3f0fb; /* Rasio: 5.76:1 teks di atasnya */
+  --info: #0066cc;
+  --info-bg: #e8f2ff;
 
   /* Garis Batas & Fokus */
-  --border: #c9ced6; /* Pemisah dekoratif saja (1.58:1, bukan untuk batas fungsional) */
-  --border-strong: #7a8393; /* Batas komponen interaktif: 3.82:1 di --bg, 3.56:1 di --surface */
-  --focus: #1b4fd8; /* Cincin fokus: 6.65:1 di --bg, 6.21:1 di --surface */
+  --border: rgba(0, 0, 0, 0.08);
+  --border-strong: rgba(0, 0, 0, 0.2);
+  --focus: #0066cc;
 
-  /* Elevasi */
-  --shadow-1: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
-  --shadow-2: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  /* Elevasi & Kedalaman Halus */
+  --shadow-1: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.03);
+  --shadow-2: 0 8px 24px -4px rgba(0, 0, 0, 0.08), 0 2px 8px -2px rgba(0, 0, 0, 0.04);
+  --shadow-float: 0 20px 40px -8px rgba(0, 0, 0, 0.12), 0 8px 16px -4px rgba(0, 0, 0, 0.06);
+
+  /* Glassmorphism Frosted Header & Nav */
+  --glass-bg: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(0, 0, 0, 0.08);
 }
 
 :root[data-theme='dark'] {
-  /* Latar & Permukaan */
-  --bg: #0f1218;
-  --surface: #171b23;
-  --surface-2: #1f242e;
+  /* Latar & Permukaan Apple (Dark Mode OLED) */
+  --bg: #000000;
+  --surface: #1c1c1e;
+  --surface-2: #2c2c2e;
 
-  /* Teks (kontras terhadap --bg: #0f1218) */
-  --text: #eef1f6; /* Rasio: 16.56:1 */
-  --text-2: #c6ccd8; /* Rasio: 11.63:1 */
-  --text-muted: #a3abbb; /* Rasio: 8.12:1 di --bg, 7.47:1 di --surface */
+  /* Teks SF Pro Dark */
+  --text: #f5f5f7;
+  --text-2: #a1a1a6;
+  --text-muted: #8e8e93;
 
-  /* Merek & Aksi Utama */
-  --primary: #7ea4ff; /* Rasio: 7.72:1 di --bg, 7.10:1 di --surface */
-  --on-primary: #0a1020; /* Rasio: 7.80:1 di --primary */
-  --primary-soft: #1b2742; /* teks --primary di atasnya rasio 6.10:1 */
+  /* Merek & Aksi Utama (Apple System Blue Dark) */
+  --primary: #2997ff;
+  --on-primary: #000000;
+  --primary-soft: rgba(41, 151, 255, 0.16);
 
-  /* Semantik: Sukses */
-  --success: #5fd39a; /* Rasio: 10.06:1 di --bg */
-  --success-bg: #12281d; /* Rasio: 8.37:1 teks di atasnya */
+  /* Semantik Apple HIG Dark */
+  --success: #30d158;
+  --success-bg: rgba(48, 209, 88, 0.15);
 
-  /* Semantik: Peringatan */
-  --warning: #f2b35c; /* Rasio: 10.16:1 di --bg */
-  --warning-bg: #2d2210; /* Rasio: 8.44:1 teks di atasnya */
+  --warning: #ffd60a;
+  --warning-bg: rgba(255, 214, 10, 0.15);
 
-  /* Semantik: Bahaya / Galat */
-  --danger: #ff8a80; /* Rasio: 8.21:1 di --bg */
-  --danger-bg: #341715; /* Rasio: 7.19:1 teks di atasnya */
+  --danger: #ff453a;
+  --danger-bg: rgba(255, 69, 58, 0.15);
 
-  /* Semantik: Informasi */
-  --info: #74b7ff; /* Rasio: 8.89:1 di --bg */
-  --info-bg: #102338; /* Rasio: 7.55:1 teks di atasnya */
+  --info: #64d2ff;
+  --info-bg: rgba(100, 210, 255, 0.15);
 
   /* Garis Batas & Fokus */
-  --border: #3a4252; /* Pemisah dekoratif saja (1.86:1) */
-  --border-strong: #6b7588; /* Batas komponen interaktif: 4.04:1 di --bg, 3.72:1 di --surface */
-  --focus: #9dbaff; /* Cincin fokus: 9.73:1 di --bg, 8.95:1 di --surface */
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.25);
+  --focus: #2997ff;
 
-  /* Elevasi */
-  --shadow-1: 0 0 0 1px var(--border-strong);
-  --shadow-2: 0 0 0 1px var(--border-strong), 0 8px 16px rgba(0, 0, 0, 0.4);
+  /* Elevasi & Kedalaman Gelap */
+  --shadow-1: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-2: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 12px 32px rgba(0, 0, 0, 0.7);
+  --shadow-float: 0 0 0 1px rgba(255, 255, 255, 0.16), 0 24px 48px rgba(0, 0, 0, 0.85);
+
+  /* Glassmorphism Frosted Header & Nav Dark */
+  --glass-bg: rgba(28, 28, 30, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.12);
 }
 
 /* Dukungan otomatis prefers-color-scheme saat theme=system */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: #0f1218;
-    --surface: #171b23;
-    --surface-2: #1f242e;
-    --text: #eef1f6;
-    --text-2: #c6ccd8;
-    --text-muted: #a3abbb;
-    --primary: #7ea4ff;
-    --on-primary: #0a1020;
-    --primary-soft: #1b2742;
-    --success: #5fd39a;
-    --success-bg: #12281d;
-    --warning: #f2b35c;
-    --warning-bg: #2d2210;
-    --danger: #ff8a80;
-    --danger-bg: #341715;
-    --info: #74b7ff;
-    --info-bg: #102338;
-    --border: #3a4252;
-    --border-strong: #6b7588;
-    --focus: #9dbaff;
-    --shadow-1: 0 0 0 1px var(--border-strong);
-    --shadow-2: 0 0 0 1px var(--border-strong), 0 8px 16px rgba(0, 0, 0, 0.4);
+    --bg: #000000;
+    --surface: #1c1c1e;
+    --surface-2: #2c2c2e;
+    --text: #f5f5f7;
+    --text-2: #a1a1a6;
+    --text-muted: #8e8e93;
+    --primary: #2997ff;
+    --on-primary: #000000;
+    --primary-soft: rgba(41, 151, 255, 0.16);
+    --success: #30d158;
+    --success-bg: rgba(48, 209, 88, 0.15);
+    --warning: #ffd60a;
+    --warning-bg: rgba(255, 214, 10, 0.15);
+    --danger: #ff453a;
+    --danger-bg: rgba(255, 69, 58, 0.15);
+    --info: #64d2ff;
+    --info-bg: rgba(100, 210, 255, 0.15);
+    --border: rgba(255, 255, 255, 0.1);
+    --border-strong: rgba(255, 255, 255, 0.25);
+    --focus: #2997ff;
+    --shadow-1: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 4px 12px rgba(0, 0, 0, 0.5);
+    --shadow-2: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 12px 32px rgba(0, 0, 0, 0.7);
+    --shadow-float: 0 0 0 1px rgba(255, 255, 255, 0.16), 0 24px 48px rgba(0, 0, 0, 0.85);
+    --glass-bg: rgba(28, 28, 30, 0.8);
+    --glass-border: rgba(255, 255, 255, 0.12);
   }
 }
 
 :root {
-  /* Tipografi */
-  --font-family-base: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif;
-  --font-family-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  /* Tipografi Apple SF Pro */
+  --font-family-base:
+    -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'SF Pro', system-ui,
+    'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-family-mono: 'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace;
   --font-scale: 1;
 
   /* Ukuran Huruf (skala rem dimodulasi oleh --font-scale) */
-  --font-size-display: calc(1.75rem * var(--font-scale));
-  --font-size-h1: calc(1.5rem * var(--font-scale));
-  --font-size-h2: calc(1.25rem * var(--font-scale));
-  --font-size-h3: calc(1.1rem * var(--font-scale));
+  --font-size-display: calc(2rem * var(--font-scale));
+  --font-size-h1: calc(1.625rem * var(--font-scale));
+  --font-size-h2: calc(1.3rem * var(--font-scale));
+  --font-size-h3: calc(1.125rem * var(--font-scale));
   --font-size-body: calc(1rem * var(--font-scale));
   --font-size-small: calc(0.875rem * var(--font-scale));
   --font-size-caption: calc(0.8125rem * var(--font-scale));
@@ -143,16 +153,18 @@
   --space-7: 48px;
   --space-8: 64px;
 
-  /* Radius Lengkung */
-  --radius-s: 6px;
-  --radius-m: 10px;
-  --radius-l: 16px;
-  --radius-full: 999px;
+  /* Radius Lengkung Apple (Smooth Squircles) */
+  --radius-xs: 6px;
+  --radius-s: 10px;
+  --radius-m: 16px;
+  --radius-l: 22px;
+  --radius-full: 9999px;
 
-  /* Gerak / Transisi (UX-SPEC §3.3) */
-  --motion-fast: 120ms;
-  --motion-base: 200ms;
-  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  /* Gerak / Transisi Apple (Fluid Spring-like) */
+  --motion-fast: 150ms;
+  --motion-base: 240ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.2, 0.8, 0.2, 1);
 
   /* Kontrol Sentuh & Aksesibilitas */
   --touch-target-min: 44px;
@@ -161,10 +173,10 @@
 
   /* Indeks Kedalaman (z-index) */
   --z-content: 0;
-  --z-header: 10;
-  --z-bottom-nav: 20;
-  --z-dialog: 30;
-  --z-toast: 40;
+  --z-header: 100;
+  --z-bottom-nav: 100;
+  --z-dialog: 1000;
+  --z-toast: 2000;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -173,4 +185,3 @@
     --motion-base: 0ms;
   }
 }
-

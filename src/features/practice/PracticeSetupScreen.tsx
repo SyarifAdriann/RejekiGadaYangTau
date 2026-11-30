@@ -72,7 +72,9 @@ export function PracticeSetupScreen(): JSX.Element {
       key_revision: q.key_revision,
       subtest: q.subtest,
       topic_id: q.topic_id,
-      option_order: ['a', 'b', 'c', 'd', 'e'].slice(0, q.option_count) as ('a' | 'b' | 'c' | 'd' | 'e')[],
+      option_order: ['a', 'b', 'c', 'd', 'e'].slice(0, q.option_count) as (
+        'a' | 'b' | 'c' | 'd' | 'e'
+      )[],
       selected_option_id: null,
       doubt: false,
       time_spent_ms: 0,
@@ -118,7 +120,11 @@ export function PracticeSetupScreen(): JSX.Element {
   };
 
   if (loading) {
-    return <div className="p-8 text-center"><p>Memuat konfigurasi latihan...</p></div>;
+    return (
+      <div className="p-8 text-center">
+        <p>Memuat konfigurasi latihan...</p>
+      </div>
+    );
   }
 
   return (
@@ -126,7 +132,8 @@ export function PracticeSetupScreen(): JSX.Element {
       <div>
         <h1 className="text-2xl font-bold">Mesin Latihan Mandiri</h1>
         <p className="text-sm text-muted mt-1">
-          Latihan terarah dengan pembahasan instan, pencatatan waktu per butir, dan filter materi fleksibel.
+          Latihan terarah dengan pembahasan instan, pencatatan waktu per butir, dan filter materi
+          fleksibel.
         </p>
       </div>
 
@@ -187,7 +194,11 @@ export function PracticeSetupScreen(): JSX.Element {
         </div>
 
         <div className="pt-2">
-          <Button variant="primary" onClick={handleStart} className="w-full py-3 font-semibold text-base">
+          <Button
+            variant="primary"
+            onClick={handleStart}
+            className="w-full py-3 font-semibold text-base"
+          >
             Mulai Sesi Latihan Sekarang →
           </Button>
         </div>

@@ -53,7 +53,8 @@ export function GuideOverviewScreen(): JSX.Element {
       <div>
         <h1 className="text-2xl font-bold">Panduan Seleksi & Administrasi CPNS IT</h1>
         <p className="text-sm text-muted mt-1">
-          Peta jalan lengkap dari persiapan berkas, alur seleksi CAT, hingga penetapan menjadi Pegawai Negeri Sipil.
+          Peta jalan lengkap dari persiapan berkas, alur seleksi CAT, hingga penetapan menjadi
+          Pegawai Negeri Sipil.
         </p>
       </div>
 
@@ -66,7 +67,8 @@ export function GuideOverviewScreen(): JSX.Element {
           </div>
           <h2 className="text-lg font-bold">Checklist Dokumen Administrasi</h2>
           <p className="text-xs text-muted mt-1">
-            Daftar berkas wajib: e-KTP, ijazah, transkrip, surat lamaran bermaterai, dan akreditasi BAN-PT.
+            Daftar berkas wajib: e-KTP, ijazah, transkrip, surat lamaran bermaterai, dan akreditasi
+            BAN-PT.
           </p>
           <a
             href="#/panduan/checklist/cl-dokumen-administrasi"
@@ -83,7 +85,8 @@ export function GuideOverviewScreen(): JSX.Element {
           </div>
           <h2 className="text-lg font-bold">Checklist Hari-H Ujian SKD</h2>
           <p className="text-xs text-muted mt-1">
-            Persiapan fisik, kartu ujian, KTP asli, pakaian hitam-putih formal, dan manajemen waktu CAT.
+            Persiapan fisik, kartu ujian, KTP asli, pakaian hitam-putih formal, dan manajemen waktu
+            CAT.
           </p>
           <a
             href="#/panduan/checklist/cl-hari-h-skd"
@@ -120,11 +123,14 @@ export function GuideOverviewScreen(): JSX.Element {
       {/* Anti-Penipuan & Calo (F03-AC3) */}
       <section className="fraud-section card p-6 border-danger bg-surface">
         <div className="flex items-center gap-2 text-danger mb-2">
-          <span className="text-2xl" aria-hidden="true">🛡️</span>
+          <span className="text-2xl" aria-hidden="true">
+            🛡️
+          </span>
           <h2 className="text-lg font-bold">Peringatan Anti-Penipuan & Calo (F03-AC3)</h2>
         </div>
         <p className="text-sm text-muted">
-          Kelulusan seleksi CPNS 100% transparan berbasis sistem CAT BKN secara murni tanpa intervensi pihak mana pun.
+          Kelulusan seleksi CPNS 100% transparan berbasis sistem CAT BKN secara murni tanpa
+          intervensi pihak mana pun.
         </p>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 text-sm">
           <div className="p-3 bg-white rounded border">
@@ -138,9 +144,15 @@ export function GuideOverviewScreen(): JSX.Element {
           <div className="p-3 bg-white rounded border">
             <h4 className="font-semibold text-success">✅ Kanal Resmi Pemerintah:</h4>
             <ul className="mt-1 space-y-1 list-disc pl-4 text-xs text-muted">
-              <li>Portal pendaftaran resmi: <strong>sscasn.bkn.go.id</strong></li>
-              <li>Pengaduan masyarakat: <strong>lapor.go.id</strong></li>
-              <li>Situs informasi resmi BKN: <strong>bkn.go.id</strong></li>
+              <li>
+                Portal pendaftaran resmi: <strong>sscasn.bkn.go.id</strong>
+              </li>
+              <li>
+                Pengaduan masyarakat: <strong>lapor.go.id</strong>
+              </li>
+              <li>
+                Situs informasi resmi BKN: <strong>bkn.go.id</strong>
+              </li>
             </ul>
           </div>
         </div>
@@ -150,12 +162,17 @@ export function GuideOverviewScreen(): JSX.Element {
       <section className="post-pass-section card p-6">
         <h2 className="text-lg font-bold mb-2">Setelah Lulus Seleksi: Karier ASN IT (F03-AC6)</h2>
         <p className="text-sm text-muted mb-4">
-          Pelajari jenjang karier Jabatan Fungsional Pranata Komputer & Manggala Informatika, masa percobaan Latsar, serta sistem penggajian.
+          Pelajari jenjang karier Jabatan Fungsional Pranata Komputer & Manggala Informatika, masa
+          percobaan Latsar, serta sistem penggajian.
         </p>
         <div className="p-4 rounded border bg-surface flex items-start gap-3">
-          <span className="text-xl" aria-hidden="true">⚠️</span>
+          <span className="text-xl" aria-hidden="true">
+            ⚠️
+          </span>
           <div className="text-xs text-muted">
-            <strong>Catatan Gaji & Tunjangan:</strong> Komponen besaran Tukin (Tunjangan Kinerja) bervariasi antar-instansi pusat dan daerah berdasarkan Perpres instansi masing-masing. Angka yang tertera di materi bersifat baseline referensi regulasi aktif.
+            <strong>Catatan Gaji & Tunjangan:</strong> Komponen besaran Tukin (Tunjangan Kinerja)
+            bervariasi antar-instansi pusat dan daerah berdasarkan Perpres instansi masing-masing.
+            Angka yang tertera di materi bersifat baseline referensi regulasi aktif.
           </div>
         </div>
         <div className="mt-4">

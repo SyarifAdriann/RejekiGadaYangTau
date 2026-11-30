@@ -144,7 +144,9 @@ export function App() {
               <div className="p-8 text-center card">
                 <h1 className="text-2xl font-bold">404 - Halaman Tidak Ditemukan</h1>
                 <p className="text-muted mt-2">Halaman yang kamu cari tidak tersedia.</p>
-                <a href="#/" className="btn btn-primary mt-4 inline-block">Kembali ke Beranda</a>
+                <a href="#/" className="btn btn-primary mt-4 inline-block">
+                  Kembali ke Beranda
+                </a>
               </div>
             </Route>
           </Switch>

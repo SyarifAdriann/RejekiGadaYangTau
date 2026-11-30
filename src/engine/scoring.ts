@@ -89,10 +89,7 @@ export function scoreSession(
     | 'exam_kind'
     | 'skb_profile_snapshot'
   >,
-  questionsMap: Record<
-    string,
-    ScorableQuestion & { subtest?: Subtest | null }
-  >,
+  questionsMap: Record<string, ScorableQuestion & { subtest?: Subtest | null }>,
   clock: { now(): number }
 ): SessionResult {
   const scoredAt = clock.now();
@@ -226,8 +223,11 @@ export function scoreSession(
       }
     }
     const scaleMax =
-      session.skb_profile_snapshot?.components.find((c: { kind: string; cat?: { score_scale_max?: number } }) => c.kind === 'cat_skb')?.cat?.score_scale_max ?? 100;
-    const score100 = totalQuestions > 0 ? Math.round(((correct / totalQuestions) * scaleMax) * 100) / 100 : 0;
+      session.skb_profile_snapshot?.components.find(
+        (c: { kind: string; cat?: { score_scale_max?: number } }) => c.kind === 'cat_skb'
+      )?.cat?.score_scale_max ?? 100;
+    const score100 =
+      totalQuestions > 0 ? Math.round((correct / totalQuestions) * scaleMax * 100) / 100 : 0;
     initialResult.skb_result = {
       score_100: score100,
       correct,

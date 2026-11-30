@@ -7,7 +7,11 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     globals: true,
-    include: ['tests/unit/**/*.{test.ts,test.tsx}', 'tests/component/**/*.{test.ts,test.tsx}', 'scripts/**/*.test.ts'],
+    include: [
+      'tests/unit/**/*.{test.ts,test.tsx}',
+      'tests/component/**/*.{test.ts,test.tsx}',
+      'scripts/**/*.test.ts',
+    ],
     coverage: {
       provider: 'v8',
       reporter: ['text', 'json', 'html'],

@@ -1,10 +1,4 @@
-import type {
-  Difficulty,
-  ExamKind,
-  OptionId,
-  SessionMode,
-  Subtest,
-} from '../schema/enums';
+import type { Difficulty, ExamKind, OptionId, SessionMode, Subtest } from '../schema/enums';
 import type { ExamProfile, QuestionIndexEntry, SkbProfile } from '../schema/content';
 import type { PracticeFilters, Session, SessionItem } from '../schema/user-data';
 import { createRng, deriveSeed, shuffleWithRng } from './rng';
@@ -113,10 +107,7 @@ export function selectSession(params: SelectSessionParams): SelectSessionResult 
   }
 
   // Helper pemilih opsi berbenih
-  function buildOptionOrder(
-    qSeed: number,
-    optOrder: 'shuffle' | 'fixed'
-  ): OptionId[] {
+  function buildOptionOrder(qSeed: number, optOrder: 'shuffle' | 'fixed'): OptionId[] {
     const baseOptions: OptionId[] = ['a', 'b', 'c', 'd', 'e'];
     if (optOrder === 'fixed') {
       return baseOptions;
@@ -137,7 +128,9 @@ export function selectSession(params: SelectSessionParams): SelectSessionResult 
     if (candidateQuestions.length < 5) {
       // Jika soal mastery kurang, sertakan bank soal topik tersebut
       const additional = eligiblePool.filter(
-        (q) => q.topic_id === topic_id && !candidateQuestions.some((c) => c.question_id === q.question_id)
+        (q) =>
+          q.topic_id === topic_id &&
+          !candidateQuestions.some((c) => c.question_id === q.question_id)
       );
       candidateQuestions = [...candidateQuestions, ...additional];
     }
@@ -173,10 +166,14 @@ export function selectSession(params: SelectSessionParams): SelectSessionResult 
 
     if (practice_filters) {
       if (practice_filters.subtests.length > 0) {
-        candidatePool = candidatePool.filter((q) => q.subtest && practice_filters.subtests.includes(q.subtest));
+        candidatePool = candidatePool.filter(
+          (q) => q.subtest && practice_filters.subtests.includes(q.subtest)
+        );
       }
       if (practice_filters.difficulties.length > 0) {
-        candidatePool = candidatePool.filter((q) => practice_filters.difficulties.includes(q.difficulty));
+        candidatePool = candidatePool.filter((q) =>
+          practice_filters.difficulties.includes(q.difficulty)
+        );
       }
     }
     if (topic_id) {
@@ -227,7 +224,9 @@ export function selectSession(params: SelectSessionParams): SelectSessionResult 
     topicIds.forEach((tId, tIdx) => {
       const topicPool = bankPool.filter((q) => q.topic_id === tId);
       // Soal 1: sedang
-      let q1 = topicPool.find((q) => q.difficulty === 'sedang' && !recentSeenSet.has(q.question_id));
+      let q1 = topicPool.find(
+        (q) => q.difficulty === 'sedang' && !recentSeenSet.has(q.question_id)
+      );
       if (!q1) q1 = topicPool.find((q) => q.difficulty === 'sedang');
       if (!q1) q1 = topicPool[0];
 

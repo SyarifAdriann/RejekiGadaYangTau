@@ -34,10 +34,36 @@ export function renderMarkdown(source: string): string {
   const rawHtml = md.render(source);
   return sanitizeHtml(rawHtml, {
     allowedTags: [
-      'h1', 'h2', 'h3', 'h4', 'h5', 'h6',
-      'p', 'a', 'b', 'i', 'strong', 'em', 'strike', 'code', 'pre',
-      'ul', 'ol', 'li', 'blockquote', 'table', 'thead', 'tbody', 'tr', 'th', 'td',
-      'img', 'span', 'div', 'hr', 'br',
+      'h1',
+      'h2',
+      'h3',
+      'h4',
+      'h5',
+      'h6',
+      'p',
+      'a',
+      'b',
+      'i',
+      'strong',
+      'em',
+      'strike',
+      'code',
+      'pre',
+      'ul',
+      'ol',
+      'li',
+      'blockquote',
+      'table',
+      'thead',
+      'tbody',
+      'tr',
+      'th',
+      'td',
+      'img',
+      'span',
+      'div',
+      'hr',
+      'br',
     ],
     allowedAttributes: {
       a: ['href', 'title', 'target', 'rel'],
@@ -48,7 +74,10 @@ export function renderMarkdown(source: string): string {
   });
 }
 
-function parseFrontmatterAndBody(fileContent: string): { frontmatter: Record<string, unknown>; body: string } {
+function parseFrontmatterAndBody(fileContent: string): {
+  frontmatter: Record<string, unknown>;
+  body: string;
+} {
   const trimmed = fileContent.trim();
   if (!trimmed.startsWith('---')) {
     return { frontmatter: {}, body: trimmed };
@@ -97,7 +126,9 @@ function parseMarkdownSections(markdown: string): Record<string, string> {
 }
 
 export function buildContent() {
-  console.log('[content:build] Memulai build konten lengkap (kompilasi, validasi, indeks MiniSearch, dan manifest)...');
+  console.log(
+    '[content:build] Memulai build konten lengkap (kompilasi, validasi, indeks MiniSearch, dan manifest)...'
+  );
 
   const rootDir = process.cwd();
   const contentDir = path.resolve(rootDir, 'content');
@@ -125,8 +156,15 @@ export function buildContent() {
   const manifestFiles: ManifestFile[] = [];
 
   // Helper untuk menyimpan chunk ber-hash ke public/content dan dist/content
-  function writeChunkFile(filename: string, contentBuffer: Buffer | string, kind: ManifestFile['kind'], extra?: { module_id?: string; topic_id?: string }): { hash8: string; relPath: string } {
-    const buffer = Buffer.isBuffer(contentBuffer) ? contentBuffer : Buffer.from(contentBuffer, 'utf-8');
+  function writeChunkFile(
+    filename: string,
+    contentBuffer: Buffer | string,
+    kind: ManifestFile['kind'],
+    extra?: { module_id?: string; topic_id?: string }
+  ): { hash8: string; relPath: string } {
+    const buffer = Buffer.isBuffer(contentBuffer)
+      ? contentBuffer
+      : Buffer.from(contentBuffer, 'utf-8');
     const sha256 = crypto.createHash('sha256').update(buffer).digest('hex');
     const hash8 = sha256.slice(0, 8);
     const chunkFileName = `${hash8}.${filename}`;
@@ -194,7 +232,9 @@ export function buildContent() {
     compiledModules.push(modContent);
 
     // Tulis chunk modul individual
-    writeChunkFile(`module.${mod.module_id}.json`, JSON.stringify(modContent), 'modules', { module_id: mod.module_id });
+    writeChunkFile(`module.${mod.module_id}.json`, JSON.stringify(modContent), 'modules', {
+      module_id: mod.module_id,
+    });
   }
 
   // Tulis chunk seluruh katalog modul
@@ -240,12 +280,20 @@ export function buildContent() {
       confidence: 'verified',
       last_verified: '2026-11-06',
       components: {
-        learning_objectives: renderMarkdown(sections['tujuan belajar'] || `Memahami prinsip dasar ${top.title}`),
+        learning_objectives: renderMarkdown(
+          sections['tujuan belajar'] || `Memahami prinsip dasar ${top.title}`
+        ),
         prerequisites: renderMarkdown(sections['prasyarat'] || 'Tidak ada prasyarat khusus.'),
-        explanation: renderMarkdown(sections['penjelasan dari nol'] || `Materi komprehensif untuk ${top.title}.`),
-        key_facts: renderMarkdown(sections['fakta, rumus, dan aturan kunci'] || `Fakta kunci terkait ${top.title}.`),
+        explanation: renderMarkdown(
+          sections['penjelasan dari nol'] || `Materi komprehensif untuk ${top.title}.`
+        ),
+        key_facts: renderMarkdown(
+          sections['fakta, rumus, dan aturan kunci'] || `Fakta kunci terkait ${top.title}.`
+        ),
         worked_example_ids: workedExampleIds,
-        traps: renderMarkdown(sections['pola soal dan jebakan'] || 'Waspadai opsi pengecoh dan generalisasi.'),
+        traps: renderMarkdown(
+          sections['pola soal dan jebakan'] || 'Waspadai opsi pengecoh dan generalisasi.'
+        ),
         mastery_quiz_ids: masteryQuizIds,
         sources: [
           {
@@ -280,7 +328,9 @@ export function buildContent() {
   const allQuestionSources: QuestionSource[] = [];
   if (fs.existsSync(questionsDir)) {
     for (const f of fs.readdirSync(questionsDir).filter((x) => x.endsWith('.json'))) {
-      const list: QuestionSource[] = JSON.parse(fs.readFileSync(path.join(questionsDir, f), 'utf-8'));
+      const list: QuestionSource[] = JSON.parse(
+        fs.readFileSync(path.join(questionsDir, f), 'utf-8')
+      );
       allQuestionSources.push(...list);
     }
   }
@@ -344,9 +394,14 @@ export function buildContent() {
         answer_key: q.answer_key,
         explanation: {
           summary_html: renderMarkdown(q.explanation.summary),
-          steps_html: q.explanation.steps ? q.explanation.steps.map((s) => renderMarkdown(s)) : undefined,
+          steps_html: q.explanation.steps
+            ? q.explanation.steps.map((s) => renderMarkdown(s))
+            : undefined,
           per_option_html: Object.fromEntries(
-            Object.entries(q.explanation.per_option).map(([optId, text]) => [optId, renderMarkdown(text)])
+            Object.entries(q.explanation.per_option).map(([optId, text]) => [
+              optId,
+              renderMarkdown(text),
+            ])
           ),
           pitfall_html: q.explanation.pitfall ? renderMarkdown(q.explanation.pitfall) : null,
         },
@@ -415,7 +470,13 @@ export function buildContent() {
 
   // 6. Kompilasi Meta
   const metaObject: Record<string, unknown> = {};
-  for (const metaName of ['glossary.json', 'faq.json', 'info-seed.json', 'formations-seed.json', 'retired-ids.json']) {
+  for (const metaName of [
+    'glossary.json',
+    'faq.json',
+    'info-seed.json',
+    'formations-seed.json',
+    'retired-ids.json',
+  ]) {
     const metaPath = path.join(metaDir, metaName);
     if (fs.existsSync(metaPath)) {
       metaObject[metaName.replace('.json', '')] = JSON.parse(fs.readFileSync(metaPath, 'utf-8'));
@@ -487,7 +548,14 @@ export function buildContent() {
     },
   });
 
-  const searchDocs: { id: string; title: string; text: string; module_id?: string; topic_id?: string; kind: string }[] = [];
+  const searchDocs: {
+    id: string;
+    title: string;
+    text: string;
+    module_id?: string;
+    topic_id?: string;
+    kind: string;
+  }[] = [];
 
   // Index Topik
   for (const top of compiledTopics) {
@@ -503,7 +571,11 @@ export function buildContent() {
 
   // Index Glosarium
   if (Array.isArray(metaObject.glossary)) {
-    for (const g of metaObject.glossary as { term_id: string; term: string; definition: string }[]) {
+    for (const g of metaObject.glossary as {
+      term_id: string;
+      term: string;
+      definition: string;
+    }[]) {
       searchDocs.push({
         id: `glossary-${g.term_id}`,
         title: g.term,
@@ -570,9 +642,14 @@ export function buildContent() {
   fs.writeFileSync(path.join(distContentDir, 'manifest.json'), manifestStr, 'utf-8');
 
   console.log(`[content:build] ✓ Berhasil kompilasi ${manifestFiles.length} berkas chunk.`);
-  console.log(`[content:build] ✓ Berhasil menulis manifest.json (${compiledModules.length} modul, ${compiledTopics.length} topik, ${allQuestionSources.length} butir soal).`);
+  console.log(
+    `[content:build] ✓ Berhasil menulis manifest.json (${compiledModules.length} modul, ${compiledTopics.length} topik, ${allQuestionSources.length} butir soal).`
+  );
 }
 
-if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith('build-content.ts')) {
+if (
+  import.meta.url === `file://${process.argv[1]}` ||
+  process.argv[1]?.endsWith('build-content.ts')
+) {
   buildContent();
 }

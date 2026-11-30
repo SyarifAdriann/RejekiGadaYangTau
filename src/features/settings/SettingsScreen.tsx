@@ -42,10 +42,10 @@ export function SettingsScreen(): JSX.Element {
       s.font_scale === 'sangat_besar'
         ? '1.3'
         : s.font_scale === 'besar'
-        ? '1.15'
-        : s.font_scale === 'kecil'
-        ? '0.9'
-        : '1.0';
+          ? '1.15'
+          : s.font_scale === 'kecil'
+            ? '0.9'
+            : '1.0';
     document.documentElement.style.setProperty('--font-scale', scale);
 
     // 3. Terapkan Reduce Motion
@@ -75,9 +75,7 @@ export function SettingsScreen(): JSX.Element {
 
   if (loading) {
     return (
-      <div className="p-8 text-center text-muted animate-pulse">
-        Memuat pengaturan aplikasi...
-      </div>
+      <div className="p-8 text-center text-muted animate-pulse">Memuat pengaturan aplikasi...</div>
     );
   }
 
@@ -87,25 +85,29 @@ export function SettingsScreen(): JSX.Element {
       <div className="space-y-1">
         <h1 className="text-2xl font-bold text-text">Pengaturan Aplikasi</h1>
         <p className="text-sm text-muted">
-          Sesuaikan preferensi tampilan, aksesibilitas, dan perilaku simulasi latihan sesuai kenyamanan belajarmu.
+          Sesuaikan preferensi tampilan, aksesibilitas, dan perilaku simulasi latihan sesuai
+          kenyamanan belajarmu.
         </p>
       </div>
 
       {saveSuccessMsg && (
-        <div className="p-3 bg-success-bg border border-success/30 text-success text-xs font-semibold rounded-lg animate-fade-in" id="settings-save-success">
+        <div
+          className="p-3 bg-success-bg border border-success/30 text-success text-xs font-semibold rounded-lg animate-fade-in"
+          id="settings-save-success"
+        >
           ✓ {saveSuccessMsg}
         </div>
       )}
 
       {/* Tampilan & Aksesibilitas (F23-AC1, F23-AC2) */}
       <div className="card p-6 space-y-6">
-        <h2 className="font-bold text-lg text-text border-b pb-2">
-          🎨 Tampilan & Aksesibilitas
-        </h2>
+        <h2 className="font-bold text-lg text-text border-b pb-2">🎨 Tampilan & Aksesibilitas</h2>
 
         {/* Pilihan Tema */}
         <div className="space-y-2">
-          <label className="block text-xs font-bold text-text">Tema Warna Antarmuka (F23-AC1):</label>
+          <label className="block text-xs font-bold text-text">
+            Tema Warna Antarmuka (F23-AC1):
+          </label>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             {[
               { id: 'light', label: '☀️ Terang (Light)', desc: 'Kontras tajam di ruangan terang' },
@@ -177,14 +179,19 @@ export function SettingsScreen(): JSX.Element {
             <input
               type="checkbox"
               checked={settings.reduce_motion === 'on'}
-              onChange={(e) => handleUpdate({ reduce_motion: e.currentTarget.checked ? 'on' : 'off' })}
+              onChange={(e) =>
+                handleUpdate({ reduce_motion: e.currentTarget.checked ? 'on' : 'off' })
+              }
               className="mt-1"
               id="checkbox-reduce-motion"
             />
             <div>
-              <strong className="text-xs text-text">Kurangi Gerakan & Animasi (Reduce Motion)</strong>
+              <strong className="text-xs text-text">
+                Kurangi Gerakan & Animasi (Reduce Motion)
+              </strong>
               <p className="text-xs text-muted">
-                Meminimalkan efek transisi dan animasi layar untuk mencegah pusing atau gangguan gerak.
+                Meminimalkan efek transisi dan animasi layar untuk mencegah pusing atau gangguan
+                gerak.
               </p>
             </div>
           </label>
@@ -208,9 +215,12 @@ export function SettingsScreen(): JSX.Element {
               id="checkbox-practice-timer"
             />
             <div>
-              <strong className="text-xs text-text">Tampilkan Penghitung Waktu di Latihan Mandiri</strong>
+              <strong className="text-xs text-text">
+                Tampilkan Penghitung Waktu di Latihan Mandiri
+              </strong>
               <p className="text-xs text-muted">
-                Membantu mengukur kecepatan menjawab soal saat berlatih santai tanpa batasan waktu kaku.
+                Membantu mengukur kecepatan menjawab soal saat berlatih santai tanpa batasan waktu
+                kaku.
               </p>
             </div>
           </label>
@@ -227,9 +237,12 @@ export function SettingsScreen(): JSX.Element {
               id="checkbox-instant-feedback"
             />
             <div>
-              <strong className="text-xs text-text">Tampilkan Pembahasan Langsung (Mode Latihan)</strong>
+              <strong className="text-xs text-text">
+                Tampilkan Pembahasan Langsung (Mode Latihan)
+              </strong>
               <p className="text-xs text-muted">
-                Kunci dan pembahasan langsung tampil setelah memilih opsi jawaban pada latihan mandiri.
+                Kunci dan pembahasan langsung tampil setelah memilih opsi jawaban pada latihan
+                mandiri.
               </p>
             </div>
           </label>
@@ -241,14 +254,19 @@ export function SettingsScreen(): JSX.Element {
             <input
               type="checkbox"
               checked={settings.exclude_reported_questions}
-              onChange={(e) => handleUpdate({ exclude_reported_questions: e.currentTarget.checked })}
+              onChange={(e) =>
+                handleUpdate({ exclude_reported_questions: e.currentTarget.checked })
+              }
               className="mt-1"
               id="checkbox-exclude-reported-settings"
             />
             <div>
-              <strong className="text-xs text-text">Kecualikan Soal yang Pernah Kamu Laporkan</strong>
+              <strong className="text-xs text-text">
+                Kecualikan Soal yang Pernah Kamu Laporkan
+              </strong>
               <p className="text-xs text-muted">
-                Soal yang kamu tandai keliru atau bermasalah tidak akan muncul kembali di paket simulasi CAT baru.
+                Soal yang kamu tandai keliru atau bermasalah tidak akan muncul kembali di paket
+                simulasi CAT baru.
               </p>
             </div>
           </label>
@@ -267,7 +285,8 @@ export function SettingsScreen(): JSX.Element {
             <div>
               <strong className="text-xs text-text">Sembunyikan Widget Penaksir Kelulusan</strong>
               <p className="text-xs text-muted">
-                Jika kamu merasa cemas atau tertekan melihat estimasi statistik kelulusan pada dashboard analitik.
+                Jika kamu merasa cemas atau tertekan melihat estimasi statistik kelulusan pada
+                dashboard analitik.
               </p>
             </div>
           </label>
@@ -280,19 +299,22 @@ export function SettingsScreen(): JSX.Element {
           <span>📲 Pasang Aplikasi di Ponsel (PWA)</span>
         </h2>
         <p className="text-xs text-muted leading-relaxed">
-          Kamu bisa memasang aplikasi ini seperti aplikasi native tanpa perlu mengunduh dari Play Store atau App Store:
+          Kamu bisa memasang aplikasi ini seperti aplikasi native tanpa perlu mengunduh dari Play
+          Store atau App Store:
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs pt-1">
           <div className="p-3 rounded-lg bg-surface-2 border border-border space-y-1">
             <span className="font-bold text-text">Android (Google Chrome / Edge):</span>
             <p className="text-muted">
-              Ketuk ikon titik tiga (<strong>⋮</strong>) di kanan atas browser &rarr; pilih <strong>Tambahkan ke Layar Utama</strong> atau <strong>Instal Aplikasi</strong>.
+              Ketuk ikon titik tiga (<strong>⋮</strong>) di kanan atas browser &rarr; pilih{' '}
+              <strong>Tambahkan ke Layar Utama</strong> atau <strong>Instal Aplikasi</strong>.
             </p>
           </div>
           <div className="p-3 rounded-lg bg-surface-2 border border-border space-y-1">
             <span className="font-bold text-text">iPhone / iPad (Safari):</span>
             <p className="text-muted">
-              Ketuk tombol Bagikan (ikon kotak panah ke atas) &rarr; gulir ke bawah &rarr; pilih <strong>Tambahkan ke Layar Utama</strong>.
+              Ketuk tombol Bagikan (ikon kotak panah ke atas) &rarr; gulir ke bawah &rarr; pilih{' '}
+              <strong>Tambahkan ke Layar Utama</strong>.
             </p>
           </div>
         </div>
@@ -300,10 +322,18 @@ export function SettingsScreen(): JSX.Element {
 
       {/* Navigasi Tambahan */}
       <div className="flex flex-wrap items-center justify-between gap-3 pt-4 border-t">
-        <a href="#/cadangan" className="text-xs text-primary hover:underline font-semibold" id="link-to-backup">
+        <a
+          href="#/cadangan"
+          className="text-xs text-primary hover:underline font-semibold"
+          id="link-to-backup"
+        >
           &rarr; Kelola Cadangan & Ekspor Data
         </a>
-        <a href="#/tentang" className="text-xs text-primary hover:underline font-semibold" id="link-to-about">
+        <a
+          href="#/tentang"
+          className="text-xs text-primary hover:underline font-semibold"
+          id="link-to-about"
+        >
           &rarr; Tentang Aplikasi & Pulihkan Cache
         </a>
       </div>

@@ -5,7 +5,9 @@ test.describe('F3 E2E: Onboarding, Kurikulum, Kuis Penguasaan, Panduan, dan Lati
     await page.goto('./');
 
     // Langkah 1: Selamat Datang
-    await expect(page.locator('h1')).toContainText('Selamat Datang di Belajar CPNS Mandiri (Jalur IT)');
+    await expect(page.locator('h1')).toContainText(
+      'Selamat Datang di Belajar CPNS Mandiri (Jalur IT)'
+    );
     await expect(page.locator('text=Langkah 1 dari 5')).toBeVisible();
 
     // Lanjut ke Langkah 2: Disclaimer
@@ -43,7 +45,9 @@ test.describe('F3 E2E: Onboarding, Kurikulum, Kuis Penguasaan, Panduan, dan Lati
     await expect(page.locator('h1')).toContainText('Kurikulum Belajar CPNS IT');
   });
 
-  test('E2E-02 & E2E-33: Kurikulum, Pembaca Topik, Komponen 1-6, 8, 9, dan Kuis Penguasaan (F-02)', async ({ page }) => {
+  test('E2E-02 & E2E-33: Kurikulum, Pembaca Topik, Komponen 1-6, 8, 9, dan Kuis Penguasaan (F-02)', async ({
+    page,
+  }) => {
     // Lewati onboarding langsung ke topik twk-01-pancasila
     await page.goto('./#/belajar/twk/twk-01-pancasila');
 
@@ -95,7 +99,9 @@ test.describe('F3 E2E: Onboarding, Kurikulum, Kuis Penguasaan, Panduan, dan Lati
     await expect(page.locator('.solution-box').first()).toBeVisible();
   });
 
-  test('E2E-03: Mesin Latihan Mandiri interaktif dengan pembahasan instan (F-04)', async ({ page }) => {
+  test('E2E-03: Mesin Latihan Mandiri interaktif dengan pembahasan instan (F-04)', async ({
+    page,
+  }) => {
     // Buka pengaturan latihan
     await page.goto('./#/latihan');
     await expect(page.locator('h1')).toContainText('Mesin Latihan Mandiri');
@@ -120,7 +126,9 @@ test.describe('F3 E2E: Onboarding, Kurikulum, Kuis Penguasaan, Panduan, dan Lati
     await expect(page.locator('text=Ringkasan hasil performa latihan mandirimu:')).toBeVisible();
   });
 
-  test('E2E-31: Panduan Alur, Anti-Penipuan, dan Interaktivitas Checklist (F-03)', async ({ page }) => {
+  test('E2E-31: Panduan Alur, Anti-Penipuan, dan Interaktivitas Checklist (F-03)', async ({
+    page,
+  }) => {
     await page.goto('./#/panduan');
     await expect(page.locator('h1')).toContainText('Panduan Seleksi & Administrasi CPNS IT');
 

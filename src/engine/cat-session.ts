@@ -68,13 +68,17 @@ export function reduce(
     case 'SELECT_OPTION': {
       const { index, option_id } = action.payload;
       if (index < 0 || index >= state.items.length) {
-        throw new SessionActionError(`Indeks butir ${index} di luar batas 0..${state.items.length - 1}.`);
+        throw new SessionActionError(
+          `Indeks butir ${index} di luar batas 0..${state.items.length - 1}.`
+        );
       }
 
       const item = state.items[index];
       // Invarian SC-08: Opsi harus merupakan milik butir soal
       if (!item.option_order.includes(option_id)) {
-        throw new SessionActionError(`Opsi '${option_id}' bukan opsi valid untuk butir indeks ${index}.`);
+        throw new SessionActionError(
+          `Opsi '${option_id}' bukan opsi valid untuk butir indeks ${index}.`
+        );
       }
 
       const isChanged = item.selected_option_id !== null && item.selected_option_id !== option_id;
@@ -225,10 +229,7 @@ export function reduce(
 
       return {
         state: nextState,
-        effects: [
-          { type: 'WRITE_SESSION' },
-          { type: 'SCORE_AND_FINISH', finish_reason: 'manual' },
-        ],
+        effects: [{ type: 'WRITE_SESSION' }, { type: 'SCORE_AND_FINISH', finish_reason: 'manual' }],
       };
     }
 
@@ -254,7 +255,11 @@ export function reduce(
 
     case 'RESTORE': {
       const checkTime = action.payload.now;
-      if (state.time_policy === 'hard' && state.deadline_at !== null && checkTime >= state.deadline_at) {
+      if (
+        state.time_policy === 'hard' &&
+        state.deadline_at !== null &&
+        checkTime >= state.deadline_at
+      ) {
         // E-03: Sesi dibuka setelah waktu habis -> langsung dinilai
         const nextState: Session = {
           ...state,

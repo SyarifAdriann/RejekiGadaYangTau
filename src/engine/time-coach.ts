@@ -5,8 +5,8 @@ import { ANALYTICS_CONFIG } from './analytics-config';
 
 export interface QuestionTimeMeta {
   question_id: string;
-  subtest?: typeof SubtestEnum[number] | null;
-  difficulty?: typeof DifficultyEnum[number];
+  subtest?: (typeof SubtestEnum)[number] | null;
+  difficulty?: (typeof DifficultyEnum)[number];
   target_seconds?: number;
 }
 
@@ -32,13 +32,11 @@ export function calculateTargetSeconds(
   const tiuWeight = config.SUBTEST_TIME_WEIGHTS.tiu;
   const tkpWeight = config.SUBTEST_TIME_WEIGHTS.tkp;
 
-  const denominator =
-    twkCount * twkWeight + tiuCount * tiuWeight + tkpCount * tkpWeight;
+  const denominator = twkCount * twkWeight + tiuCount * tiuWeight + tkpCount * tkpWeight;
   const satuan = durationSec / (denominator || 1);
 
   const subtest = question.subtest || 'tiu';
-  const subtestWeight =
-    subtest === 'twk' ? twkWeight : subtest === 'tiu' ? tiuWeight : tkpWeight;
+  const subtestWeight = subtest === 'twk' ? twkWeight : subtest === 'tiu' ? tiuWeight : tkpWeight;
 
   const targetSubtest = satuan * subtestWeight;
 
@@ -57,7 +55,7 @@ export type TimeRatioLabel = 'cepat' | 'sesuai' | 'agak_lambat' | 'lambat';
 export function classifyTimeRatio(ratio: number): TimeRatioLabel {
   if (ratio <= 0.75) return 'cepat';
   if (ratio <= 1.15) return 'sesuai';
-  if (ratio <= 1.50) return 'agak_lambat';
+  if (ratio <= 1.5) return 'agak_lambat';
   return 'lambat';
 }
 
@@ -196,7 +194,7 @@ export function analyzeSessionTime(
   }
 
   // Pos Kecepatan (Pacing Milestones) pada 25%, 50%, 75%
-  const milestones: PacingMilestone[] = [0.25, 0.50, 0.75].map((pct) => {
+  const milestones: PacingMilestone[] = [0.25, 0.5, 0.75].map((pct) => {
     const expectedTimeSec = pct * durationSec;
     const expectedQuestions = Math.round(pct * totalItems);
 
@@ -241,7 +239,10 @@ export function analyzeSessionTime(
   }
   const tkpThreshold =
     profile.categories.find((c) => c.formation_category === 'umum')?.thresholds.tkp ?? 0;
-  if (subtestAnalysis.tkp?.label === 'sesuai' && (session.result?.subtest_scores.tkp?.score ?? 0) < tkpThreshold) {
+  if (
+    subtestAnalysis.tkp?.label === 'sesuai' &&
+    (session.result?.subtest_scores.tkp?.score ?? 0) < tkpThreshold
+  ) {
     strategies.push(
       'Waktu sudah cukup; fokus pada logika pilihan: legalitas, kewenangan, kepentingan publik.'
     );
@@ -257,4 +258,3 @@ export function analyzeSessionTime(
     strategies,
   };
 }
-

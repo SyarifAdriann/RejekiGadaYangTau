@@ -55,4 +55,3 @@ export function FigureImage({ src, alt, caption, className = '' }: FigureImagePr
     </figure>
   );
 }
-

@@ -7,11 +7,7 @@ import {
   getAllStudyLogs,
   getSettings,
 } from '../../data/repositories';
-import {
-  buildAdaptivePlan,
-  reschedulePlan,
-  instantiateTemplate,
-} from '../../engine/planner';
+import { buildAdaptivePlan, reschedulePlan, instantiateTemplate } from '../../engine/planner';
 import { calculateStreak, formatLocalDateStr } from '../../engine/streak';
 import type { PlanRecord, UserProfile, Settings } from '../../schema/user-data';
 
@@ -128,7 +124,8 @@ export function PlannerScreen(): JSX.Element {
         <div>
           <h1 className="text-2xl font-bold text-text">Rencana Belajar Adaptif</h1>
           <p className="text-sm text-muted mt-1">
-            Penjadwalan harian dinamis yang otomatis menyesuaikan kapasitas waktu dan prioritas kelemahan.
+            Penjadwalan harian dinamis yang otomatis menyesuaikan kapasitas waktu dan prioritas
+            kelemahan.
           </p>
         </div>
         <div className="flex items-center gap-3">
@@ -154,8 +151,8 @@ export function PlannerScreen(): JSX.Element {
             <span>⚡ Mode Crash Course Aktif (T-{daysLeft} Hari)</span>
           </p>
           <p className="text-text/80">
-            Waktu tersisa sangat terbatas. Jadwal dipadatkan untuk memprioritaskan diagnostik, penguatan
-            kelemahan mendesak, simulasi penuh di T-3, dan checklist perlengkapan hari-H.
+            Waktu tersisa sangat terbatas. Jadwal dipadatkan untuk memprioritaskan diagnostik,
+            penguatan kelemahan mendesak, simulasi penuh di T-3, dan checklist perlengkapan hari-H.
           </p>
         </div>
       )}
@@ -190,16 +187,12 @@ export function PlannerScreen(): JSX.Element {
               <div
                 key={day.date}
                 className={`p-5 rounded-2xl border transition ${
-                  allDone
-                    ? 'bg-surface/50 border-success/30'
-                    : 'bg-surface border-border'
+                  allDone ? 'bg-surface/50 border-success/30' : 'bg-surface border-border'
                 }`}
               >
                 <div className="flex items-center justify-between pb-3 border-b border-border/50">
                   <div className="flex items-center gap-2">
-                    <span className="font-bold text-sm text-text">
-                      Hari {day.day ?? dIdx + 1}
-                    </span>
+                    <span className="font-bold text-sm text-text">Hari {day.day ?? dIdx + 1}</span>
                     <span className="text-xs text-muted">({day.date})</span>
                     {allDone && (
                       <span className="text-[10px] font-bold text-success px-2 py-0.5 rounded-full bg-success/10 border border-success/20">
@@ -226,7 +219,11 @@ export function PlannerScreen(): JSX.Element {
                           onChange={() => handleToggleTask(dIdx, task.task_id)}
                           className="mt-0.5 rounded border-border text-primary focus:ring-primary w-4 h-4 cursor-pointer"
                         />
-                        <span className={task.done ? 'line-through text-muted' : 'text-text font-medium'}>
+                        <span
+                          className={
+                            task.done ? 'line-through text-muted' : 'text-text font-medium'
+                          }
+                        >
                           {task.label}
                         </span>
                       </label>

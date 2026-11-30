@@ -97,7 +97,8 @@ export function AboutScreen(): JSX.Element {
       <div className="space-y-1">
         <h1 className="text-2xl font-bold text-text">Tentang Belajar CPNS Mandiri (Jalur IT)</h1>
         <p className="text-sm text-muted">
-          Platform belajar mandiri komprehensif untuk calon aparatur sipil negara formasi teknologi informasi.
+          Platform belajar mandiri komprehensif untuk calon aparatur sipil negara formasi teknologi
+          informasi.
         </p>
       </div>
 
@@ -116,9 +117,7 @@ export function AboutScreen(): JSX.Element {
 
       {/* Rincian Versi Aplikasi & Konten (F24) */}
       <div className="card p-6 space-y-4">
-        <h2 className="font-bold text-base text-text border-b pb-2">
-          🏷️ Informasi Versi & Build
-        </h2>
+        <h2 className="font-bold text-base text-text border-b pb-2">🏷️ Informasi Versi & Build</h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
           <div className="p-3 rounded-lg bg-surface-2 border border-border">
@@ -131,17 +130,13 @@ export function AboutScreen(): JSX.Element {
 
           <div className="p-3 rounded-lg bg-surface-2 border border-border">
             <span className="text-muted">Versi Paket Konten</span>
-            <div className="font-bold text-sm text-text font-mono mt-0.5">
-              2026.11.08+local
-            </div>
+            <div className="font-bold text-sm text-text font-mono mt-0.5">2026.11.08+local</div>
             <span className="text-[10px] text-muted">48 Topik / 624 Soal Terverifikasi</span>
           </div>
 
           <div className="p-3 rounded-lg bg-surface-2 border border-border">
             <span className="text-muted">Skema Data Pengguna</span>
-            <div className="font-bold text-sm text-text font-mono mt-0.5">
-              Schema v1.0.0
-            </div>
+            <div className="font-bold text-sm text-text font-mono mt-0.5">Schema v1.0.0</div>
             <span className="text-[10px] text-muted">IndexedDB 22 Stores (Valibot)</span>
           </div>
         </div>
@@ -154,16 +149,22 @@ export function AboutScreen(): JSX.Element {
         </h2>
         <div className="space-y-2 text-xs text-muted leading-relaxed">
           <p>
-            • <strong>100% Client-Side:</strong> Seluruh aplikasi berjalan langsung di dalam peramban (browser) komputermu atau ponselmu.
+            • <strong>100% Client-Side:</strong> Seluruh aplikasi berjalan langsung di dalam
+            peramban (browser) komputermu atau ponselmu.
           </p>
           <p>
-            • <strong>Tanpa Akun & Tanpa Login:</strong> Kamu tidak perlu mendaftarkan email, nomor telepon, atau data pribadi apa pun.
+            • <strong>Tanpa Akun & Tanpa Login:</strong> Kamu tidak perlu mendaftarkan email, nomor
+            telepon, atau data pribadi apa pun.
           </p>
           <p>
-            • <strong>Nol Pelacakan (Zero Analytics):</strong> Tidak ada Google Analytics, tidak ada tracker pihak ketiga, dan tidak ada data aktivitas belajarmu yang dikirimkan ke server mana pun.
+            • <strong>Nol Pelacakan (Zero Analytics):</strong> Tidak ada Google Analytics, tidak ada
+            tracker pihak ketiga, dan tidak ada data aktivitas belajarmu yang dikirimkan ke server
+            mana pun.
           </p>
           <p>
-            • <strong>Kedaulatan Data Penuh:</strong> Jawaban latihan, riwayat skor, dan catatan tersimpan eksklusif di perangkatmu. Kamu memegang kendali penuh melalui fitur ekspor/impor cadangan JSON.
+            • <strong>Kedaulatan Data Penuh:</strong> Jawaban latihan, riwayat skor, dan catatan
+            tersimpan eksklusif di perangkatmu. Kamu memegang kendali penuh melalui fitur
+            ekspor/impor cadangan JSON.
           </p>
         </div>
       </div>
@@ -177,9 +178,12 @@ export function AboutScreen(): JSX.Element {
         <div className="space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-3 p-3 rounded-lg bg-surface-2 border border-border">
             <div>
-              <strong className="text-xs text-text block">Pulihkan Cache Aplikasi (Refresh Service Worker)</strong>
+              <strong className="text-xs text-text block">
+                Pulihkan Cache Aplikasi (Refresh Service Worker)
+              </strong>
               <p className="text-xs text-muted">
-                Jika ada materi atau tampilan yang macet, bersihkan berkas cache aplikasi. Progres belajarmu di IndexedDB tetap aman.
+                Jika ada materi atau tampilan yang macet, bersihkan berkas cache aplikasi. Progres
+                belajarmu di IndexedDB tetap aman.
               </p>
             </div>
             <Button
@@ -198,7 +202,8 @@ export function AboutScreen(): JSX.Element {
             <div>
               <strong className="text-xs text-danger block">Reset Seluruh Data Pengguna</strong>
               <p className="text-xs text-muted">
-                Menghapus seluruh riwayat pengerjaan, skor simulasi, dan pengaturan dari perangkat ini. Tindakan ini tidak dapat dibatalkan.
+                Menghapus seluruh riwayat pengerjaan, skor simulasi, dan pengaturan dari perangkat
+                ini. Tindakan ini tidak dapat dibatalkan.
               </p>
             </div>
             <Button
@@ -220,7 +225,8 @@ export function AboutScreen(): JSX.Element {
         <h2 className="font-bold text-base text-text">📜 Regulasi Acuan Resmi & Disclaimer</h2>
         <div className="space-y-2 text-xs text-muted leading-relaxed">
           <p>
-            Materi dan profil ujian pada aplikasi ini disusun berdasarkan sumber terbuka resmi pemerintah:
+            Materi dan profil ujian pada aplikasi ini disusun berdasarkan sumber terbuka resmi
+            pemerintah:
           </p>
           <ul className="list-disc list-inside space-y-1">
             <li>KepmenPANRB No. 321 Tahun 2024 tentang Nilai Ambang Batas SKD Pengadaan PNS</li>
@@ -229,7 +235,9 @@ export function AboutScreen(): JSX.Element {
             <li>Panduan resmi SSCASN Badan Kepegawaian Negara (BKN)</li>
           </ul>
           <p className="pt-2 text-[11px] italic">
-            Disclaimer: Aplikasi ini merupakan media belajar mandiri yang independen dan bukan merupakan platform resmi atau berafiliasi dengan Badan Kepegawaian Negara (BKN) maupun Kementerian PANRB.
+            Disclaimer: Aplikasi ini merupakan media belajar mandiri yang independen dan bukan
+            merupakan platform resmi atau berafiliasi dengan Badan Kepegawaian Negara (BKN) maupun
+            Kementerian PANRB.
           </p>
         </div>
       </div>
@@ -242,14 +250,13 @@ export function AboutScreen(): JSX.Element {
       >
         <div className="space-y-4">
           <p className="text-xs text-muted leading-relaxed">
-            Apakah kamu yakin ingin <strong>menghapus seluruh riwayat pengerjaan, skor simulasi, dan catatan</strong> dari browser ini? Sangat disarankan untuk mengekspor cadangan terlebih dahulu di halaman Cadangan.
+            Apakah kamu yakin ingin{' '}
+            <strong>menghapus seluruh riwayat pengerjaan, skor simulasi, dan catatan</strong> dari
+            browser ini? Sangat disarankan untuk mengekspor cadangan terlebih dahulu di halaman
+            Cadangan.
           </p>
           <div className="flex flex-wrap items-center justify-end gap-3 pt-3 border-t">
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={() => setIsResetConfirmOpen(false)}
-            >
+            <Button variant="outline" size="sm" onClick={() => setIsResetConfirmOpen(false)}>
               Batal
             </Button>
             <Button
@@ -266,4 +273,3 @@ export function AboutScreen(): JSX.Element {
     </div>
   );
 }
-

@@ -36,7 +36,8 @@ export function ReportsScreen(): JSX.Element {
   };
 
   const handleExportJSON = () => {
-    const dataStr = 'data:text/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(reports, null, 2));
+    const dataStr =
+      'data:text/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(reports, null, 2));
     const downloadAnchor = document.createElement('a');
     downloadAnchor.setAttribute('href', dataStr);
     downloadAnchor.setAttribute('download', `cpns-reports-${Date.now()}.json`);
@@ -72,7 +73,8 @@ export function ReportsScreen(): JSX.Element {
           <div className="space-y-0.5">
             <span className="font-bold text-sm text-text">Kecualikan Soal Dilaporkan</span>
             <p className="text-xs text-muted">
-              Soal yang telah kamu laporkan tidak akan dimunculkan kembali saat latihan atau simulasi baru.
+              Soal yang telah kamu laporkan tidak akan dimunculkan kembali saat latihan atau
+              simulasi baru.
             </p>
           </div>
           <label className="relative inline-flex items-center cursor-pointer">
@@ -91,10 +93,13 @@ export function ReportsScreen(): JSX.Element {
         <div className="p-8 text-center text-muted animate-pulse">Memuat laporan...</div>
       ) : reports.length === 0 ? (
         <div className="card p-8 text-center space-y-3">
-          <span className="text-3xl" aria-hidden="true">🎉</span>
+          <span className="text-3xl" aria-hidden="true">
+            🎉
+          </span>
           <p className="text-sm font-semibold text-text">Belum Ada Laporan Kekeliruan</p>
           <p className="text-xs text-muted">
-            Jika kamu menemukan soal ambigu, typo, atau kunci yang tidak tepat saat latihan, klik ikon ⚠️ untuk mencatatnya di sini.
+            Jika kamu menemukan soal ambigu, typo, atau kunci yang tidak tepat saat latihan, klik
+            ikon ⚠️ untuk mencatatnya di sini.
           </p>
         </div>
       ) : (
@@ -116,7 +121,10 @@ export function ReportsScreen(): JSX.Element {
                       {rep.reason.replace('_', ' ')}
                     </span>
                     <span className="text-xs text-muted">
-                      ID Soal: <strong className="font-mono text-primary">{rep.question_id || 'Umum'}</strong>
+                      ID Soal:{' '}
+                      <strong className="font-mono text-primary">
+                        {rep.question_id || 'Umum'}
+                      </strong>
                     </span>
                   </div>
                   <span className="text-xs text-muted">{dateStr}</span>
@@ -134,4 +142,3 @@ export function ReportsScreen(): JSX.Element {
     </div>
   );
 }
-

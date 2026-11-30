@@ -84,4 +84,3 @@ export function createDefaultContentStorage(): IContentStorage {
   }
   return new MemoryContentStorage();
 }
-

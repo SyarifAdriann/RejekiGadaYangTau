@@ -65,23 +65,28 @@ export function injectSkbBankQuestions() {
         },
         target_seconds: 50,
         tags: ['skb-it', raw.subtopic],
-        regulation_dependent: raw.subtopic.includes('spbe') || raw.subtopic.includes('sdi') || raw.subtopic.includes('pdp') || raw.subtopic.includes('ite'),
+        regulation_dependent:
+          raw.subtopic.includes('spbe') ||
+          raw.subtopic.includes('sdi') ||
+          raw.subtopic.includes('pdp') ||
+          raw.subtopic.includes('ite'),
         regulation_year: 2024,
         tkp_meta: null,
         figural_meta: null,
         verification: raw.verification
           ? {
-            method: (raw.verification.method === 'script' ? 'script' : 'research_trace') as 'script' | 'research_trace',
-            solver_id: raw.verification.solver_id ?? null,
-            params: raw.verification.params ?? null,
-            verified_at: '2026-11-08',
-          }
+              method: (raw.verification.method === 'script' ? 'script' : 'research_trace') as
+                'script' | 'research_trace',
+              solver_id: raw.verification.solver_id ?? null,
+              params: raw.verification.params ?? null,
+              verified_at: '2026-11-08',
+            }
           : {
-            method: 'research_trace',
-            solver_id: null,
-            params: null,
-            verified_at: '2026-11-08',
-          },
+              method: 'research_trace',
+              solver_id: null,
+              params: null,
+              verified_at: '2026-11-08',
+            },
         source_refs: raw.sources.map((s) => ({
           title: s.title,
           url: s.url,
@@ -102,12 +107,17 @@ export function injectSkbBankQuestions() {
     fs.writeFileSync(filePath, JSON.stringify(merged, null, 2), 'utf-8');
 
     totalInjected += newQuestionSources.length;
-    console.log(`  ✓ ${topicId}: +${newQuestionSources.length} bank soal (total sekarang: ${merged.length})`);
+    console.log(
+      `  ✓ ${topicId}: +${newQuestionSources.length} bank soal (total sekarang: ${merged.length})`
+    );
   }
 
   console.log(`[run-inject-skb] Selesai. Total soal bank baru diinjeksi: ${totalInjected}`);
 }
 
-if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith('run-inject-skb.ts')) {
+if (
+  import.meta.url === `file://${process.argv[1]}` ||
+  process.argv[1]?.endsWith('run-inject-skb.ts')
+) {
   injectSkbBankQuestions();
 }

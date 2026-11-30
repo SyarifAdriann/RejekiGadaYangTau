@@ -3,12 +3,7 @@ import { getMeta, setMeta } from '../data/repositories';
 import { computeSha256, compareSemver } from './crypto';
 import { validateManifest } from './manifest';
 import { createDefaultContentStorage } from './cache-storage';
-import type {
-  SyncStatus,
-  SyncProgress,
-  ContentFetcher,
-  IContentStorage,
-} from './types';
+import type { SyncStatus, SyncProgress, ContentFetcher, IContentStorage } from './types';
 
 export interface ContentSyncOptions {
   appVersion?: string;
@@ -113,10 +108,7 @@ export class ContentSync {
       }
 
       // 2. Jika versi sama dengan yang sedang aktif dan sudah siap
-      if (
-        this.activeManifest &&
-        this.activeManifest.content_version === manifest.content_version
-      ) {
+      if (this.activeManifest && this.activeManifest.content_version === manifest.content_version) {
         this.setStatus('ready');
         return;
       }

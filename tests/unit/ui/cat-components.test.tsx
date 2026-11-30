@@ -63,13 +63,7 @@ describe('F4 CAT UI Components (CT-02..CT-05, CT-12, CT-14)', () => {
     ];
 
     const onNavigate = vi.fn();
-    render(
-      <NavGrid
-        items={mockItems}
-        currentIndex={0}
-        onNavigate={onNavigate}
-      />
-    );
+    render(<NavGrid items={mockItems} currentIndex={0} onNavigate={onNavigate} />);
 
     const btn1 = screen.getByRole('button', { name: /Soal nomor 1: terjawab/i });
     expect(btn1).toBeDefined();
@@ -137,9 +131,7 @@ describe('F4 CAT UI Components (CT-02..CT-05, CT-12, CT-14)', () => {
   // CT-04: TimerDisplay
   it('CT-04: TimerDisplay tanpa aria-live per detik; wilayah pengumuman terpisah mengumumkan pada ambang', () => {
     // Timer 100 menit (6.000.000 ms)
-    const { rerender } = render(
-      <TimerDisplay remainingMs={6000000} timePolicy="hard" />
-    );
+    const { rerender } = render(<TimerDisplay remainingMs={6000000} timePolicy="hard" />);
 
     const timer = screen.getByRole('timer');
     expect(timer.getAttribute('aria-live')).toBeNull(); // Tidak ada aria-live pada display per detik!
@@ -224,7 +216,8 @@ describe('F4 CAT UI Components (CT-02..CT-05, CT-12, CT-14)', () => {
       ],
       answer_key: 'a',
       explanation: {
-        summary: '<p>Soekarno adalah penggagas pertama dalam sidang BPUPKI tanggal 1 Juni 1945.</p>',
+        summary:
+          '<p>Soekarno adalah penggagas pertama dalam sidang BPUPKI tanggal 1 Juni 1945.</p>',
       },
       scoring_model: 'benar_salah',
     };

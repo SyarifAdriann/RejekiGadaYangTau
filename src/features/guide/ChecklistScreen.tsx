@@ -105,7 +105,11 @@ export function ChecklistScreen({ checklistId }: ChecklistScreenProps): JSX.Elem
   };
 
   if (loading) {
-    return <div className="p-8 text-center"><p>Memuat checklist...</p></div>;
+    return (
+      <div className="p-8 text-center">
+        <p>Memuat checklist...</p>
+      </div>
+    );
   }
 
   const items = template?.items || [];
@@ -120,21 +124,31 @@ export function ChecklistScreen({ checklistId }: ChecklistScreenProps): JSX.Elem
   return (
     <div className="checklist-container space-y-6 max-w-3xl mx-auto pb-12">
       <div className="text-sm text-muted">
-        <a href="#/panduan" className="hover:underline">Panduan</a>
+        <a href="#/panduan" className="hover:underline">
+          Panduan
+        </a>
         <span className="mx-2">/</span>
         <span className="text-text font-medium">{template?.title || checklistId}</span>
       </div>
 
       <div>
         <h1 className="text-2xl font-bold">{template?.title || checklistId}</h1>
-        {template?.warning_text && <p className="text-sm text-muted mt-1">{template.warning_text}</p>}
+        {template?.warning_text && (
+          <p className="text-sm text-muted mt-1">{template.warning_text}</p>
+        )}
       </div>
 
       {/* R-15 Disclaimer Banner */}
       <div className="p-4 rounded border-warning bg-warning-bg flex items-start gap-3">
-        <span className="text-xl" aria-hidden="true">⚠️</span>
+        <span className="text-xl" aria-hidden="true">
+          ⚠️
+        </span>
         <div className="text-xs text-text">
-          <strong>Perhatian:</strong> Setiap instansi pembuka formasi dapat memiliki format, ukuran berkas, atau persyaratan surat pernyataan khusus tambahan. <strong>Selalu ikuti dan cocokkan dengan pengumuman resmi instansi yang kamu lamar.</strong>
+          <strong>Perhatian:</strong> Setiap instansi pembuka formasi dapat memiliki format, ukuran
+          berkas, atau persyaratan surat pernyataan khusus tambahan.{' '}
+          <strong>
+            Selalu ikuti dan cocokkan dengan pengumuman resmi instansi yang kamu lamar.
+          </strong>
         </div>
       </div>
 
@@ -142,7 +156,10 @@ export function ChecklistScreen({ checklistId }: ChecklistScreenProps): JSX.Elem
       <Card className="p-4">
         <div className="flex justify-between items-center text-sm font-semibold mb-2">
           <span>Kelengkapan Berkas:</span>
-          <span>{completedCount} dari {totalCount} selesai ({totalCount > 0 ? Math.round((completedCount / totalCount) * 100) : 0}%)</span>
+          <span>
+            {completedCount} dari {totalCount} selesai (
+            {totalCount > 0 ? Math.round((completedCount / totalCount) * 100) : 0}%)
+          </span>
         </div>
         <div className="w-full bg-surface-2 rounded-full h-2.5 overflow-hidden">
           <div

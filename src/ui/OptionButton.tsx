@@ -74,29 +74,21 @@ export function OptionButton({
       {/* Radio Circle Indicator */}
       <div
         className={`w-5 h-5 rounded-full border flex-shrink-0 flex items-center justify-center mt-0.5 transition-colors ${
-          selected
-            ? 'border-primary bg-primary text-white'
-            : 'border-muted bg-surface'
+          selected ? 'border-primary bg-primary text-white' : 'border-muted bg-surface'
         }`}
         aria-hidden="true"
       >
-        {selected && (
-          <div className="w-2 h-2 rounded-full bg-surface" />
-        )}
+        {selected && <div className="w-2 h-2 rounded-full bg-surface" />}
       </div>
 
       {/* Option Key Label (A, B, C, D, E) */}
-      <span className="font-bold text-sm w-4 flex-shrink-0 text-text">
-        {optionKey}.
-      </span>
+      <span className="font-bold text-sm w-4 flex-shrink-0 text-text">{optionKey}.</span>
 
       {/* Option Content Text */}
       <div className="flex-1 text-sm leading-relaxed text-text">
         {text}
         {scoreLabel && (
-          <span className="block mt-1 text-xs text-muted font-normal">
-            {scoreLabel}
-          </span>
+          <span className="block mt-1 text-xs text-muted font-normal">{scoreLabel}</span>
         )}
       </div>
 
@@ -105,4 +97,3 @@ export function OptionButton({
     </button>
   );
 }
-

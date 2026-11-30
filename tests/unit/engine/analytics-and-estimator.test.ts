@@ -7,10 +7,7 @@ import {
   calculateTrend,
   calculateRawAccuracy,
 } from '../../../src/engine/analytics';
-import {
-  estimateReadiness,
-  erf,
-} from '../../../src/engine/estimator';
+import { estimateReadiness, erf } from '../../../src/engine/estimator';
 import type { Attempt, Session } from '../../../src/schema/user-data';
 import type { ExamProfile } from '../../../src/schema/content';
 
@@ -23,9 +20,27 @@ const mockProfile: ExamProfile = {
   origin: 'baseline',
   duration_minutes: 100,
   subtests: [
-    { subtest: 'twk', question_count: 30, scoring_model: 'benar_salah', points_per_correct: 5, max_score: 150 },
-    { subtest: 'tiu', question_count: 35, scoring_model: 'benar_salah', points_per_correct: 5, max_score: 175 },
-    { subtest: 'tkp', question_count: 45, scoring_model: 'tkp_bobot', max_points_per_question: 5, max_score: 225 },
+    {
+      subtest: 'twk',
+      question_count: 30,
+      scoring_model: 'benar_salah',
+      points_per_correct: 5,
+      max_score: 150,
+    },
+    {
+      subtest: 'tiu',
+      question_count: 35,
+      scoring_model: 'benar_salah',
+      points_per_correct: 5,
+      max_score: 175,
+    },
+    {
+      subtest: 'tkp',
+      question_count: 45,
+      scoring_model: 'tkp_bobot',
+      max_points_per_question: 5,
+      max_score: 225,
+    },
   ],
   categories: [
     {
@@ -44,9 +59,17 @@ const mockProfile: ExamProfile = {
     },
   ],
   skb_selection: { max_ratio_of_vacancy: 3, tie_break_order: ['tkp', 'tiu', 'twk'] },
-  final_score: { skd_weight: 0.4, skb_weight: 0.6, tie_break_order: ['skd_cumulative', 'tkp', 'tiu', 'twk'] },
+  final_score: {
+    skd_weight: 0.4,
+    skb_weight: 0.6,
+    tie_break_order: ['skd_cumulative', 'tkp', 'tiu', 'twk'],
+  },
   simulation_modes: {
-    mini_test: { question_count: { twk: 10, tiu: 10, tkp: 15 }, duration_minutes: 30, time_policy: 'hard' },
+    mini_test: {
+      question_count: { twk: 10, tiu: 10, tkp: 15 },
+      duration_minutes: 30,
+      time_policy: 'hard',
+    },
     diagnostik: { per_topic_questions: 2, duration_minutes: 45, time_policy: 'hard' },
   },
   sampling: {
@@ -169,7 +192,7 @@ describe('F8 Engine: Analytics & Estimator', () => {
     const topicCounts = { twk: 10, tiu: 11, tkp: 4 };
     const profileQ = { twk: 30, tiu: 35, tkp: 45, total: 110 };
 
-    const imp = calculateTopicImportance(topicCounts, profileQ, 0.40, false);
+    const imp = calculateTopicImportance(topicCounts, profileQ, 0.4, false);
     // TWK per topik: 30 / 10 / 110 = 3 / 110 = 0.02727...
     expect(imp.twk_per_topic).toBeCloseTo(3 / 110, 4);
     // TKP per topik: 45 / 4 / 110 = 11.25 / 110 = 0.10227...
@@ -178,7 +201,14 @@ describe('F8 Engine: Analytics & Estimator', () => {
 
   // @ac UT-AN-05
   test('UT-AN-05: Tren: deteksi kemiringan linear (naik/stabil/turun)', () => {
-    function makeSimSession(id: string, time: number, total: number, twk: number, tiu: number, tkp: number): Session {
+    function makeSimSession(
+      id: string,
+      time: number,
+      total: number,
+      twk: number,
+      tiu: number,
+      tkp: number
+    ): Session {
       return {
         session_id: id,
         mode: 'ujian_penuh',
@@ -205,9 +235,30 @@ describe('F8 Engine: Analytics & Estimator', () => {
         result: {
           scored_at: time + 5000000,
           subtest_scores: {
-            twk: { question_count: 30, answered: 30, blank: 0, correct: 20, score: twk, max_score: 150 },
-            tiu: { question_count: 35, answered: 35, blank: 0, correct: 20, score: tiu, max_score: 175 },
-            tkp: { question_count: 45, answered: 45, blank: 0, correct: null, score: tkp, max_score: 225 },
+            twk: {
+              question_count: 30,
+              answered: 30,
+              blank: 0,
+              correct: 20,
+              score: twk,
+              max_score: 150,
+            },
+            tiu: {
+              question_count: 35,
+              answered: 35,
+              blank: 0,
+              correct: 20,
+              score: tiu,
+              max_score: 175,
+            },
+            tkp: {
+              question_count: 45,
+              answered: 45,
+              blank: 0,
+              correct: null,
+              score: tkp,
+              max_score: 225,
+            },
           },
           total_score: total,
           total_max: 550,
@@ -302,9 +353,30 @@ describe('F8 Engine: Analytics & Estimator', () => {
         result: {
           scored_at: time + 5000000,
           subtest_scores: {
-            twk: { question_count: 30, answered: 30, blank: 0, correct: 20, score: 100, max_score: 150 },
-            tiu: { question_count: 35, answered: 35, blank: 0, correct: 20, score: 100, max_score: 175 },
-            tkp: { question_count: 45, answered: 45, blank: 0, correct: null, score: 180, max_score: 225 },
+            twk: {
+              question_count: 30,
+              answered: 30,
+              blank: 0,
+              correct: 20,
+              score: 100,
+              max_score: 150,
+            },
+            tiu: {
+              question_count: 35,
+              answered: 35,
+              blank: 0,
+              correct: 20,
+              score: 100,
+              max_score: 175,
+            },
+            tkp: {
+              question_count: 45,
+              answered: 45,
+              blank: 0,
+              correct: null,
+              score: 180,
+              max_score: 225,
+            },
           },
           total_score: 380,
           total_max: 550,
@@ -328,7 +400,14 @@ describe('F8 Engine: Analytics & Estimator', () => {
 
   // @ac UT-ES-01
   test('UT-ES-01: Vektor uji penaksir E-1 s.d. E-6 lulus dalam toleransi 0.005', () => {
-    function makeSim(id: string, time: number, twk: number, tiu: number, tkp: number, total?: number): Session {
+    function makeSim(
+      id: string,
+      time: number,
+      twk: number,
+      tiu: number,
+      tkp: number,
+      total?: number
+    ): Session {
       const tot = total ?? twk + tiu + tkp;
       return {
         session_id: id,
@@ -356,9 +435,30 @@ describe('F8 Engine: Analytics & Estimator', () => {
         result: {
           scored_at: time + 5000000,
           subtest_scores: {
-            twk: { question_count: 30, answered: 30, blank: 0, correct: null, score: twk, max_score: 150 },
-            tiu: { question_count: 35, answered: 35, blank: 0, correct: null, score: tiu, max_score: 175 },
-            tkp: { question_count: 45, answered: 45, blank: 0, correct: null, score: tkp, max_score: 225 },
+            twk: {
+              question_count: 30,
+              answered: 30,
+              blank: 0,
+              correct: null,
+              score: twk,
+              max_score: 150,
+            },
+            tiu: {
+              question_count: 35,
+              answered: 35,
+              blank: 0,
+              correct: null,
+              score: tiu,
+              max_score: 175,
+            },
+            tkp: {
+              question_count: 45,
+              answered: 45,
+              blank: 0,
+              correct: null,
+              score: tkp,
+              max_score: 225,
+            },
           },
           total_score: tot,
           total_max: 550,

@@ -73,11 +73,17 @@ export function MasteryQuizScreen({ moduleId, topicId }: MasteryQuizScreenProps)
       const updated: TopicProgress = {
         topic_id: topicId,
         module_id: moduleId,
-        status: isPass ? 'dikuasai' : existing?.status === 'dikuasai' ? 'dikuasai' : 'sedang_dipelajari',
+        status: isPass
+          ? 'dikuasai'
+          : existing?.status === 'dikuasai'
+            ? 'dikuasai'
+            : 'sedang_dipelajari',
         last_component: 'mastery_quiz',
         scroll_anchor: 'quiz',
         started_at: existing?.started_at ?? Date.now(),
-        mastered_at: isPass ? existing?.mastered_at ?? Date.now() : existing?.mastered_at ?? null,
+        mastered_at: isPass
+          ? (existing?.mastered_at ?? Date.now())
+          : (existing?.mastered_at ?? null),
         skipped_at: existing?.skipped_at ?? null,
         mastery_attempts: [
           ...(existing?.mastery_attempts ?? []),
@@ -105,7 +111,11 @@ export function MasteryQuizScreen({ moduleId, topicId }: MasteryQuizScreenProps)
   };
 
   if (loading) {
-    return <div className="p-8 text-center"><p>Mempersiapkan kuis penguasaan...</p></div>;
+    return (
+      <div className="p-8 text-center">
+        <p>Mempersiapkan kuis penguasaan...</p>
+      </div>
+    );
   }
 
   if (questions.length === 0) {
@@ -132,17 +142,16 @@ export function MasteryQuizScreen({ moduleId, topicId }: MasteryQuizScreenProps)
           <span className="text-xs uppercase text-muted font-bold">Kuis Penguasaan</span>
           <h1 className="text-xl font-bold">Uji Pemahaman Topik (5 Soal)</h1>
         </div>
-        <a
-          href={`#/belajar/${moduleId}/${topicId}`}
-          className="text-sm text-muted hover:text-text"
-        >
+        <a href={`#/belajar/${moduleId}/${topicId}`} className="text-sm text-muted hover:text-text">
           ✕ Keluar
         </a>
       </div>
 
       {/* Tampilan Hasil Kuis (Setelah Submit) */}
       {isSubmitted && (
-        <Card className={`p-6 text-center ${passed ? 'border-success bg-success-bg' : 'border-warning bg-warning-bg'}`}>
+        <Card
+          className={`p-6 text-center ${passed ? 'border-success bg-success-bg' : 'border-warning bg-warning-bg'}`}
+        >
           <span className="text-4xl">{passed ? '🎉' : '📚'}</span>
           <h2 className="text-2xl font-bold mt-2">
             {passed ? 'Selamat! Kamu Menguasai Topik Ini' : 'Belum Memenuhi Ambang Penguasaan'}
@@ -162,10 +171,7 @@ export function MasteryQuizScreen({ moduleId, topicId }: MasteryQuizScreenProps)
                 Coba Lagi Kuis
               </Button>
             )}
-            <a
-              href={`#/belajar/${moduleId}/${topicId}`}
-              className="btn btn-outline"
-            >
+            <a href={`#/belajar/${moduleId}/${topicId}`} className="btn btn-outline">
               Kembali ke Materi Topik
             </a>
             <a href="#/belajar" className="btn btn-secondary">
@@ -194,8 +200,8 @@ export function MasteryQuizScreen({ moduleId, topicId }: MasteryQuizScreenProps)
                   isCurrent
                     ? 'btn-primary'
                     : isAnswered
-                    ? 'bg-primary-soft text-primary border border-primary'
-                    : 'bg-surface border'
+                      ? 'bg-primary-soft text-primary border border-primary'
+                      : 'bg-surface border'
                 }`}
               >
                 {idx + 1}
@@ -217,7 +223,11 @@ export function MasteryQuizScreen({ moduleId, topicId }: MasteryQuizScreenProps)
         </div>
 
         {/* Opsi Jawaban (E2E-33: Jangan tampilkan kunci di DOM sebelum submit) */}
-        <div className="options-group space-y-3" role="radiogroup" aria-label={`Pilihan jawaban soal ${currentIndex + 1}`}>
+        <div
+          className="options-group space-y-3"
+          role="radiogroup"
+          aria-label={`Pilihan jawaban soal ${currentIndex + 1}`}
+        >
           {currentQ.options.map((opt) => {
             const isSelected = selectedOpt === opt.option_id;
             let optClass = 'bg-white border hover:bg-surface';
@@ -271,7 +281,8 @@ export function MasteryQuizScreen({ moduleId, topicId }: MasteryQuizScreenProps)
                 <span className="text-xs font-semibold text-muted">Penjelasan Tiap Opsi:</span>
                 {Object.entries(currentQ.explanation.per_option_html).map(([optKey, textHtml]) => (
                   <div key={optKey} className="text-xs text-muted">
-                    <strong>{optKey.toUpperCase()}:</strong> <ContentHtml html={textHtml} tag="span" />
+                    <strong>{optKey.toUpperCase()}:</strong>{' '}
+                    <ContentHtml html={textHtml} tag="span" />
                   </div>
                 ))}
               </div>
@@ -300,19 +311,13 @@ export function MasteryQuizScreen({ moduleId, topicId }: MasteryQuizScreenProps)
               Kirim Jawaban ({answeredCount}/{questions.length})
             </Button>
           ) : (
-            <Button
-              variant="primary"
-              onClick={() => setCurrentIndex((prev) => prev + 1)}
-            >
+            <Button variant="primary" onClick={() => setCurrentIndex((prev) => prev + 1)}>
               Berikutnya →
             </Button>
           )
         ) : (
           currentIndex < questions.length - 1 && (
-            <Button
-              variant="primary"
-              onClick={() => setCurrentIndex((prev) => prev + 1)}
-            >
+            <Button variant="primary" onClick={() => setCurrentIndex((prev) => prev + 1)}>
               Lihat Soal Berikutnya →
             </Button>
           )

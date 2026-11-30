@@ -40,7 +40,9 @@ export function highlightSnippet(text: string, query: string, maxLength = 120): 
   if (!text || !query) return text ? text.slice(0, maxLength) : '';
 
   const normalizedText = text.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  const terms = normalizeSearchQuery(query).split(/\s+/).filter((t) => t.length > 1);
+  const terms = normalizeSearchQuery(query)
+    .split(/\s+/)
+    .filter((t) => t.length > 1);
 
   if (terms.length === 0) return text.slice(0, maxLength);
 
@@ -94,4 +96,3 @@ export function groupSearchResultsByModule(
 
   return result;
 }
-

@@ -18,4 +18,3 @@ test.describe('F0 Fondasi: Smoke Test Aplikasi', () => {
     expect(consoleErrors).toEqual([]);
   });
 });
-

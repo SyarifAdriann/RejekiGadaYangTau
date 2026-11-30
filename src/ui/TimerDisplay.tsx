@@ -27,8 +27,8 @@ export function TimerDisplay({
   const announcementText = isExpired
     ? 'Waktu ujian telah habis. Jawaban dikirim otomatis.'
     : shouldAnnounceTime(remainingMs)
-    ? `Perhatian: Sisa waktu ujian ${remainingMinutes} menit.`
-    : '';
+      ? `Perhatian: Sisa waktu ujian ${remainingMinutes} menit.`
+      : '';
 
   return (
     <div
@@ -36,16 +36,16 @@ export function TimerDisplay({
         isExpired
           ? 'text-danger font-extrabold'
           : isWarning
-          ? 'text-danger font-bold animate-pulse'
-          : 'text-text font-bold'
+            ? 'text-danger font-bold animate-pulse'
+            : 'text-text font-bold'
       } ${className}`}
       role="timer"
       aria-label={`Sisa waktu: ${formatted}`}
     >
-      <span className="timer-icon" aria-hidden="true">⏱️</span>
-      <span className="timer-clock text-lg sm:text-xl tracking-wider">
-        {formatted}
+      <span className="timer-icon" aria-hidden="true">
+        ⏱️
       </span>
+      <span className="timer-clock text-lg sm:text-xl tracking-wider">{formatted}</span>
       {timePolicy === 'soft' && isExpired && (
         <span className="badge badge-warning text-xs">Waktu Panduan Habis</span>
       )}
@@ -62,4 +62,3 @@ export function TimerDisplay({
     </div>
   );
 }
-

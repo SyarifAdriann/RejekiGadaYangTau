@@ -43,7 +43,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Kompleksitas pencarian biner adalah O(log2 N). Untuk N = 128, log2(128) = 7 langkah perbandingan maksimum.',
+        summary:
+          'Kompleksitas pencarian biner adalah O(log2 N). Untuk N = 128, log2(128) = 7 langkah perbandingan maksimum.',
         per_option: {
           a: 'Kurang tepat; 2^5 = 32 elemen.',
           b: 'Benar; ceil(log2(128)) = 7 perbandingan.',
@@ -58,7 +59,9 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         solver_id: 'algo-eval',
         params: { kind: 'binary_search_steps', n: 128 },
       },
-      sources: [{ title: 'Introduction to Algorithms (CLRS)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Introduction to Algorithms (CLRS)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-01-002',
@@ -75,7 +78,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Stack beroperasi secara LIFO (Last In First Out); aksi terakhir yang dilakukan adalah aksi pertama yang dibatalkan pada operasi Undo.',
+        summary:
+          'Stack beroperasi secara LIFO (Last In First Out); aksi terakhir yang dilakukan adalah aksi pertama yang dibatalkan pada operasi Undo.',
         per_option: {
           a: 'Queue menerapkan FIFO (First In First Out), cocok untuk antrean tiket bukan undo.',
           b: 'Binary Tree cocok untuk pencarian data hierarkis terurut.',
@@ -105,7 +109,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'd',
       explanation: {
-        summary: 'Enkapsulasi (Encapsulation) adalah pembungkusan data dan method menjadi satu unit serta membatasi akses langsung dari luar objek untuk menjaga integritas data.',
+        summary:
+          'Enkapsulasi (Encapsulation) adalah pembungkusan data dan method menjadi satu unit serta membatasi akses langsung dari luar objek untuk menjaga integritas data.',
         per_option: {
           a: 'Polymorphism adalah kemampuan objek memiliki banyak bentuk/perilaku berbeda.',
           b: 'Inheritance adalah pewarisan atribut/method dari kelas induk ke anak.',
@@ -132,7 +137,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'd',
       explanation: {
-        summary: 'Merge Sort membagi array menjadi dua bagian rekursif (Divide), mengurutkan, lalu menggabungkannya kembali (Conquer) dengan kompleksitas O(N log N) pada best, average, dan worst case.',
+        summary:
+          'Merge Sort membagi array menjadi dua bagian rekursif (Divide), mengurutkan, lalu menggabungkannya kembali (Conquer) dengan kompleksitas O(N log N) pada best, average, dan worst case.',
         per_option: {
           a: 'Bubble sort memiliki kompleksitas rata-rata O(N^2).',
           b: 'Selection sort selalu O(N^2) pada semua kondisi.',
@@ -159,7 +165,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Queue bekerja dengan prinsip FIFO (First In First Out), elemen yang masuk paling awal pada enqueue akan keluar paling awal pada dequeue.',
+        summary:
+          'Queue bekerja dengan prinsip FIFO (First In First Out), elemen yang masuk paling awal pada enqueue akan keluar paling awal pada dequeue.',
         per_option: {
           a: 'Benar; Queue FIFO mencerminkan antrean loket pelayanan nyata secara adil.',
           b: 'Stack LIFO justru akan melayani pemohon yang paling akhir datang terlebih dahulu.',
@@ -169,7 +176,9 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Prinsip antrean FIFO' },
-      sources: [{ title: 'Data Structures and Algorithms in Java', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Data Structures and Algorithms in Java', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-01-006',
@@ -186,7 +195,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'd',
       explanation: {
-        summary: 'Dua loop bersarang dengan batas N masing-masing mengeksekusi operasi sebanyak N x N = N^2 kali, sehingga kompleksitasnya O(N^2).',
+        summary:
+          'Dua loop bersarang dengan batas N masing-masing mengeksekusi operasi sebanyak N x N = N^2 kali, sehingga kompleksitasnya O(N^2).',
         per_option: {
           a: 'O(N) adalah untuk satu loop tunggal.',
           b: 'O(log N) adalah untuk pembagian eksponensial (seperti binary search).',
@@ -209,15 +219,25 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Keunggulan utama struktur data Hash Table dibandingkan Balanced Binary Search Tree dalam operasi pencarian data kunci unik adalah...',
       options: [
-        { option_id: 'a', text: 'Hash Table selalu menjamin data tersimpan dalam keadaan terurut alfabetis' },
+        {
+          option_id: 'a',
+          text: 'Hash Table selalu menjamin data tersimpan dalam keadaan terurut alfabetis',
+        },
         { option_id: 'b', text: 'Kompleksitas pencarian rata-rata Hash Table adalah O(1) konstan' },
         { option_id: 'c', text: 'Hash Table tidak membutuhkan memori tambahan sama sekali' },
-        { option_id: 'd', text: 'Hash Table kebal terhadap masalah collision (tabrakan nilai hash)' },
-        { option_id: 'e', text: 'Hash Table lebih efisien untuk operasi range query (pencarian rentang)' },
+        {
+          option_id: 'd',
+          text: 'Hash Table kebal terhadap masalah collision (tabrakan nilai hash)',
+        },
+        {
+          option_id: 'e',
+          text: 'Hash Table lebih efisien untuk operasi range query (pencarian rentang)',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Hash table menghitung indeks lokasi memori via fungsi hash secara langsung sehingga waktu pencarian rata-rata adalah O(1), sedangkan balanced BST membutuhkan O(log N).',
+        summary:
+          'Hash table menghitung indeks lokasi memori via fungsi hash secara langsung sehingga waktu pencarian rata-rata adalah O(1), sedangkan balanced BST membutuhkan O(log N).',
         per_option: {
           a: 'Salah; Hash Table tidak menyimpan elemen dalam keadaan terurut.',
           b: 'Benar; operasi look-up rata-rata O(1) konstan berkat pemetaan fungsi hash.',
@@ -227,7 +247,9 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Karakteristik Hash Table vs BST' },
-      sources: [{ title: 'Data Structures and Algorithm Analysis', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Data Structures and Algorithm Analysis', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-01-008',
@@ -244,7 +266,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Base case adalah kondisi terminasi yang menghentikan pemanggilan rekursif lebih lanjut dan mengembalikan nilai tanpa menambah frame call stack baru.',
+        summary:
+          'Base case adalah kondisi terminasi yang menghentikan pemanggilan rekursif lebih lanjut dan mengembalikan nilai tanpa menambah frame call stack baru.',
         per_option: {
           a: 'Catch block menangani exception saat runtime, bukan mencegah pemanggilan berulang.',
           b: 'Benar; Base case adalah kondisi syarat batas yang mutlak menghentikan rantai rekursi.',
@@ -263,15 +286,31 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Kelebihan struktur data Singly Linked List dibandingkan Array statis konvensional saat menangani data transaksi dinamis adalah...',
       options: [
-        { option_id: 'a', text: 'Akses acak (random access) elemen ke-i dapat dilakukan dalam waktu O(1)' },
-        { option_id: 'b', text: 'Penyisipan (insertion) di awal list dapat dilakukan dalam O(1) tanpa menggeser elemen lain' },
-        { option_id: 'c', text: 'Linked List membutuhkan memori yang lebih sedikit per node dibanding array' },
-        { option_id: 'd', text: 'Data tersimpan secara bersebelahan (contiguous) dalam memori fisik RAM' },
-        { option_id: 'e', text: 'Pencarian elemen bernilai X dapat dilakukan dalam waktu O(log N)' },
+        {
+          option_id: 'a',
+          text: 'Akses acak (random access) elemen ke-i dapat dilakukan dalam waktu O(1)',
+        },
+        {
+          option_id: 'b',
+          text: 'Penyisipan (insertion) di awal list dapat dilakukan dalam O(1) tanpa menggeser elemen lain',
+        },
+        {
+          option_id: 'c',
+          text: 'Linked List membutuhkan memori yang lebih sedikit per node dibanding array',
+        },
+        {
+          option_id: 'd',
+          text: 'Data tersimpan secara bersebelahan (contiguous) dalam memori fisik RAM',
+        },
+        {
+          option_id: 'e',
+          text: 'Pencarian elemen bernilai X dapat dilakukan dalam waktu O(log N)',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Pada Linked List, penyisipan elemen di awal (head) hanya memerlukan pengubahan pointer next dalam waktu O(1), sedangkan array harus menggeser seluruh elemen sebesar O(N).',
+        summary:
+          'Pada Linked List, penyisipan elemen di awal (head) hanya memerlukan pengubahan pointer next dalam waktu O(1), sedangkan array harus menggeser seluruh elemen sebesar O(N).',
         per_option: {
           a: 'Salah; Linked list membutuhkan traversal sekuensial O(N) untuk mencapai indeks ke-i.',
           b: 'Benar; penambahan node baru di head hanya mengubah pointer head.next secara O(1).',
@@ -298,7 +337,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'In-order traversal mengunjungi anak kiri (nilai lebih kecil), lalu root, lalu anak kanan (nilai lebih besar), sehingga menghasilkan urutan data terurut menaik (ascending).',
+        summary:
+          'In-order traversal mengunjungi anak kiri (nilai lebih kecil), lalu root, lalu anak kanan (nilai lebih besar), sehingga menghasilkan urutan data terurut menaik (ascending).',
         per_option: {
           a: 'Pre-order mencetak root terlebih dahulu, cocok untuk kloning struktur pohon.',
           b: 'Benar; In-order (Left -> Root -> Right) pada BST selalu menghasilkan urutan terurut menaik.',
@@ -317,15 +357,31 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sulit',
       stem: 'Prinsip utama yang membedakan Algoritma Greedy dari Pemrograman Dinamis (Dynamic Programming) dalam memecahkan masalah optimasi adalah...',
       options: [
-        { option_id: 'a', text: 'Greedy membuat keputusan terbaik pada setiap langkah lokal tanpa mempertimbangkan konsekuensi masa depan' },
-        { option_id: 'b', text: 'Greedy selalu menjamin solusi global optimal pada semua jenis masalah' },
-        { option_id: 'c', text: 'Greedy memecah masalah menjadi submasalah yang saling tumpang tindih (overlapping subproblems)' },
-        { option_id: 'd', text: 'Greedy menyimpan hasil komputasi sebelumnya ke dalam tabel memoization' },
-        { option_id: 'e', text: 'Greedy memerlukan evaluasi seluruh pohon kemungkinan secara exhaustive' },
+        {
+          option_id: 'a',
+          text: 'Greedy membuat keputusan terbaik pada setiap langkah lokal tanpa mempertimbangkan konsekuensi masa depan',
+        },
+        {
+          option_id: 'b',
+          text: 'Greedy selalu menjamin solusi global optimal pada semua jenis masalah',
+        },
+        {
+          option_id: 'c',
+          text: 'Greedy memecah masalah menjadi submasalah yang saling tumpang tindih (overlapping subproblems)',
+        },
+        {
+          option_id: 'd',
+          text: 'Greedy menyimpan hasil komputasi sebelumnya ke dalam tabel memoization',
+        },
+        {
+          option_id: 'e',
+          text: 'Greedy memerlukan evaluasi seluruh pohon kemungkinan secara exhaustive',
+        },
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Algoritma Greedy mengambil pilihan terbaik yang tampak saat itu (local optimum) dengan harapan mencapai global optimum, tanpa melakukan evaluasi ulang atau memoization seperti Dynamic Programming.',
+        summary:
+          'Algoritma Greedy mengambil pilihan terbaik yang tampak saat itu (local optimum) dengan harapan mencapai global optimum, tanpa melakukan evaluasi ulang atau memoization seperti Dynamic Programming.',
         per_option: {
           a: 'Benar; strategi greedy memilih langkah terbaik saat ini secara lokal tanpa mundur (no backtracking).',
           b: 'Salah; greedy tidak selalu menghasilkan solusi global optimal untuk semua masalah (misal 0/1 knapsack).',
@@ -344,15 +400,25 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Prinsip "Single Responsibility Principle" (SRP) dalam desain perangkat lunak SOLID menyatakan bahwa suatu class harus...',
       options: [
-        { option_id: 'a', text: 'Memiliki tepat satu alasan untuk berubah (hanya mengemban satu tanggung jawab bisnis spesifik)' },
+        {
+          option_id: 'a',
+          text: 'Memiliki tepat satu alasan untuk berubah (hanya mengemban satu tanggung jawab bisnis spesifik)',
+        },
         { option_id: 'b', text: 'Hanya boleh memiliki tepat satu method publik' },
-        { option_id: 'c', text: 'Terbuka untuk modifikasi kode namun tertutup untuk ekstensi fungsional' },
-        { option_id: 'd', text: 'Dapat diinstansiasi menjadi tepat satu objek tunggal (Singleton)' },
+        {
+          option_id: 'c',
+          text: 'Terbuka untuk modifikasi kode namun tertutup untuk ekstensi fungsional',
+        },
+        {
+          option_id: 'd',
+          text: 'Dapat diinstansiasi menjadi tepat satu objek tunggal (Singleton)',
+        },
         { option_id: 'e', text: 'Hanya boleh diwarisi oleh satu sub-class turunan saja' },
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'SRP menyatakan bahwa setiap modul atau kelas hanya boleh memiliki satu tanggung jawab atau satu alasan untuk berubah (single reason to change).',
+        summary:
+          'SRP menyatakan bahwa setiap modul atau kelas hanya boleh memiliki satu tanggung jawab atau satu alasan untuk berubah (single reason to change).',
         per_option: {
           a: 'Benar; kelas hanya menangani satu domain fungsi spesifik sehingga mudah diuji dan dipelihara.',
           b: 'Salah; kelas dapat memiliki banyak method asalkan semuanya mendukung tanggung jawab tunggal tersebut.',
@@ -361,7 +427,10 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah; pewarisan kelas tidak dibatasi oleh prinsip SRP.',
         },
       },
-      verification: { method: 'cross_source', notes: 'SOLID Design Principles oleh Robert C. Martin' },
+      verification: {
+        method: 'cross_source',
+        notes: 'SOLID Design Principles oleh Robert C. Martin',
+      },
       sources: [{ title: 'Clean Architecture', url: null, accessed_at: '2026-11-08' }],
     },
     {
@@ -372,14 +441,24 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       stem: 'Dalam blok penanganan galat try-catch-finally pada sebagian besar bahasa pemrograman modern, blok `finally` berfungsi untuk...',
       options: [
         { option_id: 'a', text: 'Menangkap jenis error yang tidak terduga' },
-        { option_id: 'b', text: 'Mengeksekusi kode pembersihan (seperti menutup koneksi basis data atau file stream) baik terjadi error maupun tidak' },
+        {
+          option_id: 'b',
+          text: 'Mengeksekusi kode pembersihan (seperti menutup koneksi basis data atau file stream) baik terjadi error maupun tidak',
+        },
         { option_id: 'c', text: 'Melempar kembali (re-throw) eksepsi ke level pemanggil teratas' },
-        { option_id: 'd', text: 'Hanya dieksekusi bila tidak ada satupun exception yang terjadi pada blok try' },
-        { option_id: 'e', text: 'Mengabaikan seluruh error yang terlempar dan memaksa program terus berjalan' },
+        {
+          option_id: 'd',
+          text: 'Hanya dieksekusi bila tidak ada satupun exception yang terjadi pada blok try',
+        },
+        {
+          option_id: 'e',
+          text: 'Mengabaikan seluruh error yang terlempar dan memaksa program terus berjalan',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Blok `finally` selalu dieksekusi setelah try dan catch selesai, terlepas dari apakah terjadi eksepsi atau tidak. Sangat ideal untuk pelepasan sumber daya (cleanup/closing connections).',
+        summary:
+          'Blok `finally` selalu dieksekusi setelah try dan catch selesai, terlepas dari apakah terjadi eksepsi atau tidak. Sangat ideal untuk pelepasan sumber daya (cleanup/closing connections).',
         per_option: {
           a: 'Menangkap error adalah fungsi blok `catch`.',
           b: 'Benar; `finally` menjamin pembersihan resource dijalankan tanpa terkecuali.',
@@ -389,7 +468,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Exception handling semantics' },
-      sources: [{ title: 'Clean Code: A Handbook of Agile Software Craftsmanship', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Clean Code: A Handbook of Agile Software Craftsmanship',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 
@@ -402,15 +487,31 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Diberikan tabel `pegawai` dengan kolom `id`, `nama`, `divisi`, dan `gaji`. Kueri SQL manakah yang benar untuk menampilkan nama divisi dan rata-rata gaji pegawai per divisi, hanya untuk divisi yang memiliki rata-rata gaji di atas 7.000.000?',
       options: [
-        { option_id: 'a', text: 'SELECT divisi, AVG(gaji) FROM pegawai WHERE AVG(gaji) > 7000000 GROUP BY divisi;' },
-        { option_id: 'b', text: 'SELECT divisi, AVG(gaji) FROM pegawai GROUP BY divisi HAVING AVG(gaji) > 7000000;' },
-        { option_id: 'c', text: 'SELECT divisi, AVG(gaji) FROM pegawai WHERE gaji > 7000000 GROUP BY divisi;' },
-        { option_id: 'd', text: 'SELECT divisi, AVG(gaji) FROM pegawai GROUP BY divisi WHERE gaji > 7000000;' },
-        { option_id: 'e', text: 'SELECT divisi, MEAN(gaji) FROM pegawai HAVING AVG(gaji) > 7000000;' },
+        {
+          option_id: 'a',
+          text: 'SELECT divisi, AVG(gaji) FROM pegawai WHERE AVG(gaji) > 7000000 GROUP BY divisi;',
+        },
+        {
+          option_id: 'b',
+          text: 'SELECT divisi, AVG(gaji) FROM pegawai GROUP BY divisi HAVING AVG(gaji) > 7000000;',
+        },
+        {
+          option_id: 'c',
+          text: 'SELECT divisi, AVG(gaji) FROM pegawai WHERE gaji > 7000000 GROUP BY divisi;',
+        },
+        {
+          option_id: 'd',
+          text: 'SELECT divisi, AVG(gaji) FROM pegawai GROUP BY divisi WHERE gaji > 7000000;',
+        },
+        {
+          option_id: 'e',
+          text: 'SELECT divisi, MEAN(gaji) FROM pegawai HAVING AVG(gaji) > 7000000;',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Klausul `HAVING` digunakan untuk menyaring baris hasil fungsi agregasi (seperti AVG, SUM, COUNT) setelah pengelompokan `GROUP BY`. Klausul `WHERE` tidak dapat mengevaluasi fungsi agregasi secara langsung.',
+        summary:
+          'Klausul `HAVING` digunakan untuk menyaring baris hasil fungsi agregasi (seperti AVG, SUM, COUNT) setelah pengelompokan `GROUP BY`. Klausul `WHERE` tidak dapat mengevaluasi fungsi agregasi secara langsung.',
         per_option: {
           a: 'Salah; fungsi agregasi AVG(gaji) tidak dapat digunakan di dalam klausa WHERE.',
           b: 'Benar; filter pada hasil agregasi wajib menggunakan klausa HAVING setelah GROUP BY.',
@@ -418,7 +519,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           d: 'Salah; penempatan WHERE setelah GROUP BY melanggar urutan sintaks baku SQL.',
           e: 'Salah; MEAN bukan fungsi agregasi standar SQL dan kehilangan klausa GROUP BY.',
         },
-        pitfall: 'Ingat urutan evaluasi SQL: FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY.',
+        pitfall:
+          'Ingat urutan evaluasi SQL: FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY.',
       },
       verification: {
         method: 'script',
@@ -451,7 +553,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'LEFT JOIN (atau LEFT OUTER JOIN) mengembalikan seluruh baris dari tabel kiri, dipasangkan dengan baris dari tabel kanan bila kunci cocok, atau diisi NULL jika tidak ada pasangan.',
+        summary:
+          'LEFT JOIN (atau LEFT OUTER JOIN) mengembalikan seluruh baris dari tabel kiri, dipasangkan dengan baris dari tabel kanan bila kunci cocok, atau diisi NULL jika tidak ada pasangan.',
         per_option: {
           a: 'INNER JOIN hanya mengembalikan baris yang memiliki pasangan cocok di kedua tabel.',
           b: 'CROSS JOIN menghasilkan produk kartesian (perkalian silang) seluruh baris.',
@@ -461,7 +564,9 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Standar Relational Algebra & SQL JOIN' },
-      sources: [{ title: 'Database System Concepts (Silberschatz)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Database System Concepts (Silberschatz)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-02-003',
@@ -471,14 +576,18 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       stem: 'Sebuah tabel relasional dikatakan telah memenuhi Bentuk Normal Kedua (2NF) apabila telah memenuhi 1NF dan...',
       options: [
         { option_id: 'a', text: 'Tidak memiliki atribut multi-nilai atau komposit' },
-        { option_id: 'b', text: 'Tidak ada ketergantungan parsial (seluruh atribut non-kunci bergantung penuh pada Primary Key komposit)' },
+        {
+          option_id: 'b',
+          text: 'Tidak ada ketergantungan parsial (seluruh atribut non-kunci bergantung penuh pada Primary Key komposit)',
+        },
         { option_id: 'c', text: 'Tidak memiliki ketergantungan transitif antar-atribut non-kunci' },
         { option_id: 'd', text: 'Setiap determinan fungsional merupakan candidate key (BCNF)' },
         { option_id: 'e', text: 'Telah memiliki foreign key ke seluruh tabel referensi' },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Bentuk Normal Kedua (2NF) mensyaratkan tabel sudah 1NF dan tidak ada ketergantungan fungsional parsial (partial dependency), di mana semua atribut non-prime harus bergantung sepenuhnya pada keseluruhan primary key.',
+        summary:
+          'Bentuk Normal Kedua (2NF) mensyaratkan tabel sudah 1NF dan tidak ada ketergantungan fungsional parsial (partial dependency), di mana semua atribut non-prime harus bergantung sepenuhnya pada keseluruhan primary key.',
         per_option: {
           a: 'Tidak ada nilai komposit/multinilai adalah syarat 1NF.',
           b: 'Benar; 2NF menghilangkan partial functional dependency.',
@@ -488,7 +597,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Teori Normalisasi Basis Data E.F. Codd' },
-      sources: [{ title: 'Fundamentals of Database Systems (Elmasri & Navathe)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Fundamentals of Database Systems (Elmasri & Navathe)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-02-004',
@@ -505,7 +620,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Atomicity memastikan transaksi bersifat atomic: jika satu operasi gagal di tengah jalan, seluruh perubahan akan di-rollback ke kondisi awal sebelum transaksi dimulai.',
+        summary:
+          'Atomicity memastikan transaksi bersifat atomic: jika satu operasi gagal di tengah jalan, seluruh perubahan akan di-rollback ke kondisi awal sebelum transaksi dimulai.',
         per_option: {
           a: 'Benar; Atomicity adalah sifat all-or-nothing transaksi DBMS.',
           b: 'Consistency memastikan data beralih dari satu status valid ke status valid lainnya sesuai aturan constraint.',
@@ -515,7 +631,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'ACID Properties in Database Management' },
-      sources: [{ title: 'Database Management Systems (Ramakrishnan)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Database Management Systems (Ramakrishnan)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-02-005',
@@ -524,15 +646,22 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Pemberian Indeks (B-Tree Index) pada kolom `nik` di tabel `warga` instansi akan meningkatkan performa kueri SELECT secara signifikan, namun konsekuensi kompromi (trade-off) yang timbul adalah...',
       options: [
-        { option_id: 'a', text: 'Ukuran memori/disk bertambah dan waktu operasi INSERT/UPDATE/DELETE menjadi sedikit lebih lambat' },
+        {
+          option_id: 'a',
+          text: 'Ukuran memori/disk bertambah dan waktu operasi INSERT/UPDATE/DELETE menjadi sedikit lebih lambat',
+        },
         { option_id: 'b', text: 'Tabel tidak dapat lagi memiliki primary key atau foreign key' },
-        { option_id: 'c', text: 'Data di dalam tabel otomatis terkunci secara permanen menjadi read-only' },
+        {
+          option_id: 'c',
+          text: 'Data di dalam tabel otomatis terkunci secara permanen menjadi read-only',
+        },
         { option_id: 'd', text: 'Kueri dengan klausa WHERE tidak dapat lagi dieksekusi' },
         { option_id: 'e', text: 'Nilai pada kolom `nik` tidak boleh lagi berupa angka unik' },
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Indeks mempercepat pencarian data (SELECT), tetapi setiap kali ada penambahan atau pengubahan baris (INSERT/UPDATE/DELETE), DBMS harus memperbarui struktur pohon indeks B-Tree yang membutuhkan ruang penyimpanan tambahan dan waktu pemrosesan ekstra.',
+        summary:
+          'Indeks mempercepat pencarian data (SELECT), tetapi setiap kali ada penambahan atau pengubahan baris (INSERT/UPDATE/DELETE), DBMS harus memperbarui struktur pohon indeks B-Tree yang membutuhkan ruang penyimpanan tambahan dan waktu pemrosesan ekstra.',
         per_option: {
           a: 'Benar; trade-off indeks adalah biaya penyimpanan dan overhead waktu modifikasi data (DML).',
           b: 'Salah; primary key justru otomatis dibuatkan indeks unik.',
@@ -559,7 +688,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Correlated subquery merujuk ke kolom dari tabel outer query, sehingga subquery harus dievaluasi ulang untuk setiap baris yang diperiksa oleh outer query.',
+        summary:
+          'Correlated subquery merujuk ke kolom dari tabel outer query, sehingga subquery harus dievaluasi ulang untuk setiap baris yang diperiksa oleh outer query.',
         per_option: {
           a: 'Scalar subquery mengembalikan tepat satu nilai baris dan kolom.',
           b: 'Benar; correlated subquery bergantung pada nilai baris tabel luar pada setiap iterasi.',
@@ -579,14 +709,18 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       stem: 'Tabel `transaksi_layanan` memiliki atribut: (id_transaksi [PK], tgl, id_pegawai, nama_pegawai, jabatan_pegawai). Mengapa skema ini melanggar Bentuk Normal Ketiga (3NF)?',
       options: [
         { option_id: 'a', text: 'Karena terdapat atribut bernilai jamak (multivalued)' },
-        { option_id: 'b', text: 'Karena nama_pegawai dan jabatan_pegawai memiliki ketergantungan transitif pada id_pegawai, bukan primary key id_transaksi secara langsung' },
+        {
+          option_id: 'b',
+          text: 'Karena nama_pegawai dan jabatan_pegawai memiliki ketergantungan transitif pada id_pegawai, bukan primary key id_transaksi secara langsung',
+        },
         { option_id: 'c', text: 'Karena tabel tidak memiliki kolom berformat tanggal yang valid' },
         { option_id: 'd', text: 'Karena primary key terdiri atas dua kolom komposit' },
         { option_id: 'e', text: 'Karena tidak ada indeks foreign key pada kolom tgl' },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Ketergantungan transitif terjadi ketika id_transaksi -> id_pegawai, dan id_pegawai -> nama_pegawai. Atribut non-key menentukan atribut non-key lainnya, melanggar 3NF.',
+        summary:
+          'Ketergantungan transitif terjadi ketika id_transaksi -> id_pegawai, dan id_pegawai -> nama_pegawai. Atribut non-key menentukan atribut non-key lainnya, melanggar 3NF.',
         per_option: {
           a: 'Bukan pelanggaran 1NF, karena tidak ada kolom array/multinilai.',
           b: 'Benar; terdapat transitive dependency: id_transaksi -> id_pegawai -> nama_pegawai. Solusinya pisahkan data pegawai ke tabel `pegawai`.',
@@ -596,7 +730,9 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Ketergantungan Transitif 3NF' },
-      sources: [{ title: 'Database Design for Mere Mortals', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Database Design for Mere Mortals', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-02-008',
@@ -613,7 +749,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'DDL (Data Definition Language) digunakan untuk mendefinisikan dan memodifikasi struktur skema basis data (CREATE, ALTER, DROP, TRUNCATE). INSERT, UPDATE, DELETE adalah DML.',
+        summary:
+          'DDL (Data Definition Language) digunakan untuk mendefinisikan dan memodifikasi struktur skema basis data (CREATE, ALTER, DROP, TRUNCATE). INSERT, UPDATE, DELETE adalah DML.',
         per_option: {
           a: 'INSERT INTO adalah DML (Data Manipulation Language).',
           b: 'UPDATE adalah DML.',
@@ -622,7 +759,10 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'SELECT adalah DQL (Data Query Language) atau bagian dari DML.',
         },
       },
-      verification: { method: 'cross_source', notes: 'Klasifikasi perintah SQL: DDL, DML, DCL, TCL' },
+      verification: {
+        method: 'cross_source',
+        notes: 'Klasifikasi perintah SQL: DDL, DML, DCL, TCL',
+      },
       sources: [{ title: 'SQL Standard Reference', url: null, accessed_at: '2026-11-08' }],
     },
     {
@@ -640,7 +780,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Dirty Read terjadi pada level isolasi Read Uncommitted ketika transaksi T1 membaca perubahan baris dari T2 yang belum permanen/commit.',
+        summary:
+          'Dirty Read terjadi pada level isolasi Read Uncommitted ketika transaksi T1 membaca perubahan baris dari T2 yang belum permanen/commit.',
         per_option: {
           a: 'Benar; Dirty Read adalah pembacaan uncommitted data yang rentan tidak konsisten.',
           b: 'Non-repeatable read terjadi saat baris yang sama dibaca dua kali dengan hasil berbeda karena transaksi lain telah melakukan commit update.',
@@ -650,7 +791,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Tingkat Isolasi ANSI SQL' },
-      sources: [{ title: 'Transaction Processing: Concepts and Techniques', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Transaction Processing: Concepts and Techniques',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-02-010',
@@ -667,7 +814,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'FOREIGN KEY (kunci tamu) menegakkan aturan integritas referensial, memastikan bahwa nilai kolom di tabel anak harus merujuk ke nilai sah di tabel induk.',
+        summary:
+          'FOREIGN KEY (kunci tamu) menegakkan aturan integritas referensial, memastikan bahwa nilai kolom di tabel anak harus merujuk ke nilai sah di tabel induk.',
         per_option: {
           a: 'PRIMARY KEY mengidentifikasi keunikan baris di tabel itu sendiri.',
           b: 'UNIQUE mencegah duplikasi nilai tanpa membentuk integritas referensial antar-tabel.',
@@ -686,15 +834,31 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Kapan instansi pemerintah paling tepat memilih basis data NoSQL berorientasi dokumen (seperti MongoDB) daripada RDBMS relasional konvensional?',
       options: [
-        { option_id: 'a', text: 'Ketika sistem mengelola transaksi perbankan/keuangan APBD yang membutuhkan transaksi ACID ketat' },
-        { option_id: 'b', text: 'Ketika skema data bersifat dinamis, tidak terstruktur/semi-terstruktur dengan volume payload JSON fleksibel' },
-        { option_id: 'c', text: 'Ketika seluruh tabel memiliki relasi foreign key komposit yang sangat kompleks' },
-        { option_id: 'd', text: 'Ketika sistem memerlukan pelaporan kueri join multi-tabel 3NF secara intensif' },
-        { option_id: 'e', text: 'Ketika ukuran total data sangat kecil dan hanya diakses oleh satu pengguna' },
+        {
+          option_id: 'a',
+          text: 'Ketika sistem mengelola transaksi perbankan/keuangan APBD yang membutuhkan transaksi ACID ketat',
+        },
+        {
+          option_id: 'b',
+          text: 'Ketika skema data bersifat dinamis, tidak terstruktur/semi-terstruktur dengan volume payload JSON fleksibel',
+        },
+        {
+          option_id: 'c',
+          text: 'Ketika seluruh tabel memiliki relasi foreign key komposit yang sangat kompleks',
+        },
+        {
+          option_id: 'd',
+          text: 'Ketika sistem memerlukan pelaporan kueri join multi-tabel 3NF secara intensif',
+        },
+        {
+          option_id: 'e',
+          text: 'Ketika ukuran total data sangat kecil dan hanya diakses oleh satu pengguna',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'NoSQL Document Store sangat optimal untuk data semi-terstruktur, schema-less / dynamic schema, log audit berformat JSON, atau katalog dokumen yang strukturnya terus berkembang tanpa perlu migrasi skema tabel DDL terus menerus.',
+        summary:
+          'NoSQL Document Store sangat optimal untuk data semi-terstruktur, schema-less / dynamic schema, log audit berformat JSON, atau katalog dokumen yang strukturnya terus berkembang tanpa perlu migrasi skema tabel DDL terus menerus.',
         per_option: {
           a: 'Transaksi keuangan ketat mewajibkan RDBMS dengan dukungan ACID murni.',
           b: 'Benar; dokumen JSON fleksibel dan skema polimorfik adalah use case utama Document NoSQL.',
@@ -704,7 +868,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Karakteristik NoSQL vs RDBMS' },
-      sources: [{ title: 'Designing Data-Intensive Applications (Martin Kleppmann)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Designing Data-Intensive Applications (Martin Kleppmann)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-02-012',
@@ -714,14 +884,24 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       stem: 'Tujuan utama pembuatan VIEW dalam arsitektur basis data relasional layanan instansi adalah...',
       options: [
         { option_id: 'a', text: 'Menggantikan fungsi primary key pada tabel fisik' },
-        { option_id: 'b', text: 'Menyederhanakan kueri kompleks dan menyembunyikan kolom sensitif dari pengguna tertentu sebagai lapisan keamanan' },
-        { option_id: 'c', text: 'Menyimpan salinan fisik data ganda secara terpisah untuk mempercepat harddisk' },
+        {
+          option_id: 'b',
+          text: 'Menyederhanakan kueri kompleks dan menyembunyikan kolom sensitif dari pengguna tertentu sebagai lapisan keamanan',
+        },
+        {
+          option_id: 'c',
+          text: 'Menyimpan salinan fisik data ganda secara terpisah untuk mempercepat harddisk',
+        },
         { option_id: 'd', text: 'Menghilangkan keharusan melakukan backup basis data' },
-        { option_id: 'e', text: 'Mengubah struktur tabel fisik menjadi format file teks spreadsheet' },
+        {
+          option_id: 'e',
+          text: 'Mengubah struktur tabel fisik menjadi format file teks spreadsheet',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'VIEW adalah tabel virtual berbasis hasil kueri SELECT. VIEW menyederhanakan akses kueri rumit bagi pengembang dan membatasi akses (misal menyembunyikan kolom password/gaji dari pengguna umum).',
+        summary:
+          'VIEW adalah tabel virtual berbasis hasil kueri SELECT. VIEW menyederhanakan akses kueri rumit bagi pengembang dan membatasi akses (misal menyembunyikan kolom password/gaji dari pengguna umum).',
         per_option: {
           a: 'VIEW tidak menggantikan primary key fisik.',
           b: 'Benar; VIEW menyajikan abstraksi logika dan kontrol keamanan akses data kolom terbatas.',
@@ -740,15 +920,31 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Perbedaan mendasar antara perintah `TRUNCATE TABLE` dan `DELETE FROM` tanpa klausa WHERE dalam basis data SQL adalah...',
       options: [
-        { option_id: 'a', text: 'TRUNCATE adalah operasi DDL yang me-reset identitas tabel dan tidak mencatat penghapusan per-baris di log transaksi, sehingga jauh lebih cepat' },
-        { option_id: 'b', text: 'DELETE menghapus struktur skema tabel sedangkan TRUNCATE hanya mengosongkan data' },
-        { option_id: 'c', text: 'TRUNCATE dapat menggunakan klausa WHERE untuk menyaring baris tertentu' },
-        { option_id: 'd', text: 'DELETE mengeksekusi otomatis commit tanpa dapat dibatalkan oleh rollback' },
-        { option_id: 'e', text: 'TRUNCATE memicu (trigger) eksekusi ON DELETE pada setiap baris anak' },
+        {
+          option_id: 'a',
+          text: 'TRUNCATE adalah operasi DDL yang me-reset identitas tabel dan tidak mencatat penghapusan per-baris di log transaksi, sehingga jauh lebih cepat',
+        },
+        {
+          option_id: 'b',
+          text: 'DELETE menghapus struktur skema tabel sedangkan TRUNCATE hanya mengosongkan data',
+        },
+        {
+          option_id: 'c',
+          text: 'TRUNCATE dapat menggunakan klausa WHERE untuk menyaring baris tertentu',
+        },
+        {
+          option_id: 'd',
+          text: 'DELETE mengeksekusi otomatis commit tanpa dapat dibatalkan oleh rollback',
+        },
+        {
+          option_id: 'e',
+          text: 'TRUNCATE memicu (trigger) eksekusi ON DELETE pada setiap baris anak',
+        },
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'TRUNCATE merupakan operasi DDL yang mendealokasikan halaman penyimpanan data secara keseluruhan (cepat dan me-reset auto-increment). DELETE merupakan DML yang memeriksa dan menghapus baris satu per satu dengan pencatatan log lengkap.',
+        summary:
+          'TRUNCATE merupakan operasi DDL yang mendealokasikan halaman penyimpanan data secara keseluruhan (cepat dan me-reset auto-increment). DELETE merupakan DML yang memeriksa dan menghapus baris satu per satu dengan pencatatan log lengkap.',
         per_option: {
           a: 'Benar; TRUNCATE adalah DDL cepat yang me-reset halaman tabel tanpa baris per baris logging.',
           b: 'Salah; menghapus skema tabel adalah perintah DROP TABLE.',
@@ -758,7 +954,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'TRUNCATE vs DELETE dalam SQL RDBMS' },
-      sources: [{ title: 'PostgreSQL & MySQL Administration Manuals', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'PostgreSQL & MySQL Administration Manuals',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 
@@ -773,13 +975,23 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       options: [
         { option_id: 'a', text: 'Ketika kebutuhan sistem sangat dinamis dan belum jelas di awal' },
         { option_id: 'b', text: 'Ketika instansi menginginkan perilisan prototype setiap 2 pekan' },
-        { option_id: 'c', text: 'Ketika persyaratan dan regulasi sistem sudah sangat jelas, terkunci baku, dan jarang berubah' },
-        { option_id: 'd', text: 'Ketika pengguna akhir ingin terlibat aktif menguji kode setiap hari' },
-        { option_id: 'e', text: 'Ketika arsitektur sistem belum pernah dibuat sebelumnya (risiko teknologi tinggi)' },
+        {
+          option_id: 'c',
+          text: 'Ketika persyaratan dan regulasi sistem sudah sangat jelas, terkunci baku, dan jarang berubah',
+        },
+        {
+          option_id: 'd',
+          text: 'Ketika pengguna akhir ingin terlibat aktif menguji kode setiap hari',
+        },
+        {
+          option_id: 'e',
+          text: 'Ketika arsitektur sistem belum pernah dibuat sebelumnya (risiko teknologi tinggi)',
+        },
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Model Waterfall berjalan linier bertahap (analisis -> desain -> koding -> testing -> deployment), sangat cocok untuk proyek dengan kebutuhan dan regulasi yang sudah stabil, terdokumentasi lengkap, dan tidak banyak berubah.',
+        summary:
+          'Model Waterfall berjalan linier bertahap (analisis -> desain -> koding -> testing -> deployment), sangat cocok untuk proyek dengan kebutuhan dan regulasi yang sudah stabil, terdokumentasi lengkap, dan tidak banyak berubah.',
         per_option: {
           a: 'Kebutuhan dinamis membutuhkan pendekatan adaptif Agile.',
           b: 'Rilis inkremental berkala adalah karakteristik Agile/Scrum.',
@@ -789,7 +1001,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'SDLC Methodologies Comparison' },
-      sources: [{ title: 'Software Engineering: A Practitioner\'s Approach (Pressman)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: "Software Engineering: A Practitioner's Approach (Pressman)",
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-03-002',
@@ -798,15 +1016,28 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Dalam diagram UML Use Case, relasi `<<include>>` antar dua use case menunjukkan bahwa...',
       options: [
-        { option_id: 'a', text: 'Use case target hanya dijalankan pada kondisi tertentu (opsional)' },
-        { option_id: 'b', text: 'Use case sumber selalu dan wajib mengeksekusi perilaku use case target sebagai bagian dari alurnya' },
-        { option_id: 'c', text: 'Use case target merupakan kelas turunan (inheritance) dari use case sumber' },
-        { option_id: 'd', text: 'Aktor luar memiliki hubungan komunikasi langsung dengan use case target' },
+        {
+          option_id: 'a',
+          text: 'Use case target hanya dijalankan pada kondisi tertentu (opsional)',
+        },
+        {
+          option_id: 'b',
+          text: 'Use case sumber selalu dan wajib mengeksekusi perilaku use case target sebagai bagian dari alurnya',
+        },
+        {
+          option_id: 'c',
+          text: 'Use case target merupakan kelas turunan (inheritance) dari use case sumber',
+        },
+        {
+          option_id: 'd',
+          text: 'Aktor luar memiliki hubungan komunikasi langsung dengan use case target',
+        },
         { option_id: 'e', text: 'Use case target memicu pembatalan otomatis use case sumber' },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Relasi <<include>> menandakan dependensi wajib (mandatory), di mana use case dasar selalu memanggil fungsi use case yang di-include (contoh: "Cetak Dokumen" selalu include "Validasi Login"). Berbeda dengan <<extend>> yang bersifat opsional.',
+        summary:
+          'Relasi <<include>> menandakan dependensi wajib (mandatory), di mana use case dasar selalu memanggil fungsi use case yang di-include (contoh: "Cetak Dokumen" selalu include "Validasi Login"). Berbeda dengan <<extend>> yang bersifat opsional.',
         per_option: {
           a: 'Perilaku opsional kondisional adalah relasi <<extend>>.',
           b: 'Benar; <<include>> adalah ketergantungan wajib di mana use case yang di-include pasti dieksekusi.',
@@ -815,7 +1046,10 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Tidak ada makna pembatalan dalam relasi include.',
         },
       },
-      verification: { method: 'cross_source', notes: 'UML 2.5 Specification Object Management Group' },
+      verification: {
+        method: 'cross_source',
+        notes: 'UML 2.5 Specification Object Management Group',
+      },
       sources: [{ title: 'UML Distilled (Martin Fowler)', url: null, accessed_at: '2026-11-08' }],
     },
     {
@@ -833,7 +1067,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'UAT (User Acceptance Testing) adalah fase uji penerimaan akhir di mana pengguna memvalidasi kesesuaian alur kerja aplikasi dengan kebutuhan nyata sebelum status Go-Live.',
+        summary:
+          'UAT (User Acceptance Testing) adalah fase uji penerimaan akhir di mana pengguna memvalidasi kesesuaian alur kerja aplikasi dengan kebutuhan nyata sebelum status Go-Live.',
         per_option: {
           a: 'Unit Testing dilakukan oleh developer untuk menguji fungsi/modul individual terkecil.',
           b: 'Integration Testing menguji interaksi antarmuka antarkomponen perangkat lunak.',
@@ -842,7 +1077,10 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Static Analysis memeriksa kode tanpa mengeksekusinya.',
         },
       },
-      verification: { method: 'cross_source', notes: 'Standar Pengujian Perangkat Lunak ISO/IEC/IEEE 29119' },
+      verification: {
+        method: 'cross_source',
+        notes: 'Standar Pengujian Perangkat Lunak ISO/IEC/IEEE 29119',
+      },
       sources: [{ title: 'Software Testing Techniques', url: null, accessed_at: '2026-11-08' }],
     },
     {
@@ -860,7 +1098,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Singleton Pattern memastikan bahwa sebuah class hanya memiliki satu instansiasi objek dan menyediakan titik akses global ke instansiasi tersebut, sangat cocok untuk resource coordinator seperti connection pool atau logger.',
+        summary:
+          'Singleton Pattern memastikan bahwa sebuah class hanya memiliki satu instansiasi objek dan menyediakan titik akses global ke instansiasi tersebut, sangat cocok untuk resource coordinator seperti connection pool atau logger.',
         per_option: {
           a: 'Factory Method membuat objek tanpa mengekspos logika instansiasi langsung.',
           b: 'Benar; Singleton menjamin hanya satu instance objek yang ada dalam runtime memori.',
@@ -870,7 +1109,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Design Patterns Gang of Four (GoF)' },
-      sources: [{ title: 'Design Patterns: Elements of Reusable Object-Oriented Software', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Design Patterns: Elements of Reusable Object-Oriented Software',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-03-005',
@@ -887,7 +1132,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'd',
       explanation: {
-        summary: 'PATCH digunakan untuk modifikasi parsial pada resource yang ada. PUT digunakan untuk penggantian total (complete replacement) resource. POST digunakan untuk pembuatan resource baru.',
+        summary:
+          'PATCH digunakan untuk modifikasi parsial pada resource yang ada. PUT digunakan untuk penggantian total (complete replacement) resource. POST digunakan untuk pembuatan resource baru.',
         per_option: {
           a: 'GET hanya digunakan untuk membaca data (safe & idempotent).',
           b: 'POST digunakan untuk pembuatan data baru (create).',
@@ -907,14 +1153,24 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       stem: 'Tujuan utama penerapan Continuous Integration (CI) dalam siklus pengembangan perangkat lunak tim IT instansi adalah...',
       options: [
         { option_id: 'a', text: 'Menghilangkan peran penguji manual dan jaminan mutu (QA)' },
-        { option_id: 'b', text: 'Mengintegrasikan perubahan kode ke repositori bersama secara rutin serta menjalankan build dan automated test dini untuk mendeteksi konflik' },
+        {
+          option_id: 'b',
+          text: 'Mengintegrasikan perubahan kode ke repositori bersama secara rutin serta menjalankan build dan automated test dini untuk mendeteksi konflik',
+        },
         { option_id: 'c', text: 'Mencegah pengembang lain melihat kode sumber rekan kerjanya' },
-        { option_id: 'd', text: 'Mengunggah kode otomatis langsung ke server produksi tanpa pengujian' },
-        { option_id: 'e', text: 'Mengubah bahasa pemrograman aplikasi secara otomatis setiap malam' },
+        {
+          option_id: 'd',
+          text: 'Mengunggah kode otomatis langsung ke server produksi tanpa pengujian',
+        },
+        {
+          option_id: 'e',
+          text: 'Mengubah bahasa pemrograman aplikasi secara otomatis setiap malam',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'CI mewajibkan developer menggabungkan kode ke cabang utama secara berkala, di mana setiap merge otomatis memicu proses build dan uji otomatis untuk mendeteksi kesalahan integrasi sedini mungkin.',
+        summary:
+          'CI mewajibkan developer menggabungkan kode ke cabang utama secara berkala, di mana setiap merge otomatis memicu proses build dan uji otomatis untuk mendeteksi kesalahan integrasi sedini mungkin.',
         per_option: {
           a: 'CI melengkapi QA, bukan menghilangkan peran QA.',
           b: 'Benar; CI memverifikasi integrasi kode secara otomatis dan kontinu.',
@@ -924,7 +1180,9 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Prinsip DevOps & CI/CD' },
-      sources: [{ title: 'Continuous Delivery (Humble & Farley)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Continuous Delivery (Humble & Farley)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-03-007',
@@ -941,7 +1199,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'High Cohesion berarti fungsi-fungsi dalam satu modul memiliki fokus tanggung jawab yang erat dan terpadu. Low Coupling berarti dependensi keterikatan antar-modul minimal sehingga perubahan pada satu modul tidak merusak modul lain.',
+        summary:
+          'High Cohesion berarti fungsi-fungsi dalam satu modul memiliki fokus tanggung jawab yang erat dan terpadu. Low Coupling berarti dependensi keterikatan antar-modul minimal sehingga perubahan pada satu modul tidak merusak modul lain.',
         per_option: {
           a: 'High coupling dan low cohesion adalah anti-pattern yang menghasilkan spaghetti code.',
           b: 'Benar; High Cohesion dan Low Coupling adalah standar emas modularitas rekayasa perangkat lunak.',
@@ -951,7 +1210,9 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Modularitas Perangkat Lunak' },
-      sources: [{ title: 'Software Engineering (Ian Sommerville)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Software Engineering (Ian Sommerville)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-03-008',
@@ -961,14 +1222,24 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       stem: 'Tantangan arsitektural utama yang dihadapi saat mengadopsi arsitektur Microservices dibandingkan Monolithic pada sistem pemerintahan adalah...',
       options: [
         { option_id: 'a', text: 'Aplikasi microservices tidak dapat dihubungkan ke internet' },
-        { option_id: 'b', text: 'Meningkatnya kompleksitas jaringan, konsistensi data terdistribusi (transaksi lintas service), dan pemantauan (observability)' },
-        { option_id: 'c', text: 'Microservices melarang penggunaan basis data terpisah antar-layanan' },
-        { option_id: 'd', text: 'Microservices mengharuskan seluruh service ditulis dalam bahasa pemrograman yang sama' },
+        {
+          option_id: 'b',
+          text: 'Meningkatnya kompleksitas jaringan, konsistensi data terdistribusi (transaksi lintas service), dan pemantauan (observability)',
+        },
+        {
+          option_id: 'c',
+          text: 'Microservices melarang penggunaan basis data terpisah antar-layanan',
+        },
+        {
+          option_id: 'd',
+          text: 'Microservices mengharuskan seluruh service ditulis dalam bahasa pemrograman yang sama',
+        },
         { option_id: 'e', text: 'Microservices tidak mendukung penggunaan kontainer Docker' },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Microservices memecah aplikasi menjadi layanan independen, yang membawa kompleksitas overhead jaringan, latensi komunikasi RPC/REST, distributed tracing, serta pengelolaan konsistensi data (Saga pattern/eventual consistency).',
+        summary:
+          'Microservices memecah aplikasi menjadi layanan independen, yang membawa kompleksitas overhead jaringan, latensi komunikasi RPC/REST, distributed tracing, serta pengelolaan konsistensi data (Saga pattern/eventual consistency).',
         per_option: {
           a: 'Microservices dapat diakses melalui internet melalui API Gateway.',
           b: 'Benar; manajemen sistem terdistribusi, komunikasi jaringan, dan konsistensi data jauh lebih kompleks.',
@@ -978,7 +1249,9 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Microservices Patterns (Chris Richardson)' },
-      sources: [{ title: 'Building Microservices (Sam Newman)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Building Microservices (Sam Newman)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-03-009',
@@ -987,15 +1260,28 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'mudah',
       stem: 'Manakah pernyataan di bawah ini yang paling tepat diklasifikasikan sebagai Kebutuhan Non-Fungsional (Non-Functional Requirement)?',
       options: [
-        { option_id: 'a', text: 'Sistem harus memungkinkan warga mengunduh surat izin dalam format PDF' },
-        { option_id: 'b', text: 'Sistem harus mengirimkan notifikasi SMS saat permohonan disetujui' },
-        { option_id: 'c', text: 'Sistem harus mampu melayani 1.000 permintaan konkuren dengan waktu respons maksimal 2 detik (kriteria kinerja)' },
-        { option_id: 'd', text: 'Sistem harus memiliki tombol untuk mencetak laporan berkala pegawai' },
+        {
+          option_id: 'a',
+          text: 'Sistem harus memungkinkan warga mengunduh surat izin dalam format PDF',
+        },
+        {
+          option_id: 'b',
+          text: 'Sistem harus mengirimkan notifikasi SMS saat permohonan disetujui',
+        },
+        {
+          option_id: 'c',
+          text: 'Sistem harus mampu melayani 1.000 permintaan konkuren dengan waktu respons maksimal 2 detik (kriteria kinerja)',
+        },
+        {
+          option_id: 'd',
+          text: 'Sistem harus memiliki tombol untuk mencetak laporan berkala pegawai',
+        },
         { option_id: 'e', text: 'Sistem harus menyediakan formulir input data NIK dan nomor KK' },
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Kebutuhan fungsional mendefinisikan apa yang dilakukan sistem (fitur/layanan). Kebutuhan non-fungsional mendefinisikan atribut kualitas sistem (seperti performa, ketersediaan, keamanan, dan skalabilitas).',
+        summary:
+          'Kebutuhan fungsional mendefinisikan apa yang dilakukan sistem (fitur/layanan). Kebutuhan non-fungsional mendefinisikan atribut kualitas sistem (seperti performa, ketersediaan, keamanan, dan skalabilitas).',
         per_option: {
           a: 'Fitur download PDF adalah kebutuhan fungsional.',
           b: 'Pengiriman SMS notifikasi adalah kebutuhan fungsional.',
@@ -1004,7 +1290,10 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Formulir input adalah kebutuhan fungsional.',
         },
       },
-      verification: { method: 'cross_source', notes: 'Klasifikasi Rekayasa Kebutuhan ISO/IEC/IEEE 29148' },
+      verification: {
+        method: 'cross_source',
+        notes: 'Klasifikasi Rekayasa Kebutuhan ISO/IEC/IEEE 29148',
+      },
       sources: [{ title: 'Requirements Engineering', url: null, accessed_at: '2026-11-08' }],
     },
     {
@@ -1022,7 +1311,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Regression Testing menguji kembali fungsionalitas yang ada untuk memastikan perubahan kode terbaru tidak menimbulkan cacat atau merusak fitur yang sebelumnya telah bekerja dengan baik.',
+        summary:
+          'Regression Testing menguji kembali fungsionalitas yang ada untuk memastikan perubahan kode terbaru tidak menimbulkan cacat atau merusak fitur yang sebelumnya telah bekerja dengan baik.',
         per_option: {
           a: 'Smoke testing adalah verifikasi build awal sederhana sebelum uji mendalam.',
           b: 'Benar; Regression testing mencegah regresi cacat pada fitur lama.',
@@ -1032,7 +1322,9 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Prinsip Regression Testing' },
-      sources: [{ title: 'The Art of Software Testing (Myers)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'The Art of Software Testing (Myers)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-03-011',
@@ -1049,7 +1341,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Diagram Konteks (sering disebut DFD Level 0) memandang sistem sebagai satu proses utama tunggal yang berinteraksi langsung dengan terminator/entitas eksternal tanpa menampilkan data store internal.',
+        summary:
+          'Diagram Konteks (sering disebut DFD Level 0) memandang sistem sebagai satu proses utama tunggal yang berinteraksi langsung dengan terminator/entitas eksternal tanpa menampilkan data store internal.',
         per_option: {
           a: 'Benar; Diagram Konteks adalah abstraksi level tertinggi batas sistem dengan entitas eksternal.',
           b: 'DFD Level 1 memecah proses utama menjadi subproses fungsional penting.',
@@ -1059,7 +1352,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Analisis Terstruktur Yourdon/DeMarco DFD' },
-      sources: [{ title: 'Systems Analysis and Design (Kendall & Kendall)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Systems Analysis and Design (Kendall & Kendall)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-03-012',
@@ -1076,7 +1375,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'OpenAPI Specification (dahulu Swagger) adalah standar industri berbasis JSON/YAML untuk mendeskripsikan endpoint, request parameter, skema request/response body, dan autentikasi RESTful API modern.',
+        summary:
+          'OpenAPI Specification (dahulu Swagger) adalah standar industri berbasis JSON/YAML untuk mendeskripsikan endpoint, request parameter, skema request/response body, dan autentikasi RESTful API modern.',
         per_option: {
           a: 'WSDL adalah standar lawas berbasis XML untuk web service SOAP.',
           b: 'Benar; OpenAPI Specification adalah standar de facto dokumentasi REST API.',
@@ -1103,7 +1403,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Controller bertindak sebagai perantara yang menerima request/input dari View/Router, menginstruksikan Model untuk pemrosesan logika data, dan memilih View mana yang akan dirender kembali ke pengguna.',
+        summary:
+          'Controller bertindak sebagai perantara yang menerima request/input dari View/Router, menginstruksikan Model untuk pemrosesan logika data, dan memilih View mana yang akan dirender kembali ke pengguna.',
         per_option: {
           a: 'Model mengelola representasi data dan persistensi basis data.',
           b: 'View mengelola antarmuka pengguna visual dan penyajian output.',
@@ -1113,7 +1414,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Arsitektur Perangkat Lunak MVC' },
-      sources: [{ title: 'Patterns of Enterprise Application Architecture', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Patterns of Enterprise Application Architecture',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 
@@ -1134,7 +1441,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Dengan prefix /26, jumlah bit host yang tersisa adalah 32 - 26 = 6 bit. Total alamat adalah 2^6 = 64 alamat. Dua alamat dicadangkan untuk Network Address dan Broadcast Address, sehingga host yang dapat digunakan adalah 64 - 2 = 62 host.',
+        summary:
+          'Dengan prefix /26, jumlah bit host yang tersisa adalah 32 - 26 = 6 bit. Total alamat adalah 2^6 = 64 alamat. Dua alamat dicadangkan untuk Network Address dan Broadcast Address, sehingga host yang dapat digunakan adalah 64 - 2 = 62 host.',
         per_option: {
           a: '30 host adalah kapasitas subnet /27 (2^5 - 2).',
           b: 'Benar; 2^(32 - 26) - 2 = 64 - 2 = 62 host valid.',
@@ -1142,7 +1450,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           d: '126 host adalah kapasitas subnet /25 (2^7 - 2).',
           e: '254 host adalah kapasitas subnet /24 (2^8 - 2).',
         },
-        pitfall: 'Jangan lupa mengurangi 2 alamat: network address (IP paling awal) dan broadcast address (IP paling akhir).',
+        pitfall:
+          'Jangan lupa mengurangi 2 alamat: network address (IP paling awal) dan broadcast address (IP paling akhir).',
       },
       verification: {
         method: 'script',
@@ -1166,7 +1475,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'd',
       explanation: {
-        summary: 'Layer 7 (Application Layer) adalah lapisan teratas yang berinteraksi langsung dengan aplikasi pengguna; protokol seperti DNS, HTTP/HTTPS, FTP, SMTP, dan SSH berada pada layer ini.',
+        summary:
+          'Layer 7 (Application Layer) adalah lapisan teratas yang berinteraksi langsung dengan aplikasi pengguna; protokol seperti DNS, HTTP/HTTPS, FTP, SMTP, dan SSH berada pada layer ini.',
         per_option: {
           a: 'Transport Layer mencakup protokol TCP dan UDP.',
           b: 'Network Layer mencakup protokol IP, ICMP, dan routing.',
@@ -1176,7 +1486,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Standar OSI 7 Layer Model' },
-      sources: [{ title: 'Computer Networking: A Top-Down Approach (Kurose & Ross)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Computer Networking: A Top-Down Approach (Kurose & Ross)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-04-003',
@@ -1185,15 +1501,28 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Perintah Linux `chmod 750 script_backup.sh` akan memberikan hak akses (permission) pada berkas tersebut berupa...',
       options: [
-        { option_id: 'a', text: 'Owner: Read, Write, Execute (rwx); Group: Read, Execute (r-x); Others: Tidak ada hak akses (---)' },
-        { option_id: 'b', text: 'Owner: Read, Write (rw-); Group: Read, Write (rw-); Others: Execute (--x)' },
-        { option_id: 'c', text: 'Owner: Read only (r--); Group: Read, Write, Execute (rwx); Others: Read only (r--)' },
-        { option_id: 'd', text: 'Owner: Read, Execute (r-x); Group: Read only (r--); Others: Read, Write (rw-)' },
+        {
+          option_id: 'a',
+          text: 'Owner: Read, Write, Execute (rwx); Group: Read, Execute (r-x); Others: Tidak ada hak akses (---)',
+        },
+        {
+          option_id: 'b',
+          text: 'Owner: Read, Write (rw-); Group: Read, Write (rw-); Others: Execute (--x)',
+        },
+        {
+          option_id: 'c',
+          text: 'Owner: Read only (r--); Group: Read, Write, Execute (rwx); Others: Read only (r--)',
+        },
+        {
+          option_id: 'd',
+          text: 'Owner: Read, Execute (r-x); Group: Read only (r--); Others: Read, Write (rw-)',
+        },
         { option_id: 'e', text: 'Seluruh pengguna mendapatkan hak penuh Read, Write, Execute' },
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Nilai oktal izin Linux: r=4, w=2, x=1. Digit 1 (7 = 4+2+1: rwx untuk Owner). Digit 2 (5 = 4+0+1: r-x untuk Group). Digit 3 (0: --- tanpa hak akses untuk Others).',
+        summary:
+          'Nilai oktal izin Linux: r=4, w=2, x=1. Digit 1 (7 = 4+2+1: rwx untuk Owner). Digit 2 (5 = 4+0+1: r-x untuk Group). Digit 3 (0: --- tanpa hak akses untuk Others).',
         per_option: {
           a: 'Benar; 7 (rwx) untuk owner, 5 (r-x) untuk grup, 0 (---) untuk others.',
           b: 'Salah; 661 bukan 750.',
@@ -1203,7 +1532,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Linux File Permissions (POSIX)' },
-      sources: [{ title: 'UNIX and Linux System Administration Handbook', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'UNIX and Linux System Administration Handbook',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-04-004',
@@ -1213,14 +1548,24 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       stem: 'Karakteristik utama protokol Transport Layer TCP dibandingkan UDP yang menjadikannya pilihan utama untuk transmisi dokumen resmi kedinasan adalah...',
       options: [
         { option_id: 'a', text: 'TCP bersifat connectionless dan tidak memerlukan handshake awal' },
-        { option_id: 'b', text: 'TCP menjamin pengiriman paket data andal (reliable), terurut (in-order), dan bebas kesalahan melalui mekanisme acknowledgment dan retransmisi' },
-        { option_id: 'c', text: 'TCP memiliki header yang jauh lebih ringan dan latensi lebih rendah daripada UDP' },
-        { option_id: 'd', text: 'TCP menggunakan protokol broadcast untuk mengirimkan data ke semua host sekaligus' },
+        {
+          option_id: 'b',
+          text: 'TCP menjamin pengiriman paket data andal (reliable), terurut (in-order), dan bebas kesalahan melalui mekanisme acknowledgment dan retransmisi',
+        },
+        {
+          option_id: 'c',
+          text: 'TCP memiliki header yang jauh lebih ringan dan latensi lebih rendah daripada UDP',
+        },
+        {
+          option_id: 'd',
+          text: 'TCP menggunakan protokol broadcast untuk mengirimkan data ke semua host sekaligus',
+        },
         { option_id: 'e', text: 'TCP tidak memerlukan IP address untuk pengalamatan paket' },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'TCP (Transmission Control Protocol) bersifat connection-oriented dengan 3-way handshake, memberikan jaminan data delivery terurut, acknowledgment (ACK), dan retransmission jika paket rusak/hilang.',
+        summary:
+          'TCP (Transmission Control Protocol) bersifat connection-oriented dengan 3-way handshake, memberikan jaminan data delivery terurut, acknowledgment (ACK), dan retransmission jika paket rusak/hilang.',
         per_option: {
           a: 'Connectionless adalah sifat protokol UDP.',
           b: 'Benar; TCP menjamin keutuhan dan keterurutan transmisi berkas dokumen dinas.',
@@ -1230,7 +1575,9 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'RFC 793 Transmission Control Protocol' },
-      sources: [{ title: 'TCP/IP Illustrated (W. Richard Stevens)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'TCP/IP Illustrated (W. Richard Stevens)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-04-005',
@@ -1247,7 +1594,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'e',
       explanation: {
-        summary: 'Empat kondisi Coffman penyebab Deadlock adalah: 1. Mutual Exclusion, 2. Hold and Wait, 3. No Preemption, dan 4. Circular Wait. Dynamic Relocation adalah teknik manajemen memori fisik ke logika, bukan kondisi deadlock.',
+        summary:
+          'Empat kondisi Coffman penyebab Deadlock adalah: 1. Mutual Exclusion, 2. Hold and Wait, 3. No Preemption, dan 4. Circular Wait. Dynamic Relocation adalah teknik manajemen memori fisik ke logika, bukan kondisi deadlock.',
         per_option: {
           a: 'Mutual exclusion adalah kondisi Coffman (resource non-shareable).',
           b: 'Hold and wait adalah kondisi Coffman (proses memegang resource sambil meminta yang lain).',
@@ -1257,7 +1605,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Coffman Conditions for Deadlock (1971)' },
-      sources: [{ title: 'Operating System Concepts (Silberschatz, Galvin, Gagne)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Operating System Concepts (Silberschatz, Galvin, Gagne)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-04-006',
@@ -1274,7 +1628,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'DHCP menggunakan 4 langkah DORA: 1. DHCP Discover (klien mencari server), 2. DHCP Offer (server menawarkan IP), 3. DHCP Request (klien meminta IP tersebut), 4. DHCP ACK (server mengonfirmasi alokasi).',
+        summary:
+          'DHCP menggunakan 4 langkah DORA: 1. DHCP Discover (klien mencari server), 2. DHCP Offer (server menawarkan IP), 3. DHCP Request (klien meminta IP tersebut), 4. DHCP ACK (server mengonfirmasi alokasi).',
         per_option: {
           a: 'Benar; urutan baku DORA (Discover -> Offer -> Request -> Acknowledge).',
           b: 'Salah; server tidak dapat menawarkan sebelum klien melakukan Discover.',
@@ -1283,7 +1638,10 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Salah; itu adalah terminasi koneksi TCP.',
         },
       },
-      verification: { method: 'cross_source', notes: 'RFC 2131 Dynamic Host Configuration Protocol' },
+      verification: {
+        method: 'cross_source',
+        notes: 'RFC 2131 Dynamic Host Configuration Protocol',
+      },
       sources: [{ title: 'DHCP Protocol Specification', url: null, accessed_at: '2026-11-08' }],
     },
     {
@@ -1301,7 +1659,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Thrashing terjadi saat memori virtual kekurangan RAM fisik yang cukup untuk memuat working set proses aktif, menyebabkan page fault tinggi berkelanjutan dan I/O swap konstan yang melumpuhkan sistem.',
+        summary:
+          'Thrashing terjadi saat memori virtual kekurangan RAM fisik yang cukup untuk memuat working set proses aktif, menyebabkan page fault tinggi berkelanjutan dan I/O swap konstan yang melumpuhkan sistem.',
         per_option: {
           a: 'Fragmentation adalah ruang memori terpecah yang tidak dapat dialokasikan.',
           b: 'Benar; Thrashing adalah kondisi degradasi parah akibat swapping memori berlebih.',
@@ -1311,7 +1670,9 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Virtual Memory Paging Concepts' },
-      sources: [{ title: 'Modern Operating Systems (Tanenbaum)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Modern Operating Systems (Tanenbaum)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-04-008',
@@ -1328,7 +1689,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'A Record (Address Record) memetakan nama domain ke alamat IPv4 (32-bit). AAAA Record memetakan ke IPv6 (128-bit). CNAME memetakan alias domain ke domain kanonikal.',
+        summary:
+          'A Record (Address Record) memetakan nama domain ke alamat IPv4 (32-bit). AAAA Record memetakan ke IPv6 (128-bit). CNAME memetakan alias domain ke domain kanonikal.',
         per_option: {
           a: 'AAAA Record memetakan domain ke alamat IPv6.',
           b: 'CNAME memetakan nama alias domain ke nama domain lain.',
@@ -1337,8 +1699,11 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'PTR Record memetakan IP address kembali ke nama domain (reverse DNS).',
         },
       },
-      verification: { method: 'cross_source', notes: 'RFC 1035 Domain Names Concepts and Facilities' },
-      sources: [{ title: 'DNS and BIND (O\'Reilly)', url: null, accessed_at: '2026-11-08' }],
+      verification: {
+        method: 'cross_source',
+        notes: 'RFC 1035 Domain Names Concepts and Facilities',
+      },
+      sources: [{ title: "DNS and BIND (O'Reilly)", url: null, accessed_at: '2026-11-08' }],
     },
     {
       question_id: 'q-skb-04-009',
@@ -1355,7 +1720,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'IEEE 802.1Q (dot1q) adalah standar universal VLAN tagging yang menyisipkan tag 4-byte (memuat VLAN ID 1-4094) ke dalam frame Ethernet agar switch penerima mengetahui segmen VLAN asalnya.',
+        summary:
+          'IEEE 802.1Q (dot1q) adalah standar universal VLAN tagging yang menyisipkan tag 4-byte (memuat VLAN ID 1-4094) ke dalam frame Ethernet agar switch penerima mengetahui segmen VLAN asalnya.',
         per_option: {
           a: 'IEEE 802.11ax adalah standar Wi-Fi 6 nirkabel.',
           b: 'Benar; IEEE 802.1Q adalah standar universal enkapsulasi trunking VLAN.',
@@ -1364,8 +1730,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'IEEE 802.1D adalah standar Spanning Tree Protocol (STP).',
         },
       },
-      verification: { method: 'cross_source', notes: 'IEEE 802.1Q Virtual Bridged Local Area Networks' },
-      sources: [{ title: 'CCNA 200-301 Official Cert Guide', url: null, accessed_at: '2026-11-08' }],
+      verification: {
+        method: 'cross_source',
+        notes: 'IEEE 802.1Q Virtual Bridged Local Area Networks',
+      },
+      sources: [
+        { title: 'CCNA 200-301 Official Cert Guide', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-04-010',
@@ -1382,7 +1753,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'e',
       explanation: {
-        summary: 'Pada subnet /24 (netmask 255.255.255.0), alamat terakhir (seluruh bit host bernilai 1) adalah 192.168.10.255 yang dicadangkan sebagai Broadcast Address. Alamat pertama .0 adalah Network Address.',
+        summary:
+          'Pada subnet /24 (netmask 255.255.255.0), alamat terakhir (seluruh bit host bernilai 1) adalah 192.168.10.255 yang dicadangkan sebagai Broadcast Address. Alamat pertama .0 adalah Network Address.',
         per_option: {
           a: '192.168.10.0 adalah Network Address subnet.',
           b: '192.168.10.1 adalah IP host valid pertama (umumnya untuk default gateway).',
@@ -1409,7 +1781,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: '`systemctl enable` membuat symlink layanan ke target runlevel/booting systemd sehingga layanan otomatis aktif setiap kali server menyala. `start` hanya menjalankan layanan pada sesi berjalan saat ini.',
+        summary:
+          '`systemctl enable` membuat symlink layanan ke target runlevel/booting systemd sehingga layanan otomatis aktif setiap kali server menyala. `start` hanya menjalankan layanan pada sesi berjalan saat ini.',
         per_option: {
           a: 'start hanya menjalankan layanan sekarang tanpa menjamin auto-start saat reboot.',
           b: 'status memeriksa kondisi layanan apakah active/running atau dead.',
@@ -1436,7 +1809,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'OSPF adalah protokol routing interior berbasis Link-State yang menghitung rute terbaik menggunakan algoritma Shortest Path First (SPF) Dijkstra. RIP berbasis Distance Vector (Bellman-Ford), dan BGP berbasis Path Vector.',
+        summary:
+          'OSPF adalah protokol routing interior berbasis Link-State yang menghitung rute terbaik menggunakan algoritma Shortest Path First (SPF) Dijkstra. RIP berbasis Distance Vector (Bellman-Ford), dan BGP berbasis Path Vector.',
         per_option: {
           a: 'RIPv2 adalah Distance Vector berbasis hop count (maksimal 15 hop).',
           b: 'BGP adalah Exterior Gateway Protocol (Path Vector) untuk antardomain ISP.',
@@ -1446,7 +1820,9 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'RFC 2328 OSPF Version 2' },
-      sources: [{ title: 'Routing TCP/IP Volume 1 (Jeff Doyle)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Routing TCP/IP Volume 1 (Jeff Doyle)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-04-013',
@@ -1463,7 +1839,8 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'SIGKILL (sinyal 9) langsung ditangani oleh kernel OS untuk mematikan proses seketika dan tidak dapat ditangkap (catch), diblokir, atau diabaikan oleh program.',
+        summary:
+          'SIGKILL (sinyal 9) langsung ditangani oleh kernel OS untuk mematikan proses seketika dan tidak dapat ditangkap (catch), diblokir, atau diabaikan oleh program.',
         per_option: {
           a: 'SIGTERM (15) meminta proses berhenti secara anggun (graceful), namun bisa diabaikan jika proses macet.',
           b: 'SIGINT (2) dikirimkan melalui Ctrl+C dari terminal.',
@@ -1473,8 +1850,13 @@ export const SKB_PART1_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'POSIX Signals Manual' },
-      sources: [{ title: 'The Linux Programming Interface (Michael Kerrisk)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'The Linux Programming Interface (Michael Kerrisk)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 };
-

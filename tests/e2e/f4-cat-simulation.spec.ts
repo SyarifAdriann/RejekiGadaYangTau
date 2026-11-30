@@ -1,7 +1,9 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('F4 E2E: Simulasi CAT SKD, Evaluasi Passing Grade, Kalkulator, dan Pelaporan', () => {
-  test('E2E-04: Alur Simulasi CAT SKD penuh dari Lobi -> Ujian -> Konfirmasi -> Hasil & Tinjauan (F-05)', async ({ page }) => {
+  test('E2E-04: Alur Simulasi CAT SKD penuh dari Lobi -> Ujian -> Konfirmasi -> Hasil & Tinjauan (F-05)', async ({
+    page,
+  }) => {
     // 1. Masuk ke Lobi Simulasi
     await page.goto('./#/simulasi');
     await expect(page.locator('h1')).toContainText('Simulasi CAT SKD CPNS');
@@ -50,7 +52,9 @@ test.describe('F4 E2E: Simulasi CAT SKD, Evaluasi Passing Grade, Kalkulator, dan
     // 4. Buka dialog konfirmasi selesai
     await page.click('#btn-finish-exam-early');
     await expect(page.locator('role=dialog')).toBeVisible();
-    await expect(page.locator('text=Setelah dikonfirmasi, jawaban tidak dapat diubah')).toBeVisible();
+    await expect(
+      page.locator('text=Setelah dikonfirmasi, jawaban tidak dapat diubah')
+    ).toBeVisible();
 
     // Konfirmasi selesai ujian
     await page.click('#btn-confirm-submit');
@@ -67,7 +71,9 @@ test.describe('F4 E2E: Simulasi CAT SKD, Evaluasi Passing Grade, Kalkulator, dan
     await expect(page.locator('.solution-box').first()).toBeVisible();
   });
 
-  test('E2E-05: Muat ulang (reload) di tengah ujian memulihkan sesi dan jawaban utuh (F05-AC7)', async ({ page }) => {
+  test('E2E-05: Muat ulang (reload) di tengah ujian memulihkan sesi dan jawaban utuh (F05-AC7)', async ({
+    page,
+  }) => {
     await page.goto('./#/simulasi');
     await page.selectOption('#simulation-mode', 'mini_test');
     await page.click('#btn-start-simulation');
@@ -114,7 +120,9 @@ test.describe('F4 E2E: Simulasi CAT SKD, Evaluasi Passing Grade, Kalkulator, dan
     await context.close();
   });
 
-  test('E2E-09: Navigasi dan pengisian ujian penuh menggunakan keyboard shortcuts (F05-AC12)', async ({ page }) => {
+  test('E2E-09: Navigasi dan pengisian ujian penuh menggunakan keyboard shortcuts (F05-AC12)', async ({
+    page,
+  }) => {
     await page.goto('./#/simulasi');
     await page.selectOption('#simulation-mode', 'mini_test');
     await page.click('#btn-start-simulation');
@@ -143,7 +151,9 @@ test.describe('F4 E2E: Simulasi CAT SKD, Evaluasi Passing Grade, Kalkulator, dan
     await expect(page.locator('text=Pintasan Keyboard CAT')).toBeVisible();
   });
 
-  test('E2E-14: Kalkulator Seleksi CPNS menghitung passing grade, kuota SKB, dan nilai akhir (F-07)', async ({ page }) => {
+  test('E2E-14: Kalkulator Seleksi CPNS menghitung passing grade, kuota SKB, dan nilai akhir (F-07)', async ({
+    page,
+  }) => {
     await page.goto('./#/hitung');
     await expect(page.locator('h1')).toContainText('Kalkulator Seleksi CPNS');
 
@@ -172,7 +182,9 @@ test.describe('F4 E2E: Simulasi CAT SKD, Evaluasi Passing Grade, Kalkulator, dan
     await expect(page.locator('#final-score-output')).toHaveText('404.00');
   });
 
-  test('E2E-15: Editor Profil Ujian memungkinkan duplikasi dan pemulihan ke baseline (F-18)', async ({ page }) => {
+  test('E2E-15: Editor Profil Ujian memungkinkan duplikasi dan pemulihan ke baseline (F-18)', async ({
+    page,
+  }) => {
     await page.goto('./#/profil');
     await expect(page.locator('h1')).toContainText('Info Regulasi & Profil Ujian');
 
@@ -206,7 +218,9 @@ test.describe('F4 E2E: Simulasi CAT SKD, Evaluasi Passing Grade, Kalkulator, dan
     await expect(checkbox).toBeChecked();
   });
 
-  test('E2E-23: Pelaporan Soal dan Pengaturan Kecualikan Soal Dilaporkan (F-20)', async ({ page }) => {
+  test('E2E-23: Pelaporan Soal dan Pengaturan Kecualikan Soal Dilaporkan (F-20)', async ({
+    page,
+  }) => {
     await page.goto('./#/laporan');
     await expect(page.locator('h1')).toContainText('Laporan Kekeliruan Soal');
 
@@ -217,4 +231,3 @@ test.describe('F4 E2E: Simulasi CAT SKD, Evaluasi Passing Grade, Kalkulator, dan
     await expect(toggle).toBeChecked();
   });
 });
-

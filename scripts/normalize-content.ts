@@ -65,7 +65,9 @@ export function normalizeContent() {
 
     fs.writeFileSync(modPath, frontmatter + body, 'utf-8');
   }
-  console.log(`[normalize-content] ✓ Berhasil menulis ${modules.length} berkas modul ke content/modules/`);
+  console.log(
+    `[normalize-content] ✓ Berhasil menulis ${modules.length} berkas modul ke content/modules/`
+  );
 
   // 2. Normalisasi Topik (48 topik) dan Soal Awal
   let totalQuestionsCreated = 0;
@@ -562,9 +564,14 @@ export function normalizeContent() {
   }
 
   console.log(`[normalize-content] ✓ Berhasil menulis 48 berkas topik ke content/topics/`);
-  console.log(`[normalize-content] ✓ Berhasil menulis ${totalQuestionsCreated} butir soal ke content/questions/`);
+  console.log(
+    `[normalize-content] ✓ Berhasil menulis ${totalQuestionsCreated} butir soal ke content/questions/`
+  );
 }
 
-if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith('normalize-content.ts')) {
+if (
+  import.meta.url === `file://${process.argv[1]}` ||
+  process.argv[1]?.endsWith('normalize-content.ts')
+) {
   normalizeContent();
 }

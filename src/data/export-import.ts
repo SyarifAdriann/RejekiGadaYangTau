@@ -370,14 +370,14 @@ export async function importUserData(
           started_at:
             existing.started_at && incoming.started_at
               ? Math.min(existing.started_at, incoming.started_at)
-              : existing.started_at ?? incoming.started_at,
+              : (existing.started_at ?? incoming.started_at),
           mastered_at:
             higherStatus === 'dikuasai'
-              ? existing.mastered_at ?? incoming.mastered_at
+              ? (existing.mastered_at ?? incoming.mastered_at)
               : existing.mastered_at,
           skipped_at:
             higherStatus === 'dilewati'
-              ? existing.skipped_at ?? incoming.skipped_at
+              ? (existing.skipped_at ?? incoming.skipped_at)
               : existing.skipped_at,
           mastery_attempts: Array.from(attemptMap.values()),
           best_mastery: incoming.best_mastery ?? existing.best_mastery ?? null,
@@ -559,9 +559,11 @@ export async function importUserData(
           week_start: wr.week_start,
           auto: newer.auto,
           manual: {
-            coding_exercises_done: (older.manual.coding_exercises_done ?? 0) + (newer.manual.coding_exercises_done ?? 0),
+            coding_exercises_done:
+              (older.manual.coding_exercises_done ?? 0) + (newer.manual.coding_exercises_done ?? 0),
             sql_queries_ok: (older.manual.sql_queries_ok ?? 0) + (newer.manual.sql_queries_ok ?? 0),
-            it_mini_cases_done: (older.manual.it_mini_cases_done ?? 0) + (newer.manual.it_mini_cases_done ?? 0),
+            it_mini_cases_done:
+              (older.manual.it_mini_cases_done ?? 0) + (newer.manual.it_mini_cases_done ?? 0),
             avg_sleep_hours: newer.manual.avg_sleep_hours ?? older.manual.avg_sleep_hours,
             next_week_focus: newer.manual.next_week_focus ?? older.manual.next_week_focus,
           },
@@ -608,9 +610,7 @@ export interface ReportsExportFile {
 /**
  * Ekspor laporan jawaban keliru sebagai berkas terpisah dan ubah statusnya menjadi 'diekspor' (F20-AC2, F20-AC4).
  */
-export async function exportReports(
-  customReports?: ReportRecord[]
-): Promise<ReportsExportFile> {
+export async function exportReports(customReports?: ReportRecord[]): Promise<ReportsExportFile> {
   const contentVersion = await getMeta<string>('content_version', '2026.11.08+local');
   const reportsToExport = customReports ?? (await getAllReports());
 

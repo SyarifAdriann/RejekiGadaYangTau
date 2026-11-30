@@ -25,23 +25,23 @@ export const NUMERIC_SOLVERS: Record<string, SolverFn> = {
     return a - b + c;
   },
 
-  'pecahan': (p) => {
+  pecahan: (p) => {
     // Penjumlahan/pengurangan pecahan a/b + c/d
     const a = Number(p.a ?? 1);
     const b = Number(p.b ?? 1);
     const c = Number(p.c ?? 1);
     const d = Number(p.d ?? 1);
-    const val = (a / b) + (c / d);
+    const val = a / b + c / d;
     return Math.round(val * 1000) / 1000;
   },
 
-  'desimal': (p) => {
+  desimal: (p) => {
     const a = Number(p.a ?? 0);
     const b = Number(p.b ?? 0);
-    return Math.round((a * b) * 10000) / 10000;
+    return Math.round(a * b * 10000) / 10000;
   },
 
-  'persen': (p) => {
+  persen: (p) => {
     // p% dari total
     const percent = Number(p.percent ?? 0);
     const total = Number(p.total ?? 0);
@@ -62,7 +62,7 @@ export const NUMERIC_SOLVERS: Record<string, SolverFn> = {
     return Math.pow(base, exp);
   },
 
-  'estimasi': (p) => {
+  estimasi: (p) => {
     const a = Number(p.a ?? 0);
     const b = Number(p.b ?? 0);
     return Math.round(a * b);
@@ -139,7 +139,7 @@ export const NUMERIC_SOLVERS: Record<string, SolverFn> = {
     return (rA / (rA + rB)) * total;
   },
 
-  'senilai': (p) => {
+  senilai: (p) => {
     // a1 / b1 = a2 / b2 => b2 = (b1 * a2) / a1
     const a1 = Number(p.a1 ?? 1);
     const b1 = Number(p.b1 ?? 1);
@@ -204,13 +204,13 @@ export const NUMERIC_SOLVERS: Record<string, SolverFn> = {
     return (t1 * t2) / (t1 + t2);
   },
 
-  'umur': (p) => {
+  umur: (p) => {
     // Sistem persamaan umur
     const selisih = Number(p.selisih ?? 5);
     const rasioA = Number(p.rasio_a ?? 2);
     const rasioB = Number(p.rasio_b ?? 1);
     // umurA - umurB = selisih; umurA/umurB = rasioA/rasioB
-    const umurB = selisih / ((rasioA / rasioB) - 1);
+    const umurB = selisih / (rasioA / rasioB - 1);
     return umurB * (rasioA / rasioB);
   },
 
@@ -309,14 +309,14 @@ export const NUMERIC_SOLVERS: Record<string, SolverFn> = {
     return start + (n - 1) * diff;
   },
 
-  'geometri': (p) => {
+  geometri: (p) => {
     const start = Number(p.start ?? p.a ?? 1);
     const ratio = Number(p.ratio ?? p.r ?? 2);
     const n = Number(p.n ?? 1);
     return start * Math.pow(ratio, n - 1);
   },
 
-  'fibonacci': (p) => {
+  fibonacci: (p) => {
     const n = Number(p.n ?? 1);
     let a = Number(p.f1 ?? 1);
     let b = Number(p.f2 ?? 1);
@@ -385,4 +385,3 @@ export const NUMERIC_SOLVERS: Record<string, SolverFn> = {
     return (w1 * d1) / w2;
   },
 };
-

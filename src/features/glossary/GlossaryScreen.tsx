@@ -45,14 +45,12 @@ export function GlossaryScreen(): JSX.Element {
 
   const filteredGlossary = glossary.filter(
     (g) =>
-      g.term.toLowerCase().includes(cleanFilter) ||
-      g.definition.toLowerCase().includes(cleanFilter)
+      g.term.toLowerCase().includes(cleanFilter) || g.definition.toLowerCase().includes(cleanFilter)
   );
 
   const filteredFaq = faq.filter(
     (f) =>
-      f.question.toLowerCase().includes(cleanFilter) ||
-      f.answer.toLowerCase().includes(cleanFilter)
+      f.question.toLowerCase().includes(cleanFilter) || f.answer.toLowerCase().includes(cleanFilter)
   );
 
   return (
@@ -61,7 +59,8 @@ export function GlossaryScreen(): JSX.Element {
         <div>
           <h1 className="text-2xl font-bold text-text">Glosarium Istilah & FAQ CPNS (F-21)</h1>
           <p className="text-sm text-muted mt-1">
-            Kamus istilah teknis, singkatan regulasi ASN/SPBE/TIK, dan tanya-jawab umum seleksi CPNS.
+            Kamus istilah teknis, singkatan regulasi ASN/SPBE/TIK, dan tanya-jawab umum seleksi
+            CPNS.
           </p>
         </div>
       </div>
@@ -139,9 +138,7 @@ export function GlossaryScreen(): JSX.Element {
                         </span>
                       )}
                     </div>
-                    <p className="text-xs text-muted leading-relaxed pt-1">
-                      {item.definition}
-                    </p>
+                    <p className="text-xs text-muted leading-relaxed pt-1">{item.definition}</p>
                   </div>
                   {item.source_chapter && (
                     <div className="text-[10px] text-muted pt-2 border-t border-border">
@@ -167,9 +164,7 @@ export function GlossaryScreen(): JSX.Element {
                   className="card p-4 bg-surface border border-border rounded-xl space-y-2"
                 >
                   <div className="flex items-center justify-between">
-                    <h3 className="font-bold text-sm text-text">
-                      Q: {item.question}
-                    </h3>
+                    <h3 className="font-bold text-sm text-text">Q: {item.question}</h3>
                     {item.category && (
                       <span className="badge badge-sm text-[10px] uppercase font-mono">
                         {item.category}

@@ -100,7 +100,8 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
             <div className="space-y-2">
               <h1 className="text-2xl font-bold text-text">Terjadi Kendala Teknis</h1>
               <p className="text-sm text-muted leading-relaxed">
-                Aplikasi mengalami kendala yang tidak terduga. Jangan khawatir, progres dan jawaban kamu yang sudah tersimpan di IndexedDB tetap aman.
+                Aplikasi mengalami kendala yang tidak terduga. Jangan khawatir, progres dan jawaban
+                kamu yang sudah tersimpan di IndexedDB tetap aman.
               </p>
             </div>
 
@@ -152,4 +153,3 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
     return this.props.children;
   }
 }
-

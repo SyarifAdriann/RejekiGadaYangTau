@@ -58,11 +58,9 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
 
         // Jika sesi belum dinilai, lakukan penilaian dan simpan
         if (!sess.result) {
-          const res = scoreSession(
-            sess,
-            qMap as Record<string, ScorableQuestion>,
-            { now: () => Date.now() }
-          );
+          const res = scoreSession(sess, qMap as Record<string, ScorableQuestion>, {
+            now: () => Date.now(),
+          });
           sess.result = res;
           sess.status = 'selesai';
           await saveSession(sess);
@@ -104,9 +102,10 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
   const tiuScore = result.subtest_scores.tiu?.score ?? 0;
   const tkpScore = result.subtest_scores.tkp?.score ?? 0;
 
-  const durationUsedMs = session.finished_at && session.started_at
-    ? Math.max(0, session.finished_at - session.started_at)
-    : 0;
+  const durationUsedMs =
+    session.finished_at && session.started_at
+      ? Math.max(0, session.finished_at - session.started_at)
+      : 0;
 
   // Evaluasi Ambang Batas Kategori (SC-14, SC-15, SC-16)
   const categoryResult = result.category_result;
@@ -145,7 +144,8 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
         <div>
           <h1 className="text-2xl font-bold text-text">Hasil Simulasi CAT SKD</h1>
           <p className="text-xs text-muted">
-            Mode: <strong className="uppercase">{session.mode}</strong> • Waktu Ujian: {formatDuration(durationUsedMs)}
+            Mode: <strong className="uppercase">{session.mode}</strong> • Waktu Ujian:{' '}
+            {formatDuration(durationUsedMs)}
           </p>
         </div>
         <ProfileBadge profileName="SKD TA 2024" isBaseline={true} year={2024} showDetails />
@@ -163,7 +163,8 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
           <div>
             <div className="text-xs uppercase font-bold text-muted">Total Skor SKD</div>
             <div className="text-3xl sm:text-4xl font-extrabold text-primary font-mono mt-1">
-              {result.total_score} <span className="text-sm font-normal text-muted">/ {result.total_max}</span>
+              {result.total_score}{' '}
+              <span className="text-sm font-normal text-muted">/ {result.total_max}</span>
             </div>
           </div>
 
@@ -181,7 +182,8 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
                 {isPassed ? '✓ MEMENUHI AMBANG BATAS' : '✗ TIDAK MEMENUHI AMBANG BATAS'}
               </span>
               <div className="text-[11px] text-muted mt-1">
-                Kategori Formasi: <strong className="capitalize">{session.formation_category}</strong>
+                Kategori Formasi:{' '}
+                <strong className="capitalize">{session.formation_category}</strong>
               </div>
             </div>
           ) : (
@@ -203,10 +205,12 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
               </span>
             </div>
             <div className="text-3xl font-bold font-mono text-primary">
-              {result.skb_result.score_100.toFixed(2)} <span className="text-sm text-muted font-normal">/ 100</span>
+              {result.skb_result.score_100.toFixed(2)}{' '}
+              <span className="text-sm text-muted font-normal">/ 100</span>
             </div>
             <div className="text-xs text-muted">
-              Profil: {session.skb_profile_snapshot?.title ?? 'Latihan SKB IT'} • Format resmi ditentukan instansi (asumsi A-07).
+              Profil: {session.skb_profile_snapshot?.title ?? 'Latihan SKB IT'} • Format resmi
+              ditentukan instansi (asumsi A-07).
             </div>
           </div>
         ) : (
@@ -220,10 +224,14 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
                 </span>
               </div>
               <div className="text-2xl font-bold font-mono text-primary">
-                {twkScore} <span className="text-xs text-muted font-normal">/ {result.subtest_scores.twk?.max_score ?? 150}</span>
+                {twkScore}{' '}
+                <span className="text-xs text-muted font-normal">
+                  / {result.subtest_scores.twk?.max_score ?? 150}
+                </span>
               </div>
               <div className="text-[11px] text-muted">
-                Terjawab: {result.subtest_scores.twk?.answered} • Kosong: {result.subtest_scores.twk?.blank}
+                Terjawab: {result.subtest_scores.twk?.answered} • Kosong:{' '}
+                {result.subtest_scores.twk?.blank}
               </div>
             </div>
 
@@ -236,10 +244,14 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
                 </span>
               </div>
               <div className="text-2xl font-bold font-mono text-primary">
-                {tiuScore} <span className="text-xs text-muted font-normal">/ {result.subtest_scores.tiu?.max_score ?? 175}</span>
+                {tiuScore}{' '}
+                <span className="text-xs text-muted font-normal">
+                  / {result.subtest_scores.tiu?.max_score ?? 175}
+                </span>
               </div>
               <div className="text-[11px] text-muted">
-                Terjawab: {result.subtest_scores.tiu?.answered} • Kosong: {result.subtest_scores.tiu?.blank}
+                Terjawab: {result.subtest_scores.tiu?.answered} • Kosong:{' '}
+                {result.subtest_scores.tiu?.blank}
               </div>
             </div>
 
@@ -250,10 +262,14 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
                 <span className="text-xs text-muted">Model Bobot 1–5</span>
               </div>
               <div className="text-2xl font-bold font-mono text-primary">
-                {tkpScore} <span className="text-xs text-muted font-normal">/ {result.subtest_scores.tkp?.max_score ?? 225}</span>
+                {tkpScore}{' '}
+                <span className="text-xs text-muted font-normal">
+                  / {result.subtest_scores.tkp?.max_score ?? 225}
+                </span>
               </div>
               <div className="text-[11px] text-muted">
-                Terjawab: {result.subtest_scores.tkp?.answered} • Kosong: {result.subtest_scores.tkp?.blank}
+                Terjawab: {result.subtest_scores.tkp?.answered} • Kosong:{' '}
+                {result.subtest_scores.tkp?.blank}
               </div>
             </div>
           </div>
@@ -278,11 +294,7 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
                     <span className="text-muted">
                       Skor: <strong>{chk.value}</strong> (Syarat: &ge; {chk.threshold})
                     </span>
-                    <span
-                      className={`font-bold ${
-                        chk.pass ? 'text-success' : 'text-danger'
-                      }`}
-                    >
+                    <span className={`font-bold ${chk.pass ? 'text-success' : 'text-danger'}`}>
                       {chk.pass ? '✓ Lulus' : '✗ Tidak Lulus'}
                     </span>
                   </div>
@@ -293,13 +305,15 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
             {/* Peringatan Khusus untuk Kategori Tertentu (SC-15) */}
             {categoryResult.special_warning && (
               <div className="p-2.5 rounded bg-warning-bg border border-warning/30 text-warning-text text-[11px] leading-relaxed">
-                ⚠️ Baca definisi dan syarat kategori ini pada keputusan tahunan. Tanda &quot;—&quot; bukan izin mengabaikan ketentuan lain.
+                ⚠️ Baca definisi dan syarat kategori ini pada keputusan tahunan. Tanda &quot;—&quot;
+                bukan izin mengabaikan ketentuan lain.
               </div>
             )}
 
             {/* Peringatan Tetap Semua Simulasi (R-04) */}
             <div className="text-[11px] text-muted border-t pt-2 leading-relaxed">
-              ℹ️ <strong>Perhatian:</strong> Memenuhi ambang batas belum berarti masuk SKB; peserta juga harus masuk peringkat (maksimal 3 &times; kebutuhan formasi jabatan).
+              ℹ️ <strong>Perhatian:</strong> Memenuhi ambang batas belum berarti masuk SKB; peserta
+              juga harus masuk peringkat (maksimal 3 &times; kebutuhan formasi jabatan).
             </div>
           </div>
         )}
@@ -401,7 +415,10 @@ export function CatResultScreen({ sessionId }: CatResultScreenProps): JSX.Elemen
                 topic_id: item.topic_id,
                 difficulty: 'sedang' as const,
                 stem_html: `<p>Soal nomor ${index + 1}</p>`,
-                options: item.option_order.map((o) => ({ option_id: o, text_html: `Opsi ${o.toUpperCase()}` })),
+                options: item.option_order.map((o) => ({
+                  option_id: o,
+                  text_html: `Opsi ${o.toUpperCase()}`,
+                })),
                 answer_key: 'a' as const,
                 explanation: { summary: '<p>Pembahasan lengkap soal ini.</p>', per_option: {} },
                 scoring_model: item.subtest === 'tkp' ? 'tkp_bobot' : 'benar_salah',

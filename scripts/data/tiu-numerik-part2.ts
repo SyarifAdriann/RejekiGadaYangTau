@@ -164,7 +164,8 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'aritmetika-tingkat-1',
       params: { start: 5, diff: 4, n: 7 },
       distractorDeltas: [4, -4, 8, -8],
-      summaryTemplate: 'Deret aritmetika dengan a = 5, beda b = 4. Suku ke-7 = 5 + (7 - 1) x 4 = 5 + 24 = 29.',
+      summaryTemplate:
+        'Deret aritmetika dengan a = 5, beda b = 4. Suku ke-7 = 5 + (7 - 1) x 4 = 5 + 24 = 29.',
       steps: ['a = 5, b = 4', 'U7 = 5 + 6 x 4 = 29'],
       anchor: 'Bab_4#4.2',
     },
@@ -260,7 +261,8 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'deret-alfabet',
       params: { start_code: 2, step: 2, n: 6 },
       distractorDeltas: [-2, 2, -4, 4],
-      summaryTemplate: 'Huruf genap melangkah 2: B(2), D(4), F(6), H(8), J(10), L(12). Suku ke-6 bernilai 12 (huruf L).',
+      summaryTemplate:
+        'Huruf genap melangkah 2: B(2), D(4), F(6), H(8), J(10), L(12). Suku ke-6 bernilai 12 (huruf L).',
       steps: ['start = 2 (B), step = 2', 'n = 6 -> kode = 2 + 5 x 2 = 12 (L)'],
       anchor: 'Bab_4#4.2',
     },
@@ -272,7 +274,8 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'deret-alfabet',
       params: { start_code: 1, step: 3, n: 5 },
       distractorDeltas: [-3, 3, -6, 6],
-      summaryTemplate: 'Deret alfabet melangkah +3: A(1), D(4), G(7), J(10), M(13). Nilai kodenya adalah 13.',
+      summaryTemplate:
+        'Deret alfabet melangkah +3: A(1), D(4), G(7), J(10), M(13). Nilai kodenya adalah 13.',
       steps: ['start = 1, step = 3', 'U5 = 1 + 4 x 3 = 13'],
       anchor: 'Bab_4#4.2',
     },
@@ -312,7 +315,8 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'perbandingan-senilai',
       params: { a1: 4, b1: 60000, a2: 10 },
       distractorDeltas: [15000, -20000, 30000, -15000],
-      summaryTemplate: 'Harga 1 buku = 60.000 / 4 = 15.000. Untuk 10 buku = 10 x 15.000 = Rp 150.000.',
+      summaryTemplate:
+        'Harga 1 buku = 60.000 / 4 = 15.000. Untuk 10 buku = 10 x 15.000 = Rp 150.000.',
       steps: ['15.000 per buku', '10 x 15.000 = 150.000'],
       anchor: 'Bab_4#4.3',
     },
@@ -324,7 +328,8 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'perbandingan-senilai',
       params: { a1: 5, b1: 75, a2: 12 },
       distractorDeltas: [-15, 15, -30, 30],
-      summaryTemplate: 'Konsumsi bensin: 75 / 5 = 15 km/liter. Jarak untuk 12 liter = 12 x 15 = 180 km.',
+      summaryTemplate:
+        'Konsumsi bensin: 75 / 5 = 15 km/liter. Jarak untuk 12 liter = 12 x 15 = 180 km.',
       steps: ['75 / 5 = 15 km/liter', '12 x 15 = 180 km'],
       anchor: 'Bab_4#4.3',
     },
@@ -336,7 +341,8 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'perbandingan-berbalik-nilai',
       params: { a1: 6, b1: 30, a2: 10 },
       distractorDeltas: [-4, 4, -6, 6],
-      summaryTemplate: 'Total mandays = 6 x 30 = 180 mandays. Waktu untuk 10 orang = 180 / 10 = 18 hari.',
+      summaryTemplate:
+        'Total mandays = 6 x 30 = 180 mandays. Waktu untuk 10 orang = 180 / 10 = 18 hari.',
       steps: ['6 x 30 = 180 mandays', '180 / 10 = 18 hari'],
       anchor: 'Bab_4#4.3',
     },
@@ -396,7 +402,8 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'perbandingan-senilai',
       params: { a1: 3, b1: 120, a2: 8 },
       distractorDeltas: [-40, 40, -60, 60],
-      summaryTemplate: 'Kecepatan cetak: 120 / 3 = 40 lembar/menit. Dalam 8 menit = 8 x 40 = 320 lembar.',
+      summaryTemplate:
+        'Kecepatan cetak: 120 / 3 = 40 lembar/menit. Dalam 8 menit = 8 x 40 = 320 lembar.',
       steps: ['120 / 3 = 40', '8 x 40 = 320'],
       anchor: 'Bab_4#4.3',
     },
@@ -408,7 +415,8 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'perbandingan-berbalik-nilai',
       params: { a1: 15, b1: 12, a2: 10 },
       distractorDeltas: [-3, 3, -6, 6],
-      summaryTemplate: 'Total porsi pakan = 15 x 12 = 180 porsi. Untuk 10 ekor = 180 / 10 = 18 hari.',
+      summaryTemplate:
+        'Total porsi pakan = 15 x 12 = 180 porsi. Untuk 10 ekor = 180 / 10 = 18 hari.',
       steps: ['15 x 12 = 180', '180 / 10 = 18 hari'],
       anchor: 'Bab_4#4.3',
     },
@@ -420,7 +428,8 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'perbandingan-senilai',
       params: { a1: 6, b1: 15, a2: 14 },
       distractorDeltas: [-5, 5, -10, 10],
-      summaryTemplate: 'Kain per pasang = 15 / 6 = 2.5 meter. Untuk 14 pasang = 14 x 2.5 = 35 meter.',
+      summaryTemplate:
+        'Kain per pasang = 15 / 6 = 2.5 meter. Untuk 14 pasang = 14 x 2.5 = 35 meter.',
       steps: ['15 / 6 = 2.5 meter', '14 x 2.5 = 35 meter'],
       anchor: 'Bab_4#4.3',
     },
@@ -484,8 +493,12 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'aritmetika-sosial',
       params: { modal: 8000000, persen_untung: 15 },
       distractorDeltas: [-400000, 400000, -800000, 800000],
-      summaryTemplate: 'Keuntungan = 15% x 8.000.000 = Rp 1.200.000. Harga jual = 8.000.000 + 1.200.000 = Rp 9.200.000.',
-      steps: ['Untung: 15% x 8.000.000 = 1.200.000', 'Harga Jual = 8.000.000 + 1.200.000 = 9.200.000'],
+      summaryTemplate:
+        'Keuntungan = 15% x 8.000.000 = Rp 1.200.000. Harga jual = 8.000.000 + 1.200.000 = Rp 9.200.000.',
+      steps: [
+        'Untung: 15% x 8.000.000 = 1.200.000',
+        'Harga Jual = 8.000.000 + 1.200.000 = 9.200.000',
+      ],
       anchor: 'Bab_4#4.4',
     },
     {
@@ -496,7 +509,8 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'aritmetika-sosial',
       params: { modal: 2000000, persen_untung: 20 },
       distractorDeltas: [-200000, 200000, -400000, 400000],
-      summaryTemplate: 'Keuntungan = 20% x 2.000.000 = Rp 400.000. Harga jual = 2.000.000 + 400.000 = Rp 2.400.000.',
+      summaryTemplate:
+        'Keuntungan = 20% x 2.000.000 = Rp 400.000. Harga jual = 2.000.000 + 400.000 = Rp 2.400.000.',
       steps: ['Untung: 20% x 2.000.000 = 400.000', 'Harga Jual = 2.400.000'],
       anchor: 'Bab_4#4.4',
     },
@@ -508,7 +522,8 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'pekerja-waktu',
       params: { workers1: 12, days1: 40, workers2: 30 },
       distractorDeltas: [-2, 2, -4, 4],
-      summaryTemplate: 'Total mandays = 12 x 40 = 480 mandays. Pekerja untuk 30 hari = 480 / 30 = 16 orang.',
+      summaryTemplate:
+        'Total mandays = 12 x 40 = 480 mandays. Pekerja untuk 30 hari = 480 / 30 = 16 orang.',
       steps: ['12 x 40 = 480 mandays', '480 / 30 = 16 orang'],
       anchor: 'Bab_4#4.4',
     },
@@ -520,7 +535,8 @@ export const TIU_NUMERIK_PART2_SPECS: Record<string, RawNumericQuestionSpec[]> =
       solver_id: 'pekerja-waktu',
       params: { workers1: 8, days1: 15, workers2: 10 },
       distractorDeltas: [3, -2, 5, -3],
-      summaryTemplate: 'Total beban kerja = 8 x 15 = 120 teknisi-hari. Untuk 10 teknisi = 120 / 10 = 12 hari.',
+      summaryTemplate:
+        'Total beban kerja = 8 x 15 = 120 teknisi-hari. Untuk 10 teknisi = 120 / 10 = 12 hari.',
       steps: ['8 x 15 = 120', '120 / 10 = 12 hari'],
       anchor: 'Bab_4#4.4',
     },

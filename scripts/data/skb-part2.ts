@@ -10,15 +10,22 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Dalam sistem kriptografi kunci publik (Asymmetric Cryptography) seperti RSA yang digunakan untuk tanda tangan elektronik sertifikat digital instansi, kunci yang digunakan oleh pejabat untuk menandatangani dokumen dan kunci yang digunakan oleh masyarakat untuk memverifikasi keaslian dokumen secara berurutan adalah...',
       options: [
-        { option_id: 'a', text: 'Kunci Publik pejabat untuk menandatangani, Kunci Privat untuk memverifikasi' },
-        { option_id: 'b', text: 'Kunci Privat pejabat untuk menandatangani, Kunci Publik pejabat untuk memverifikasi' },
+        {
+          option_id: 'a',
+          text: 'Kunci Publik pejabat untuk menandatangani, Kunci Privat untuk memverifikasi',
+        },
+        {
+          option_id: 'b',
+          text: 'Kunci Privat pejabat untuk menandatangani, Kunci Publik pejabat untuk memverifikasi',
+        },
         { option_id: 'c', text: 'Kunci Simetris bersama untuk menandatangani dan memverifikasi' },
         { option_id: 'd', text: 'Kunci Sesi acak sekali pakai' },
         { option_id: 'e', text: 'Kunci Hash SHA-256 tanpa pasangan kunci' },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Pada digital signature, penandatangan mengenkripsi hash dokumen menggunakan Private Key miliknya (hanya dia yang memegang). Siapa pun dapat memverifikasi tanda tangan menggunakan Public Key pejabat yang dipublikasikan secara terbuka.',
+        summary:
+          'Pada digital signature, penandatangan mengenkripsi hash dokumen menggunakan Private Key miliknya (hanya dia yang memegang). Siapa pun dapat memverifikasi tanda tangan menggunakan Public Key pejabat yang dipublikasikan secara terbuka.',
         per_option: {
           a: 'Terbalik; jika ditandatangani dengan kunci publik, siapa pun bisa memalsukan tanda tangan.',
           b: 'Benar; Private Key untuk menandatangani (bukti otentisitas), Public Key untuk verifikasi validitas.',
@@ -27,15 +34,24 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Hash SHA-256 hanya menghasilkan intisari dokumen (digest), butuh enkripsi asimetris agar sah menjadi tanda tangan digital.',
         },
       },
-      verification: { method: 'cross_source', notes: 'Standar Tanda Tangan Elektronik UU ITE & BSSN' },
-      sources: [{ title: 'Cryptography and Network Security (William Stallings)', url: null, accessed_at: '2026-11-08' }],
+      verification: {
+        method: 'cross_source',
+        notes: 'Standar Tanda Tangan Elektronik UU ITE & BSSN',
+      },
+      sources: [
+        {
+          title: 'Cryptography and Network Security (William Stallings)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-05-002',
       topic_id: 'skb-it-05-keamanan-siber',
       subtopic: 'owasp-sql-injection',
       difficulty: 'mudah',
-      stem: 'Celah keamanan aplikasi web di mana penyerang memasukkan input berbahaya berupa kutipan string dan sintaks manipulasi query pada form login (contoh: `\' OR \'1\'=\'1`) sehingga berhasil membypass autentikasi disebut...',
+      stem: "Celah keamanan aplikasi web di mana penyerang memasukkan input berbahaya berupa kutipan string dan sintaks manipulasi query pada form login (contoh: `' OR '1'='1`) sehingga berhasil membypass autentikasi disebut...",
       options: [
         { option_id: 'a', text: 'Cross-Site Scripting (XSS)' },
         { option_id: 'b', text: 'SQL Injection (SQLi)' },
@@ -45,7 +61,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'SQL Injection terjadi ketika input pengguna yang tidak disanitasi digabungkan langsung ke string query SQL dinamis, memungkinkan penyerang mengubah logika eksekusi basis data.',
+        summary:
+          'SQL Injection terjadi ketika input pengguna yang tidak disanitasi digabungkan langsung ke string query SQL dinamis, memungkinkan penyerang mengubah logika eksekusi basis data.',
         per_option: {
           a: 'XSS menyisipkan skrip JavaScript berbahaya ke peramban pengguna lain.',
           b: 'Benar; manipulasi input form menjadi klausa SQL adalah serangan SQL Injection.',
@@ -54,7 +71,10 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'DDoS membanjiri trafik sistem agar lumpuh.',
         },
       },
-      verification: { method: 'cross_source', notes: 'OWASP Top 10 Web Application Security Risks' },
+      verification: {
+        method: 'cross_source',
+        notes: 'OWASP Top 10 Web Application Security Risks',
+      },
       sources: [{ title: 'OWASP Top 10', url: 'https://owasp.org', accessed_at: '2026-11-08' }],
     },
     {
@@ -64,7 +84,10 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Praktik pengkodean defensif yang paling efektif dan baku untuk mencegah terjadinya kerentanan SQL Injection pada kode backend aplikasi pemerintah adalah...',
       options: [
-        { option_id: 'a', text: 'Menggunakan kueri berparameter (Parameterized Queries / Prepared Statements)' },
+        {
+          option_id: 'a',
+          text: 'Menggunakan kueri berparameter (Parameterized Queries / Prepared Statements)',
+        },
         { option_id: 'b', text: 'Menghapus tanda titik dua pada kode aplikasi' },
         { option_id: 'c', text: 'Menyimpan password pengguna dalam format plain-text' },
         { option_id: 'd', text: 'Hanya menggunakan protokol HTTP tanpa SSL' },
@@ -72,7 +95,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Parameterized Queries / Prepared Statements memisahkan kode SQL dari data parameter input. Engine database memperlakukan parameter murni sebagai data literal, bukan perintah SQL yang dapat dieksekusi.',
+        summary:
+          'Parameterized Queries / Prepared Statements memisahkan kode SQL dari data parameter input. Engine database memperlakukan parameter murni sebagai data literal, bukan perintah SQL yang dapat dieksekusi.',
         per_option: {
           a: 'Benar; Prepared Statements adalah pertahanan utama dan mutlak terhadap SQL Injection.',
           b: 'Menghapus karakter tertentu (blacklisting) mudah dibypass oleh penyerang.',
@@ -99,7 +123,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Availability (Ketersediaan) menjamin bahwa sistem dan data dapat diakses oleh pihak yang berwenang kapan pun dibutuhkan. Server mati listrik mengorbankan pilar ketersediaan.',
+        summary:
+          'Availability (Ketersediaan) menjamin bahwa sistem dan data dapat diakses oleh pihak yang berwenang kapan pun dibutuhkan. Server mati listrik mengorbankan pilar ketersediaan.',
         per_option: {
           a: 'Confidentiality mencegah kebocoran informasi rahasia ke pihak yang tidak berhak.',
           b: 'Integrity menjamin data tidak diubah atau dimanipulasi tanpa hak.',
@@ -126,7 +151,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Salt adalah string acak yang digabungkan ke password sebelum di-hash menggunakan algoritma seperti bcrypt/Argon2, sehingga dua password yang identik akan menghasilkan nilai hash yang berbeda dan menggagalkan serangan tabel pra-komputasi (Rainbow Table).',
+        summary:
+          'Salt adalah string acak yang digabungkan ke password sebelum di-hash menggunakan algoritma seperti bcrypt/Argon2, sehingga dua password yang identik akan menghasilkan nilai hash yang berbeda dan menggagalkan serangan tabel pra-komputasi (Rainbow Table).',
         per_option: {
           a: 'Benar; Salting mengacak hasil hash untuk mencegah serangan rainbow table.',
           b: 'Padding adalah penambahan bit agar panjang blok enkripsi sesuai standar cipher.',
@@ -135,8 +161,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Sharding adalah partisi horisontal basis data lintas server.',
         },
       },
-      verification: { method: 'cross_source', notes: 'NIST SP 800-63B Password Storage Guidelines' },
-      sources: [{ title: 'Password Storage Cheat Sheet OWASP', url: null, accessed_at: '2026-11-08' }],
+      verification: {
+        method: 'cross_source',
+        notes: 'NIST SP 800-63B Password Storage Guidelines',
+      },
+      sources: [
+        { title: 'Password Storage Cheat Sheet OWASP', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-05-006',
@@ -153,7 +184,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Stored XSS (Persistent XSS) terjadi ketika muatan berbahaya (payload script) disimpan secara permanen di database instansi, kemudian dirender ke peramban para pengunjung tanpa sanitasi/escaping.',
+        summary:
+          'Stored XSS (Persistent XSS) terjadi ketika muatan berbahaya (payload script) disimpan secara permanen di database instansi, kemudian dirender ke peramban para pengunjung tanpa sanitasi/escaping.',
         per_option: {
           a: 'Reflected XSS terjadi saat skrip dipantulkan langsung dari parameter URL tanpa disimpan di DB.',
           b: 'Benar; Stored XSS bersifat persisten di basis data dan berdampak pada seluruh pengguna yang melihat konten.',
@@ -163,7 +195,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Klasifikasi XSS OWASP' },
-      sources: [{ title: 'The Web Application Hacker\'s Handbook', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: "The Web Application Hacker's Handbook", url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-05-007',
@@ -180,7 +214,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Web Application Firewall (WAF) menganalisis payload protokol HTTP/HTTPS pada Layer 7 secara mendalam untuk memblokir pola serangan berbasis web seperti SQLi, XSS, dan manipulasi header.',
+        summary:
+          'Web Application Firewall (WAF) menganalisis payload protokol HTTP/HTTPS pada Layer 7 secara mendalam untuk memblokir pola serangan berbasis web seperti SQLi, XSS, dan manipulasi header.',
         per_option: {
           a: 'Packet filtering hanya memeriksa IP dan port pada Layer 3 dan 4.',
           b: 'Benar; WAF dirancang spesifik untuk inspeksi Layer 7 aplikasi web.',
@@ -189,7 +224,10 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'DHCP relay meneruskan broadcast DHCP antar subnet.',
         },
       },
-      verification: { method: 'cross_source', notes: 'NIST Special Publication 800-44 Securing Public Web Servers' },
+      verification: {
+        method: 'cross_source',
+        notes: 'NIST Special Publication 800-44 Securing Public Web Servers',
+      },
       sources: [{ title: 'Firewalls and Internet Security', url: null, accessed_at: '2026-11-08' }],
     },
     {
@@ -207,7 +245,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'AES (Advanced Encryption Standard, FIPS 197) dengan ukuran kunci 128, 192, atau 256 bit adalah standar emas enkripsi simetris saat ini. DES, RC4, MD5, dan SHA-1 sudah usang dan rentan kriptoanalisis.',
+        summary:
+          'AES (Advanced Encryption Standard, FIPS 197) dengan ukuran kunci 128, 192, atau 256 bit adalah standar emas enkripsi simetris saat ini. DES, RC4, MD5, dan SHA-1 sudah usang dan rentan kriptoanalisis.',
         per_option: {
           a: 'DES memiliki ukuran kunci 56-bit yang sudah sangat rentan brute-force.',
           b: 'MD5 adalah fungsi hash satu arah yang sudah rusak (collision-vulnerable), bukan enkripsi.',
@@ -216,7 +255,10 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'SHA-1 adalah fungsi hash yang sudah ditinggalkan karena kelemahan kolisi.',
         },
       },
-      verification: { method: 'cross_source', notes: 'FIPS PUB 197 Advanced Encryption Standard (AES)' },
+      verification: {
+        method: 'cross_source',
+        notes: 'FIPS PUB 197 Advanced Encryption Standard (AES)',
+      },
       sources: [{ title: 'NIST Cryptographic Standards', url: null, accessed_at: '2026-11-08' }],
     },
     {
@@ -234,7 +276,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'DDoS (Distributed Denial of Service) melancarkan banjir trafik terkoordinasi dari jaringan komputer terinfeksi (botnet) untuk menghabiskan kapasitas jaringan atau komputasi target sehingga pengguna yang sah tidak dapat mengakses layanan.',
+        summary:
+          'DDoS (Distributed Denial of Service) melancarkan banjir trafik terkoordinasi dari jaringan komputer terinfeksi (botnet) untuk menghabiskan kapasitas jaringan atau komputasi target sehingga pengguna yang sah tidak dapat mengakses layanan.',
         per_option: {
           a: 'Phishing adalah rekayasa sosial untuk memancing korban memberikan kredensial.',
           b: 'Benar; DDoS memanfaatkan jaringan terdistribusi untuk melumpuhkan ketersediaan sistem.',
@@ -244,7 +287,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'NIST Cyber Incident Response' },
-      sources: [{ title: 'Understanding DDoS Attacks and Defenses', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Understanding DDoS Attacks and Defenses', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-05-010',
@@ -253,15 +298,25 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Penerapan autentikasi multifaktor (Multi-Factor Authentication / MFA) pada akun portal ASN mensyaratkan penggunaan minimal dua dari tiga kategori faktor yang berbeda. Manakah pasangan faktor autentikasi yang SAH memenuhi kriteria MFA?',
       options: [
-        { option_id: 'a', text: 'Kata sandi akun dan PIN 6-digit (keduanya merupakan faktor pengetahuan / something you know)' },
-        { option_id: 'b', text: 'Kata sandi akun (something you know) dan token OTP ponsel / kunci keamanan hardware (something you have)' },
+        {
+          option_id: 'a',
+          text: 'Kata sandi akun dan PIN 6-digit (keduanya merupakan faktor pengetahuan / something you know)',
+        },
+        {
+          option_id: 'b',
+          text: 'Kata sandi akun (something you know) dan token OTP ponsel / kunci keamanan hardware (something you have)',
+        },
         { option_id: 'c', text: 'Nama ibu kandung dan tanggal lahir' },
         { option_id: 'd', text: 'Dua buah pertanyaan keamanan yang berbeda' },
-        { option_id: 'e', text: 'Kunci USB flashdisk dan kartu smartcard (keduanya faktor kepemilikan)' },
+        {
+          option_id: 'e',
+          text: 'Kunci USB flashdisk dan kartu smartcard (keduanya faktor kepemilikan)',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'MFA sejati mewajibkan kombinasi dari minimal 2 kategori faktor yang BERBEDA: 1. Pengetahuan (something you know: password/PIN), 2. Kepemilikan (something you have: OTP token/smartphone), 3. Karakteristik biometrik (something you are: sidik jari/wajah). Menggabungkan dua hal dari kategori yang sama bukan MFA sejati.',
+        summary:
+          'MFA sejati mewajibkan kombinasi dari minimal 2 kategori faktor yang BERBEDA: 1. Pengetahuan (something you know: password/PIN), 2. Kepemilikan (something you have: OTP token/smartphone), 3. Karakteristik biometrik (something you are: sidik jari/wajah). Menggabungkan dua hal dari kategori yang sama bukan MFA sejati.',
         per_option: {
           a: 'Password dan PIN sama-sama berada dalam kategori "something you know".',
           b: 'Benar; kombinasi "something you know" (password) dan "something you have" (OTP hardware/smartphone) adalah MFA sah.',
@@ -270,8 +325,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Dua perangkat keras sama-sama kategori kepemilikan.',
         },
       },
-      verification: { method: 'cross_source', notes: 'NIST SP 800-63B Multi-Factor Authentication Requirements' },
-      sources: [{ title: 'NIST Digital Identity Guidelines', url: null, accessed_at: '2026-11-08' }],
+      verification: {
+        method: 'cross_source',
+        notes: 'NIST SP 800-63B Multi-Factor Authentication Requirements',
+      },
+      sources: [
+        { title: 'NIST Digital Identity Guidelines', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-05-011',
@@ -280,15 +340,28 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Perbedaan operasional mendasar antara Intrusion Detection System (IDS) dan Intrusion Prevention System (IPS) pada pengamanan jaringan pusat data instansi adalah...',
       options: [
-        { option_id: 'a', text: 'IDS dipasang secara inline dan aktif memblokir paket berbahaya, sedangkan IPS hanya memonitor dan mengirimkan alert notifikasi' },
-        { option_id: 'b', text: 'IDS bersifat pasif memonitor dan mengirimkan peringatan (alert), sedangkan IPS dipasang secara inline dan secara aktif memblokir/menghentikan paket serangan yang terdeteksi' },
-        { option_id: 'c', text: 'IDS hanya berjalan pada sistem operasi Windows, sedangkan IPS hanya untuk Linux' },
+        {
+          option_id: 'a',
+          text: 'IDS dipasang secara inline dan aktif memblokir paket berbahaya, sedangkan IPS hanya memonitor dan mengirimkan alert notifikasi',
+        },
+        {
+          option_id: 'b',
+          text: 'IDS bersifat pasif memonitor dan mengirimkan peringatan (alert), sedangkan IPS dipasang secara inline dan secara aktif memblokir/menghentikan paket serangan yang terdeteksi',
+        },
+        {
+          option_id: 'c',
+          text: 'IDS hanya berjalan pada sistem operasi Windows, sedangkan IPS hanya untuk Linux',
+        },
         { option_id: 'd', text: 'IDS tidak memerlukan aturan signature sama sekali' },
-        { option_id: 'e', text: 'IPS hanya dapat mendeteksi virus file, bukan lalu lintas jaringan' },
+        {
+          option_id: 'e',
+          text: 'IPS hanya dapat mendeteksi virus file, bukan lalu lintas jaringan',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'IDS (Detection) bersifat pasif mendengarkan lalu lintas (via span/mirror port) dan menghasilkan notifikasi alert. IPS (Prevention) ditempatkan inline di jalur lalu lintas utama sehingga dapat langsung menjatuhkan (drop/block) paket serangan sebelum mencapai server target.',
+        summary:
+          'IDS (Detection) bersifat pasif mendengarkan lalu lintas (via span/mirror port) dan menghasilkan notifikasi alert. IPS (Prevention) ditempatkan inline di jalur lalu lintas utama sehingga dapat langsung menjatuhkan (drop/block) paket serangan sebelum mencapai server target.',
         per_option: {
           a: 'Terbalik; IPS yang inline dan aktif memblokir, bukan IDS.',
           b: 'Benar; IDS pasif mencatat/memberi peringatan, IPS inline aktif memutus/memblokir serangan.',
@@ -298,7 +371,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'NIST SP 800-94 Guide to IDPS' },
-      sources: [{ title: 'Network Intrusion Detection and Prevention', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Network Intrusion Detection and Prevention',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-05-012',
@@ -315,7 +394,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Principle of Least Privilege (PoLP) memastikan bahwa hak akses pengguna atau sistem dibatasi hanya pada hal yang benar-benar esensial, meminimalkan potensi dampak kerusakan jika akun tersebut disusupi.',
+        summary:
+          'Principle of Least Privilege (PoLP) memastikan bahwa hak akses pengguna atau sistem dibatasi hanya pada hal yang benar-benar esensial, meminimalkan potensi dampak kerusakan jika akun tersebut disusupi.',
         per_option: {
           a: 'Defense in Depth adalah strategi pengamanan berlapis multi-layer.',
           b: 'Security through obscurity adalah pengamanan semu dengan menyembunyikan desain.',
@@ -324,8 +404,17 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Zero Trust adalah paradigma tidak mempercayai entitas mana pun tanpa verifikasi kontinu.',
         },
       },
-      verification: { method: 'cross_source', notes: 'Saltzer and Schroeder Basic Principles of Information Security' },
-      sources: [{ title: 'The Protection of Information in Computer Systems', url: null, accessed_at: '2026-11-08' }],
+      verification: {
+        method: 'cross_source',
+        notes: 'Saltzer and Schroeder Basic Principles of Information Security',
+      },
+      sources: [
+        {
+          title: 'The Protection of Information in Computer Systems',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-05-013',
@@ -342,7 +431,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Honeypot adalah sistem jebakan yang dirancang menyerupai server produksi bernilai tinggi tetapi tidak memiliki data sensitif asli. Setiap interaksi ke honeypot dicatat sebagai aktivitas mencurigakan untuk peringatan dini keamanan.',
+        summary:
+          'Honeypot adalah sistem jebakan yang dirancang menyerupai server produksi bernilai tinggi tetapi tidak memiliki data sensitif asli. Setiap interaksi ke honeypot dicatat sebagai aktivitas mencurigakan untuk peringatan dini keamanan.',
         per_option: {
           a: 'DMZ adalah subnet terisolasi untuk menempatkan server publik yang sah.',
           b: 'Benar; Honeypot adalah sistem umpan bagi penyerang siber.',
@@ -352,7 +442,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'NIST HoneyNet & Deception Technologies' },
-      sources: [{ title: 'Virtual Honeypots (Provos & Holz)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Virtual Honeypots (Provos & Holz)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
   ],
 
@@ -373,7 +465,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Kapasitas efektif RAID 5 dihitung dengan rumus: (N - 1) x Kapasitas Disk, di mana satu disk dialokasikan ekuivalen untuk distributed parity. Untuk 4 disk x 2 TB, usable capacity = (4 - 1) x 2 TB = 6 TB.',
+        summary:
+          'Kapasitas efektif RAID 5 dihitung dengan rumus: (N - 1) x Kapasitas Disk, di mana satu disk dialokasikan ekuivalen untuk distributed parity. Untuk 4 disk x 2 TB, usable capacity = (4 - 1) x 2 TB = 6 TB.',
         per_option: {
           a: '2 TB adalah kapasitas satu disk tunggal.',
           b: '4 TB adalah kapasitas RAID 1 atau RAID 10 (50% dari total).',
@@ -388,7 +481,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         solver_id: 'raid-calc',
         params: { level: '5', disk_count: 4, disk_size: 2 },
       },
-      sources: [{ title: 'Storage Area Network Fundamentals', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Storage Area Network Fundamentals', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-06-002',
@@ -405,7 +500,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Hypervisor Tipe 1 (Bare-Metal) diinstal langsung pada hardware fisik server untuk kinerja dan stabilitas enterprise maksimal. Hypervisor Tipe 2 (Hosted, seperti VirtualBox) berjalan sebagai aplikasi di atas OS host.',
+        summary:
+          'Hypervisor Tipe 1 (Bare-Metal) diinstal langsung pada hardware fisik server untuk kinerja dan stabilitas enterprise maksimal. Hypervisor Tipe 2 (Hosted, seperti VirtualBox) berjalan sebagai aplikasi di atas OS host.',
         per_option: {
           a: 'Benar; Hypervisor Tipe 1 beroperasi langsung di atas hardware tanpa sistem operasi perantara.',
           b: 'Hypervisor Tipe 2 memerlukan OS host pendahulu (seperti Windows atau Linux desktop).',
@@ -415,7 +511,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Konsep Virtualisasi Sistem Komputer' },
-      sources: [{ title: 'Virtualization Essentials (Matthew Portnoy)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Virtualization Essentials (Matthew Portnoy)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-06-003',
@@ -424,15 +526,22 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'mudah',
       stem: 'Perbedaan arsitektur mendasar antara Kontainer Docker dan Virtual Machine (VM) konvensional adalah...',
       options: [
-        { option_id: 'a', text: 'Kontainer menjalankan kernel sistem operasinya sendiri secara terpisah' },
-        { option_id: 'b', text: 'Kontainer berbagi (sharing) kernel sistem operasi host dan mengisolasi proses via namespace/cgroups, sehingga jauh lebih ringan dan cepat booting' },
+        {
+          option_id: 'a',
+          text: 'Kontainer menjalankan kernel sistem operasinya sendiri secara terpisah',
+        },
+        {
+          option_id: 'b',
+          text: 'Kontainer berbagi (sharing) kernel sistem operasi host dan mengisolasi proses via namespace/cgroups, sehingga jauh lebih ringan dan cepat booting',
+        },
         { option_id: 'c', text: 'Virtual Machine tidak membutuhkan alokasi memori RAM' },
         { option_id: 'd', text: 'Kontainer hanya dapat dijalankan pada komputer mainframe' },
         { option_id: 'e', text: 'Virtual Machine tidak dapat dihubungkan ke jaringan internet' },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Kontainer mengemas kode dan dependensinya serta berbagi kernel Linux host melalui namespace dan cgroups, sehingga ukurannya megabyte dan booting dalam hitungan detik. VM memuat guest OS lengkap berukuran gigabyte.',
+        summary:
+          'Kontainer mengemas kode dan dependensinya serta berbagi kernel Linux host melalui namespace dan cgroups, sehingga ukurannya megabyte dan booting dalam hitungan detik. VM memuat guest OS lengkap berukuran gigabyte.',
         per_option: {
           a: 'Salah; VM yang memiliki guest OS kernel sendiri, kontainer berbagi kernel host.',
           b: 'Benar; kontainer berbagi kernel host dan sangat efisien dalam penggunaan sumber daya.',
@@ -442,7 +551,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Docker Architecture Overview' },
-      sources: [{ title: 'Docker Deep Dive (Nigel Poulton)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Docker Deep Dive (Nigel Poulton)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-06-004',
@@ -459,7 +570,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Pod adalah unit terkecil dan paling mendasar dalam Kubernetes. Satu Pod dapat berisi satu kontainer utama (atau kontainer sidecar pendukung) yang berbagi alamat IP dan volume penyimpanan yang sama.',
+        summary:
+          'Pod adalah unit terkecil dan paling mendasar dalam Kubernetes. Satu Pod dapat berisi satu kontainer utama (atau kontainer sidecar pendukung) yang berbagi alamat IP dan volume penyimpanan yang sama.',
         per_option: {
           a: 'Cluster adalah kumpulan seluruh node mesin master dan worker.',
           b: 'Node adalah mesin pekerja fisik atau virtual tempat pod berjalan.',
@@ -469,7 +581,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Kubernetes Core Concepts Documentation' },
-      sources: [{ title: 'Kubernetes in Action (Marko Luksa)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Kubernetes in Action (Marko Luksa)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-06-005',
@@ -486,7 +600,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'SaaS (Software as a Service) menyediakan aplikasi lengkap siap pakai yang di-host oleh penyedia layanan cloud (contoh: Google Workspace, Microsoft 365, aplikasi webmail SPBE siap pakai).',
+        summary:
+          'SaaS (Software as a Service) menyediakan aplikasi lengkap siap pakai yang di-host oleh penyedia layanan cloud (contoh: Google Workspace, Microsoft 365, aplikasi webmail SPBE siap pakai).',
         per_option: {
           a: 'IaaS menyediakan virtual machine, storage, dan jaringan mentah (instansi mengelola OS dan aplikasi).',
           b: 'Benar; aplikasi webmail siap pakai adalah model SaaS.',
@@ -513,7 +628,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Auto-scaling memantau metrik performa (seperti utilisasi CPU atau antrean request) dan secara otomatis menyesuaikan jumlah instance server aktif secara elastis untuk menjaga stabilitas layanan dan efisiensi biaya.',
+        summary:
+          'Auto-scaling memantau metrik performa (seperti utilisasi CPU atau antrean request) dan secara otomatis menyesuaikan jumlah instance server aktif secara elastis untuk menjaga stabilitas layanan dan efisiensi biaya.',
         per_option: {
           a: 'Benar; Auto-Scaling menambah dan mengurangi jumlah node instance server secara otomatis.',
           b: 'Static provisioning memesan kapasitas tetap tanpa penyesuaian dinamis.',
@@ -523,7 +639,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Cloud Architecture Patterns' },
-      sources: [{ title: 'Architecting for the Cloud: AWS Best Practices', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Architecting for the Cloud: AWS Best Practices',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-06-007',
@@ -540,7 +662,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Infrastructure as Code (IaC) mendefinisikan infrastruktur cloud melalui berkas deklaratif teks (seperti file .tf Terraform), memungkinkan reproduktibilitas infrastruktur yang konsisten dan bebas kesalahan manual.',
+        summary:
+          'Infrastructure as Code (IaC) mendefinisikan infrastruktur cloud melalui berkas deklaratif teks (seperti file .tf Terraform), memungkinkan reproduktibilitas infrastruktur yang konsisten dan bebas kesalahan manual.',
         per_option: {
           a: 'SaaS adalah model distribusi software siap pakai.',
           b: 'Benar; Infrastructure as Code (IaC) mengelola infrastruktur via berkas kode terversi.',
@@ -550,7 +673,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'DevOps Handbook: Infrastructure as Code' },
-      sources: [{ title: 'Terraform: Up and Running (Yevgeniy Brikman)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Terraform: Up and Running (Yevgeniy Brikman)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-06-008',
@@ -567,7 +696,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Instruksi `CMD` (atau ENTRYPOINT) menentukan perintah bawaan yang dieksekusi saat container instance dijalankan dari image (contoh: `CMD ["node", "server.js"]`).',
+        summary:
+          'Instruksi `CMD` (atau ENTRYPOINT) menentukan perintah bawaan yang dieksekusi saat container instance dijalankan dari image (contoh: `CMD ["node", "server.js"]`).',
         per_option: {
           a: 'FROM menentukan base image awal yang digunakan.',
           b: 'COPY menyalin berkas lokal ke dalam filesystem image kontainer.',
@@ -577,7 +707,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Dockerfile Best Practices Reference' },
-      sources: [{ title: 'Docker Documentation', url: 'https://docs.docker.com', accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Docker Documentation',
+          url: 'https://docs.docker.com',
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-06-009',
@@ -594,7 +730,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'RAID 1 bekerja dengan cara mirroring (pencerminan 1:1) di mana setiap blok data ditulis secara identik ke dua disk fisik, menghasilkan redundansi 100% dengan kapasitas 50% dari total gabungan disk.',
+        summary:
+          'RAID 1 bekerja dengan cara mirroring (pencerminan 1:1) di mana setiap blok data ditulis secara identik ke dua disk fisik, menghasilkan redundansi 100% dengan kapasitas 50% dari total gabungan disk.',
         per_option: {
           a: 'RAID 0 adalah striping murni tanpa toleransi kesalahan (zero redundancy).',
           b: 'Benar; RAID 1 adalah teknik disk mirroring.',
@@ -604,7 +741,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Standard RAID Levels Overview' },
-      sources: [{ title: 'Computer Architecture: A Quantitative Approach', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Computer Architecture: A Quantitative Approach',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-06-010',
@@ -613,15 +756,25 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Dalam model komputasi awan Platform as a Service (PaaS), komponen arsitektur manakah yang menjadi tanggung jawab instansi pemerintah sebagai pengguna layanan?',
       options: [
-        { option_id: 'a', text: 'Perawatan fisik server, pendingin ruangan, dan kelistrikan data center' },
-        { option_id: 'b', text: 'Pembaruan (patching) firmware hypervisor dan sistem operasi host cloud' },
-        { option_id: 'c', text: 'Kode aplikasi, konfigurasi akses data, dan manajemen kredensial akun pengguna' },
+        {
+          option_id: 'a',
+          text: 'Perawatan fisik server, pendingin ruangan, dan kelistrikan data center',
+        },
+        {
+          option_id: 'b',
+          text: 'Pembaruan (patching) firmware hypervisor dan sistem operasi host cloud',
+        },
+        {
+          option_id: 'c',
+          text: 'Kode aplikasi, konfigurasi akses data, dan manajemen kredensial akun pengguna',
+        },
         { option_id: 'd', text: 'Pemasangan kabel fiber optic antar rak server di data center' },
         { option_id: 'e', text: 'Penggantian modul RAM fisik server yang rusak' },
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Pada model PaaS, penyedia cloud mengurus infrastruktur fisik, hardware, dan OS runtime platform, sedangkan instansi pengguna bertanggung jawab penuh atas data yang disimpan dan kode aplikasi yang di-deploy.',
+        summary:
+          'Pada model PaaS, penyedia cloud mengurus infrastruktur fisik, hardware, dan OS runtime platform, sedangkan instansi pengguna bertanggung jawab penuh atas data yang disimpan dan kode aplikasi yang di-deploy.',
         per_option: {
           a: 'Fasilitas fisik data center adalah tanggung jawab penyedia cloud.',
           b: 'Patching hypervisor/host OS adalah tanggung jawab penyedia cloud pada PaaS.',
@@ -631,7 +784,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Cloud Shared Responsibility Model' },
-      sources: [{ title: 'Cloud Security Alliance (CSA) Guidance', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Cloud Security Alliance (CSA) Guidance', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-06-011',
@@ -648,7 +803,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Karena Pod bersifat ephemeral (dapat mati dan berganti IP sewaktu-waktu), Kubernetes menggunakan objek `Service` untuk menyediakan alamat IP virtual dan DNS stabil yang mendistribusikan lalu lintas ke pod-pod yang aktif.',
+        summary:
+          'Karena Pod bersifat ephemeral (dapat mati dan berganti IP sewaktu-waktu), Kubernetes menggunakan objek `Service` untuk menyediakan alamat IP virtual dan DNS stabil yang mendistribusikan lalu lintas ke pod-pod yang aktif.',
         per_option: {
           a: 'Benar; Service menyediakan titik akhir jaringan dan load balancing stabil untuk Pod.',
           b: 'Deployment mengelola deklarasi pembaruan dan rollback Pod.',
@@ -658,7 +814,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Kubernetes Networking Concepts' },
-      sources: [{ title: 'Kubernetes Documentation', url: 'https://kubernetes.io', accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Kubernetes Documentation',
+          url: 'https://kubernetes.io',
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-06-012',
@@ -667,15 +829,25 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'mudah',
       stem: 'Perbedaan operasional utama antara Snapshot VM dan Backup Mandiri (Full Backup) pada lingkungan virtualisasi data center pemerintah adalah...',
       options: [
-        { option_id: 'a', text: 'Snapshot menyimpan salinan independen di data center berbeda, sedangkan backup tidak' },
-        { option_id: 'b', text: 'Snapshot adalah status point-in-time pada storage lokal yang bergantung pada disk induk (bukan salinan mandiri), sedangkan Backup adalah salinan berkas independen penuh yang dapat disimpan di media terpisah' },
+        {
+          option_id: 'a',
+          text: 'Snapshot menyimpan salinan independen di data center berbeda, sedangkan backup tidak',
+        },
+        {
+          option_id: 'b',
+          text: 'Snapshot adalah status point-in-time pada storage lokal yang bergantung pada disk induk (bukan salinan mandiri), sedangkan Backup adalah salinan berkas independen penuh yang dapat disimpan di media terpisah',
+        },
         { option_id: 'c', text: 'Snapshot hanya dapat dibuat saat server dimatikan secara total' },
         { option_id: 'd', text: 'Backup tidak dapat dipulihkan jika sistem mengalami kerusakan' },
-        { option_id: 'e', text: 'Snapshot membutuhkan waktu pembuatan berjam-jam sedangkan backup instan' },
+        {
+          option_id: 'e',
+          text: 'Snapshot membutuhkan waktu pembuatan berjam-jam sedangkan backup instan',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Snapshot bukanlah backup independen; snapshot melacak perubahan delta dari disk dasar pada storage yang sama. Jika disk induk rusak, snapshot ikut hilang. Backup membuat salinan utuh terisolasi yang aman dipindahkan ke lokasi lain.',
+        summary:
+          'Snapshot bukanlah backup independen; snapshot melacak perubahan delta dari disk dasar pada storage yang sama. Jika disk induk rusak, snapshot ikut hilang. Backup membuat salinan utuh terisolasi yang aman dipindahkan ke lokasi lain.',
         per_option: {
           a: 'Salah; snapshot bergantung pada storage disk lokal server asalnya.',
           b: 'Benar; snapshot adalah penanda delta perubahan lokal, backup adalah salinan independen.',
@@ -685,7 +857,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'VMware & KVM Backup Best Practices' },
-      sources: [{ title: 'Disaster Recovery and Virtualization', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Disaster Recovery and Virtualization', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-06-013',
@@ -702,7 +876,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Blue-Green Deployment menyiapkan dua lingkungan produksi identik (misal Blue=aktif, Green=rilis baru). Setelah rilis baru di Green lolos uji, load balancer memindahkan lalu lintas ke Green seketika dengan rollback yang sangat cepat jika ada kendala.',
+        summary:
+          'Blue-Green Deployment menyiapkan dua lingkungan produksi identik (misal Blue=aktif, Green=rilis baru). Setelah rilis baru di Green lolos uji, load balancer memindahkan lalu lintas ke Green seketika dengan rollback yang sangat cepat jika ada kendala.',
         per_option: {
           a: 'Benar; Blue-Green Deployment mengalihkan trafik penuh seketika antar dua environment paralel.',
           b: 'Canary deployment mengalirkan sebagian kecil persentase trafik (misal 5%) ke versi baru terlebih dahulu.',
@@ -712,7 +887,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Continuous Delivery Deployment Patterns' },
-      sources: [{ title: 'Continuous Delivery (Jez Humble)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Continuous Delivery (Jez Humble)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
   ],
 
@@ -733,7 +910,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Fact Table menyimpan metrik numerik kuantitatif (measures) dari suatu peristiwa proses bisnis serta foreign keys yang menghubungkannya ke dimensi pendukung (seperti Waktu, Instansi, Pemohon).',
+        summary:
+          'Fact Table menyimpan metrik numerik kuantitatif (measures) dari suatu peristiwa proses bisnis serta foreign keys yang menghubungkannya ke dimensi pendukung (seperti Waktu, Instansi, Pemohon).',
         per_option: {
           a: 'Tabel Dimensi menyimpan konteks deskriptif (siapa, di mana, kapan, apa jenisnya).',
           b: 'Benar; Fact Table menyimpan ukuran numerik transaksi bisnis.',
@@ -743,7 +921,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'The Data Warehouse Toolkit (Ralph Kimball)' },
-      sources: [{ title: 'Kimball Dimensional Modeling Techniques', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Kimball Dimensional Modeling Techniques', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-07-002',
@@ -760,7 +940,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Supervised Learning menggunakan pasangan fitur input dan target label kebenaran (ground truth) untuk melatih model klasifikasi atau regresi. Unsupervised learning bekerja tanpa label target (seperti clustering).',
+        summary:
+          'Supervised Learning menggunakan pasangan fitur input dan target label kebenaran (ground truth) untuk melatih model klasifikasi atau regresi. Unsupervised learning bekerja tanpa label target (seperti clustering).',
         per_option: {
           a: 'Benar; adanya label target historis mendefinisikan Supervised Learning.',
           b: 'Unsupervised learning mencari pola tersembunyi tanpa label target.',
@@ -770,7 +951,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Prinsip Machine Learning Dasar' },
-      sources: [{ title: 'Pattern Recognition and Machine Learning (Bishop)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Pattern Recognition and Machine Learning (Bishop)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-07-003',
@@ -787,7 +974,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Proses ETL: Extract (mengekstrak data dari berbagai sumber), Transform (membersihkan, menstandarisasi, dan mengubah data), Load (memuat data siap saji ke gudang data tujuan).',
+        summary:
+          'Proses ETL: Extract (mengekstrak data dari berbagai sumber), Transform (membersihkan, menstandarisasi, dan mengubah data), Load (memuat data siap saji ke gudang data tujuan).',
         per_option: {
           a: 'Extract adalah proses penarikan data mentah dari sistem sumber.',
           b: 'Benar; Transform adalah tahap pembersihan, validasi format, dan harmonisasi data.',
@@ -797,7 +985,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'ETL Pipeline Architecture' },
-      sources: [{ title: 'Building the Data Warehouse (W.H. Inmon)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Building the Data Warehouse (W.H. Inmon)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-07-004',
@@ -814,7 +1004,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Overfitting terjadi saat model terlalu kompleks dan menghafal noise data training secara berlebihan (high variance, low bias), sehingga kehilangan kemampuan generalisasi pada data nyata di masa depan.',
+        summary:
+          'Overfitting terjadi saat model terlalu kompleks dan menghafal noise data training secara berlebihan (high variance, low bias), sehingga kehilangan kemampuan generalisasi pada data nyata di masa depan.',
         per_option: {
           a: 'Underfitting terjadi saat model terlalu sederhana dan tidak mampu menangkap pola dasar (high bias).',
           b: 'Benar; Overfitting adalah ketidakmampuan model melakukan generalisasi pada data baru.',
@@ -824,7 +1015,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Bias-Variance Tradeoff in Machine Learning' },
-      sources: [{ title: 'Hands-On Machine Learning (Aurelien Geron)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Hands-On Machine Learning (Aurelien Geron)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-07-005',
@@ -841,7 +1038,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Recall = TP / (TP + FN). Recall mengukur proporsi kasus positif riil yang berhasil ditangkap oleh model. Jika meminimalkan false negative (kasus lolosnya berkas palsu) adalah prioritas tertinggi, maka Recall adalah metrik utama.',
+        summary:
+          'Recall = TP / (TP + FN). Recall mengukur proporsi kasus positif riil yang berhasil ditangkap oleh model. Jika meminimalkan false negative (kasus lolosnya berkas palsu) adalah prioritas tertinggi, maka Recall adalah metrik utama.',
         per_option: {
           a: 'Precision mengukur proporsi prediksi positif yang benar-benar akurat (TP / (TP + FP)).',
           b: 'Benar; Recall mengukur seberapa lengkap model menjaring seluruh kasus positif sesungguhnya.',
@@ -851,7 +1049,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Confusion Matrix Metrics Evaluation' },
-      sources: [{ title: 'Machine Learning Yearning (Andrew Ng)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Machine Learning Yearning (Andrew Ng)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-07-006',
@@ -860,15 +1060,25 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Perbedaan karakteristik pemodelan dimensional antara Skema Bintang (Star Schema) dan Skema Kepingan Salju (Snowflake Schema) pada Data Warehouse adalah...',
       options: [
-        { option_id: 'a', text: 'Star schema menormalisasi tabel dimensi, sedangkan snowflake mendenormalisasi tabel fakta' },
-        { option_id: 'b', text: 'Star schema mendenormalisasi tabel dimensi untuk kesederhanaan dan performa kueri kencang, sedangkan Snowflake menormalisasi tabel dimensi menjadi hierarki relasi 3NF' },
+        {
+          option_id: 'a',
+          text: 'Star schema menormalisasi tabel dimensi, sedangkan snowflake mendenormalisasi tabel fakta',
+        },
+        {
+          option_id: 'b',
+          text: 'Star schema mendenormalisasi tabel dimensi untuk kesederhanaan dan performa kueri kencang, sedangkan Snowflake menormalisasi tabel dimensi menjadi hierarki relasi 3NF',
+        },
         { option_id: 'c', text: 'Star schema tidak memiliki foreign key' },
         { option_id: 'd', text: 'Snowflake schema hanya dapat memuat tepat satu tabel fakta saja' },
-        { option_id: 'e', text: 'Star schema hanya digunakan untuk format file spreadsheet sederhana' },
+        {
+          option_id: 'e',
+          text: 'Star schema hanya digunakan untuk format file spreadsheet sederhana',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Star schema mendenormalisasi dimensi (sedikit join, kueri cepat untuk BI). Snowflake schema menormalisasi dimensi (mengurangi redundansi data dengan memecah dimensi menjadi hierarki tabel terpisah, namun membutuhkan lebih banyak join kueri).',
+        summary:
+          'Star schema mendenormalisasi dimensi (sedikit join, kueri cepat untuk BI). Snowflake schema menormalisasi dimensi (mengurangi redundansi data dengan memecah dimensi menjadi hierarki tabel terpisah, namun membutuhkan lebih banyak join kueri).',
         per_option: {
           a: 'Terbalik; Snowflake yang menormalisasi dimensi.',
           b: 'Benar; Star Schema mendenormalisasi dimensi, Snowflake Schema menormalisasi hierarki dimensi.',
@@ -878,7 +1088,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Data Warehouse Design Principles' },
-      sources: [{ title: 'The Data Warehouse Lifecycle Toolkit', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'The Data Warehouse Lifecycle Toolkit', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-07-007',
@@ -887,15 +1099,22 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Dalam algoritma pengelompokan K-Means untuk memetakan kelompok demografi penerima bantuan daerah, langkah komputasi yang dilakukan berulang pada setiap iterasi hingga konvergen adalah...',
       options: [
-        { option_id: 'a', text: 'Mengalokasikan data ke centroid terdekat dan memperbarui posisi titik tengah (centroid) berdasarkan rata-rata anggota klaster' },
+        {
+          option_id: 'a',
+          text: 'Mengalokasikan data ke centroid terdekat dan memperbarui posisi titik tengah (centroid) berdasarkan rata-rata anggota klaster',
+        },
         { option_id: 'b', text: 'Membangun pohon keputusan acak (Random Forest)' },
-        { option_id: 'c', text: 'Menghitung bobot gradien mundur (backpropagation) pada layer jaringan saraf' },
+        {
+          option_id: 'c',
+          text: 'Menghitung bobot gradien mundur (backpropagation) pada layer jaringan saraf',
+        },
         { option_id: 'd', text: 'Mengubah seluruh data numerik menjadi teks string' },
         { option_id: 'e', text: 'Mengeliminasi separuh data yang memiliki nilai paling rendah' },
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Algoritma K-Means mengulang dua fase utama: 1. Assignment step (setiap titik data dipetakan ke centroid terdekat berdasarkan jarak Euclidean), dan 2. Update step (posisi centroid dihitung ulang sebagai mean/rata-rata seluruh titik anggota klaster).',
+        summary:
+          'Algoritma K-Means mengulang dua fase utama: 1. Assignment step (setiap titik data dipetakan ke centroid terdekat berdasarkan jarak Euclidean), dan 2. Update step (posisi centroid dihitung ulang sebagai mean/rata-rata seluruh titik anggota klaster).',
         per_option: {
           a: 'Benar; dua langkah berulang K-Means adalah penugasan klaster dan pembaruan posisi centroid.',
           b: 'Pohon keputusan adalah algoritma decision tree terarah.',
@@ -905,7 +1124,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'K-Means Clustering Algorithm' },
-      sources: [{ title: 'Data Mining: Concepts and Techniques (Han & Kamber)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Data Mining: Concepts and Techniques (Han & Kamber)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-07-008',
@@ -914,15 +1139,22 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Karakteristik arsitektur penyimpanan data yang membedakan Data Lake dari Data Warehouse relasional konvensional adalah...',
       options: [
-        { option_id: 'a', text: 'Data Lake mewajibkan pemodelan skema kaku sebelum data disimpan (Schema-on-Write)' },
-        { option_id: 'b', text: 'Data Lake dapat menampung data mentah terstruktur, semi-terstruktur, dan tidak terstruktur (seperti audio, video, teks log) dengan prinsip Schema-on-Read' },
+        {
+          option_id: 'a',
+          text: 'Data Lake mewajibkan pemodelan skema kaku sebelum data disimpan (Schema-on-Write)',
+        },
+        {
+          option_id: 'b',
+          text: 'Data Lake dapat menampung data mentah terstruktur, semi-terstruktur, dan tidak terstruktur (seperti audio, video, teks log) dengan prinsip Schema-on-Read',
+        },
         { option_id: 'c', text: 'Data Lake hanya mendukung format basis data Microsoft Access' },
         { option_id: 'd', text: 'Data Lake tidak dapat diintegrasikan dengan alat analitik BI' },
         { option_id: 'e', text: 'Data Lake mengharuskan seluruh data dihapus setiap 24 jam' },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Data Warehouse menggunakan Schema-on-Write (data harus dibersihkan dan disesuaikan skemanya sebelum disimpan). Data Lake menggunakan Schema-on-Read pada object storage raksasa, menyimpan data mentah apa adanya dalam berbagai format (JSON, Parquet, citra, dokumen).',
+        summary:
+          'Data Warehouse menggunakan Schema-on-Write (data harus dibersihkan dan disesuaikan skemanya sebelum disimpan). Data Lake menggunakan Schema-on-Read pada object storage raksasa, menyimpan data mentah apa adanya dalam berbagai format (JSON, Parquet, citra, dokumen).',
         per_option: {
           a: 'Schema-on-Write adalah prinsip Data Warehouse konvensional.',
           b: 'Benar; Data Lake menyimpan raw data multi-format dengan paradigma Schema-on-Read.',
@@ -932,7 +1164,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Data Lake vs Data Warehouse Architecture' },
-      sources: [{ title: 'Enterprise Data Lake (Inmon, O\'Neil, Fry)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: "Enterprise Data Lake (Inmon, O'Neil, Fry)",
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-07-009',
@@ -949,7 +1187,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Drill-down menavigasi data dari level agregasi tinggi ke level yang lebih detail (misal: Tahun -> Kuartal -> Bulan). Kebalikannya adalah Roll-up (agregasi ke tingkat yang lebih tinggi).',
+        summary:
+          'Drill-down menavigasi data dari level agregasi tinggi ke level yang lebih detail (misal: Tahun -> Kuartal -> Bulan). Kebalikannya adalah Roll-up (agregasi ke tingkat yang lebih tinggi).',
         per_option: {
           a: 'Roll-up merangkum data ke tingkat agregasi yang lebih tinggi.',
           b: 'Benar; Drill-down membongkar data agregat menjadi rincian hirarki yang lebih mendalam.',
@@ -959,7 +1198,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Operasi Dasar OLAP Cube' },
-      sources: [{ title: 'Data Warehousing Fundamentals (Paulraj Ponniah)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Data Warehousing Fundamentals (Paulraj Ponniah)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-07-010',
@@ -976,7 +1221,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Imputasi data (Imputation) adalah metode mengisi nilai yang kosong/hilang dengan estimasi statistik seperti nilai mean (rata-rata) atau median (nilai tengah untuk data skewed/pencilan).',
+        summary:
+          'Imputasi data (Imputation) adalah metode mengisi nilai yang kosong/hilang dengan estimasi statistik seperti nilai mean (rata-rata) atau median (nilai tengah untuk data skewed/pencilan).',
         per_option: {
           a: 'Benar; Imputasi Mean/Median adalah teknik standar mengatasi missing values numerik.',
           b: 'One-Hot Encoding digunakan untuk mengubah variabel kategori teks menjadi vektor biner.',
@@ -985,8 +1231,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Binarization mengubah nilai numerik menjadi boolean 0 atau 1 berdasarkan ambang batas.',
         },
       },
-      verification: { method: 'cross_source', notes: 'Data Preprocessing Techniques for Machine Learning' },
-      sources: [{ title: 'Feature Engineering for Machine Learning', url: null, accessed_at: '2026-11-08' }],
+      verification: {
+        method: 'cross_source',
+        notes: 'Data Preprocessing Techniques for Machine Learning',
+      },
+      sources: [
+        { title: 'Feature Engineering for Machine Learning', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-07-011',
@@ -1003,7 +1254,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Random Forest adalah model ensemble berbasis Bagging (Bootstrap Aggregating) yang melatih banyak pohon keputusan secara independen pada subset sampel acak, lalu mengambil voting terbanyak (klasifikasi) atau rata-rata (regresi).',
+        summary:
+          'Random Forest adalah model ensemble berbasis Bagging (Bootstrap Aggregating) yang melatih banyak pohon keputusan secara independen pada subset sampel acak, lalu mengambil voting terbanyak (klasifikasi) atau rata-rata (regresi).',
         per_option: {
           a: 'Benar; Random Forest adalah implementasi bagging paralel terpopuler.',
           b: 'Boosting (seperti XGBoost) melatih pohon secara sekuensial untuk memperbaiki kesalahan pohon sebelumnya.',
@@ -1013,7 +1265,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Ensemble Methods in Machine Learning' },
-      sources: [{ title: 'The Elements of Statistical Learning (Hastie, Tibshirani, Friedman)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'The Elements of Statistical Learning (Hastie, Tibshirani, Friedman)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-07-012',
@@ -1023,14 +1281,18 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       stem: 'Dalam desain dimensional data warehouse, mengapa tabel dimensi sangat dianjurkan menggunakan Kunci Pengganti buatan sistem (Surrogate Key) berupa integer sekuensial dibandingkan memakai Kunci Alami bisnis (Natural Key)?',
       options: [
         { option_id: 'a', text: 'Karena natural key dilarang oleh standar ANSI SQL' },
-        { option_id: 'b', text: 'Untuk mengisolasi gudang data dari perubahan sistem sumber operasional, meningkatkan performa join integer, dan mendukung pelacakan perubahan historis (Slowly Changing Dimensions - SCD)' },
+        {
+          option_id: 'b',
+          text: 'Untuk mengisolasi gudang data dari perubahan sistem sumber operasional, meningkatkan performa join integer, dan mendukung pelacakan perubahan historis (Slowly Changing Dimensions - SCD)',
+        },
         { option_id: 'c', text: 'Agar ukuran file tabel fakta bertambah besar secara maksimal' },
         { option_id: 'd', text: 'Karena surrogate key dapat ditebak dengan mudah oleh peretas' },
         { option_id: 'e', text: 'Untuk mencegah penggunaan kueri SELECT pada tabel fakta' },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Surrogate key (integer buatan sistem) melindungi data warehouse jika natural key di sistem operasional berubah format, mempercepat operasi join tabel (integer integer vs string), dan mutlak dibutuhkan untuk implementasi SCD Tipe 2 guna melacak riwayat perubahan atribut.',
+        summary:
+          'Surrogate key (integer buatan sistem) melindungi data warehouse jika natural key di sistem operasional berubah format, mempercepat operasi join tabel (integer integer vs string), dan mutlak dibutuhkan untuk implementasi SCD Tipe 2 guna melacak riwayat perubahan atribut.',
         per_option: {
           a: 'Natural key sepenuhnya sah dalam SQL.',
           b: 'Benar; surrogate key memberikan independensi terhadap sistem sumber dan mendukung pelacakan riwayat SCD.',
@@ -1039,7 +1301,10 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Kueri SELECT tetap berjalan normal.',
         },
       },
-      verification: { method: 'cross_source', notes: 'Surrogate Keys in Dimensional Modeling (Kimball)' },
+      verification: {
+        method: 'cross_source',
+        notes: 'Surrogate Keys in Dimensional Modeling (Kimball)',
+      },
       sources: [{ title: 'The Data Warehouse Toolkit', url: null, accessed_at: '2026-11-08' }],
     },
     {
@@ -1057,7 +1322,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Line Chart (Diagram Garis) adalah pilihan visualisasi standar terbaik untuk menunjukkan pergerakan data deret waktu (time-series), kontinuitas, dan fluktuasi tren sepanjang periode waktu.',
+        summary:
+          'Line Chart (Diagram Garis) adalah pilihan visualisasi standar terbaik untuk menunjukkan pergerakan data deret waktu (time-series), kontinuitas, dan fluktuasi tren sepanjang periode waktu.',
         per_option: {
           a: 'Pie chart hanya cocok untuk proporsi persentase bagian dari keseluruhan (maksimal 5 kategori).',
           b: 'Benar; Line Chart sangat jelas memperlihatkan dinamika tren deret waktu.',
@@ -1067,7 +1333,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Prinsip Efektivitas Visualisasi Data' },
-      sources: [{ title: 'Storytelling with Data (Cole Nussbaumer Knaflic)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Storytelling with Data (Cole Nussbaumer Knaflic)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 
@@ -1080,15 +1352,25 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Berdasarkan kerangka kerja tata kelola layanan ITIL (IT Service Management), perbedaan mendasar antara Manajemen Insiden (Incident Management) dan Manajemen Masalah (Problem Management) adalah...',
       options: [
-        { option_id: 'a', text: 'Incident menangani hardware sedangkan Problem menangani software' },
-        { option_id: 'b', text: 'Incident Management fokus memulihkan operasional layanan normal secepat mungkin bagi pengguna, sedangkan Problem Management fokus mengidentifikasi dan menganalisis akar penyebab (root cause) untuk mencegah insiden berulang' },
-        { option_id: 'c', text: 'Problem Management dilakukan oleh pengguna eksternal sedangkan Incident Management oleh pimpinan instansi' },
+        {
+          option_id: 'a',
+          text: 'Incident menangani hardware sedangkan Problem menangani software',
+        },
+        {
+          option_id: 'b',
+          text: 'Incident Management fokus memulihkan operasional layanan normal secepat mungkin bagi pengguna, sedangkan Problem Management fokus mengidentifikasi dan menganalisis akar penyebab (root cause) untuk mencegah insiden berulang',
+        },
+        {
+          option_id: 'c',
+          text: 'Problem Management dilakukan oleh pengguna eksternal sedangkan Incident Management oleh pimpinan instansi',
+        },
         { option_id: 'd', text: 'Incident Management tidak memerlukan pencatatan tiket' },
         { option_id: 'e', text: 'Problem Management selalu diselesaikan dalam hitungan menit' },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Tujuan Incident Management adalah memulihkan layanan secepat mungkin (misal dengan workaround). Tujuan Problem Management adalah mencari akar masalah (root cause analysis) dan mengeliminasi penyebab insiden secara permanen.',
+        summary:
+          'Tujuan Incident Management adalah memulihkan layanan secepat mungkin (misal dengan workaround). Tujuan Problem Management adalah mencari akar masalah (root cause analysis) dan mengeliminasi penyebab insiden secara permanen.',
         per_option: {
           a: 'Keduanya menangani baik hardware maupun software layanan.',
           b: 'Benar; Incident berorientasi pada kecepatan pemulihan, Problem berorientasi pada pencarian akar penyebab.',
@@ -1097,8 +1379,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Problem management membutuhkan investigasi mendalam yang bisa memakan waktu berhari-hari.',
         },
       },
-      verification: { method: 'cross_source', notes: 'ITIL 4 Foundation: Service Management Concepts' },
-      sources: [{ title: 'ITIL Foundation, ITIL 4 Edition (AXELOS)', url: null, accessed_at: '2026-11-08' }],
+      verification: {
+        method: 'cross_source',
+        notes: 'ITIL 4 Foundation: Service Management Concepts',
+      },
+      sources: [
+        { title: 'ITIL Foundation, ITIL 4 Edition (AXELOS)', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-08-002',
@@ -1115,7 +1402,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Product Owner adalah perwakilan pemangku kepentingan yang memiliki wewenang penuh atas visi produk, menyusun User Story, dan memprioritaskan urutan Product Backlog berdasarkan nilai manfaat publik tertinggi.',
+        summary:
+          'Product Owner adalah perwakilan pemangku kepentingan yang memiliki wewenang penuh atas visi produk, menyusun User Story, dan memprioritaskan urutan Product Backlog berdasarkan nilai manfaat publik tertinggi.',
         per_option: {
           a: 'Scrum Master bertugas memfasilitasi proses Scrum dan menghilangkan hambatan kerja (impediments).',
           b: 'Benar; Product Owner bertanggung jawab atas prioritas Product Backlog dan nilai produk.',
@@ -1124,8 +1412,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Quality Assurance memastikan kualitas pengujian perangkat lunak.',
         },
       },
-      verification: { method: 'cross_source', notes: 'The Scrum Guide 2020 oleh Ken Schwaber & Jeff Sutherland' },
-      sources: [{ title: 'Scrum Guide', url: 'https://scrumguides.org', accessed_at: '2026-11-08' }],
+      verification: {
+        method: 'cross_source',
+        notes: 'The Scrum Guide 2020 oleh Ken Schwaber & Jeff Sutherland',
+      },
+      sources: [
+        { title: 'Scrum Guide', url: 'https://scrumguides.org', accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-08-003',
@@ -1142,7 +1435,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Work Breakdown Structure (WBS) adalah dekomposisi hierarkis berorientasi hasil (deliverable-oriented) dari total cakupan pekerjaan yang harus dilaksanakan oleh tim proyek.',
+        summary:
+          'Work Breakdown Structure (WBS) adalah dekomposisi hierarkis berorientasi hasil (deliverable-oriented) dari total cakupan pekerjaan yang harus dilaksanakan oleh tim proyek.',
         per_option: {
           a: 'Gantt Chart menampilkan jadwal urutan waktu dan durasi kalender aktivitas.',
           b: 'Benar; WBS mendekomposisi ruang lingkup proyek secara hierarkis.',
@@ -1151,8 +1445,17 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'Burndown chart memantau sisa beban kerja dalam sprint.',
         },
       },
-      verification: { method: 'cross_source', notes: 'PMBOK Guide 7th Edition Project Management Institute' },
-      sources: [{ title: 'A Guide to the Project Management Body of Knowledge (PMBOK Guide)', url: null, accessed_at: '2026-11-08' }],
+      verification: {
+        method: 'cross_source',
+        notes: 'PMBOK Guide 7th Edition Project Management Institute',
+      },
+      sources: [
+        {
+          title: 'A Guide to the Project Management Body of Knowledge (PMBOK Guide)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-08-004',
@@ -1162,14 +1465,21 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       stem: 'Jalur Kritis (Critical Path) dalam diagram jaringan jadwal proyek TI didefinisikan sebagai urutan aktivitas yang...',
       options: [
         { option_id: 'a', text: 'Memiliki durasi paling pendek di antara semua jalur' },
-        { option_id: 'b', text: 'Memiliki nilai float/slack nol (zero slack) dan menentukan durasi total penyelesaian proyek paling singkat yang dimungkinkan' },
+        {
+          option_id: 'b',
+          text: 'Memiliki nilai float/slack nol (zero slack) dan menentukan durasi total penyelesaian proyek paling singkat yang dimungkinkan',
+        },
         { option_id: 'c', text: 'Memiliki risiko biaya pengadaan paling murah' },
         { option_id: 'd', text: 'Hanya berisi aktivitas pengujian sistem di akhir proyek' },
-        { option_id: 'e', text: 'Dapat ditunda pengerjaannya tanpa mempengaruhi tanggal selesai proyek' },
+        {
+          option_id: 'e',
+          text: 'Dapat ditunda pengerjaannya tanpa mempengaruhi tanggal selesai proyek',
+        },
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Critical Path adalah jalur terpanjang aktivitas dependen dari awal hingga akhir proyek yang memiliki float/slack nol. Penundaan pada aktivitas apa pun di jalur kritis akan langsung menyebabkan keterlambatan pada keseluruhan proyek.',
+        summary:
+          'Critical Path adalah jalur terpanjang aktivitas dependen dari awal hingga akhir proyek yang memiliki float/slack nol. Penundaan pada aktivitas apa pun di jalur kritis akan langsung menyebabkan keterlambatan pada keseluruhan proyek.',
         per_option: {
           a: 'Bukan paling pendek, tetapi jalur terpanjang dari segi total durasi.',
           b: 'Benar; zero slack dan keterlambatannya langsung memundurkan deadline proyek.',
@@ -1179,7 +1489,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Metode Jalur Kritis (CPM) PMBOK' },
-      sources: [{ title: 'Project Management: A Systems Approach', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Project Management: A Systems Approach', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-08-005',
@@ -1196,7 +1508,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Daily Scrum adalah pertemuan harian time-boxed 15 menit bagi tim pengembang untuk memeriksa progres menuju Sprint Goal dan mengoordinasikan rencana kerja 24 jam ke depan.',
+        summary:
+          'Daily Scrum adalah pertemuan harian time-boxed 15 menit bagi tim pengembang untuk memeriksa progres menuju Sprint Goal dan mengoordinasikan rencana kerja 24 jam ke depan.',
         per_option: {
           a: 'Sprint Planning dilakukan di awal sprint untuk merencanakan backlog.',
           b: 'Benar; Daily Scrum adalah sinkronisasi harian 15 menit.',
@@ -1206,7 +1519,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Event Resmi Scrum Guide' },
-      sources: [{ title: 'Scrum Guide 2020', url: 'https://scrumguides.org', accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'Scrum Guide 2020', url: 'https://scrumguides.org', accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-08-006',
@@ -1223,7 +1538,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Service Level Agreement (SLA) adalah kesepakatan tertulis mengenai target tingkat layanan antara penyedia dan pelanggan (misal uptime, resolusi waktu henti). OLA adalah kesepakatan antar unit internal penyedia.',
+        summary:
+          'Service Level Agreement (SLA) adalah kesepakatan tertulis mengenai target tingkat layanan antara penyedia dan pelanggan (misal uptime, resolusi waktu henti). OLA adalah kesepakatan antar unit internal penyedia.',
         per_option: {
           a: 'Benar; SLA mendefinisikan komitmen kualitas layanan kepada pengguna.',
           b: 'OLA mengatur kesepakatan antar-tim teknis internal instansi.',
@@ -1250,7 +1566,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Change Advisory Board (CAB) adalah badan penasihat lintas fungsi yang menilai risiko operasional, dampak gangguan bisnis, dan kesiapan rencana rollback sebelum mengesahkan implementasi perubahan sistem produksi.',
+        summary:
+          'Change Advisory Board (CAB) adalah badan penasihat lintas fungsi yang menilai risiko operasional, dampak gangguan bisnis, dan kesiapan rencana rollback sebelum mengesahkan implementasi perubahan sistem produksi.',
         per_option: {
           a: 'Benar; Change Advisory Board (CAB) mengevaluasi dan menyetujui permohonan perubahan sistem.',
           b: 'Service Desk bertugas sebagai titik kontak pertama penanganan insiden pengguna.',
@@ -1260,7 +1577,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'ITIL Change Enablement Practice' },
-      sources: [{ title: 'ITIL 4 Practice Guides: Change Enablement', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'ITIL 4 Practice Guides: Change Enablement',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-08-008',
@@ -1277,7 +1600,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Risk Transference (Pengalihan Risiko) memindahkan dampak kepemilikan risiko dan tanggung jawab kompensasi kerugian kepada pihak ketiga (seperti asuransi, garansi SLA vendor, atau outsourcing).',
+        summary:
+          'Risk Transference (Pengalihan Risiko) memindahkan dampak kepemilikan risiko dan tanggung jawab kompensasi kerugian kepada pihak ketiga (seperti asuransi, garansi SLA vendor, atau outsourcing).',
         per_option: {
           a: 'Mitigasi adalah mengambil tindakan preventif mengurangi kemungkinan atau dampak risiko.',
           b: 'Penghindaran adalah mengubah rencana proyek agar ancaman risiko hilang sepenuhnya.',
@@ -1287,7 +1611,9 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Manajemen Risiko Proyek ISO 31000 & PMBOK' },
-      sources: [{ title: 'PMBOK Guide: Project Risk Management', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        { title: 'PMBOK Guide: Project Risk Management', url: null, accessed_at: '2026-11-08' },
+      ],
     },
     {
       question_id: 'q-skb-08-009',
@@ -1296,7 +1622,10 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       difficulty: 'sedang',
       stem: 'Kerangka kerja tata kelola TI enterprise global yang membedakan secara tegas antara domain Tata Kelola (Governance: Evaluate, Direct, Monitor - EDM) dan domain Manajemen (Management: PBR, DSR, MEA) adalah...',
       options: [
-        { option_id: 'a', text: 'COBIT (Control Objectives for Information and Related Technologies)' },
+        {
+          option_id: 'a',
+          text: 'COBIT (Control Objectives for Information and Related Technologies)',
+        },
         { option_id: 'b', text: 'Scrum Agile' },
         { option_id: 'c', text: 'Six Sigma' },
         { option_id: 'd', text: 'TOGAF Architecture' },
@@ -1304,7 +1633,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'COBIT (khususnya COBIT 2019 / 5 oleh ISACA) menegaskan pemisahan peran: Governance (Dewan Pengarah/Pimpinan melakukan Evaluasi, Pengarahan, dan Pemantauan) vs Management (Eksekutif merencanakan, membangun, menjalankan, dan mengawasi aktivitas TI).',
+        summary:
+          'COBIT (khususnya COBIT 2019 / 5 oleh ISACA) menegaskan pemisahan peran: Governance (Dewan Pengarah/Pimpinan melakukan Evaluasi, Pengarahan, dan Pemantauan) vs Management (Eksekutif merencanakan, membangun, menjalankan, dan mengawasi aktivitas TI).',
         per_option: {
           a: 'Benar; COBIT memisahkan EDM (Governance) dan Management domain secara formal.',
           b: 'Scrum adalah kerangka kerja manajemen proyek tangkas pengembangan produk.',
@@ -1313,7 +1643,10 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
           e: 'CMMI berfokus pada tingkat kematangan proses rekayasa perangkat lunak.',
         },
       },
-      verification: { method: 'cross_source', notes: 'ISACA COBIT 2019 Framework: Governance and Management Objectives' },
+      verification: {
+        method: 'cross_source',
+        notes: 'ISACA COBIT 2019 Framework: Governance and Management Objectives',
+      },
       sources: [{ title: 'COBIT 2019 Framework (ISACA)', url: null, accessed_at: '2026-11-08' }],
     },
     {
@@ -1331,7 +1664,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Sprint Burndown Chart memetakan sisa estimasi pekerjaan pada sumbu vertikal dan hari kalender sprint pada sumbu horizontal, menunjukkan apakah tim berada di jalur yang tepat (on track) untuk menyelesaikan Sprint Goal.',
+        summary:
+          'Sprint Burndown Chart memetakan sisa estimasi pekerjaan pada sumbu vertikal dan hari kalender sprint pada sumbu horizontal, menunjukkan apakah tim berada di jalur yang tepat (on track) untuk menyelesaikan Sprint Goal.',
         per_option: {
           a: 'Benar; Burndown Chart melacak penurunan sisa beban kerja sprint harian.',
           b: 'Burnup chart melacak akumulasi pekerjaan yang telah selesai meningkat ke atas.',
@@ -1341,7 +1675,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Agile Metrics & Burndown Tracking' },
-      sources: [{ title: 'Agile Estimating and Planning (Mike Cohn)', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Agile Estimating and Planning (Mike Cohn)',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
     {
       question_id: 'q-skb-08-011',
@@ -1358,7 +1698,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'c',
       explanation: {
-        summary: 'Pada CMMI Level 3 (Defined), proses organisasi telah dibakukan secara menyeluruh (standard organization-wide processes) dan terdokumentasi rapi dalam standar prosedur operasional (SOP). Level 1 ad-hoc, Level 2 dikelola di level proyek individual.',
+        summary:
+          'Pada CMMI Level 3 (Defined), proses organisasi telah dibakukan secara menyeluruh (standard organization-wide processes) dan terdokumentasi rapi dalam standar prosedur operasional (SOP). Level 1 ad-hoc, Level 2 dikelola di level proyek individual.',
         per_option: {
           a: 'Level 1 bersifat kacau, ad-hoc, dan bergantung pada pahlawan individu.',
           b: 'Level 2 proses dikelola dan dapat diulang pada tingkat proyek spesifik.',
@@ -1385,7 +1726,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'b',
       explanation: {
-        summary: 'Segregation of Duties (SoD) adalah kontrol internal kepatuhan audit yang memisahkan wewenang antara pihak yang membuat kode (development) dan pihak yang mengoperasikan/mengakses data produksi (operations/DBA) untuk mencegah kecurangan atau kesalahan fatal.',
+        summary:
+          'Segregation of Duties (SoD) adalah kontrol internal kepatuhan audit yang memisahkan wewenang antara pihak yang membuat kode (development) dan pihak yang mengoperasikan/mengakses data produksi (operations/DBA) untuk mencegah kecurangan atau kesalahan fatal.',
         per_option: {
           a: 'SPOF adalah titik rentan tunggal yang dapat melumpuhkan keseluruhan sistem.',
           b: 'Benar; Segregation of Duties mencegah potensi konflik kepentingan dan kesalahan fatal di lingkungan produksi.',
@@ -1412,7 +1754,8 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
       ],
       answer_key: 'a',
       explanation: {
-        summary: 'Teknik 5 Whys dikembangkan oleh Sakichi Toyoda (Toyota Production System) dan diadopsi luas dalam Problem Management ITIL untuk menembus gejala luar hingga menemukan akar penyebab kegagalan sistem.',
+        summary:
+          'Teknik 5 Whys dikembangkan oleh Sakichi Toyoda (Toyota Production System) dan diadopsi luas dalam Problem Management ITIL untuk menembus gejala luar hingga menemukan akar penyebab kegagalan sistem.',
         per_option: {
           a: 'Benar; Teknik 5 Whys menanyakan pertanyaan mengapa berulang kali untuk menemukan akar masalah.',
           b: 'SWOT menganalisis kekuatan, kelemahan, peluang, dan ancaman strategis.',
@@ -1422,8 +1765,13 @@ export const SKB_PART2_QUESTIONS: Record<string, RawSkbQuestion[]> = {
         },
       },
       verification: { method: 'cross_source', notes: 'Root Cause Analysis Techniques' },
-      sources: [{ title: 'Root Cause Analysis: The Core of Problem Solving', url: null, accessed_at: '2026-11-08' }],
+      sources: [
+        {
+          title: 'Root Cause Analysis: The Core of Problem Solving',
+          url: null,
+          accessed_at: '2026-11-08',
+        },
+      ],
     },
   ],
 };
-

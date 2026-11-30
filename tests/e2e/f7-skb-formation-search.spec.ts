@@ -1,7 +1,9 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('F7 E2E: SKB IT, 10 Lab Praktik, Pembanding Formasi, Pencarian Offline, & Glosarium', () => {
-  test('E2E-16: Alur Modul SKB IT, Simulasi CAT SKB (50 Soal), dan Lab Praktik dengan Safety Notice & Rubrik (F-06)', async ({ page }) => {
+  test('E2E-16: Alur Modul SKB IT, Simulasi CAT SKB (50 Soal), dan Lab Praktik dengan Safety Notice & Rubrik (F-06)', async ({
+    page,
+  }) => {
     // 1. Masuk ke Lobi SKB
     await page.goto('./#/skb');
     await expect(page.locator('h1')).toContainText('Modul SKB IT');
@@ -64,7 +66,9 @@ test.describe('F7 E2E: SKB IT, 10 Lab Praktik, Pembanding Formasi, Pencarian Off
     await expect(page.locator('text=Solusi Model Resmi:')).toBeVisible();
   });
 
-  test('E2E-17: Pembanding Formasi: Pencocok Prodi, Muat Seed, Penilaian Worksheet, & Hapus Seed (F-08)', async ({ page }) => {
+  test('E2E-17: Pembanding Formasi: Pencocok Prodi, Muat Seed, Penilaian Worksheet, & Hapus Seed (F-08)', async ({
+    page,
+  }) => {
     await page.goto('./#/formasi');
     await expect(page.locator('h1')).toContainText('Lembar Kerja Pembanding Formasi CPNS');
 
@@ -106,7 +110,9 @@ test.describe('F7 E2E: SKB IT, 10 Lab Praktik, Pembanding Formasi, Pencarian Off
     }
   });
 
-  test('E2E-21: Pencarian Offline MiniSearch, Bookmark, Catatan, & Glosarium/FAQ (F-16, F-21)', async ({ page }) => {
+  test('E2E-21: Pencarian Offline MiniSearch, Bookmark, Catatan, & Glosarium/FAQ (F-16, F-21)', async ({
+    page,
+  }) => {
     // 1. Masuk ke Halaman Pencarian
     await page.goto('./#/pencarian');
     await expect(page.locator('h1')).toContainText('Pencarian & Konten Tersimpan');

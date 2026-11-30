@@ -59,7 +59,9 @@ export function calcSkd(input: SkdCalcInput, profile: ExamProfile): SkdCalcOutpu
   const tkpConfig = profile.subtests.find((s) => s.subtest === 'tkp');
 
   if (!twkConfig || !tiuConfig || !tkpConfig) {
-    throw new CalcValidationError('Profil ujian tidak memiliki konfigurasi lengkap untuk subtes SKD.');
+    throw new CalcValidationError(
+      'Profil ujian tidak memiliki konfigurasi lengkap untuk subtes SKD.'
+    );
   }
 
   // Hitung TWK
@@ -120,9 +122,30 @@ export function calcSkd(input: SkdCalcInput, profile: ExamProfile): SkdCalcOutpu
 
   const mockSessionResult = {
     subtest_scores: {
-      twk: { score: twkScore, max_score: twkConfig.max_score, question_count: twkConfig.question_count, answered: 0, blank: 0, correct: twkCorrect },
-      tiu: { score: tiuScore, max_score: tiuConfig.max_score, question_count: tiuConfig.question_count, answered: 0, blank: 0, correct: tiuCorrect },
-      tkp: { score: tkpScore, max_score: tkpConfig.max_score, question_count: tkpConfig.question_count, answered: 0, blank: 0, correct: null },
+      twk: {
+        score: twkScore,
+        max_score: twkConfig.max_score,
+        question_count: twkConfig.question_count,
+        answered: 0,
+        blank: 0,
+        correct: twkCorrect,
+      },
+      tiu: {
+        score: tiuScore,
+        max_score: tiuConfig.max_score,
+        question_count: tiuConfig.question_count,
+        answered: 0,
+        blank: 0,
+        correct: tiuCorrect,
+      },
+      tkp: {
+        score: tkpScore,
+        max_score: tkpConfig.max_score,
+        question_count: tkpConfig.question_count,
+        answered: 0,
+        blank: 0,
+        correct: null,
+      },
     },
     total_score: totalScore,
   };
@@ -193,9 +216,30 @@ export function rankSkbParticipants(
     const catResult = evaluateCategory(
       {
         subtest_scores: {
-          twk: { score: p.twk, max_score: 150, question_count: 30, answered: 30, blank: 0, correct: null },
-          tiu: { score: p.tiu, max_score: 175, question_count: 35, answered: 35, blank: 0, correct: null },
-          tkp: { score: p.tkp, max_score: 225, question_count: 45, answered: 45, blank: 0, correct: null },
+          twk: {
+            score: p.twk,
+            max_score: 150,
+            question_count: 30,
+            answered: 30,
+            blank: 0,
+            correct: null,
+          },
+          tiu: {
+            score: p.tiu,
+            max_score: 175,
+            question_count: 35,
+            answered: 35,
+            blank: 0,
+            correct: null,
+          },
+          tkp: {
+            score: p.tkp,
+            max_score: 225,
+            question_count: 45,
+            answered: 45,
+            blank: 0,
+            correct: null,
+          },
         },
         total_score: total,
       },
@@ -371,12 +415,7 @@ export function calcFinal(
 }
 
 export type FinalTieBreakField =
-  | 'skd_cumulative'
-  | 'tkp'
-  | 'tiu'
-  | 'twk'
-  | 'ipk'
-  | 'usia_tertinggi';
+  'skd_cumulative' | 'tkp' | 'tiu' | 'twk' | 'ipk' | 'usia_tertinggi';
 
 export interface FinalTieBreakCandidate {
   skd_cumulative: number;
@@ -395,14 +434,7 @@ export interface FinalTieBreakCandidate {
 export function compareTieBreak(
   a: FinalTieBreakCandidate,
   b: FinalTieBreakCandidate,
-  order: FinalTieBreakField[] = [
-    'skd_cumulative',
-    'tkp',
-    'tiu',
-    'twk',
-    'ipk',
-    'usia_tertinggi',
-  ]
+  order: FinalTieBreakField[] = ['skd_cumulative', 'tkp', 'tiu', 'twk', 'ipk', 'usia_tertinggi']
 ): number {
   for (const field of order) {
     if (field === 'skd_cumulative') {

@@ -26,7 +26,9 @@ export function ConfidenceBadge({ level, className = '' }: ConfidenceBadgeProps)
       aria-label={`Status keyakinan: ${label}`}
       className={`confidence-badge ${badgeClass} ${className}`.trim()}
     >
-      <span aria-hidden="true" className="confidence-icon">{icon}</span>
+      <span aria-hidden="true" className="confidence-icon">
+        {icon}
+      </span>
       <span className="confidence-label">{label}</span>
     </span>
   );

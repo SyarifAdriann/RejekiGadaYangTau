@@ -1,8 +1,16 @@
 import { describe, it, expect } from 'vitest';
 import { scoreItem, scoreSession } from '../../../src/engine/scoring';
-import { validateExamProfile, evaluateCategory, ConfigError } from '../../../src/engine/exam-profile';
+import {
+  validateExamProfile,
+  evaluateCategory,
+  ConfigError,
+} from '../../../src/engine/exam-profile';
 import { createRng } from '../../../src/engine/rng';
-import type { ExamProfile, FormationCategoryRule, QuestionCompiled } from '../../../src/schema/content';
+import type {
+  ExamProfile,
+  FormationCategoryRule,
+  QuestionCompiled,
+} from '../../../src/schema/content';
 import type { Session, SessionItem, SessionResult } from '../../../src/schema/user-data';
 import type { OptionId, Subtest } from '../../../src/schema/enums';
 import baselineProfileRaw from '../../fixtures/schema-examples/exam-profile.json';
@@ -115,7 +123,10 @@ describe('F1 Engine: Skoring dan Profil Ujian (UT-SC-*, UT-EP-*)', () => {
 
     // S-01: TWK: 30 butir, 20 benar, 5 salah, 5 kosong -> skor 100, max 150, answered 25, blank 5
     const itemsS1: SessionItem[] = [];
-    const questionsMapS1: Record<string, Pick<QuestionCompiled, 'scoring_model' | 'answer_key' | 'options' | 'subtest'>> = {};
+    const questionsMapS1: Record<
+      string,
+      Pick<QuestionCompiled, 'scoring_model' | 'answer_key' | 'options' | 'subtest'>
+    > = {};
 
     for (let i = 1; i <= 30; i++) {
       const qId = `q-twk-${i}`;
@@ -130,8 +141,10 @@ describe('F1 Engine: Skoring dan Profil Ujian (UT-SC-*, UT-EP-*)', () => {
       };
 
       let selected: OptionId | null = null;
-      if (i <= 20) selected = 'a'; // benar
-      else if (i <= 25) selected = 'b'; // salah
+      if (i <= 20)
+        selected = 'a'; // benar
+      else if (i <= 25)
+        selected = 'b'; // salah
       else selected = null; // kosong
 
       itemsS1.push({
@@ -171,7 +184,10 @@ describe('F1 Engine: Skoring dan Profil Ujian (UT-SC-*, UT-EP-*)', () => {
 
     // S-02: TKP: 45 butir (20x5, 15x4, 5x3, 3x2, 2 kosong) -> skor 181
     const itemsS2: SessionItem[] = [];
-    const questionsMapS2: Record<string, Pick<QuestionCompiled, 'scoring_model' | 'answer_key' | 'options' | 'subtest'>> = {};
+    const questionsMapS2: Record<
+      string,
+      Pick<QuestionCompiled, 'scoring_model' | 'answer_key' | 'options' | 'subtest'>
+    > = {};
 
     for (let i = 1; i <= 45; i++) {
       const qId = `q-tkp-${i}`;
@@ -189,10 +205,14 @@ describe('F1 Engine: Skoring dan Profil Ujian (UT-SC-*, UT-EP-*)', () => {
       };
 
       let selected: OptionId | null = null;
-      if (i <= 20) selected = 'e'; // skor 5 (20 x 5 = 100)
-      else if (i <= 35) selected = 'd'; // skor 4 (15 x 4 = 60)
-      else if (i <= 40) selected = 'c'; // skor 3 (5 x 3 = 15)
-      else if (i <= 43) selected = 'b'; // skor 2 (3 x 2 = 6)
+      if (i <= 20)
+        selected = 'e'; // skor 5 (20 x 5 = 100)
+      else if (i <= 35)
+        selected = 'd'; // skor 4 (15 x 4 = 60)
+      else if (i <= 40)
+        selected = 'c'; // skor 3 (5 x 3 = 15)
+      else if (i <= 43)
+        selected = 'b'; // skor 2 (3 x 2 = 6)
       else selected = null; // kosong (2)
 
       itemsS2.push({
@@ -251,7 +271,11 @@ describe('F1 Engine: Skoring dan Profil Ujian (UT-SC-*, UT-EP-*)', () => {
 
   it('UT-SC-05: Penilaian idempoten', () => {
     const clock = { now: () => 1700000000000 };
-    const q = { scoring_model: 'benar_salah' as const, answer_key: 'a' as const, options: [{ option_id: 'a' as const }] };
+    const q = {
+      scoring_model: 'benar_salah' as const,
+      answer_key: 'a' as const,
+      options: [{ option_id: 'a' as const }],
+    };
     const session: Partial<Session> = {
       mode: 'ujian_penuh',
       items: [
@@ -285,7 +309,11 @@ describe('F1 Engine: Skoring dan Profil Ujian (UT-SC-*, UT-EP-*)', () => {
   });
 
   it('UT-SC-07: performance_ratio (benar_salah 1/0; TKP skor/5; kosong 0)', () => {
-    const qBs = { scoring_model: 'benar_salah' as const, answer_key: 'a' as const, options: [{ option_id: 'a' as const }] };
+    const qBs = {
+      scoring_model: 'benar_salah' as const,
+      answer_key: 'a' as const,
+      options: [{ option_id: 'a' as const }],
+    };
     expect(scoreItem('a', qBs).performance_ratio).toBe(1);
     expect(scoreItem('b', qBs).performance_ratio).toBe(0);
     expect(scoreItem(null, qBs).performance_ratio).toBe(0);
@@ -342,8 +370,12 @@ describe('F1 Engine: Skoring dan Profil Ujian (UT-SC-*, UT-EP-*)', () => {
 
   it('UT-EP-02: evaluateCategory K-02 … K-08', () => {
     const umumRule = baselineProfile.categories.find((c) => c.formation_category === 'umum')!;
-    const cumlaudeRule = baselineProfile.categories.find((c) => c.formation_category === 'cumlaude')!;
-    const disabilitasRule = baselineProfile.categories.find((c) => c.formation_category === 'disabilitas')!;
+    const cumlaudeRule = baselineProfile.categories.find(
+      (c) => c.formation_category === 'cumlaude'
+    )!;
+    const disabilitasRule = baselineProfile.categories.find(
+      (c) => c.formation_category === 'disabilitas'
+    )!;
     const papuaRule = baselineProfile.categories.find((c) => c.formation_category === 'papua')!;
 
     // K-02: TWK 70, TIU 80, TKP 165, kategori umum -> Tidak memenuhi (TKP 165 < 166; TWK dan TIU lulus)
@@ -449,7 +481,9 @@ describe('F1 Engine: Skoring dan Profil Ujian (UT-SC-*, UT-EP-*)', () => {
   });
 
   it('UT-EP-03: Ambang null tidak dievaluasi, kumulatif tetap dievaluasi (K-05, K-07)', () => {
-    const cumlaudeRule = baselineProfile.categories.find((c) => c.formation_category === 'cumlaude')!;
+    const cumlaudeRule = baselineProfile.categories.find(
+      (c) => c.formation_category === 'cumlaude'
+    )!;
     // TWK & TKP adalah null pada cumlaude
     expect(cumlaudeRule.thresholds.twk).toBeNull();
     expect(cumlaudeRule.thresholds.tkp).toBeNull();

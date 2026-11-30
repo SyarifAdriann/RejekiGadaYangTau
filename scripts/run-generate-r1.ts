@@ -1,11 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import * as v from 'valibot';
-import {
-  QuestionSource,
-  QuestionSourceSchema,
-  QuestionOption,
-} from '../src/schema/content';
+import { QuestionSource, QuestionSourceSchema, QuestionOption } from '../src/schema/content';
 import { NUMERIC_SOLVERS } from './verify/solvers';
 import { ensureFiguralSvg } from './gen-figural';
 import { TWK_TOPICS_QUESTIONS } from './data/twk-content';
@@ -124,7 +120,9 @@ export function runGenerateR1() {
     });
 
     saveQuestions(topicId, kept);
-    console.log(`[run-generate-r1] ✓ Topik ${topicId}: total ${kept.length} soal (${specs.length} bank baru)`);
+    console.log(
+      `[run-generate-r1] ✓ Topik ${topicId}: total ${kept.length} soal (${specs.length} bank baru)`
+    );
   }
 
   // 2. TIU Verbal (tiu-01 s.d. tiu-04)
@@ -200,7 +198,9 @@ export function runGenerateR1() {
     });
 
     saveQuestions(topicId, kept);
-    console.log(`[run-generate-r1] ✓ Topik ${topicId}: total ${kept.length} soal (${specs.length} bank baru)`);
+    console.log(
+      `[run-generate-r1] ✓ Topik ${topicId}: total ${kept.length} soal (${specs.length} bank baru)`
+    );
   }
 
   // 3. TIU Numerik (tiu-05 s.d. tiu-08) dengan Solver Deterministik
@@ -244,7 +244,8 @@ export function runGenerateR1() {
         if (o.option_id === sp.keyLetter) {
           perOptionExp[o.option_id] = `Nilai ${o.value} adalah hasil perhitungan eksak yang benar.`;
         } else {
-          perOptionExp[o.option_id] = `Nilai ${o.value} merupakan pengecoh dari kesalahan langkah kalkulasi.`;
+          perOptionExp[o.option_id] =
+            `Nilai ${o.value} merupakan pengecoh dari kesalahan langkah kalkulasi.`;
         }
       });
 
@@ -302,7 +303,9 @@ export function runGenerateR1() {
     });
 
     saveQuestions(topicId, kept);
-    console.log(`[run-generate-r1] ✓ Topik ${topicId}: total ${kept.length} soal (${specs.length} bank baru)`);
+    console.log(
+      `[run-generate-r1] ✓ Topik ${topicId}: total ${kept.length} soal (${specs.length} bank baru)`
+    );
   }
 
   // 4. TIU Figural (tiu-09 s.d. tiu-11)
@@ -383,7 +386,9 @@ export function runGenerateR1() {
     });
 
     saveQuestions(topicId, kept);
-    console.log(`[run-generate-r1] ✓ Topik ${topicId}: total ${kept.length} soal (${specs.length} bank baru)`);
+    console.log(
+      `[run-generate-r1] ✓ Topik ${topicId}: total ${kept.length} soal (${specs.length} bank baru)`
+    );
   }
 
   // 5. TKP (tkp-01 s.d. tkp-04) dengan 136 Soal Berbobot 1-5
@@ -459,12 +464,19 @@ export function runGenerateR1() {
     });
 
     saveQuestions(topicId, kept);
-    console.log(`[run-generate-r1] ✓ Topik ${topicId}: total ${kept.length} soal (${items.length} bank baru)`);
+    console.log(
+      `[run-generate-r1] ✓ Topik ${topicId}: total ${kept.length} soal (${items.length} bank baru)`
+    );
   }
 
-  console.log(`\n[run-generate-r1] SELESAI: Berhasil menambahkan total ${totalAdded} soal orisinal terverifikasi!`);
+  console.log(
+    `\n[run-generate-r1] SELESAI: Berhasil menambahkan total ${totalAdded} soal orisinal terverifikasi!`
+  );
 }
 
-if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith('run-generate-r1.ts')) {
+if (
+  import.meta.url === `file://${process.argv[1]}` ||
+  process.argv[1]?.endsWith('run-generate-r1.ts')
+) {
   runGenerateR1();
 }

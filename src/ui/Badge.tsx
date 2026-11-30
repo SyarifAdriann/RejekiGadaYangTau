@@ -14,9 +14,6 @@ export function Badge({
   className = '',
 }: BadgeProps): JSX.Element {
   return (
-    <span className={`badge badge-${variant} badge-${size} ${className}`.trim()}>
-      {children}
-    </span>
+    <span className={`badge badge-${variant} badge-${size} ${className}`.trim()}>{children}</span>
   );
 }
-

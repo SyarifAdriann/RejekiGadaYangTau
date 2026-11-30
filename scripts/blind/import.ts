@@ -20,9 +20,7 @@ export function importBlindAnswers(answersFilePath: string): {
   const questionMap = new Map<string, QuestionSource>();
   const files = fs.readdirSync(questionsDir).filter((f) => f.endsWith('.json'));
   for (const f of files) {
-    const list: QuestionSource[] = JSON.parse(
-      fs.readFileSync(path.join(questionsDir, f), 'utf-8')
-    );
+    const list: QuestionSource[] = JSON.parse(fs.readFileSync(path.join(questionsDir, f), 'utf-8'));
     for (const q of list) {
       questionMap.set(q.question_id, q);
     }

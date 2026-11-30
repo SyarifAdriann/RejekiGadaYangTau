@@ -22,13 +22,14 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       solver_id: 'operasi-campuran',
       params: { a: 15, b: 8, c: 30, op: 'mul_add' },
       distractorDeltas: [-20, 10, -10, 20],
-      summaryTemplate: 'Operasi perkalian dikerjakan terlebih dahulu: (15 x 8) = 120, kemudian dijumlahkan dengan 30 menghasilkan 150.',
+      summaryTemplate:
+        'Operasi perkalian dikerjakan terlebih dahulu: (15 x 8) = 120, kemudian dijumlahkan dengan 30 menghasilkan 150.',
       steps: [
         'Langkah 1: Selesaikan operasi perkalian: 15 x 8 = 120.',
         'Langkah 2: Tambahkan dengan 30: 120 + 30 = 150.',
-        'Langkah 3: Diperoleh jawaban akhir 150.'
+        'Langkah 3: Diperoleh jawaban akhir 150.',
       ],
-      anchor: 'Bab_4#4.2'
+      anchor: 'Bab_4#4.2',
     },
     {
       subtopic: 'operasi-campuran-pengurangan',
@@ -42,9 +43,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: Hitung 25 x 6 = 150.',
         'Langkah 2: Kurangkan dengan 40: 150 - 40 = 110.',
-        'Langkah 3: Diperoleh nilai 110.'
+        'Langkah 3: Diperoleh nilai 110.',
       ],
-      anchor: 'Bab_4#4.2'
+      anchor: 'Bab_4#4.2',
     },
     {
       subtopic: 'bilangan-negatif',
@@ -54,13 +55,14 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       solver_id: 'bilangan-negatif',
       params: { a: -35, b: -50, c: 25 },
       distractorDeltas: [10, -20, 20, -10],
-      summaryTemplate: 'Pengurangan bilangan negatif setara penambahan: -35 + 50 = 15. Lalu 15 + 25 = 40.',
+      summaryTemplate:
+        'Pengurangan bilangan negatif setara penambahan: -35 + 50 = 15. Lalu 15 + 25 = 40.',
       steps: [
         'Langkah 1: Ubah tanda pengurangan bilangan negatif: -35 - (-50) = -35 + 50 = 15.',
         'Langkah 2: Jumlahkan dengan 25: 15 + 25 = 40.',
-        'Langkah 3: Nilai akhir adalah 40.'
+        'Langkah 3: Nilai akhir adalah 40.',
       ],
-      anchor: 'Bab_4#4.2'
+      anchor: 'Bab_4#4.2',
     },
     {
       subtopic: 'pecahan-penjumlahan',
@@ -74,9 +76,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: Samakan penyebut pecahan: 3/4 + 2/4.',
         'Langkah 2: Jumlahkan pembilang: 5/4.',
-        'Langkah 3: Ubah ke bentuk desimal: 5/4 = 1.25.'
+        'Langkah 3: Ubah ke bentuk desimal: 5/4 = 1.25.',
       ],
-      anchor: 'Bab_4#4.2'
+      anchor: 'Bab_4#4.2',
     },
     {
       subtopic: 'perkalian-desimal',
@@ -90,9 +92,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: Hitung 125 x 8 = 1000.',
         'Langkah 2: Letakkan satu angka di belakang koma: 100.0.',
-        'Langkah 3: Diperoleh hasil 100.'
+        'Langkah 3: Diperoleh hasil 100.',
       ],
-      anchor: 'Bab_4#4.2'
+      anchor: 'Bab_4#4.2',
     },
     {
       subtopic: 'persen-dari-nilai',
@@ -106,9 +108,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: Tulis 35% sebagai 35/100.',
         'Langkah 2: Kalikan dengan 400: (35 x 400) / 100 = 35 x 4.',
-        'Langkah 3: Hasil perhitungan adalah 140.'
+        'Langkah 3: Hasil perhitungan adalah 140.',
       ],
-      anchor: 'Bab_4#4.2'
+      anchor: 'Bab_4#4.2',
     },
     {
       subtopic: 'persen-bertingkat',
@@ -122,9 +124,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: Kenaikan pertama 10%: 200 x 1.10 = 220.',
         'Langkah 2: Kenaikan kedua 20%: 220 x 1.20 = 264.',
-        'Langkah 3: Nilai akhir yang diperoleh adalah 264.'
+        'Langkah 3: Nilai akhir yang diperoleh adalah 264.',
       ],
-      anchor: 'Bab_4#4.2'
+      anchor: 'Bab_4#4.2',
     },
     {
       subtopic: 'pangkat-akar',
@@ -137,9 +139,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: '12 x 12 = 144.',
       steps: [
         'Langkah 1: Kalikan bilangan 12 dengan dirinya sendiri: 12 x 12.',
-        'Langkah 2: Diperoleh nilai tepat 144.'
+        'Langkah 2: Diperoleh nilai tepat 144.',
       ],
-      anchor: 'Bab_4#4.2'
+      anchor: 'Bab_4#4.2',
     },
     {
       subtopic: 'estimasi-perkalian',
@@ -153,9 +155,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: Gunakan sifat distributif: (50 - 1) x 21.',
         'Langkah 2: Hitung 50 x 21 = 1050 dan 1 x 21 = 21.',
-        'Langkah 3: Kurangkan: 1050 - 21 = 1029.'
+        'Langkah 3: Kurangkan: 1050 - 21 = 1029.',
       ],
-      anchor: 'Bab_4#4.2'
+      anchor: 'Bab_4#4.2',
     },
     {
       subtopic: 'operasi-campuran-tiga-suku',
@@ -168,9 +170,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: '(45 + 55) + 100 = 100 + 100 = 200.',
       steps: [
         'Langkah 1: Jumlahkan dua suku pertama: 45 + 55 = 100.',
-        'Langkah 2: Jumlahkan dengan suku ketiga: 100 + 100 = 200.'
+        'Langkah 2: Jumlahkan dengan suku ketiga: 100 + 100 = 200.',
       ],
-      anchor: 'Bab_4#4.2'
+      anchor: 'Bab_4#4.2',
     },
     {
       subtopic: 'persen-alokasi-anggaran',
@@ -183,9 +185,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: '15/100 x 800 = 15 x 8 = 120.',
       steps: [
         'Langkah 1: Tulis persentase dalam bentuk pecahan: 15/100.',
-        'Langkah 2: Kalikan: (15 x 800) / 100 = 15 x 8 = 120.'
+        'Langkah 2: Kalikan: (15 x 800) / 100 = 15 x 8 = 120.',
       ],
-      anchor: 'Bab_4#4.2'
+      anchor: 'Bab_4#4.2',
     },
     {
       subtopic: 'desimal-perkalian-satuan',
@@ -198,9 +200,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: '4.5 x 16 = (9/2) x 16 = 9 x 8 = 72.',
       steps: [
         'Langkah 1: Nyatakan 4.5 sebagai 9/2.',
-        'Langkah 2: Kalikan dengan 16: (9/2) x 16 = 9 x 8 = 72.'
+        'Langkah 2: Kalikan dengan 16: (9/2) x 16 = 9 x 8 = 72.',
       ],
-      anchor: 'Bab_4#4.2'
+      anchor: 'Bab_4#4.2',
     },
     {
       subtopic: 'pangkat-tiga',
@@ -213,10 +215,10 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: '5 x 5 x 5 = 25 x 5 = 125.',
       steps: [
         'Langkah 1: Hitung 5 x 5 = 25.',
-        'Langkah 2: Kalikan kembali dengan 5: 25 x 5 = 125.'
+        'Langkah 2: Kalikan kembali dengan 5: 25 x 5 = 125.',
       ],
-      anchor: 'Bab_4#4.2'
-    }
+      anchor: 'Bab_4#4.2',
+    },
   ],
 
   'tiu-numerik-02-deret-angka': [
@@ -228,13 +230,14 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       solver_id: 'deret-aritmetika',
       params: { a: 7, b: 5, n: 8 },
       distractorDeltas: [-10, -5, 5, 10],
-      summaryTemplate: 'Suku pertama a = 7, beda b = 5. Suku ke-8 = a + 7b = 7 + 7(5) = 7 + 35 = 42.',
+      summaryTemplate:
+        'Suku pertama a = 7, beda b = 5. Suku ke-8 = a + 7b = 7 + 7(5) = 7 + 35 = 42.',
       steps: [
         'Langkah 1: Identifikasi suku pertama (a = 7) dan beda (b = 12 - 7 = 5).',
         'Langkah 2: Gunakan rumus suku ke-n: Un = a + (n-1)b.',
-        'Langkah 3: Hitung U8 = 7 + (8-1)*5 = 7 + 35 = 42.'
+        'Langkah 3: Hitung U8 = 7 + (8-1)*5 = 7 + 35 = 42.',
       ],
-      anchor: 'Bab_4#4.3'
+      anchor: 'Bab_4#4.3',
     },
     {
       subtopic: 'deret-aritmetika-puluhan',
@@ -245,11 +248,8 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       params: { a: 12, b: 4, n: 10 },
       distractorDeltas: [4, -4, 8, -8],
       summaryTemplate: 'a = 12, b = 4. U10 = 12 + 9(4) = 12 + 36 = 48.',
-      steps: [
-        'Langkah 1: a = 12, beda b = 4.',
-        'Langkah 2: U10 = 12 + 9 x 4 = 12 + 36 = 48.'
-      ],
-      anchor: 'Bab_4#4.3'
+      steps: ['Langkah 1: a = 12, beda b = 4.', 'Langkah 2: U10 = 12 + 9 x 4 = 12 + 36 = 48.'],
+      anchor: 'Bab_4#4.3',
     },
     {
       subtopic: 'deret-geometri-kali-dua',
@@ -262,9 +262,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: 'a = 3, rasio r = 2. U6 = 3 x 2^(6-1) = 3 x 32 = 96.',
       steps: [
         'Langkah 1: a = 3, rasio r = 6 / 3 = 2.',
-        'Langkah 2: U6 = a x r^5 = 3 x 2^5 = 3 x 32 = 96.'
+        'Langkah 2: U6 = a x r^5 = 3 x 2^5 = 3 x 32 = 96.',
       ],
-      anchor: 'Bab_4#4.3'
+      anchor: 'Bab_4#4.3',
     },
     {
       subtopic: 'deret-geometri-kali-tiga',
@@ -275,11 +275,8 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       params: { a: 5, r: 3, n: 4 },
       distractorDeltas: [-35, -20, 15, 30],
       summaryTemplate: 'a = 5, r = 3. U4 = 5 x 3^3 = 5 x 27 = 135.',
-      steps: [
-        'Langkah 1: a = 5, r = 15 / 5 = 3.',
-        'Langkah 2: U4 = 5 x 27 = 135.'
-      ],
-      anchor: 'Bab_4#4.3'
+      steps: ['Langkah 1: a = 5, r = 15 / 5 = 3.', 'Langkah 2: U4 = 5 x 27 = 135.'],
+      anchor: 'Bab_4#4.3',
     },
     {
       subtopic: 'selisih-bertingkat-genap',
@@ -293,9 +290,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: Cek selisih antarsuku: 5-2=3, 10-5=5, 17-10=7, 26-17=9.',
         'Langkah 2: Selisih bertambah 2 secara konsisten (+3, +5, +7, +9). Selisih berikutnya adalah +11.',
-        'Langkah 3: Suku berikutnya = 26 + 11 = 37.'
+        'Langkah 3: Suku berikutnya = 26 + 11 = 37.',
       ],
-      anchor: 'Bab_4#4.3'
+      anchor: 'Bab_4#4.3',
     },
     {
       subtopic: 'selisih-bertingkat-tiga',
@@ -309,9 +306,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: Selisih antarsuku bertingkat: 6-4=2, 11-6=5, 19-11=8 (selisih selalu bertambah 3).',
         'Langkah 2: Selisih berikutnya = 8 + 3 = 11.',
-        'Langkah 3: Suku ke-5 = 19 + 11 = 30.'
+        'Langkah 3: Suku ke-5 = 19 + 11 = 30.',
       ],
-      anchor: 'Bab_4#4.3'
+      anchor: 'Bab_4#4.3',
     },
     {
       subtopic: 'deret-bergantian-dua-larik',
@@ -321,13 +318,14 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       solver_id: 'deret-bergantian',
       params: { a: 3, b: 20, step_a: 4, step_b: -2, n: 7 },
       distractorDeltas: [2, -2, 4, -4],
-      summaryTemplate: 'Larik ganjil (suku 1, 3, 5, 7): 3, 7, 11, ... pola bertambah 4. Suku ke-7 = 11 + 4 = 15.',
+      summaryTemplate:
+        'Larik ganjil (suku 1, 3, 5, 7): 3, 7, 11, ... pola bertambah 4. Suku ke-7 = 11 + 4 = 15.',
       steps: [
         'Langkah 1: Pisahkan deret menjadi dua larik.',
         'Langkah 2: Larik ganjil: 3, 7, 11, ... (+4). Larik genap: 20, 18, 16, ... (-2).',
-        'Langkah 3: Suku ke-7 adalah anggota larik ganjil ke-4: 3 + 3(4) = 15.'
+        'Langkah 3: Suku ke-7 adalah anggota larik ganjil ke-4: 3 + 3(4) = 15.',
       ],
-      anchor: 'Bab_4#4.3'
+      anchor: 'Bab_4#4.3',
     },
     {
       subtopic: 'deret-bergantian-genap',
@@ -337,13 +335,14 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       solver_id: 'deret-bergantian',
       params: { a: 5, b: 50, step_a: 5, step_b: -5, n: 8 },
       distractorDeltas: [-5, 5, -10, 10],
-      summaryTemplate: 'Larik genap (suku 2, 4, 6, 8): 50, 45, 40, ... berkurang 5. Suku ke-8 = 40 - 5 = 35.',
+      summaryTemplate:
+        'Larik genap (suku 2, 4, 6, 8): 50, 45, 40, ... berkurang 5. Suku ke-8 = 40 - 5 = 35.',
       steps: [
         'Langkah 1: Suku ke-8 adalah anggota larik genap.',
         'Langkah 2: Larik genap: 50, 45, 40, ... (-5).',
-        'Langkah 3: Suku ke-8 = 40 - 5 = 35.'
+        'Langkah 3: Suku ke-8 = 40 - 5 = 35.',
       ],
-      anchor: 'Bab_4#4.3'
+      anchor: 'Bab_4#4.3',
     },
     {
       subtopic: 'deret-operasi-berganti',
@@ -357,9 +356,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: U1 = 2.',
         'Langkah 2: U2 = 2 x 2 = 4. U3 = 4 + 3 = 7. U4 = 7 x 2 = 14.',
-        'Langkah 3: U5 = 14 + 3 = 17.'
+        'Langkah 3: U5 = 14 + 3 = 17.',
       ],
-      anchor: 'Bab_4#4.3'
+      anchor: 'Bab_4#4.3',
     },
     {
       subtopic: 'deret-aritmetika-turun',
@@ -372,9 +371,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: 'a = 100, b = -7. U9 = 100 + 8(-7) = 100 - 56 = 44.',
       steps: [
         'Langkah 1: Suku pertama a = 100, beda b = -7.',
-        'Langkah 2: U9 = 100 + 8 x (-7) = 100 - 56 = 44.'
+        'Langkah 2: U9 = 100 + 8 x (-7) = 100 - 56 = 44.',
       ],
-      anchor: 'Bab_4#4.3'
+      anchor: 'Bab_4#4.3',
     },
     {
       subtopic: 'selisih-bertingkat-enam',
@@ -388,9 +387,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: Selisih: 5-1=4, 11-5=6, 19-11=8, 29-19=10.',
         'Langkah 2: Selisih bertambah 2. Selisih berikutnya = 10 + 2 = 12.',
-        'Langkah 3: Suku ke-6 = 29 + 12 = 41.'
+        'Langkah 3: Suku ke-6 = 29 + 12 = 41.',
       ],
-      anchor: 'Bab_4#4.3'
+      anchor: 'Bab_4#4.3',
     },
     {
       subtopic: 'deret-geometri-empat',
@@ -401,11 +400,8 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       params: { a: 2, r: 4, n: 4 },
       distractorDeltas: [-32, -16, 16, 32],
       summaryTemplate: 'a = 2, r = 4. U4 = 2 x 4^3 = 2 x 64 = 128.',
-      steps: [
-        'Langkah 1: Rasio r = 8 / 2 = 4.',
-        'Langkah 2: U4 = 2 x 4^3 = 2 x 64 = 128.'
-      ],
-      anchor: 'Bab_4#4.3'
+      steps: ['Langkah 1: Rasio r = 8 / 2 = 4.', 'Langkah 2: U4 = 2 x 4^3 = 2 x 64 = 128.'],
+      anchor: 'Bab_4#4.3',
     },
     {
       subtopic: 'deret-bergantian-puluhan',
@@ -419,10 +415,10 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: Suku ke-6 berada pada posisi genap (100, 90, ...).',
         'Langkah 2: Pola larik genap berkurang 10 secara tetap.',
-        'Langkah 3: Suku ke-6 = 90 - 10 = 80.'
+        'Langkah 3: Suku ke-6 = 90 - 10 = 80.',
       ],
-      anchor: 'Bab_4#4.3'
-    }
+      anchor: 'Bab_4#4.3',
+    },
   ],
 
   'tiu-numerik-03-perbandingan-kuantitatif': [
@@ -438,9 +434,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: Total bagian rasio = 3 + 2 = 5 bagian.',
         'Langkah 2: Nilai per bagian = 150 / 5 = 30.',
-        'Langkah 3: Nilai bilangan terbesar (3 bagian) = 3 x 30 = 90.'
+        'Langkah 3: Nilai bilangan terbesar (3 bagian) = 3 x 30 = 90.',
       ],
-      anchor: 'Bab_4#4.4'
+      anchor: 'Bab_4#4.4',
     },
     {
       subtopic: 'rasio-pembagian-empat-lima',
@@ -453,9 +449,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: 'Anggaran tim pengembang = 4 / (4 + 5) x 180 = 4/9 x 180 = 80.',
       steps: [
         'Langkah 1: Total rasio = 4 + 5 = 9.',
-        'Langkah 2: Nilai tim pengembang = (4 / 9) x 180 = 80.'
+        'Langkah 2: Nilai tim pengembang = (4 / 9) x 180 = 80.',
       ],
-      anchor: 'Bab_4#4.4'
+      anchor: 'Bab_4#4.4',
     },
     {
       subtopic: 'perbandingan-senilai-lima-delapan',
@@ -468,9 +464,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: 'Daya per unit = 45 / 5 = 9 watt. Untuk 8 unit = 8 x 9 = 72 watt.',
       steps: [
         'Langkah 1: Hitung daya per unit workstation: 45 / 5 = 9 watt.',
-        'Langkah 2: Kalikan dengan 8 unit: 8 x 9 = 72 watt.'
+        'Langkah 2: Kalikan dengan 8 unit: 8 x 9 = 72 watt.',
       ],
-      anchor: 'Bab_4#4.4'
+      anchor: 'Bab_4#4.4',
     },
     {
       subtopic: 'perbandingan-senilai-belasan',
@@ -480,12 +476,13 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       solver_id: 'senilai',
       params: { a1: 12, b1: 96, a2: 15 },
       distractorDeltas: [-20, -10, 10, 20],
-      summaryTemplate: 'Kecepatan = 96 / 12 = 8 berkas per menit. Dalam 15 menit = 15 x 8 = 120 berkas.',
+      summaryTemplate:
+        'Kecepatan = 96 / 12 = 8 berkas per menit. Dalam 15 menit = 15 x 8 = 120 berkas.',
       steps: [
         'Langkah 1: Kecepatan pemrosesan = 96 / 12 = 8 berkas/menit.',
-        'Langkah 2: Dalam 15 menit = 15 x 8 = 120 berkas.'
+        'Langkah 2: Dalam 15 menit = 15 x 8 = 120 berkas.',
       ],
-      anchor: 'Bab_4#4.4'
+      anchor: 'Bab_4#4.4',
     },
     {
       subtopic: 'perbandingan-berbalik-nilai-pekerja',
@@ -499,9 +496,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       steps: [
         'Langkah 1: Perbandingan berbalik nilai: a1 x b1 = a2 x b2.',
         'Langkah 2: 6 x 20 = 8 x b2 => 120 = 8 x b2.',
-        'Langkah 3: b2 = 120 / 8 = 15 hari.'
+        'Langkah 3: b2 = 120 / 8 = 15 hari.',
       ],
-      anchor: 'Bab_4#4.4'
+      anchor: 'Bab_4#4.4',
     },
     {
       subtopic: 'perbandingan-berbalik-nilai-mesin',
@@ -512,11 +509,8 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       params: { a1: 15, b1: 24, a2: 18 },
       distractorDeltas: [-4, 4, -8, 8],
       summaryTemplate: 'Total jam-server = 15 x 24 = 360. Dengan 18 server = 360 / 18 = 20 jam.',
-      steps: [
-        'Langkah 1: 15 x 24 = 18 x t.',
-        'Langkah 2: 360 = 18 x t => t = 360 / 18 = 20 jam.'
-      ],
-      anchor: 'Bab_4#4.4'
+      steps: ['Langkah 1: 15 x 24 = 18 x t.', 'Langkah 2: 360 = 18 x t => t = 360 / 18 = 20 jam.'],
+      anchor: 'Bab_4#4.4',
     },
     {
       subtopic: 'tabel-persentase-kelulusan',
@@ -529,9 +523,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: 'Persentase = (45 / 150) x 100% = 30%.',
       steps: [
         'Langkah 1: Hitung perbandingan bagian terhadap total: 45 / 150 = 3/10.',
-        'Langkah 2: Ubah ke persentase: (3/10) x 100% = 30%.'
+        'Langkah 2: Ubah ke persentase: (3/10) x 100% = 30%.',
       ],
-      anchor: 'Bab_4#4.4'
+      anchor: 'Bab_4#4.4',
     },
     {
       subtopic: 'rasio-pembagian-tujuh-tiga',
@@ -544,9 +538,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: 'Bagian Dinas A = 7 / (7 + 3) x 200 = 7/10 x 200 = 140 unit.',
       steps: [
         'Langkah 1: Total rasio = 7 + 3 = 10 bagian.',
-        'Langkah 2: Bagian Dinas A = (7 / 10) x 200 = 140 unit.'
+        'Langkah 2: Bagian Dinas A = (7 / 10) x 200 = 140 unit.',
       ],
-      anchor: 'Bab_4#4.4'
+      anchor: 'Bab_4#4.4',
     },
     {
       subtopic: 'perbandingan-senilai-empat-tujuh',
@@ -556,12 +550,13 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       solver_id: 'senilai',
       params: { a1: 4, b1: 64, a2: 7 },
       distractorDeltas: [-16, -8, 8, 16],
-      summaryTemplate: 'Produksi per printer = 64 / 4 = 16 kartu. Untuk 7 printer = 7 x 16 = 112 kartu.',
+      summaryTemplate:
+        'Produksi per printer = 64 / 4 = 16 kartu. Untuk 7 printer = 7 x 16 = 112 kartu.',
       steps: [
         'Langkah 1: Produksi per printer = 64 / 4 = 16 kartu.',
-        'Langkah 2: Untuk 7 printer = 7 x 16 = 112 kartu.'
+        'Langkah 2: Untuk 7 printer = 7 x 16 = 112 kartu.',
       ],
-      anchor: 'Bab_4#4.4'
+      anchor: 'Bab_4#4.4',
     },
     {
       subtopic: 'perbandingan-berbalik-nilai-sepuluh-dua-puluh-lima',
@@ -572,11 +567,8 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       params: { a1: 10, b1: 30, a2: 25 },
       distractorDeltas: [-4, -2, 2, 4],
       summaryTemplate: '10 x 30 = 25 x t => 300 = 25t => t = 12 hari.',
-      steps: [
-        'Langkah 1: 10 x 30 = 25 x t.',
-        'Langkah 2: 300 = 25 x t => t = 12 hari.'
-      ],
-      anchor: 'Bab_4#4.4'
+      steps: ['Langkah 1: 10 x 30 = 25 x t.', 'Langkah 2: 300 = 25 x t => t = 12 hari.'],
+      anchor: 'Bab_4#4.4',
     },
     {
       subtopic: 'tabel-persentase-dua-ratus-lima-puluh',
@@ -587,11 +579,8 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       params: { part: 75, total: 250 },
       distractorDeltas: [-10, 10, -5, 5],
       summaryTemplate: 'Persentase = (75 / 250) x 100% = (3 / 10) x 100% = 30%.',
-      steps: [
-        'Langkah 1: 75 / 250 = 3/10.',
-        'Langkah 2: (3/10) x 100% = 30%.'
-      ],
-      anchor: 'Bab_4#4.4'
+      steps: ['Langkah 1: 75 / 250 = 3/10.', 'Langkah 2: (3/10) x 100% = 30%.'],
+      anchor: 'Bab_4#4.4',
     },
     {
       subtopic: 'perbandingan-senilai-delapan-sebelas',
@@ -601,12 +590,13 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       solver_id: 'senilai',
       params: { a1: 8, b1: 120, a2: 11 },
       distractorDeltas: [15, -15, 30, -30],
-      summaryTemplate: 'Kapasitas per router = 120 / 8 = 15 titik. Untuk 11 router = 11 x 15 = 165 titik.',
+      summaryTemplate:
+        'Kapasitas per router = 120 / 8 = 15 titik. Untuk 11 router = 11 x 15 = 165 titik.',
       steps: [
         'Langkah 1: Kapasitas per router = 120 / 8 = 15 titik.',
-        'Langkah 2: Untuk 11 router = 11 x 15 = 165 titik.'
+        'Langkah 2: Untuk 11 router = 11 x 15 = 165 titik.',
       ],
-      anchor: 'Bab_4#4.4'
+      anchor: 'Bab_4#4.4',
     },
     {
       subtopic: 'perbandingan-berbalik-nilai-dua-belas-dua-puluh',
@@ -619,10 +609,10 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: '12 x 35 = 420. Dengan 20 teknisi = 420 / 20 = 21 hari.',
       steps: [
         'Langkah 1: Total beban orang-hari = 12 x 35 = 420.',
-        'Langkah 2: Waktu dengan 20 teknisi = 420 / 20 = 21 hari.'
+        'Langkah 2: Waktu dengan 20 teknisi = 420 / 20 = 21 hari.',
       ],
-      anchor: 'Bab_4#4.4'
-    }
+      anchor: 'Bab_4#4.4',
+    },
   ],
 
   'tiu-numerik-04-soal-cerita': [
@@ -637,9 +627,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: 'Harga jual = 500.000 + (20% x 500.000) = 500.000 + 100.000 = 600.000.',
       steps: [
         'Langkah 1: Hitung keuntungan: 20% x 500.000 = 100.000.',
-        'Langkah 2: Harga jual = Harga beli + Keuntungan = 500.000 + 100.000 = 600.000.'
+        'Langkah 2: Harga jual = Harga beli + Keuntungan = 500.000 + 100.000 = 600.000.',
       ],
-      anchor: 'Bab_4#4.5'
+      anchor: 'Bab_4#4.5',
     },
     {
       subtopic: 'aritmetika-sosial-laba-dua-puluh-lima',
@@ -652,9 +642,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: 'Harga jual = 400.000 x 1.25 = 500.000.',
       steps: [
         'Langkah 1: Untung = 25% x 400.000 = 100.000.',
-        'Langkah 2: Harga jual = 400.000 + 100.000 = 500.000.'
+        'Langkah 2: Harga jual = 400.000 + 100.000 = 500.000.',
       ],
-      anchor: 'Bab_4#4.5'
+      anchor: 'Bab_4#4.5',
     },
     {
       subtopic: 'rata-rata-lima-nilai',
@@ -667,9 +657,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: 'Total nilai = 80 + 85 + 90 + 75 + 95 = 425. Rata-rata = 425 / 5 = 85.',
       steps: [
         'Langkah 1: Jumlahkan seluruh nilai: 80 + 85 + 90 + 75 + 95 = 425.',
-        'Langkah 2: Bagi dengan banyaknya peserta (5): 425 / 5 = 85.'
+        'Langkah 2: Bagi dengan banyaknya peserta (5): 425 / 5 = 85.',
       ],
-      anchor: 'Bab_4#4.5'
+      anchor: 'Bab_4#4.5',
     },
     {
       subtopic: 'rata-rata-empat-nilai',
@@ -682,9 +672,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: 'Total = 70 + 78 + 82 + 90 = 320. Rata-rata = 320 / 4 = 80.',
       steps: [
         'Langkah 1: Total skor = 70 + 78 + 82 + 90 = 320.',
-        'Langkah 2: Rata-rata = 320 / 4 = 80.'
+        'Langkah 2: Rata-rata = 320 / 4 = 80.',
       ],
-      anchor: 'Bab_4#4.5'
+      anchor: 'Bab_4#4.5',
     },
     {
       subtopic: 'kecepatan-jarak-waktu-sembilan-puluh-menit',
@@ -697,9 +687,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: 'Waktu = 90 menit = 1.5 jam. Jarak = 60 km/jam x 1.5 jam = 90 km.',
       steps: [
         'Langkah 1: Konversikan menit ke jam: 90 menit = 1.5 jam.',
-        'Langkah 2: Jarak = Kecepatan x Waktu = 60 x 1.5 = 90 km.'
+        'Langkah 2: Jarak = Kecepatan x Waktu = 60 x 1.5 = 90 km.',
       ],
-      anchor: 'Bab_4#4.5'
+      anchor: 'Bab_4#4.5',
     },
     {
       subtopic: 'kecepatan-jarak-waktu-empat-puluh-lima-menit',
@@ -710,11 +700,8 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       params: { v: 80, t_menit: 45 },
       distractorDeltas: [-10, -5, 5, 10],
       summaryTemplate: 'Waktu = 45 menit = 3/4 jam. Jarak = 80 x 3/4 = 60 km.',
-      steps: [
-        'Langkah 1: 45 menit = 45/60 jam = 3/4 jam.',
-        'Langkah 2: Jarak = 80 x 3/4 = 60 km.'
-      ],
-      anchor: 'Bab_4#4.5'
+      steps: ['Langkah 1: 45 menit = 45/60 jam = 3/4 jam.', 'Langkah 2: Jarak = 80 x 3/4 = 60 km.'],
+      anchor: 'Bab_4#4.5',
     },
     {
       subtopic: 'produktivitas-kerja-gabungan-delapan-hari',
@@ -727,9 +714,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: '1/t = 1/12 + 1/24 = 3/24 = 1/8 => t = 8 hari.',
       steps: [
         'Langkah 1: Produktivitas gabungan: 1/12 + 1/24 = 2/24 + 1/24 = 3/24 = 1/8.',
-        'Langkah 2: Waktu gabungan t = 8 hari.'
+        'Langkah 2: Waktu gabungan t = 8 hari.',
       ],
-      anchor: 'Bab_4#4.5'
+      anchor: 'Bab_4#4.5',
     },
     {
       subtopic: 'produktivitas-kerja-gabungan-dua-belas-hari',
@@ -742,9 +729,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: '1/t = 1/20 + 1/30 = 5/60 = 1/12 => t = 12 menit.',
       steps: [
         'Langkah 1: 1/20 + 1/30 = 3/60 + 2/60 = 5/60 = 1/12.',
-        'Langkah 2: Waktu gabungan t = 12 menit.'
+        'Langkah 2: Waktu gabungan t = 12 menit.',
       ],
-      anchor: 'Bab_4#4.5'
+      anchor: 'Bab_4#4.5',
     },
     {
       subtopic: 'persamaan-umur-lima-tiga',
@@ -754,13 +741,14 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       solver_id: 'umur',
       params: { selisih: 6, rasio_a: 5, rasio_b: 3 },
       distractorDeltas: [-3, 3, -6, 6],
-      summaryTemplate: 'Selisih rasio = 5 - 3 = 2 bagian = 6 tahun => 1 bagian = 3 tahun. Umur kakak (5 bagian) = 5 x 3 = 15 tahun.',
+      summaryTemplate:
+        'Selisih rasio = 5 - 3 = 2 bagian = 6 tahun => 1 bagian = 3 tahun. Umur kakak (5 bagian) = 5 x 3 = 15 tahun.',
       steps: [
         'Langkah 1: Selisih rasio = 5 - 3 = 2 bagian.',
         'Langkah 2: 2 bagian = 6 tahun => 1 bagian = 3 tahun.',
-        'Langkah 3: Umur kakak = 5 x 3 = 15 tahun.'
+        'Langkah 3: Umur kakak = 5 x 3 = 15 tahun.',
       ],
-      anchor: 'Bab_4#4.5'
+      anchor: 'Bab_4#4.5',
     },
     {
       subtopic: 'persamaan-umur-tiga-satu',
@@ -770,13 +758,14 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       solver_id: 'umur',
       params: { selisih: 8, rasio_a: 3, rasio_b: 1 },
       distractorDeltas: [-4, -2, 2, 4],
-      summaryTemplate: 'Selisih rasio = 3 - 1 = 2 bagian = 8 => 1 bagian = 4. Nilai umur yang lebih tua = 3 x 4 = 12.',
+      summaryTemplate:
+        'Selisih rasio = 3 - 1 = 2 bagian = 8 => 1 bagian = 4. Nilai umur yang lebih tua = 3 x 4 = 12.',
       steps: [
         'Langkah 1: Selisih rasio = 3 - 1 = 2.',
         'Langkah 2: 1 bagian = 8 / 2 = 4.',
-        'Langkah 3: Nilai = 3 x 4 = 12.'
+        'Langkah 3: Nilai = 3 x 4 = 12.',
       ],
-      anchor: 'Bab_4#4.5'
+      anchor: 'Bab_4#4.5',
     },
     {
       subtopic: 'campuran-dua-larutan',
@@ -786,13 +775,14 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       solver_id: 'campuran-sederhana',
       params: { v1: 20, c1: 30, v2: 30, c2: 40 },
       distractorDeltas: [-4, -2, 2, 4],
-      summaryTemplate: 'Konsentrasi = (20 x 30 + 30 x 40) / (20 + 30) = (600 + 1200) / 50 = 1800 / 50 = 36%.',
+      summaryTemplate:
+        'Konsentrasi = (20 x 30 + 30 x 40) / (20 + 30) = (600 + 1200) / 50 = 1800 / 50 = 36%.',
       steps: [
         'Langkah 1: Total zat terlarut = (20 x 30) + (30 x 40) = 600 + 1200 = 1800.',
         'Langkah 2: Total volume = 20 + 30 = 50 liter.',
-        'Langkah 3: Konsentrasi campuran = 1800 / 50 = 36%.'
+        'Langkah 3: Konsentrasi campuran = 1800 / 50 = 36%.',
       ],
-      anchor: 'Bab_4#4.5'
+      anchor: 'Bab_4#4.5',
     },
     {
       subtopic: 'kecepatan-jarak-waktu-delapan-puluh-menit',
@@ -805,9 +795,9 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: '80 menit = 80/60 jam = 4/3 jam. Jarak = 75 x (4/3) = 100 km.',
       steps: [
         'Langkah 1: Konversikan 80 menit = 4/3 jam.',
-        'Langkah 2: Jarak = 75 x (4/3) = 100 km.'
+        'Langkah 2: Jarak = 75 x (4/3) = 100 km.',
       ],
-      anchor: 'Bab_4#4.5'
+      anchor: 'Bab_4#4.5',
     },
     {
       subtopic: 'produktivitas-kerja-gabungan-sepuluh-hari',
@@ -820,11 +810,11 @@ export const TIU_NUMERIK_SPECS: Record<string, RawNumericQuestionSpec[]> = {
       summaryTemplate: '1/t = 1/15 + 1/30 = 3/30 = 1/10 => t = 10 jam.',
       steps: [
         'Langkah 1: 1/15 + 1/30 = 2/30 + 1/30 = 3/30 = 1/10.',
-        'Langkah 2: Waktu gabungan t = 10 jam.'
+        'Langkah 2: Waktu gabungan t = 10 jam.',
       ],
-      anchor: 'Bab_4#4.5'
-    }
-  ]
+      anchor: 'Bab_4#4.5',
+    },
+  ],
 };
 
 console.log('[tiu-numerik-content] Data TIU Numerik siap.');

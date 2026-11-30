@@ -137,11 +137,7 @@ export function CatExamScreen({ sessionId }: CatExamScreenProps): JSX.Element {
       if (document.visibilityState === 'visible') {
         const cur = Date.now();
         setNowTime(cur);
-        if (
-          session.time_policy === 'hard' &&
-          session.deadline_at &&
-          cur >= session.deadline_at
-        ) {
+        if (session.time_policy === 'hard' && session.deadline_at && cur >= session.deadline_at) {
           clearInterval(interval);
           setIsConfirmOpen(false);
           handleFinalize(sessionRef.current || session, 'autosubmit_waktu_habis', questionsMap);
@@ -192,11 +188,7 @@ export function CatExamScreen({ sessionId }: CatExamScreenProps): JSX.Element {
     };
 
     // Nilai menggunakan engine scoring murni
-    const result = scoreSession(
-      finalSession,
-      mapToUse as Record<string, ScorableQuestion>,
-      clock
-    );
+    const result = scoreSession(finalSession, mapToUse as Record<string, ScorableQuestion>, clock);
     finalSession.result = result;
 
     await saveSession(finalSession);
@@ -390,7 +382,8 @@ export function CatExamScreen({ sessionId }: CatExamScreenProps): JSX.Element {
         >
           <span aria-hidden="true">⚠️</span>
           <span>
-            Sesi sedang terbuka di tab lain. Tab ini beroperasi dalam mode <strong>hanya-baca</strong> (pilihan jawaban dinonaktifkan).
+            Sesi sedang terbuka di tab lain. Tab ini beroperasi dalam mode{' '}
+            <strong>hanya-baca</strong> (pilihan jawaban dinonaktifkan).
           </span>
         </div>
       )}
@@ -431,10 +424,7 @@ export function CatExamScreen({ sessionId }: CatExamScreenProps): JSX.Element {
           </div>
 
           {/* Timer Display Berbasis Jam Dinding (SPEC-CAT §5) */}
-          <TimerDisplay
-            remainingMs={remainingMs}
-            timePolicy={session.time_policy}
-          />
+          <TimerDisplay remainingMs={remainingMs} timePolicy={session.time_policy} />
 
           {/* Tombol Bantuan Pintasan */}
           <button
@@ -567,15 +557,21 @@ export function CatExamScreen({ sessionId }: CatExamScreenProps): JSX.Element {
             <div className="text-xs space-y-2">
               <div className="flex justify-between py-1 border-b">
                 <span>Pilih Opsi A..E</span>
-                <kbd className="px-1.5 py-0.5 rounded bg-surface-2 border font-mono">1..5 / a..e</kbd>
+                <kbd className="px-1.5 py-0.5 rounded bg-surface-2 border font-mono">
+                  1..5 / a..e
+                </kbd>
               </div>
               <div className="flex justify-between py-1 border-b">
                 <span>Soal Berikutnya</span>
-                <kbd className="px-1.5 py-0.5 rounded bg-surface-2 border font-mono">&rarr; / n</kbd>
+                <kbd className="px-1.5 py-0.5 rounded bg-surface-2 border font-mono">
+                  &rarr; / n
+                </kbd>
               </div>
               <div className="flex justify-between py-1 border-b">
                 <span>Soal Sebelumnya</span>
-                <kbd className="px-1.5 py-0.5 rounded bg-surface-2 border font-mono">&larr; / p</kbd>
+                <kbd className="px-1.5 py-0.5 rounded bg-surface-2 border font-mono">
+                  &larr; / p
+                </kbd>
               </div>
               <div className="flex justify-between py-1 border-b">
                 <span>Tandai / Lepas Ragu</span>

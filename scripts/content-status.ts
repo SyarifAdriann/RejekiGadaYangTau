@@ -8,7 +8,10 @@ export interface ContentStats {
   questions: {
     total: number;
     eligible_for_exam: number;
-    by_subtest: Record<string, { total: number; bank: number; verified: number; target_mvp: number; target_full: number }>;
+    by_subtest: Record<
+      string,
+      { total: number; bank: number; verified: number; target_mvp: number; target_full: number }
+    >;
   };
   flashcards: number;
   plans: number;
@@ -119,7 +122,9 @@ export function computeContentStatus(): ContentStats {
     checklists: checklistCount,
   };
 
-  console.log(`[content:status] Total Soal: ${totalQuestions} (${totalEligible} eligible untuk ujian)`);
+  console.log(
+    `[content:status] Total Soal: ${totalQuestions} (${totalEligible} eligible untuk ujian)`
+  );
   for (const [k, v] of Object.entries(bySubtest)) {
     console.log(
       `  - ${k.padEnd(12)}: total=${v.total}, bank=${v.bank}, verified=${v.verified} (MVP: ${v.target_mvp}, Full: ${v.target_full})`
@@ -129,6 +134,9 @@ export function computeContentStatus(): ContentStats {
   return stats;
 }
 
-if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith('content-status.ts')) {
+if (
+  import.meta.url === `file://${process.argv[1]}` ||
+  process.argv[1]?.endsWith('content-status.ts')
+) {
   computeContentStatus();
 }

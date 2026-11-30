@@ -11,7 +11,8 @@ import type {
 
 const defaultBaseUrl =
   typeof window !== 'undefined'
-    ? ((import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL || '/').replace(/\/$/, '') + '/content'
+    ? ((import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL || '/').replace(/\/$/, '') +
+      '/content'
     : './content';
 
 export class ContentClient {
@@ -52,7 +53,9 @@ export class ContentClient {
     });
 
     if (!file) {
-      throw new Error(`Chunk tidak ditemukan untuk kind='${kind}' topic='${topicId}' module='${moduleId}'`);
+      throw new Error(
+        `Chunk tidak ditemukan untuk kind='${kind}' topic='${topicId}' module='${moduleId}'`
+      );
     }
 
     const cacheKey = file.path;

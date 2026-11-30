@@ -22,7 +22,11 @@ export interface RawTkpItem {
 export function buildTkpOptions(
   keyLetter: 'a' | 'b' | 'c' | 'd' | 'e',
   optionsText: RawTkpItem['optionsText']
-): { options: QuestionOption[]; answerKey: 'a' | 'b' | 'c' | 'd' | 'e'; perOption: Record<string, string> } {
+): {
+  options: QuestionOption[];
+  answerKey: 'a' | 'b' | 'c' | 'd' | 'e';
+  perOption: Record<string, string>;
+} {
   const letters: ('a' | 'b' | 'c' | 'd' | 'e')[] = ['a', 'b', 'c', 'd', 'e'];
 
   // Pemetaan skor ke huruf sehingga keyLetter mendapat skor 5
@@ -53,13 +57,21 @@ export function buildTkpOptions(
   const perOption: Record<string, string> = {};
   letters.forEach((l, idx) => {
     const sc = scores[idx];
-    if (sc === 5) perOption[l] = 'Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.';
-    else if (sc === 4) perOption[l] = 'Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.';
-    else if (sc === 3) perOption[l] = 'Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.';
-    else if (sc === 2) perOption[l] = 'Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.';
-    else perOption[l] = 'Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.';
+    if (sc === 5)
+      perOption[l] =
+        'Skor 5: Tindakan paling ideal, proaktif, berorientasi solusi, dan sesuai integritas ASN.';
+    else if (sc === 4)
+      perOption[l] =
+        'Skor 4: Tindakan positif dan solutif namun inisiatif atau tindak lanjutnya masih dapat dioptimalkan.';
+    else if (sc === 3)
+      perOption[l] =
+        'Skor 3: Tindakan normatif sesuai prosedur dasar namun kurang menunjukkan kepemimpinan pemecahan masalah.';
+    else if (sc === 2)
+      perOption[l] = 'Skor 2: Tindakan pasif, reaktif, atau cenderung melempar tanggung jawab.';
+    else
+      perOption[l] =
+        'Skor 1: Tindakan negatif, mengabaikan kepentingan publik, atau melanggar etika profesionalisme ASN.';
   });
 
   return { options, answerKey: keyLetter, perOption };
 }
-

@@ -19,12 +19,7 @@ import {
   acquireSessionLock,
   RepositoryValidationError,
 } from '../../../src/data';
-import type {
-  Session,
-  Attempt,
-  TopicProgress,
-  UserProfile,
-} from '../../../src/schema/user-data';
+import type { Session, Attempt, TopicProgress, UserProfile } from '../../../src/schema/user-data';
 
 const TEST_SESSION_ID = '11111111-1111-4111-8111-111111111111';
 

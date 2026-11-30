@@ -124,13 +124,15 @@ export function LabDetailScreen({ labId }: LabDetailScreenProps): JSX.Element {
 
       {/* Pernyataan Keselamatan & Etika (CS-19, V-31) */}
       {lab.safety_notice && (
-        <div className="p-4 rounded-xl bg-warning/15 border-l-4 border-warning text-xs space-y-1.5" role="alert">
+        <div
+          className="p-4 rounded-xl bg-warning/15 border-l-4 border-warning text-xs space-y-1.5"
+          role="alert"
+        >
           <div className="font-bold text-warning flex items-center gap-1.5">
-            <span>🛡️</span> <strong>Pernyataan Keselamatan & Etika Pengujian Keamanan (UU ITE)</strong>
+            <span>🛡️</span>{' '}
+            <strong>Pernyataan Keselamatan & Etika Pengujian Keamanan (UU ITE)</strong>
           </div>
-          <p className="text-text leading-relaxed">
-            {lab.safety_notice}
-          </p>
+          <p className="text-text leading-relaxed">{lab.safety_notice}</p>
         </div>
       )}
 
@@ -138,9 +140,7 @@ export function LabDetailScreen({ labId }: LabDetailScreenProps): JSX.Element {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <Card title="Skenario Permasalahan">
           <div className="space-y-4 text-xs leading-relaxed text-text">
-            <p className="p-3 rounded-lg bg-surface-2 border border-border">
-              {lab.scenario}
-            </p>
+            <p className="p-3 rounded-lg bg-surface-2 border border-border">{lab.scenario}</p>
 
             <div>
               <h4 className="font-bold text-sm text-text mb-2">Instruksi Langkah Pengerjaan:</h4>
@@ -154,7 +154,9 @@ export function LabDetailScreen({ labId }: LabDetailScreenProps): JSX.Element {
             </div>
 
             <div>
-              <h4 className="font-bold text-sm text-text mb-2">Luaran (Deliverables) yang Diharapkan:</h4>
+              <h4 className="font-bold text-sm text-text mb-2">
+                Luaran (Deliverables) yang Diharapkan:
+              </h4>
               <ul className="list-disc pl-5 space-y-1 text-muted">
                 {lab.deliverables.map((d, idx) => (
                   <li key={idx}>
@@ -170,7 +172,8 @@ export function LabDetailScreen({ labId }: LabDetailScreenProps): JSX.Element {
         <Card title={`Rubrik Evaluasi Diri (Skor: ${currentTotalScore} / ${maxScore})`}>
           <div className="space-y-4 text-xs">
             <p className="text-muted text-[11px]">
-              Nilai hasil kerjamu secara jujur berdasarkan kriteria rubrik baku di bawah ini (0 = Belum, 3 = Parsial/Cukup, 5 = Sesuai Standar Lengkap).
+              Nilai hasil kerjamu secara jujur berdasarkan kriteria rubrik baku di bawah ini (0 =
+              Belum, 3 = Parsial/Cukup, 5 = Sesuai Standar Lengkap).
             </p>
 
             <div className="space-y-3">
@@ -205,7 +208,11 @@ export function LabDetailScreen({ labId }: LabDetailScreenProps): JSX.Element {
                             className="sr-only"
                           />
                           <span>
-                            {scoreVal === 0 ? '0 (Belum)' : scoreVal === 3 ? '3 (Cukup)' : '5 (Sempurna)'}
+                            {scoreVal === 0
+                              ? '0 (Belum)'
+                              : scoreVal === 3
+                                ? '3 (Cukup)'
+                                : '5 (Sempurna)'}
                           </span>
                         </label>
                       ))}
@@ -216,7 +223,9 @@ export function LabDetailScreen({ labId }: LabDetailScreenProps): JSX.Element {
             </div>
 
             <div>
-              <label className="font-semibold block mb-1 text-text">Catatan & Temuan Pribadi:</label>
+              <label className="font-semibold block mb-1 text-text">
+                Catatan & Temuan Pribadi:
+              </label>
               <textarea
                 rows={3}
                 className="w-full p-2 text-xs border rounded-lg bg-surface text-text border-border"
@@ -232,9 +241,7 @@ export function LabDetailScreen({ labId }: LabDetailScreenProps): JSX.Element {
             <div className="flex items-center justify-between pt-2 border-t border-border">
               <div>
                 {savedSuccess && (
-                  <span className="text-xs font-semibold text-success">
-                    ✓ Progres tersimpan!
-                  </span>
+                  <span className="text-xs font-semibold text-success">✓ Progres tersimpan!</span>
                 )}
               </div>
               <Button variant="primary" onClick={handleSaveProgress}>
@@ -249,13 +256,11 @@ export function LabDetailScreen({ labId }: LabDetailScreenProps): JSX.Element {
       <Card title="Solusi Model & Pembahasan Komprehensif">
         <div className="space-y-3 text-xs">
           <p className="text-muted">
-            Buka solusi model untuk mencocokkan pendekatan arsitektur, konfigurasi kode, dan format dokumenmu dengan praktik terbaik standar industri dan regulasi pemerintah.
+            Buka solusi model untuk mencocokkan pendekatan arsitektur, konfigurasi kode, dan format
+            dokumenmu dengan praktik terbaik standar industri dan regulasi pemerintah.
           </p>
 
-          <Button
-            variant="outline"
-            onClick={() => setShowModelAnswer(!showModelAnswer)}
-          >
+          <Button variant="outline" onClick={() => setShowModelAnswer(!showModelAnswer)}>
             {showModelAnswer ? 'Tutup Contoh Solusi' : '👁️ Buka Contoh Jawaban / Solusi Model'}
           </Button>
 

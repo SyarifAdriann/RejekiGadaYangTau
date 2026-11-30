@@ -2,7 +2,12 @@ import { describe, it, expect } from 'vitest';
 import { createRng, randomIntWithRng } from '../../../src/engine/rng';
 import { selectSession, BankInsufficientError } from '../../../src/engine/selection';
 import { computeBankCapacity } from '../../../src/engine/bank-capacity';
-import type { ExamProfile, QuestionIndexEntry, SkbProfile, TopicCatalogEntry } from '../../../src/schema/content';
+import type {
+  ExamProfile,
+  QuestionIndexEntry,
+  SkbProfile,
+  TopicCatalogEntry,
+} from '../../../src/schema/content';
 import type { Session } from '../../../src/schema/user-data';
 import type { Difficulty, Subtest } from '../../../src/schema/enums';
 import baselineProfileRaw from '../../fixtures/schema-examples/exam-profile.json';
@@ -59,7 +64,9 @@ function createBankFull(): (QuestionIndexEntry & { answer_key: 'a' | 'b' | 'c' |
     // Tambah 5 mastery per topik
     for (let i = 0; i < 5; i++) {
       const qId = `q-mastery-${topic.topic_id}-${idCounter++}`;
-      pool.push(generateSyntheticQuestion(qId, topic.topic_id, topic.subtest!, 'sedang', 'mastery'));
+      pool.push(
+        generateSyntheticQuestion(qId, topic.topic_id, topic.subtest!, 'sedang', 'mastery')
+      );
     }
   }
 
@@ -398,7 +405,8 @@ describe('F1 Engine: Seleksi Soal dan Kapasitas Bank (UT-RNG-*, UT-SEL-*, UT-CAP
       skb_profile: skbProfile,
       rng_seed: 99,
     });
-    const expectedSkbCount = skbProfile.components.find((c) => c.kind === 'cat_skb')?.cat?.question_count ?? 50;
+    const expectedSkbCount =
+      skbProfile.components.find((c) => c.kind === 'cat_skb')?.cat?.question_count ?? 50;
     expect(skbRes.items).toHaveLength(expectedSkbCount);
 
     // Kapasitas bank dengan SKB Profile
@@ -410,7 +418,9 @@ describe('F1 Engine: Seleksi Soal dan Kapasitas Bank (UT-RNG-*, UT-SEL-*, UT-CAP
   it('UT-SEL-04: Redistribusi kesulitan saat sel kekurangan soal menghasilkan warning REDISTRIBUTED', () => {
     const pool = createBankFull();
     // Hilangkan semua soal 'sulit' pada topik twk-01-pancasila
-    const poolShort = pool.filter((q) => !(q.topic_id === 'twk-01-pancasila' && q.difficulty === 'sulit'));
+    const poolShort = pool.filter(
+      (q) => !(q.topic_id === 'twk-01-pancasila' && q.difficulty === 'sulit')
+    );
 
     const res = selectSession({
       mode: 'ujian_penuh',

@@ -102,7 +102,9 @@ export function verifyContent(): { total: number; passed: number; failed: number
   );
 
   if (failedCount > 0) {
-    throw new Error(`[content:verify] ${failedCount} soal gagal diverifikasi skrip! Lihat ${logPath}`);
+    throw new Error(
+      `[content:verify] ${failedCount} soal gagal diverifikasi skrip! Lihat ${logPath}`
+    );
   }
 
   return { total: totalChecked, passed: passedCount, failed: failedCount };
